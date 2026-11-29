@@ -1,1 +1,48 @@
-[]
+[
+  {
+    "id": "fear-macos",
+    "name": "F.E.A.R. Native",
+    "game": "F.E.A.R.",
+    "console": "PC",
+    "status": "Preview",
+    "homepage": "https://github.com/Alyx-ML/F.E.A.R-MacOS",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "Alyx-ML/F.E.A.R-MacOS",
+        "asset": "(?i)macos.*arm64.*\\.zip$",
+        "note": "Apple silicon, macOS 26 or later. Not notarized: approve it once in System Settings > Privacy & Security."
+      }
+    ],
+    "input": {
+      "label": "F.E.A.R. installed PC game folder (contains FEAR.exe)",
+      "extensions": [],
+      "acceptsFolder": true,
+      "note": "The app finds or asks for the folder, then converts the game on first launch (about 6 minutes). Only one exact FEAR.exe build is supported."
+    },
+    "notes": "Static recompilation of the PC game to ARM64 with a native Direct3D 9 to Metal runtime: no Rosetta, Wine or emulation. Single-player only. Keyboard, mouse and controllers."
+  },
+  {
+    "id": "deusex-macos",
+    "name": "Deus Ex Native",
+    "game": "Deus Ex",
+    "console": "PC",
+    "status": "Beta",
+    "homepage": "https://github.com/captain-courageous/macDeusEx",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "captain-courageous/macDeusEx",
+        "asset": "(?i)deusex.*mac.*arm64.*\\.zip$",
+        "note": "Apple silicon. Finds your Deus Ex GOTY install by itself; hold Option at launch to pick another."
+      }
+    ],
+    "input": {
+      "label": "Deus Ex GOTY (1.112fm) game folder: Steam, GOG, retail or a CrossOver/Whisky bottle",
+      "extensions": [],
+      "acceptsFolder": true,
+      "note": "Steam on macOS won't install it directly: in steam://open/console run download_depot 6910 6911, and the app finds the download."
+    },
+    "notes": "Native ARM64 build on DXEngine, an Unreal Engine 1 reimplementation, with a Metal renderer and controller support. Supports Deus Ex: Revision."
+  }
+]
