@@ -60,5 +60,293 @@
       "note": "Steam on macOS won't install it directly: in steam://open/console run download_depot 6910 6911, and the app finds the download."
     },
     "notes": "Native ARM64 build on DXEngine, an Unreal Engine 1 reimplementation, with a Metal renderer and controller support. Supports Deus Ex: Revision."
+  },
+  {
+    "id": "openmw",
+    "name": "OpenMW",
+    "game": "The Elder Scrolls III: Morrowind",
+    "console": "PC",
+    "status": "Stable",
+    "homepage": "https://openmw.org",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "OpenMW/openmw",
+        "asset": "(?i)macos-arm64\\.dmg$",
+        "note": "Apple silicon."
+      },
+      {
+        "kind": "release",
+        "repo": "OpenMW/openmw",
+        "asset": "(?i)macos-x86_64\\.dmg$",
+        "note": "Intel."
+      }
+    ],
+    "input": {
+      "label": "Morrowind game folder with Data Files (GOG or Steam)",
+      "extensions": [],
+      "note": "OpenMW's launcher asks for the Data Files folder on first start.",
+      "acceptsFolder": true
+    },
+    "notes": "Open-source reimplementation of Morrowind's engine; Tribunal and Bloodmoon included when you own them.",
+    "titles": [
+      "Morrowind",
+      "The Elder Scrolls III: Morrowind Game of the Year Edition",
+      "The Elder Scrolls III: Morrowind GOTY Edition"
+    ],
+    "steamAppIDs": [
+      22320
+    ]
+  },
+  {
+    "id": "openrct2",
+    "name": "OpenRCT2",
+    "game": "RollerCoaster Tycoon 2",
+    "console": "PC",
+    "status": "Stable",
+    "homepage": "https://openrct2.io",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "OpenRCT2/OpenRCT2",
+        "asset": "(?i)macos.*\\.zip$"
+      }
+    ],
+    "input": {
+      "label": "RollerCoaster Tycoon 2 game files (GOG or Steam)",
+      "extensions": [],
+      "note": "OpenRCT2 asks for the RCT2 folder on first start; RollerCoaster Tycoon 1 files add its parks.",
+      "acceptsFolder": true
+    },
+    "notes": "Open-source reimplementation of RollerCoaster Tycoon 2, with RCT1 content support.",
+    "titles": [
+      "RollerCoaster Tycoon 2: Triple Thrill Pack",
+      "RollerCoaster Tycoon",
+      "RollerCoaster Tycoon Deluxe"
+    ]
+  },
+  {
+    "id": "fheroes2",
+    "name": "fheroes2",
+    "game": "Heroes of Might and Magic II",
+    "console": "PC",
+    "status": "Stable",
+    "homepage": "https://ihhub.github.io/fheroes2/",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "ihhub/fheroes2",
+        "asset": "(?i)macos.*\\.zip$",
+        "note": "Intel build: runs on Apple silicon through Rosetta."
+      }
+    ],
+    "input": {
+      "label": "Heroes of Might and Magic II game files (GOG: Gold edition)",
+      "extensions": [],
+      "note": "Copy the game's DATA, MAPS (and MUSIC) folders where fheroes2 asks.",
+      "acceptsFolder": true
+    },
+    "notes": "Open-source reimplementation of Heroes of Might and Magic II.",
+    "titles": [
+      "Heroes of Might and Magic 2",
+      "Heroes of Might and Magic II: Gold",
+      "Heroes of Might and Magic 2: Gold"
+    ]
+  },
+  {
+    "id": "julius",
+    "name": "Julius",
+    "game": "Caesar III",
+    "console": "PC",
+    "status": "Stable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "bvschaik/julius",
+        "asset": "(?i)mac\\.dmg$"
+      }
+    ],
+    "input": {
+      "label": "Caesar III game folder (GOG or Steam)",
+      "extensions": [],
+      "acceptsFolder": true
+    },
+    "notes": "Faithful open-source reimplementation of Caesar III: the original gameplay, saves compatible."
+  },
+  {
+    "id": "augustus",
+    "name": "Augustus",
+    "game": "Caesar III",
+    "console": "PC",
+    "status": "Stable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "Keriew/augustus",
+        "asset": "(?i)mac\\.dmg$"
+      }
+    ],
+    "input": {
+      "label": "Caesar III game folder (GOG or Steam)",
+      "extensions": [],
+      "acceptsFolder": true
+    },
+    "notes": "Julius with gameplay changes and new features; its saves aren't compatible with the original."
+  },
+  {
+    "id": "uzdoom",
+    "name": "UZDoom",
+    "game": "Doom",
+    "console": "PC",
+    "status": "Stable",
+    "homepage": "https://zdoom.org",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "UZDoom/UZDoom",
+        "asset": "(?i)macos.*\\.dmg$",
+        "note": "Apple silicon."
+      }
+    ],
+    "input": {
+      "label": "Your IWAD: DOOM.WAD, DOOM2.WAD, TNT.WAD, PLUTONIA.WAD, HERETIC.WAD or HEXEN.WAD (GOG or Steam)",
+      "extensions": [
+        "wad"
+      ],
+      "note": "UZDoom finds the IWADs you give it on first start."
+    },
+    "notes": "GZDoom's successor: a modern source port for the Doom engine games.",
+    "titles": [
+      "DOOM",
+      "Doom II",
+      "DOOM II",
+      "Doom II: Hell on Earth",
+      "The Ultimate Doom",
+      "Ultimate Doom",
+      "Final Doom",
+      "DOOM + DOOM II",
+      "Heretic",
+      "Hexen",
+      "Heretic + Hexen"
+    ]
+  },
+  {
+    "id": "openra",
+    "name": "OpenRA",
+    "game": "Command & Conquer: Red Alert",
+    "console": "PC",
+    "status": "Stable",
+    "homepage": "https://www.openra.net",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "OpenRA/OpenRA",
+        "asset": "(?i)release-\\d+\\.dmg$"
+      }
+    ],
+    "input": {
+      "label": "Optional: your C&C, Red Alert or Dune 2000 files, or the C&C Remastered Collection",
+      "extensions": [],
+      "note": "OpenRA can also download the freeware Tiberian Dawn and Red Alert content itself.",
+      "acceptsFolder": true
+    },
+    "notes": "Open-source engine for Tiberian Dawn, Red Alert and Dune 2000, with modern controls.",
+    "titles": [
+      "Command & Conquer",
+      "Command & Conquer: Tiberian Dawn",
+      "Red Alert",
+      "Dune 2000",
+      "Command & Conquer Remastered Collection"
+    ]
+  },
+  {
+    "id": "corsixth",
+    "name": "CorsixTH",
+    "game": "Theme Hospital",
+    "console": "PC",
+    "status": "Stable",
+    "homepage": "https://corsixth.com",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "CorsixTH/CorsixTH",
+        "asset": "(?i)\\.dmg$"
+      }
+    ],
+    "input": {
+      "label": "Theme Hospital game folder (GOG or the EA app)",
+      "extensions": [],
+      "note": "CorsixTH asks for the folder on first start.",
+      "acceptsFolder": true
+    },
+    "notes": "Open-source reimplementation of Theme Hospital."
+  },
+  {
+    "id": "openjk",
+    "name": "OpenJK",
+    "game": "Star Wars Jedi Knight: Jedi Academy",
+    "console": "PC",
+    "status": "Stable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "JACoders/OpenJK",
+        "asset": "(?i)^openjk-macos-arm64\\.tar\\.gz$",
+        "note": "Apple silicon; single-player and multiplayer apps."
+      },
+      {
+        "kind": "release",
+        "repo": "JACoders/OpenJK",
+        "asset": "(?i)^openjk-macos-x86_64\\.tar\\.gz$",
+        "note": "Intel."
+      }
+    ],
+    "input": {
+      "label": "Jedi Academy GameData folder (Steam or GOG)",
+      "extensions": [],
+      "acceptsFolder": true
+    },
+    "notes": "Community-maintained engine for Jedi Academy, from Raven's released source code.",
+    "titles": [
+      "STAR WARS Jedi Knight: Jedi Academy",
+      "Jedi Academy"
+    ],
+    "steamAppIDs": [
+      6020
+    ]
+  },
+  {
+    "id": "openjo",
+    "name": "OpenJO",
+    "game": "Star Wars Jedi Knight II: Jedi Outcast",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "JACoders/OpenJK",
+        "asset": "(?i)^openjo-macos-arm64\\.tar\\.gz$",
+        "note": "Apple silicon."
+      },
+      {
+        "kind": "release",
+        "repo": "JACoders/OpenJK",
+        "asset": "(?i)^openjo-macos-x86_64\\.tar\\.gz$",
+        "note": "Intel."
+      }
+    ],
+    "input": {
+      "label": "Jedi Outcast GameData folder (Steam or GOG)",
+      "extensions": [],
+      "acceptsFolder": true
+    },
+    "notes": "OpenJK's single-player engine for Jedi Outcast.",
+    "titles": [
+      "STAR WARS Jedi Knight II: Jedi Outcast",
+      "Jedi Outcast"
+    ],
+    "steamAppIDs": [
+      6030
+    ]
   }
 ]
