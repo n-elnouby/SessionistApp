@@ -1,81 +1,427 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sessionist: Game Tracker</title><style>
-:root { --ink:#1b1b1f; --muted:#6b6b74; --bg:#faf8f5; --card:#fff; --accent:#6c5ce7; --accent-ink:#fff; --border:rgba(27,27,31,.12); }
-@media (prefers-color-scheme: dark) { :root { --ink:#f1efec; --muted:#a3a3ab; --bg:#141416; --card:#1e1e22; --accent:#9d8cff; --accent-ink:#141416; --border:rgba(241,239,236,.14); } }
-* { box-sizing: border-box; }
-body { margin:0; font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
-main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
-h1 { font-size: 34px; line-height:1.15; margin: 0 0 6px; }
-h2 { font-size: 21px; margin: 32px 0 6px; }
-p, li { color: var(--ink); }
-.muted { color: var(--muted); }
-a { color: var(--accent); }
-nav { display:flex; gap:18px; margin-bottom: 32px; font-weight:600; }
-nav a { text-decoration:none; }
-.card { background:var(--card); border-radius:16px; padding:18px 20px; margin: 14px 0; }
-.actions { display:flex; flex-wrap:wrap; gap:12px; margin: 20px 0 8px; }
-.btn { display:inline-block; padding:11px 18px; border-radius:12px; font-weight:600; text-decoration:none; background:var(--accent); color:var(--accent-ink); }
-.btn-secondary { background:var(--card); color:var(--ink); border:1px solid var(--border); }
-.small { font-size:14px; margin-top:4px; }
-.shots { margin: 28px 0 8px; }
-.shots img { display:block; width:100%; height:auto; border-radius:14px; border:1px solid var(--border); }
-.shots-mac { display:grid; grid-template-columns:1fr; gap:14px; }
-.shots .shot-wide { margin-top:14px; }
-.shots-pair { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px; }
-@media (max-width: 560px) { .shots-pair { grid-template-columns:1fr; } }
-.shots-ios { display:grid; grid-template-columns:repeat(4, 1fr); gap:10px; margin-top:14px; }
-@media (max-width: 560px) { .shots-ios { grid-template-columns:repeat(2, 1fr); } }
-</style></head>
-<body><main>
-<nav><a href="./">Sessionist</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
-<h1>Sessionist: Game Tracker</h1>
-<p class="muted">Track how long you play &mdash; on iPhone, iPad and Mac.</p>
-<div class="actions">
-<a class="btn" href="https://github.com/n-elnouby/SessionistApp/releases/latest">Download for macOS (Direct DMG)</a>
-<a class="btn btn-secondary" href="https://apps.apple.com/app/id6758464286">Get on the iOS App Store</a>
-</div>
-<p class="muted small">macOS 14+ &middot; Universal &middot; Notarized &middot; Includes Recomp Hub &amp; iCloud Sync</p>
-<div class="card">
-<p>Sessionist keeps your game library and measures your playtime: start a session with a tap, from a widget or Shortcuts, or let the Mac app track every game automatically. See how long a game takes, focus on one at a time and keep your wishlist and gaming events in one place.</p>
-<ul>
-<li>Session timer with Live Activity, widgets and Shortcuts</li>
-<li>Automatic tracking on the Mac: Steam, Epic, GOG, GeForce NOW, App Store and your own builds</li>
-<li>Recomp Hub on Mac (Direct Edition): browse, install, build and track native macOS &amp; iOS recompilations and decompilation ports</li>
-<li>Main Story, Main + Extras, Completionist and anonymous community lengths next to your own time</li>
-<li>Focus, Up Next, On Hold, ratings, notes and smart filters</li>
-<li>Wishlist with release countdowns and sale alerts; gaming events</li>
-<li>Couch Mode on the Mac for your controller and TV, plus Discord Rich Presence</li>
-<li>Syncs through your own iCloud account &mdash; no account, no ads, no tracking</li>
-</ul>
-</div>
-<h2>iCloud Sync between Mac and iPhone</h2>
-<div class="card">
-<p>The Mac version and the iOS app share one library: games, sessions, collections, wishlist, notes and the running timer. There is no account and nothing to sign in to &mdash; Sessionist uses the Apple ID you&rsquo;re already signed in with.</p>
-<ol>
-<li>Use the <strong>same Apple ID</strong> on your Mac and iPhone, with iCloud turned on.</li>
-<li>Open Sessionist on both. The first sync can take a minute or two.</li>
-</ol>
-<p class="muted small">Not syncing? On iPhone check <em>Settings &rarr; [your name] &rarr; iCloud &rarr; Apps Using iCloud</em>; on Mac <em>System Settings &rarr; [your name] &rarr; iCloud &rarr; Saved to iCloud &rarr; See All</em>. The Mac app&rsquo;s <em>Settings &rarr; Sync Status</em> shows the last sync and has a Repair button.</p>
-</div>
-<section class="shots" aria-label="Screenshots">
-<h2>Screenshots</h2>
-<div class="shots-mac">
-<img src="screenshots/mac-playing.png" alt="Sessionist on the Mac: automatic tracking" loading="lazy" width="1440" height="885">
-<img src="screenshots/mac-detail.png" alt="Game details with lengths and GeForce NOW" loading="lazy" width="1440" height="885">
-<img src="screenshots/mac-hub.png" alt="Recomp Hub: native ports of classic games as game cards" loading="lazy" width="1440" height="885">
-</div>
-<div class="shots-ios">
-<img src="screenshots/ios-playing.jpg" alt="Playing list on iPhone" loading="lazy" width="600" height="1303">
-<img src="screenshots/ios-tracking.jpg" alt="Game lengths on iPhone" loading="lazy" width="600" height="1303">
-<img src="screenshots/ios-widgets.jpg" alt="Widgets and Live Activity" loading="lazy" width="600" height="1303">
-<img src="screenshots/ios-wishlist.jpg" alt="Wishlist with release countdowns" loading="lazy" width="600" height="1303">
-</div>
-<img class="shot-wide" src="screenshots/ios-launcher-1.jpg" alt="Landscape launcher on iPhone: games ready to launch" loading="lazy" width="1400" height="644">
-<div class="shots-pair">
-<img src="screenshots/ios-launcher-2.jpg" alt="Landscape launcher: Continue Playing, with games you can start on your Mac" loading="lazy" width="1400" height="644">
-<img src="screenshots/ios-launcher-3.jpg" alt="Landscape launcher: Under 10 Hours" loading="lazy" width="1400" height="644">
-</div>
-</section>
-<p class="muted">Questions? See <a href="support.html">Support</a> or write to <a href="mailto:noubyte@absan.de?subject=Sessionist">noubyte@absan.de</a>.</p>
-</main></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sessionist — Game Time Tracker for iPhone, iPad and Mac</title>
+  <meta name="description" content="Track how long you play on iPhone, iPad and Mac. One-tap direct game launching, Couch Mode, playtime per platform, Mac frame-rate metrics, 12-month price history and private iCloud sync.">
+  <link rel="canonical" href="https://n-elnouby.github.io/SessionistApp/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sessionist — Every session counts.">
+  <meta property="og:description" content="Game time tracker for iPhone, iPad and Mac. Direct 1-tap launching, Couch Mode, playtime per platform, Mac FPS metrics, 12-month price history and private iCloud sync.">
+  <meta property="og:url" content="https://n-elnouby.github.io/SessionistApp/">
+  <meta property="og:image" content="https://n-elnouby.github.io/SessionistApp/img/mac-playing.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="img/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand" href="./">
+        <img src="img/icon.png" alt="Sessionist app icon">
+        <span>Sessionist</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#tracking" data-i18n="nav_tracking">Tracking</a>
+        <a href="#couch" data-i18n="nav_couch">Couch Mode</a>
+        <a href="#performance" data-i18n="nav_perf">How It Runs</a>
+        <a href="#discover" data-i18n="nav_discover">Deals &amp; Prices</a>
+        <a href="#import" data-i18n="nav_import">Import</a>
+        <a href="support.html" data-i18n="nav_support">Support</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" data-lang="en" class="active">EN</button>
+          <button type="button" data-lang="de">DE</button>
+        </div>
+        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6758464286" data-i18n="nav_cta">App Store</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <span class="eyebrow" data-i18n="hero_eyebrow">iPhone · iPad · Mac</span>
+        <h1 data-i18n="hero_title">Every session counts.</h1>
+        <p class="lead" data-i18n="hero_lead">
+          Track how long you play across every platform. Launch games with one tap, track Mac games automatically, check 12-month price drops, and keep your whole library private in iCloud.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://apps.apple.com/app/id6758464286" data-i18n="hero_cta">Download on the App Store</a>
+          <a class="btn btn-glass" href="#couch" data-i18n="hero_secondary">See Couch Mode</a>
+        </div>
+        <p class="hero-meta" data-i18n="hero_meta">No account · No ads · No tracking · Syncs privately through your own iCloud</p>
+
+        <div class="hero-stage">
+          <div class="mac-frame">
+            <div class="mac-bar">
+              <span class="dot dot-r"></span>
+              <span class="dot dot-y"></span>
+              <span class="dot dot-g"></span>
+              <span class="mac-title">Sessionist for Mac</span>
+            </div>
+            <img src="img/mac-playing.jpg" alt="Sessionist on Mac showing On This Mac games and Playing cover grid">
+          </div>
+          <div class="phone-frame">
+            <img src="img/ios-play.jpg" alt="Sessionist 2.0 on iPhone showing the Play hero banner and cover grid">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIRECT LAUNCH & TRACKING -->
+    <section class="section" id="tracking">
+      <div class="wrap split">
+        <div>
+          <span class="kicker green" data-i18n="track_kicker">Play &amp; Track</span>
+          <h2 data-i18n="track_title">Launch your game and start tracking in one tap.</h2>
+          <p class="section-lead" data-i18n="track_lead">
+            No separate timer to remember. Sessionist launches iPhone and iPad games directly via App Store links, URL schemes, or the shared Sessionist Open shortcut — and tracks Mac games automatically in the background.
+          </p>
+          <ul class="feature-points">
+            <li><span class="check">✓</span><span data-i18n="track_p1"><strong>Direct launch on iPhone &amp; iPad:</strong> Tap <em>Play &amp; Track</em> using App Store product links, custom URL schemes, or one shared Apple Shortcuts link (<em>Sessionist Open</em>). Returning to Sessionist ends the session automatically.</span></li>
+            <li><span class="check">✓</span><span data-i18n="track_p2"><strong>Automatic tracking on Mac:</strong> Tracks native Mac apps, Steam, Epic, GOG, App Store games, and GeForce NOW streams while they run — without counting cloud queue time.</span></li>
+            <li><span class="check">✓</span><span data-i18n="track_p3"><strong>Real game lengths &amp; pace:</strong> Compare your hours against Main Story, Main + Extras, or Completionist times from IGDB and see roughly when you'll finish at your pace.</span></li>
+            <li><span class="check">✓</span><span data-i18n="track_p4"><strong>Live Activity, widgets &amp; Steam Sync:</strong> Quick-log buttons (+15m to +2h), Lock Screen timer, and optional Steam Sync that automatically deduplicates your tracked sessions.</span></li>
+          </ul>
+        </div>
+        <div class="split-media">
+          <div class="phone-frame">
+            <img src="img/ios-launch.jpg" alt="Game page on iPhone showing Play & Track direct launch button, game length comparison and Quick Log">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUCH MODE & IOS LAUNCHER -->
+    <section class="section" id="couch">
+      <div class="wrap">
+        <div class="section-head center">
+          <span class="kicker purple" data-i18n="couch_kicker">Couch Mode &amp; iOS Launcher</span>
+          <h2 data-i18n="couch_title">A console dashboard for your controller and TV.</h2>
+          <p class="section-lead" data-i18n="couch_lead">
+            Turn your iPhone sideways — or connect a DualSense or Xbox controller on iPad and Mac — for a full-screen, controller-first launcher with one-tap launching, live frame-rate pills, and 3D trophy cases.
+          </p>
+          <div class="pill-list" style="justify-content:center">
+            <span class="pill" data-i18n="couch_pill1">iPhone Landscape Launcher</span>
+            <span class="pill" data-i18n="couch_pill2">Mac Full-Screen Couch Mode</span>
+            <span class="pill green" data-i18n="couch_pill3">1-Tap App Store &amp; Shortcut Launch</span>
+            <span class="pill" data-i18n="couch_pill4">Remote-Launch Mac from iPhone</span>
+          </div>
+        </div>
+
+        <div class="shot-pair">
+          <div>
+            <div class="phone-landscape">
+              <img src="img/ios-couch.jpg" alt="iPhone landscape Couch Mode launcher showing Play & Track, Ready to Launch covers, and Mac FPS pills">
+            </div>
+            <p class="shot-caption" data-i18n="couch_cap_ios">iPhone &amp; iPad Launcher Mode: ready-to-launch games with App Store / Shortcuts 1-tap play, controller glyphs, and synced Mac FPS pills.</p>
+          </div>
+          <div>
+            <div class="mac-frame">
+              <div class="mac-bar">
+                <span class="dot dot-r"></span>
+                <span class="dot dot-y"></span>
+                <span class="dot dot-g"></span>
+                <span class="mac-title">Mac Couch Mode</span>
+              </div>
+              <img src="img/mac-couch.jpg" alt="Mac Couch Mode showing full-screen console interface with Play, Store, Trophies, Activity tabs and macOS Native badge">
+            </div>
+            <p class="shot-caption" data-i18n="couch_cap_mac">Mac Couch Mode: 10-foot interface with Play, Store, Trophies, Activity tabs and a controller Home menu that pauses your timer while open.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLAYTIME PER PLATFORM & HOW IT RUNS ON MAC -->
+    <section class="section" id="performance">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker cyan" data-i18n="perf_kicker">Multi-Platform &amp; Performance</span>
+          <h2 data-i18n="perf_title">Time by platform — and how every game runs on your Mac.</h2>
+          <p class="section-lead" data-i18n="perf_lead">
+            Playing the same game on Mac, Steam, and console? See your exact playtime split per platform alongside real per-session frame rates, 1% lows, and Apple Silicon chip comparisons.
+          </p>
+        </div>
+
+        <div class="hero-stage" style="align-items:center">
+          <div class="mac-frame">
+            <div class="mac-bar">
+              <span class="dot dot-r"></span>
+              <span class="dot dot-y"></span>
+              <span class="dot dot-g"></span>
+              <span class="mac-title">Time by Platform &amp; How It Runs on This Mac</span>
+            </div>
+            <img src="img/mac-owned-detail.jpg" alt="Mac game detail page showing Time by Platform stacked bar and How it runs on this Mac FPS chart">
+          </div>
+          <div class="phone-frame">
+            <img src="img/ios-owned-detail.jpg" alt="iPhone game detail page showing Time by Platform and synced Mac FPS measurements">
+          </div>
+        </div>
+
+        <div class="grid-3" style="margin-top:28px">
+          <div class="glass-card mini-card">
+            <h3 data-i18n="perf_c1_t">Native vs Cloud Streams</h3>
+            <p data-i18n="perf_c1_p">Sessionist separates <strong>macOS Native</strong> performance from <strong>GeForce NOW</strong> and <strong>Moonlight</strong> streams — cloud streams are never mixed into Mac chip benchmarks.</p>
+          </div>
+          <div class="glass-card mini-card">
+            <h3 data-i18n="perf_c2_t">Session FPS &amp; Patch Gains</h3>
+            <p data-i18n="perf_c2_p">Records average FPS, 1% low, render resolution, and a session curve on Mac, and calls out when a game runs faster after an update.</p>
+          </div>
+          <div class="glass-card mini-card">
+            <h3 data-i18n="perf_c3_t">Opt-In Community Benchmarks</h3>
+            <p data-i18n="perf_c3_p">Compare your Mac against other Apple Silicon chips using anonymous, opt-in CloudKit reports — off until you turn it on.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DISCOVER, DEALS, PRICE HISTORY & SALE WIDGETS -->
+    <section class="section" id="discover">
+      <div class="wrap">
+        <div class="section-head center">
+          <span class="kicker yellow" data-i18n="disc_kicker">Discover, Deals &amp; Price History</span>
+          <h2 data-i18n="disc_title">Know when it's actually the lowest price.</h2>
+          <p class="section-lead" data-i18n="disc_lead">
+            Watch your wishlist across the App Store, Steam, GOG, Epic, Humble, and more. Check 12-month price history charts, see whether a game runs on your Mac before you buy, and put live deals right on your Home Screen.
+          </p>
+        </div>
+
+        <div class="grid-3" style="align-items:center">
+          <div>
+            <div class="phone-frame">
+              <img src="img/ios-discover.jpg" alt="Discover tab on iPhone showing Wishlist covers with green discount badges and Lowest Yet pill">
+            </div>
+            <p class="shot-caption" data-i18n="disc_cap1">Wishlist, Deals, Upcoming releases and Gaming Events in one place.</p>
+          </div>
+          <div>
+            <div class="phone-frame">
+              <img src="img/ios-wishlist-detail.jpg" alt="Wishlist game page on iPhone showing multi-store prices, 12-month price history step chart, and On Your Mac card">
+            </div>
+            <p class="shot-caption" data-i18n="disc_cap2">Multi-store prices, 12-month price chart, Lowest in 12 months badge, and Mac readiness.</p>
+          </div>
+          <div>
+            <div class="mac-frame">
+              <div class="mac-bar">
+                <span class="dot dot-r"></span>
+                <span class="dot dot-y"></span>
+                <span class="dot dot-g"></span>
+                <span class="mac-title">Price History on Mac</span>
+              </div>
+              <img src="img/mac-wishlist-detail.jpg" alt="Mac wishlist game page showing Price History chart, App Store download button, and On Your Mac card">
+            </div>
+            <p class="shot-caption" data-i18n="disc_cap3">Same live price history and Wishlist on Sale Home Screen widgets across your devices.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPORT LIBRARY -->
+    <section class="section" id="import">
+      <div class="wrap split reverse">
+        <div>
+          <span class="kicker" data-i18n="imp_kicker">Easy Switch</span>
+          <h2 data-i18n="imp_title">Bring your whole library from another tracker.</h2>
+          <p class="section-lead" data-i18n="imp_lead">
+            Switching shouldn't mean starting from zero. Import your games, earlier playtime, ratings, and finished dates from HowLongToBeat, Grouvee, Backloggd, Steam, or any CSV file.
+          </p>
+          <ul class="feature-points">
+            <li><span class="check">✓</span><span data-i18n="imp_p1"><strong>Preview before importing:</strong> See exact counts for Playing, Finished, Backlog, and Wishlist before anything touches your library.</span></li>
+            <li><span class="check">✓</span><span data-i18n="imp_p2"><strong>Session-safe merging:</strong> Games already in Sessionist are merged cleanly — your tracked sessions stay untouched.</span></li>
+            <li><span class="check">✓</span><span data-i18n="imp_p3"><strong>Automatic covers &amp; lengths:</strong> Artwork and IGDB completion times fill in automatically in the background.</span></li>
+          </ul>
+        </div>
+        <div class="split-media">
+          <div class="phone-frame">
+            <img src="img/ios-import.jpg" alt="Import Library screen showing HowLongToBeat, Grouvee, Steam and Any CSV options with pre-import summary">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TROPHIES & ACTIVITY -->
+    <section class="section" id="activity">
+      <div class="wrap">
+        <div class="section-head center">
+          <span class="kicker green" data-i18n="act_kicker">Trophies &amp; Activity</span>
+          <h2 data-i18n="act_title">Every finished game and weekly streak, beautifully organized.</h2>
+          <p class="section-lead" data-i18n="act_lead">
+            Celebrate completed games with 3D retail cases, ratings, and Steam achievements — and follow your weekly goal ring, play streaks, and daily sessions.
+          </p>
+        </div>
+
+        <div class="shot-pair" style="max-width:740px;margin:0 auto">
+          <div>
+            <div class="phone-frame">
+              <img src="img/ios-trophies.jpg" alt="Trophies tab showing completed games grid with total finished count and hours played">
+            </div>
+            <p class="shot-caption" data-i18n="act_cap1">Trophies: your finished shelf, 3D cases, personal ratings, and Steam achievements.</p>
+          </div>
+          <div>
+            <div class="phone-frame">
+              <img src="img/ios-activity.jpg" alt="Activity tab showing weekly goal ring, 4-day streak, and Today and Yesterday sessions">
+            </div>
+            <p class="shot-caption" data-i18n="act_cap2">Activity: weekly goal ring, play streaks, and complete session timeline.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY & FAQ -->
+    <section class="section" id="privacy">
+      <div class="wrap">
+        <div class="section-head center">
+          <span class="kicker" data-i18n="priv_kicker">Privacy First</span>
+          <h2 data-i18n="priv_title">Your library belongs to you.</h2>
+          <p class="section-lead" data-i18n="priv_lead">
+            No sign-up, no tracking SDKs, no ads. Everything stays on your devices and syncs privately through Apple iCloud.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3 data-i18n="faq1_q">Do I need an account?</h3>
+            <p data-i18n="faq1_a">No. Sessionist syncs automatically through your personal Apple iCloud account. The developer cannot see your library or play history.</p>
+          </div>
+          <div class="faq-item">
+            <h3 data-i18n="faq2_q">Where do game lengths come from?</h3>
+            <p data-i18n="faq2_a">Official Main Story, Main + Extras, and Completionist estimates come from IGDB, alongside optional anonymous Community Lengths shared by Sessionist players.</p>
+          </div>
+          <div class="faq-item">
+            <h3 data-i18n="faq3_q">How does direct launching work on iPhone &amp; iPad?</h3>
+            <p data-i18n="faq3_a">Sessionist can launch games via App Store product pages, custom app URL schemes, or the shared Sessionist Open Apple Shortcut — starting the timer automatically and stopping when you return.</p>
+          </div>
+          <div class="faq-item">
+            <h3 data-i18n="faq4_q">Is Steam Sync or Mac FPS sharing mandatory?</h3>
+            <p data-i18n="faq4_a">Both are 100% optional and off by default. Steam Sync deduplicates your tracked sessions automatically, and anonymous Mac FPS sharing never uploads GeForce NOW or Moonlight streams.</p>
+          </div>
+        </div>
+
+        <div class="glass-card" style="margin-top:36px;text-align:center;padding:34px 24px">
+          <h2 style="margin-bottom:10px" data-i18n="cta_title">Ready to track every session?</h2>
+          <p class="section-lead" style="margin-bottom:22px" data-i18n="cta_lead">Available for iPhone, iPad, and Mac on the App Store.</p>
+          <a class="btn btn-primary" href="https://apps.apple.com/app/id6758464286" data-i18n="hero_cta">Download on the App Store</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>&copy; 2026 Nabil El Nouby &middot; Sessionist</span>
+      <div class="footer-links">
+        <a href="support.html" data-i18n="nav_support">Support</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy</a>
+        <a href="mailto:noubyte@absan.de?subject=Sessionist" data-i18n="footer_contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      de: {
+        nav_tracking: "Tracking",
+        nav_couch: "Couch-Modus",
+        nav_perf: "Leistung",
+        nav_discover: "Angebote & Preise",
+        nav_import: "Import",
+        nav_support: "Support",
+        nav_privacy: "Datenschutz",
+        nav_cta: "App Store",
+        hero_eyebrow: "iPhone · iPad · Mac",
+        hero_title: "Jede Session zählt.",
+        hero_lead: "Erfasse deine Spielzeit auf iPhone, iPad und Mac. Starte Spiele mit einem Tipp, tracke Mac-Spiele automatisch, sieh 12-Monats-Preisverläufe und synchronisiere privat über iCloud.",
+        hero_cta: "Im App Store laden",
+        hero_secondary: "Couch-Modus ansehen",
+        hero_meta: "Kein Konto · Keine Werbung · Kein Tracking · Private iCloud-Synchronisierung",
+        track_kicker: "Spielen & Tracken",
+        track_title: "Spiel starten und Zeit erfassen — mit einem Tipp.",
+        track_lead: "Kein separater Timer mehr: Sessionist startet iPhone- und iPad-Spiele direkt über App-Store-Links, URL-Schemes oder den Kurzbefehl „Sessionist Open“ — und trackt Mac-Spiele automatisch im Hintergrund.",
+        track_p1: "<strong>Direktstart auf iPhone &amp; iPad:</strong> Tippe auf <em>Play &amp; Track</em> über App-Store-Links, App-URLs oder den gemeinsamen Kurzbefehl <em>Sessionist Open</em>. Beim Zurückkehren endet die Session automatisch.",
+        track_p2: "<strong>Automatisches Mac-Tracking:</strong> Erkennt native Mac-Spiele, Steam, Epic, GOG, App Store und GeForce NOW automatisch — ohne Cloud-Warteschlangen mitzuzählen.",
+        track_p3: "<strong>Spielzeiten &amp; eigenes Tempo:</strong> Vergleiche deine Stunden mit Main Story, Main + Extras oder Completionist von IGDB und sieh, wann du in deinem Tempo fertig bist.",
+        track_p4: "<strong>Live-Aktivität, Widgets &amp; Steam Sync:</strong> Schnell-Log (+15m bis +2h), Sperrbildschirm-Timer und optionaler Steam Sync ohne doppelte Spielzeit.",
+        couch_kicker: "Couch-Modus &amp; iOS-Launcher",
+        couch_title: "Ein Konsolen-Dashboard für Controller und Fernseher.",
+        couch_lead: "Dreh dein iPhone quer — oder verbinde einen DualSense- oder Xbox-Controller mit iPad oder Mac — für einen Vollbild-Launcher mit 1-Tap-Start, FPS-Badges und 3D-Spielehüllen.",
+        couch_pill1: "iPhone-Querformat-Launcher",
+        couch_pill2: "Mac Vollbild-Couch-Modus",
+        couch_pill3: "1-Tap App Store &amp; Kurzbefehl-Start",
+        couch_pill4: "Mac-Spiele vom iPhone starten",
+        couch_cap_ios: "iPhone- &amp; iPad-Launcher: Spiele direkt per App Store oder Kurzbefehl starten, Controller-Steuerung und synchronisierte Mac-FPS-Badges.",
+        couch_cap_mac: "Mac-Couch-Modus: Wohnzimmer-Oberfläche mit Play, Store, Trophäen, Aktivität und einem Controller-Home-Menü, das den Timer beim Öffnen automatisch pausiert.",
+        perf_kicker: "Plattformen &amp; Mac-Leistung",
+        perf_title: "Spielzeit je Plattform — und wie jedes Spiel auf deinem Mac läuft.",
+        perf_lead: "Du spielst auf Mac, Steam und Konsole? Sieh deine Spielzeit je Plattform direkt neben echten FPS-Messungen, 1%-Lows und Apple-Silicon-Vergleichen.",
+        perf_c1_t: "Nativ vs. Cloud-Stream",
+        perf_c1_p: "Sessionist trennt <strong>macOS Native</strong> klar von <strong>GeForce NOW</strong> und <strong>Moonlight</strong> — Cloud-Streams verfälschen nie die Mac-Chip-Benchmarks.",
+        perf_c2_t: "Session-FPS &amp; Patch-Fortschritt",
+        perf_c2_p: "Misst Durchschnitts-FPS, 1%-Low, Auflösung und Verlauf pro Session auf dem Mac und zeigt dir, wenn ein Update die Leistung verbessert.",
+        perf_c3_t: "Optionale Community-Werte",
+        perf_c3_p: "Vergleiche deinen Mac mit anderen Apple-Silicon-Chips über anonyme Opt-in-Meldungen in CloudKit — standardmäßig deaktiviert.",
+        disc_kicker: "Entdecken, Angebote &amp; Preisverlauf",
+        disc_title: "Wisse sofort, wann der Preis wirklich am tiefsten ist.",
+        disc_lead: "Beobachte deine Wunschliste im App Store, auf Steam, GOG, Epic, Humble und mehr. Prüfe 12-Monats-Preisverläufe, sieh vor dem Kauf wie ein Spiel auf deinem Mac läuft und hol dir Sale-Widgets auf den Home-Bildschirm.",
+        disc_cap1: "Wunschliste, Angebote, kommende Releases und Gaming-Events an einem Ort.",
+        disc_cap2: "Preisvergleich, 12-Monats-Preisverlauf, „Tiefstpreis in 12 Monaten“ und Mac-Check.",
+        disc_cap3: "Derselbe Preisverlauf und „Wunschliste im Angebot“-Widgets auf all deinen Geräten.",
+        imp_kicker: "Einfacher Wechsel",
+        imp_title: "Bring deine gesamte Bibliothek einfach mit.",
+        imp_lead: "Importiere Spiele, bisherige Spielzeit, Bewertungen und Abschlussdaten aus HowLongToBeat, Grouvee, Backloggd, Steam oder jeder CSV-Datei.",
+        imp_p1: "<strong>Vorschau vor dem Import:</strong> Sieh genau, wie viele Spiele in Aktiv, Durchgespielt, Backlog und Wunschliste landen.",
+        imp_p2: "<strong>Sicherer Abgleich:</strong> Bereits vorhandene Spiele werden zusammengeführt — deine getrackten Sessions bleiben unberührt.",
+        imp_p3: "<strong>Cover &amp; Spielzeiten automatisch:</strong> Cover und IGDB-Spieldauern werden im Hintergrund ergänzt.",
+        act_kicker: "Trophäen &amp; Aktivität",
+        act_title: "Jedes abgeschlossene Spiel und deine Serie auf einen Blick.",
+        act_lead: "Feiere durchgespielte Titel mit 3D-Hüllen, Bewertungen und Steam-Erfolgen — und verfolge Wochenziel-Ring, Streaks und deinen Verlauf.",
+        act_cap1: "Trophäen: Durchgespielte Spiele, 3D-Hüllen, eigene Bewertungen und Steam-Erfolge.",
+        act_cap2: "Aktivität: Wochenziel-Ring, Spiel-Streak und lückenloser Session-Verlauf.",
+        priv_kicker: "Datenschutz zuerst",
+        priv_title: "Deine Bibliothek gehört dir.",
+        priv_lead: "Kein Konto, keine Tracking-SDKs, keine Werbung. Alles bleibt auf deinen Geräten und synchronisiert privat über dein iCloud-Konto.",
+        faq1_q: "Brauche ich ein Konto?",
+        faq1_a: "Nein. Sessionist synchronisiert automatisch über dein persönliches Apple-iCloud-Konto. Der Entwickler hat keinen Zugriff auf deine Bibliothek.",
+        faq2_q: "Woher kommen die Spielzeiten?",
+        faq2_a: "Main Story, Main + Extras und Completionist stammen von IGDB, ergänzt durch optionale anonyme Community-Spielzeiten anderer Sessionist-Spieler.",
+        faq3_q: "Wie funktioniert der Direktstart auf iPhone &amp; iPad?",
+        faq3_a: "Sessionist startet Spiele über App-Store-Seiten, URL-Schemes oder den gemeinsamen Kurzbefehl „Sessionist Open“ — der Timer startet automatisch und stoppt bei deiner Rückkehr.",
+        faq4_q: "Sind Steam Sync oder Mac-FPS-Freigabe Pflicht?",
+        faq4_a: "Beides ist komplett optional und standardmäßig aus. Steam Sync zieht bereits erfasste Sessions automatisch ab, und GeForce-NOW-/Moonlight-Streams werden nie hochgeladen.",
+        cta_title: "Bereit für deine nächste Session?",
+        cta_lead: "Verfügbar für iPhone, iPad und Mac im App Store.",
+        footer_contact: "Kontakt"
+      }
+    };
+
+    const originals = {};
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      originals[el.dataset.i18n] = el.innerHTML;
+    });
+
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      localStorage.setItem("sessionist_lang", lang);
+      document.querySelectorAll(".lang-toggle button").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.dataset.i18n;
+        el.innerHTML = (lang === "de" && translations.de[key]) ? translations.de[key] : originals[key];
+      });
+    }
+
+    document.querySelectorAll(".lang-toggle button").forEach(btn => {
+      btn.addEventListener("click", () => setLang(btn.dataset.lang));
+    });
+
+    const saved = localStorage.getItem("sessionist_lang") || (navigator.language.startsWith("de") ? "de" : "en");
+    if (saved === "de") setLang("de");
+  </script>
+</body>
+</html>

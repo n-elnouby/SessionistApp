@@ -1,31 +1,88 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sessionist Support</title><style>
-:root { --ink:#1b1b1f; --muted:#6b6b74; --bg:#faf8f5; --card:#fff; --accent:#6c5ce7; }
-@media (prefers-color-scheme: dark) { :root { --ink:#f1efec; --muted:#a3a3ab; --bg:#141416; --card:#1e1e22; --accent:#9d8cff; } }
-* { box-sizing: border-box; }
-body { margin:0; font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
-main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
-h1 { font-size: 34px; line-height:1.15; margin: 0 0 6px; }
-h2 { font-size: 21px; margin: 32px 0 6px; }
-p, li { color: var(--ink); }
-.muted { color: var(--muted); }
-a { color: var(--accent); }
-nav { display:flex; gap:18px; margin-bottom: 32px; font-weight:600; }
-nav a { text-decoration:none; }
-.card { background:var(--card); border-radius:16px; padding:18px 20px; margin: 14px 0; }
-</style></head>
-<body><main>
-<nav><a href="./">Sessionist</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
-<h1>Support</h1>
-<p>Found a bug or have an idea? Email <a href="mailto:noubyte@absan.de?subject=Sessionist">noubyte@absan.de</a> &mdash; include your device, the app version and what you were doing.</p>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Sessionist</title>
+  <link rel="icon" type="image/png" href="img/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"></div>
 
-<h2>Frequently asked</h2>
-<div class="card"><strong>Where is my data stored?</strong><p>On your devices and in your own iCloud account. Sessionist has no account and the developer can't see your library. Deleting the app on every device and removing its iCloud data deletes it.</p></div>
-<div class="card"><strong>My iPhone and Mac show different games.</strong><p>First check the filters and sorting in each tab &mdash; they're set per device. Then open Settings &rarr; Sync Status on both: it shows when each device last synced. If one is really out of step, use Repair Sync there; it re-downloads the library from iCloud and adds back anything only that device had.</p></div>
-<div class="card"><strong>How does tracking work on the iPhone?</strong><p>Start a session in the app, from a widget, the Live Activity or Shortcuts. To start and stop automatically when you open a game, set up the Shortcuts automation from Settings.</p></div>
-<div class="card"><strong>How does tracking work on the Mac?</strong><p>Add your games under Scan, and Sessionist starts a session when a game opens and stops it when it quits. Sessionist has to be running (it lives in the menu bar); turn on Open at Login in Settings.</p></div>
-<div class="card"><strong>GeForce NOW isn't tracked.</strong><p>Add the game from its GeForce NOW desktop shortcut, then allow Sessionist to read the GeForce NOW log folder when it asks. Time in the queue isn't counted; the session starts when the stream does.</p></div>
-<div class="card"><strong>Steam Sync finds no games.</strong><p>Steam only shares games and playtime for public profiles. In Steam, set Profile and Game details to Public, then sync again.</p></div>
-<div class="card"><strong>What is Community Lengths?</strong><p>If you turn it on in Settings, the playtime of games you finish is shared anonymously, and every game shows how long Sessionist players took once at least three have shared it. Turn it off any time and choose to remove what you shared. See <a href="privacy.html">Privacy</a>.</p></div>
-</main></body></html>
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand" href="./">
+        <img src="img/icon.png" alt="Sessionist app icon">
+        <span>Sessionist</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./">Overview</a>
+        <a href="support.html" class="active">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6758464286">App Store</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap-narrow prose">
+    <h1>Support</h1>
+    <p class="subtitle">Found a bug or have an idea? Email <a href="mailto:noubyte@absan.de?subject=Sessionist">noubyte@absan.de</a> — include your device, app version, and what you were doing.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="glass-card">
+      <h3>How do I launch iPhone &amp; iPad games directly from Sessionist?</h3>
+      <p>Open any game's menu (&hellip;) and choose <strong>Set Up Launch</strong>. You can link an App Store listing, a custom URL scheme, or install the shared <strong>Sessionist Open</strong> Apple Shortcut from Settings. Once linked, tapping <strong>Play &amp; Track</strong> (or pressing A in Launcher / Couch Mode) opens the game and starts your timer automatically.</p>
+    </div>
+
+    <div class="glass-card">
+      <h3>How does Couch Mode / Launcher Mode work?</h3>
+      <p>On iPhone, simply turn your phone sideways (or connect a controller) to enter Launcher Mode. On iPad and Mac, press the controller Home button or click <strong>Couch Mode</strong> for a full-screen console experience. On Mac, opening the controller Home menu over a running game automatically pauses your session timer so menu time isn't counted.</p>
+    </div>
+
+    <div class="glass-card">
+      <h3>How do I import my library from HowLongToBeat, Grouvee, Backloggd, or Steam?</h3>
+      <p>Go to <strong>Settings &rarr; Import Library</strong>, pick your source, and select your exported CSV file (or use Steam Import). Sessionist previews all counts before importing, merges games already in your library without touching existing sessions, and fetches covers in the background.</p>
+    </div>
+
+    <div class="glass-card">
+      <h3>Will Steam Sync double-count playtime I tracked in Sessionist?</h3>
+      <p>No. Steam Sync tracks a per-game sync window and automatically subtracts non-Steam sessions tracked by Sessionist (including a 15-minute grace window for Steam API lag), and skips games that are currently running or paused.</p>
+    </div>
+
+    <div class="glass-card">
+      <h3>How does &ldquo;How it runs on this Mac&rdquo; work?</h3>
+      <p>Enable <strong>Measure FPS while you play</strong> on a Mac game's detail page (or in the in-game quick menu) and grant macOS Screen Recording permission. Sessionist counts window frame updates locally to record average FPS, 1% low, and render resolution per session. GeForce NOW and Moonlight streams are kept separate from native Mac chip benchmarks.</p>
+    </div>
+
+    <div class="glass-card">
+      <h3>How do Price History and the Wishlist on Sale widgets work?</h3>
+      <p>Every time Sessionist checks prices on the App Store, Steam, and PC storefronts, it records a rolling 12-month history and calls out <strong>Lowest in 12 months</strong> drops. Add the <strong>Wishlist on Sale</strong> widget on your iPhone or iPad Home Screen (Small, Medium, or Large) to see live deals at a glance.</p>
+    </div>
+
+    <div class="glass-card">
+      <h3>Where is my data stored, and what if iPhone and Mac are out of sync?</h3>
+      <p>Your library stays on your devices and in your personal iCloud account. If two devices ever look out of step, open <strong>Settings &rarr; Sync Status</strong> on both and use <strong>Repair Sync</strong>, which re-downloads from iCloud and merges back anything unique to that device.</p>
+    </div>
+
+    <div class="glass-card">
+      <h3>GeForce NOW isn't tracked on Mac.</h3>
+      <p>Add the game from its GeForce NOW desktop shortcut (or Link to Play on Mac &rarr; GeForce NOW) and allow Sessionist to read the GeForce NOW log folder when prompted. Queue wait time isn't counted; tracking starts once the stream begins.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>&copy; 2026 Nabil El Nouby &middot; Sessionist</span>
+      <div class="footer-links">
+        <a href="./">Overview</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
