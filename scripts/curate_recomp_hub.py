@@ -207,14 +207,21 @@ def review_batch_with_models(batch: list[dict]) -> dict[str, dict]:
         headers={
             "Authorization": f"Bearer {TOKEN}",
             "Content-Type": "application/json",
-            "Accept": "application/json",
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
             "User-Agent": USER_AGENT,
         },
     )
     try:
         with urllib.request.urlopen(req, timeout=45) as resp:
-            raw = json.loads(resp.read().decode("utf-8", errors="replace"))
-        parsed = json.loads(raw["choices"][0]["message"]["content"])
+            raw_text = resp.read().decode("utf-8", errors="replace").strip()
+            if not raw_text:
+                return {}
+            raw = json.loads(raw_text)
+        content = (raw["choices"][0]["message"]["content"] or "").strip()
+        if content.startswith("```"):
+            content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content, flags=re.S)
+        parsed = json.loads(content)
         items = parsed.get("items") if isinstance(parsed, dict) else parsed
         if not isinstance(items, list):
             return {}

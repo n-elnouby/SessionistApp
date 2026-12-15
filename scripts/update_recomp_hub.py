@@ -279,8 +279,38 @@ def clean_repo_title(repo: str) -> str:
     name = repo.split("/")[-1]
     name = re.sub(r"[-_]+", " ", name)
     name = re.sub(r"([a-z])([A-Z])", r"\1 \2", name)
+    name = re.sub(r"\bi OS\b", "iOS", name)
+    name = re.sub(r"\bmac OS\b", "macOS", name)
     name = re.sub(r"\s+", " ", name).strip()
     return name
+
+
+GAME_FROM_DESC_RE = re.compile(
+    r"\b(?:static\s+recompilation|recompilation|decompilation|source\s+port|native(?:\s+(?:pc|macos|ios))?\s+port|pc\s+port|macos\s+port|ios\s+port|browser\s+and\s+desktop\s+port|reimplementation|rewrite|remaster|port)\s+of\s+(?:the\s+(?:\d{4}\s+)?(?:classic\s+|original\s+)?(?:(?:ps1|ps2|ps3|ps4|n64|gba|nds|pc|xbox|xbox\s+360|gamecube|wii|snes|arcade|playstation(?:\s+\d)?)\s+)?(?:game\s+)?)?([^.!?\n;()]{2,72})",
+    re.IGNORECASE,
+)
+
+
+def extract_game_from_description(description: str) -> str | None:
+    """Deterministically extracts the actual game title from standard port descriptions."""
+    if not description:
+        return None
+    m = GAME_FROM_DESC_RE.search(description)
+    if not m:
+        return None
+    title = m.group(1).strip(" \t-–—:,\"'")
+    # Trim trailing platform/purpose clauses ("for Windows", "to modern systems", "with Metal", "in C++")
+    title = re.split(
+        r"\s+(?:for|to|on|in|with|using|written|targeting|via|built|running|based)\b",
+        title,
+        maxsplit=1,
+        flags=re.IGNORECASE,
+    )[0].strip(" \t-–—:,\"'")
+    if len(title) < 2 or len(title) > 68:
+        return None
+    if re.match(r"^(a|an|the)\s+(game|classic|original|pc|console)$", title, re.I):
+        return None
+    return title
 
 
 def extract_github_repos(text: str) -> set[str]:
@@ -623,17 +653,22 @@ def enrich_candidates_with_models(candidates: list[dict], max_enrich: int = 80) 
             headers={
                 "Authorization": f"Bearer {TOKEN}",
                 "Content-Type": "application/json",
-                "Accept": "application/json",
+                "Accept": "application/vnd.github+json",
+                "X-GitHub-Api-Version": "2022-11-28",
                 "User-Agent": USER_AGENT,
             },
         )
         try:
             with urllib.request.urlopen(req, timeout=45) as resp:
-                raw = json.loads(resp.read().decode("utf-8", errors="replace"))
+                raw_text = resp.read().decode("utf-8", errors="replace").strip()
+                if not raw_text:
+                    print(f"GitHub Models returned empty body (HTTP {resp.status}) — keeping deterministic fallback.", file=sys.stderr)
+                    break
+                raw = json.loads(raw_text)
         except urllib.error.HTTPError as e:
             err_body = ""
             try:
-                err_body = e.read().decode("utf-8", errors="replace")[:200]
+                err_body = e.read().decode("utf-8", errors="replace")[:240]
             except Exception:
                 pass
             print(f"GitHub Models HTTP {e.code}: {err_body} — keeping deterministic fallback.", file=sys.stderr)
@@ -643,7 +678,9 @@ def enrich_candidates_with_models(candidates: list[dict], max_enrich: int = 80) 
             break
 
         try:
-            content = raw["choices"][0]["message"]["content"]
+            content = (raw["choices"][0]["message"]["content"] or "").strip()
+            if content.startswith("```"):
+                content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content, flags=re.S)
             parsed = json.loads(content)
             items = parsed.get("items") if isinstance(parsed, dict) else parsed
             if not isinstance(items, list):
@@ -696,6 +733,11 @@ def apply_deterministic_enrichment(c: dict, hint: dict | None) -> None:
 
     if not c.get("displayName"):
         c["displayName"] = clean_repo_title(c["repo"])
+
+    if not c.get("game"):
+        extracted = extract_game_from_description(c.get("description") or "")
+        if extracted and not BLOCKED_RE.search(extracted):
+            c["game"] = extracted
 
     if not c.get("console"):
         c["console"] = guess_console(c["repo"], f"{c.get('description', '')} {c.get('summary', '')}", c.get("topics") or [])
