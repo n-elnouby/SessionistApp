@@ -348,5 +348,1416 @@
     "steamAppIDs": [
       6030
     ]
+  },
+  {
+    "id": "banjorecomp",
+    "name": "Banjo: Recompiled",
+    "game": "Banjo-Kazooie",
+    "console": "N64",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "BanjoRecomp/BanjoRecomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac)",
+    "input": {
+      "label": "Banjo-Kazooie ROM (N64)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "perfectdark",
+    "name": "Perfect Dark PC",
+    "game": "Perfect Dark",
+    "console": "N64",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "perfect-dark-pc-port/perfect_dark",
+        "asset": "(?i)(mac|osx).*\\.(tar\\.xz|zip|dmg)$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "work in progress port of n64decomp/perfect_dark to modern platforms",
+    "input": {
+      "label": "Perfect Dark ROM (N64)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "dk64recomp",
+    "name": "DK64 Recompiled",
+    "game": "Donkey Kong 64",
+    "console": "N64",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "Rainchus/Donkey-Kong-64-Recompiled",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Native port of Donkey Kong 64. Bring your own game files.",
+    "input": {
+      "label": "Donkey Kong 64 ROM (N64)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "paperboat",
+    "name": "PaperBoat",
+    "game": "Paper Mario",
+    "console": "N64",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "HarbourMasters/PaperBoat",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Paper Mario 64 port based on the Paper Mario DX decompilation",
+    "input": {
+      "label": "Paper Mario ROM (N64)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "goemon64recomp",
+    "name": "Goemon 64: Recompiled",
+    "game": "Mystical Ninja Starring Goemon",
+    "console": "N64",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "klorfmorf/Goemon64Recomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "An unofficial PC port of Mystical Ninja Starring Goemon achieved via static recompilation.",
+    "input": {
+      "label": "Mystical Ninja Starring Goemon ROM (N64)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "megaman64recomp",
+    "name": "Mega Man 64: Recompiled",
+    "game": "Mega Man 64",
+    "console": "N64",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "MegaMan64Recomp/MegaMan64Recompiled",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Recompilation of Mega Man 64",
+    "input": {
+      "label": "Mega Man 64 ROM (N64)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "dnzhrecomp",
+    "name": "Duke Nukem: Zero Hour Recompiled",
+    "game": "Duke Nukem: Zero Hour",
+    "console": "N64",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "sonicdcer/DNZHRecomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Recompilation of Duke Nukem Zero Hour",
+    "input": {
+      "label": "Duke Nukem: Zero Hour ROM (N64)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "bmherorecomp",
+    "name": "Bomberman Hero: Recompiled",
+    "game": "Bomberman Hero",
+    "console": "N64",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "RevoSucks/BMHeroRecomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Native port of Bomberman Hero. Bring your own game files.",
+    "input": {
+      "label": "Bomberman Hero ROM (N64)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "roguesquadron64",
+    "name": "Rogue Squadron 64 Recomp",
+    "game": "Star Wars: Rogue Squadron",
+    "console": "N64",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "MikeSemicolonD/RogueSquadron64Recomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
+    "input": {
+      "label": "Star Wars: Rogue Squadron ROM (N64)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "snowboardkids2",
+    "name": "Snowboard Kids 2 Recompiled",
+    "game": "Snowboard Kids 2",
+    "console": "N64",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "cdlewis/snowboardkids2-recomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Snowboard Kids 2 for PC (Windows/Linux/MacOS)",
+    "input": {
+      "label": "Snowboard Kids 2 ROM (N64)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "sssvrecomp",
+    "name": "Space Station Silicon Valley Recomp",
+    "game": "Space Station Silicon Valley",
+    "console": "N64",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "Cellenseres/SSSV_Recomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Space Station Silicon Valley Recompilation Project",
+    "input": {
+      "label": "Space Station Silicon Valley ROM (N64)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "nookery",
+    "name": "Nookery",
+    "game": "Animal Crossing",
+    "console": "GameCube",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "flyngmt/Nookery",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "flyngmt/Nookery",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
+    "input": {
+      "label": "Animal Crossing ISO (GameCube)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "windwakerhd",
+    "name": "Wind Waker HD Recomp",
+    "game": "The Legend of Zelda: The Wind Waker HD",
+    "console": "Wii U",
+    "status": "Alpha",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Zelda Wind Waker HD Recomp",
+    "input": {
+      "label": "The Wind Waker HD files (Wii U)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "symphonyrecomp",
+    "name": "Symphony Recomp",
+    "game": "Castlevania: Symphony of the Night",
+    "console": "PS1",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "BlackLabelHQ/SymphonyRecomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Recompilation project for Castlevania: Symphony of the Night",
+    "input": {
+      "label": "Castlevania: Symphony of the Night disc image (PS1)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "severedchains",
+    "name": "Severed Chains",
+    "game": "The Legend of Dragoon",
+    "console": "PS1",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "Legend-of-Dragoon-Modding/Severed-Chains",
+        "asset": "(?i)mac.*\\.(tar\\.gz|zip|dmg)$",
+        "note": "Pre-built macOS release from GitHub.",
+        "allowsFolder": true
+      }
+    ],
+    "ios": [],
+    "notes": "Legend of Dragoon decompiled, reverse engineered, and ported to PC/Mac/Linux/Steam Deck",
+    "input": {
+      "label": "The Legend of Dragoon discs (PS1)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "opencmr2",
+    "name": "OpenCMR2",
+    "game": "Colin McRae Rally 2.0",
+    "console": "PS1",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "pablocpas/OpenCMR2",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Native SDL3 port of Colin McRae Rally 2.0 built from the CMR2Decomp decompilation. No game data included.",
+    "input": {
+      "label": "Colin McRae Rally 2.0 game files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "opengoal",
+    "name": "OpenGOAL",
+    "game": "Jak and Daxter: The Precursor Legacy / Jak II",
+    "console": "PS2",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "open-goal/jak-project",
+        "asset": "(?i)mac.*\\.(tar\\.gz|zip|dmg)$",
+        "note": "Pre-built macOS release from GitHub.",
+        "allowsFolder": true
+      }
+    ],
+    "ios": [],
+    "notes": "Reviving the language that brought us the Jak & Daxter Series",
+    "input": {
+      "label": "Jak and Daxter ISO (PS2)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "gt3revisited",
+    "name": "GT3 Revisited",
+    "game": "Gran Turismo 3: A-Spec",
+    "console": "PS2",
+    "status": "Alpha",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "matt-pulsipher/GT3-revisited",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Gran Turismo 3 A-Spec engine reimplementation for modern platforms (bring your own disc)",
+    "input": {
+      "label": "Gran Turismo 3 ISO (PS2)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "gt4revisited",
+    "name": "GT4 Revisited",
+    "game": "Gran Turismo 4",
+    "console": "PS2",
+    "status": "Alpha",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "matt-pulsipher/GT4-revisited",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Gran Turismo 4 engine reimplementation on GT3 Revisited's engine (bring your own disc)",
+    "input": {
+      "label": "Gran Turismo 4 ISO (PS2)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "safehouse",
+    "name": "SafeHouse",
+    "game": "Sly Cooper Trilogy",
+    "console": "PS2",
+    "status": "Alpha",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "FridiNaTor1/SafeHouse",
+        "asset": "(?i)mac.*\\.(dmg|zip)$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "FridiNaTor1/SafeHouse",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "SafeHouse is a launcher and PC port project for all the Sly Cooper games.",
+    "input": {
+      "label": "Sly Cooper ISO (PS2)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "dbzbt4",
+    "name": "DBZ Budokai Tenkaichi 4 Decomp",
+    "game": "Dragon Ball Z: Budokai Tenkaichi 3 / 4",
+    "console": "PS2",
+    "status": "Alpha",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "NauTaro/DBZ-BT4-Tag-Team-Decomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Dragon Ball Z: Budokai Tenkaichi 4 Decomp for Windows, Linux and macOS. Based on Tenkaichi3Decomp!",
+    "input": {
+      "label": "Dragon Ball Z: Budokai Tenkaichi ISO (PS2)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "gravityrush2",
+    "name": "GR2port",
+    "game": "Gravity Rush 2",
+    "console": "PS4",
+    "status": "Alpha",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "junminlee2004/GR2port",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "An unofficial, full-native port for Gravity Rush 2 on Windows (x86-64), Linux (x86-64, ARM64), macOS (ARM64), and Android (ARM64)",
+    "input": {
+      "label": "Gravity Rush 2 files (PS4)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "ptpc",
+    "name": "P.T. Native Port",
+    "game": "P.T.",
+    "console": "PS4",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "ignusloki/pt-pc",
+        "asset": "(?i)mac.*\\.(dmg|zip)$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "ignusloki/pt-pc",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "Native PC port of P.T. (runs from your own PS4 game files)",
+    "input": {
+      "label": "P.T. game files (PS4)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "soulcalibur2",
+    "name": "Soulcalibur II Recomp",
+    "game": "Soulcalibur II",
+    "console": "Xbox",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "tmcleroy/soulcalibur2-recomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Soulcalibur II (Xbox) as a native port for macOS, Linux/Steam Deck and Windows, with Link and Heihachi from your own discs",
+    "input": {
+      "label": "Soulcalibur II files (Xbox)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "tiprecomp",
+    "name": "reTiP",
+    "game": "Viva Piñata: Trouble in Paradise",
+    "console": "Xbox 360",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "SolarCookies/TiP-Recomp",
+        "asset": "(?i)mac.*\\.(dmg|zip)$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "SolarCookies/TiP-Recomp",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "A Recompilation of Viva Pinata: Trouble In Paradise",
+    "input": {
+      "label": "Viva Piñata: Trouble in Paradise files (Xbox 360)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "freeriders",
+    "name": "Free Riders Recompiled",
+    "game": "Sonic Free Riders",
+    "console": "Xbox 360",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "YuutaTsubasa/Free-Riders-Recompiled",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "YuutaTsubasa/Free-Riders-Recompiled",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "Unofficial static recompilation of Sonic Free Riders for Windows, Linux and Android, with controller/keyboard support, custom VRM avatars, and Kinect v1, Kinect v2 (experimental) and webcam motion controls on Windows.",
+    "input": {
+      "label": "Sonic Free Riders files (Xbox 360)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "dr2casezero",
+    "name": "Dead Rising 2: Case Zero Recomp",
+    "game": "Dead Rising 2: Case Zero",
+    "console": "Xbox 360",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Native PC port of the Xbox 360 XBLA game Dead Rising 2: Case Zero, by static recompilation. Windows and Linux, Vulkan, keyboard/mouse and controller. You supply your own copy of the game.",
+    "input": {
+      "label": "Dead Rising 2: Case Zero files (Xbox 360)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "dr2casewest",
+    "name": "Dead Rising 2: Case West Recomp",
+    "game": "Dead Rising 2: Case West",
+    "console": "Xbox 360",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "wivi514/Dead_Rising_2_Case_West_Xenon_Recomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Native PC port of the Xbox 360 XBLA game Dead Rising 2: Case West, by static recompilation. Windows and Linux, Vulkan, keyboard/mouse and controller. You supply your own copy of the game.",
+    "input": {
+      "label": "Dead Rising 2: Case West files (Xbox 360)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "speedbreakercarbon",
+    "name": "SpeedBreaker: Carbon",
+    "game": "Need for Speed: Carbon",
+    "console": "Xbox 360",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "SpeedBreakerProject/speedbreaker-carbon",
+        "asset": "(?i)mac.*\\.(dmg|zip)$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "SpeedBreakerProject/speedbreaker-carbon",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "Unofficial static recompilation of the Xbox 360 version of Need for Speed: Carbon (2006): a native port for Steam Deck, Steam Machine, Steam Frame, Linux and Mac, plus a Windows beta (iPhone/iPad: sideload the experimental IPA or build it yourself). Bring your own disc: no game files included. Not affiliated with EA or Valve.",
+    "input": {
+      "label": "Need for Speed: Carbon files (Xbox 360)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "civrev",
+    "name": "ReRevved",
+    "game": "Civilization Revolution",
+    "console": "Xbox 360",
+    "status": "Alpha",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "ReRevvedRecomp/rerevved",
+        "asset": "(?i)mac.*\\.(tar\\.gz|zip|dmg)$",
+        "note": "Pre-built macOS release from GitHub.",
+        "allowsFolder": true
+      }
+    ],
+    "ios": [],
+    "notes": "A static recomp of Civilization Revolution.",
+    "input": {
+      "label": "Civilization Revolution files (Xbox 360)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "theft4ios",
+    "name": "Theft4 (iOS)",
+    "game": "Grand Theft Auto IV",
+    "console": "Xbox 360",
+    "status": "Alpha",
+    "mac": [],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "KoreanSeats1/Theft4",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "Experimental static AOT recompilation of GTA IV's Xbox 360 build for ARM64 iOS and iPadOS. No game files included.",
+    "input": {
+      "label": "Grand Theft Auto IV files (Xbox 360)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "skate3ios",
+    "name": "Skate 3 iOS",
+    "game": "Skate 3",
+    "console": "Xbox 360",
+    "status": "Alpha",
+    "mac": [],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "andrewnakas/skate3-ios-setup",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "Build the Skate 3 recompilation for iOS from your own disc image. Or ipa Ships no game code.",
+    "input": {
+      "label": "Skate 3 disc image (Xbox 360)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "iw4pocket",
+    "name": "IW4 Pocket (iOS)",
+    "game": "Call of Duty: Modern Warfare 2",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "MarkusSela/IW4-Pocket",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "IW4 Pocket: unofficial iOS port of the open-source IW4L runtime for Modern Warfare 2 (2009). Experimental. No game files included.",
+    "input": {
+      "label": "Call of Duty: Modern Warfare 2 files (PC)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "pvzportable",
+    "name": "PvZ Portable",
+    "game": "Plants vs. Zombies",
+    "console": "PC",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "wszqkzqk/PvZ-Portable",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "wszqkzqk/PvZ-Portable",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "A cross-platform reimplementation of Plants vs. Zombies by the community. Aiming to bring 100% authentic experience of GOTY edition.",
+    "input": {
+      "label": "Plants vs. Zombies game assets (PC)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "openq4",
+    "name": "openQ4",
+    "game": "Quake 4",
+    "console": "PC",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "themuffinator/openQ4",
+        "asset": "(?i)mac.*\\.(tar\\.gz|zip|dmg)$",
+        "note": "Pre-built macOS release from GitHub.",
+        "allowsFolder": true
+      }
+    ],
+    "ios": [],
+    "notes": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, Steam Deck and macOS.",
+    "input": {
+      "label": "Quake 4 game files (PC)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "openpr06",
+    "name": "openPR06",
+    "game": "Prey (2006)",
+    "console": "PC",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "themuffinator/openPR06",
+        "asset": "(?i)mac.*\\.(tar\\.gz|zip|dmg)$",
+        "note": "Pre-built macOS release from GitHub.",
+        "allowsFolder": true
+      }
+    ],
+    "ios": [],
+    "notes": "openPR06: the modern way to play PREY. An open-source PREY (2006) source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, Steam Deck and macOS.",
+    "input": {
+      "label": "Prey (2006) game files (PC)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "haloce",
+    "name": "Halo: Combat Evolved Native",
+    "game": "Halo: Combat Evolved",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "ChupathingyCE/chupathingyce",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub.",
+        "allowsFolder": true
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "NicholasDominici/halo-ce-ios",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
+    "input": {
+      "label": "Halo: Combat Evolved game files (PC)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "openbf",
+    "name": "OpenBF",
+    "game": "Star Wars: Battlefront & Battlefront II",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "sprucey149/openbf",
+        "asset": "(?i)mac.*\\.(tar\\.gz|zip|dmg)$",
+        "note": "Pre-built macOS release from GitHub.",
+        "allowsFolder": true
+      }
+    ],
+    "ios": [],
+    "notes": "Star Wars Battlefront (2004) and Battlefront II (2005) rebuilt as one native PC game in Rust. Open-source reimplementation for Windows and Linux.",
+    "input": {
+      "label": "Star Wars: Battlefront game files (PC)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "openblack",
+    "name": "openblack",
+    "game": "Black & White",
+    "console": "PC",
+    "status": "Alpha",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "openblack/openblack",
+        "asset": "(?i)(mac|osx).*\\.zip$",
+        "note": "Pre-built macOS release from GitHub.",
+        "allowsFolder": true
+      }
+    ],
+    "ios": [],
+    "notes": "openblack is an open-source game engine that supports playing Black & White (2001).",
+    "input": {
+      "label": "Black & White game files (PC)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "opend2k",
+    "name": "OpenD2K",
+    "game": "Dune 2000",
+    "console": "PC",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "OpenD2K/opend2k",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "OpenD2K/opend2k",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "Native open-source rebuild of Dune 2000 (1998) for macOS, Windows, Linux, Android and iOS — not OpenRA; needs your own game data",
+    "input": {
+      "label": "Dune 2000 game files (PC)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "dunedynasty",
+    "name": "Dune Dynasty",
+    "game": "Dune II",
+    "console": "PC",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "gameflorist/dunedynasty",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Dune Dynasty is a remaster / enhancement of the classic real-time strategy game Dune II by Westwood Studios. It builds upon the original reverse-engineered game engine and adds many enhancements, modernizations and new features. Windows, macOS and Linux are supported. (This is a continuation of the abandoned sourceforge project.)",
+    "input": {
+      "label": "Dune II game files (DOS)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "resettlered4",
+    "name": "ReSettlered4",
+    "game": "The Settlers IV Gold",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "fthomys/ReSettlered4",
+        "asset": "(?i)mac.*\\.(dmg|zip)$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Static recompiler for The Settlers IV Gold (Die Siedler IV Gold): the game's x86 code translated to C, with a native SDL3 runtime",
+    "input": {
+      "label": "The Settlers IV Gold files (PC)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "underworldexhumed",
+    "name": "Underworld Exhumed",
+    "game": "Ultima Underworld I & II",
+    "console": "PC",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "abedegno/underworld-exhumed",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Underworld Exhumed: Ultima Underworld I and II as byte-matching source code and native ports for macOS, Windows and Linux",
+    "input": {
+      "label": "Ultima Underworld game files (DOS)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "xionanything",
+    "name": "XI on Anything",
+    "game": "Final Fantasy XI",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "ff-on-anything/xi-on-anything",
+        "asset": "(?i)mac.*\\.(tar\\.gz|zip|dmg)$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "ff-on-anything/xi-on-anything",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "Native FINAL FANTASY XI x64 Port for macOS, Linux, Win, Android, iOS, and more.",
+    "input": {
+      "label": "Final Fantasy XI files (PC)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "hpengine",
+    "name": "HPEngine",
+    "game": "Harry Potter PC Series",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "artemnikonov/hpengine",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Open-source engine port of the Harry Potter PC games: Philosopher's / Sorcerer's Stone (2001) and Chamber of Secrets (2002), with Prisoner of Azkaban (2004) coming soon. Checked against the originals. Native on macOS, Windows and Linux. Requires your own game files.",
+    "input": {
+      "label": "Harry Potter PC game files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "mbhaxe",
+    "name": "MBHaxe",
+    "game": "Marble Blast Gold / Ultra",
+    "console": "PC",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "RandomityGuy/MBHaxe",
+        "asset": "(?i)mac.*\\.(dmg|zip)$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "RandomityGuy/MBHaxe",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "An optimized port of Marble Blast Gold, Platinum, Ultra and PlatinumQuest with 99% identical physics and cross platform multiplayer, runs on Windows, Mac, Linux, Web, iOS and Android! Written in Haxe!",
+    "input": {
+      "label": "Marble Blast assets",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "spiriteddrive",
+    "name": "Spirited Drive",
+    "game": "The Need for Speed SE",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "BytesNRust/spirited-drive",
+        "asset": "(?i)mac.*\\.(dmg|zip)$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD.",
+    "input": {
+      "label": "The Need for Speed SE files (DOS)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "sdlpal",
+    "name": "SDLPAL",
+    "game": "The Legend of Sword and Fairy",
+    "console": "PC",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "sdlpal/sdlpal",
+        "asset": "(?i)mac.*\\.(dmg|zip)$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "sdlpal/sdlpal",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "SDL-based reimplementation of the classic Chinese-language RPG known as PAL.",
+    "input": {
+      "label": "Chinese Paladin / Sword and Fairy game files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "caesarpad",
+    "name": "CaesarPad (iPad)",
+    "game": "Caesar III",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "chrissotraidis/caesarpad",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "Caesar III on an iPad-shaped canvas, powered by Augustus.",
+    "input": {
+      "label": "Caesar III game files (PC)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "eggoftime",
+    "name": "Egg of Time",
+    "game": "Chrono Trigger (DS)",
+    "console": "NDS",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "power-pudu/egg-of-time",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Native PC port of Chrono Trigger (DS) by static recompilation. Bring your own ROM.",
+    "input": {
+      "label": "Chrono Trigger ROM (NDS)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "chaotixrecomp",
+    "name": "Chaotix Recompiled",
+    "game": "Knuckles' Chaotix",
+    "console": "Saturn",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "YuutaTsubasa/ChaotixRecompiled",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "YuutaTsubasa/ChaotixRecompiled",
+        "asset": "(?i)\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly, AltStore, or SideStore."
+      }
+    ],
+    "notes": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
+    "input": {
+      "label": "Knuckles' Chaotix ROM (32X)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "fightersmegamix",
+    "name": "Fighters Megamix Recomp",
+    "game": "Fighters Megamix",
+    "console": "Saturn",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "tmcleroy/fighters-megamix-recomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Fighters Megamix (Sega Saturn) native port by static recompilation, on satrecomp. No game is included.",
+    "input": {
+      "label": "Fighters Megamix files (Saturn)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "alexkidd",
+    "name": "Alex Kidd in Miracle World",
+    "game": "Alex Kidd in Miracle World",
+    "console": "Other",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "mr-finster/akmw40",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Alex Kidd in Miracle World (Sega Master System, 1986) for Mac, Windows, Linux and Steam Deck: recompiled to native code, with redrawn 16-bit art, widescreen, FM music, rewind and Miracle Run. Bring your own ROM.",
+    "input": {
+      "label": "Alex Kidd ROM (Master System)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "outrunners",
+    "name": "OutRunners Port",
+    "game": "OutRunners",
+    "console": "Arcade",
+    "status": "Playable",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "cheviman/outrunners-port",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Native port of OutRunners (Sega arcade, 1992) for PC and consoles, built on the verified C decompilation cheviman/outrunners-decomp. Bring your own ROM.",
+    "input": {
+      "label": "OutRunners ROM (Arcade)",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "opengp",
+    "name": "OpenGP",
+    "game": "Mario Kart Arcade GP & GP 2",
+    "console": "Arcade",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "OpenGP-dev/OpenGP",
+        "asset": "(?i)mac.*\\.(tar\\.gz|zip|dmg)$",
+        "note": "Pre-built macOS release from GitHub.",
+        "allowsFolder": true
+      }
+    ],
+    "ios": [],
+    "notes": "A native PC port of Mario Kart Arcade GP and GP 2 by static recompilation. Builds the games from your own disc images.",
+    "input": {
+      "label": "Mario Kart Arcade GP files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "cps2recomp",
+    "name": "CPS-2 Recomp",
+    "game": "Capcom CPS-2 Arcade Ports",
+    "console": "Arcade",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "tmcleroy/cps2recomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+    "input": {
+      "label": "CPS-2 Arcade ROMs",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "spelunkomp",
+    "name": "Spelunkomp",
+    "game": "CAVE Arcade Shooters",
+    "console": "Arcade",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "tmcleroy/spelunkomp",
+        "asset": "(?i)mac.*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Native ports of Cave's arcade shooting games (CV1000, Cave 68000, IGS PGM). Bring your own ROMs.",
+    "input": {
+      "label": "CAVE Arcade ROMs",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
   }
 ]
