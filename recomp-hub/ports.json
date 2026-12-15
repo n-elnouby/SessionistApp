@@ -1759,5 +1759,387 @@
       "placement": "appAsks",
       "note": "Supply your own legally owned copy of the game."
     }
+  },
+  {
+    "id": "sh1pc",
+    "name": "sh1pc",
+    "game": "Silent Hill",
+    "console": "PS1",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "SlickAmogus/sh1pc",
+        "asset": "(?i)^SHPC\\-macos\\-arm64_v?[0-9][0-9.]*\\-[0-9a-f]+\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "SlickAmogus/sh1pc",
+        "asset": "(?i)^SilentHill\\-ios\\-unsigned_v?[0-9][0-9.]*\\-[0-9a-f]+\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Silent Hill natively on iPhone and iPad: sh1pc for single-player, or Silent Hill Online for co-op and a shared living world.",
+    "input": {
+      "label": "PlayStation 1 Disc Image",
+      "extensions": [
+        "bin",
+        "cue",
+        "chd",
+        "iso"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "downhillrevived",
+    "name": "downhill revived",
+    "game": "Downhill Domination",
+    "console": "PS2",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "skuza-oss/downhill-revived",
+        "asset": "(?i)^DownhillRevived\\-v?[0-9][0-9.]*\\-mac\\-experimental\\.dmg$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "skuza-oss/downhill-revived",
+        "asset": "(?i)^DownhillRevived\\-v?[0-9][0-9.]*\\-ios\\-experimental\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Downhill Domination natively on iPhone and iPad. Compare 3 iOS ports of the PlayStation 2 game, including two builds of Downhill Revived, with direct IPAs.",
+    "input": {
+      "label": "PlayStation 2 ISO",
+      "extensions": [
+        "iso",
+        "chd"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "padmint",
+    "name": "padmint",
+    "game": "Crash Team Racing",
+    "console": "PS1",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "chrissotraidis/padmint",
+        "asset": "(?i)^PadMint\\-macos\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "chrissotraidis/padmint",
+        "asset": "(?i)^PadMint\\-ios\\-unsigned\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Crash Team Racing natively on iPhone and iPad with CTRPad: the decompiled game code runs as ARM64, up to 4× resolution, touch or controller.",
+    "input": {
+      "label": "PlayStation 1 Disc Image",
+      "extensions": [
+        "bin",
+        "cue",
+        "chd",
+        "iso"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "opentennis",
+    "name": "opentennis",
+    "game": "Hot Shots Tennis",
+    "console": "PS2",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "FIZL0/opentennis",
+        "asset": "(?i)^opentennis\\-macos\\-arm64\\.dmg$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "FIZL0/opentennis",
+        "asset": "(?i)^opentennis\\-ios\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Hot Shots Tennis natively on iPhone and iPad with OpenTennis, a native port of the PlayStation 2 game. Official IPA, no emulator, bring your own copy.",
+    "input": {
+      "label": "PlayStation 2 ISO",
+      "extensions": [
+        "iso",
+        "chd"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "openlf2",
+    "name": "Open LF2",
+    "game": "Little Fighter 2",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "OpenLF2/OpenLF2",
+        "asset": "(?i)^OpenLF2\\-macos\\-arm64\\.app\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "OpenLF2/OpenLF2",
+        "asset": "(?i)^OpenLF2\\-iOS\\-arm64\\-unsigned\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Little Fighter 2 natively on iPhone and iPad with OpenLF2, a native port of the PC game. Official IPA, no emulator, bring your own copy.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "openmx",
+    "name": "openmx",
+    "game": "MX Unleashed",
+    "console": "PS2",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "FIZL0/openmx",
+        "asset": "(?i)^openmx\\-macos\\-arm64\\.dmg$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "FIZL0/openmx",
+        "asset": "(?i)^openmx\\-ios\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Ride MX Unleashed natively on iPhone and iPad with openMX, a Rust reimplementation of the PS2 game with online play. Bring your own disc dump.",
+    "input": {
+      "label": "PlayStation 2 ISO",
+      "extensions": [
+        "iso",
+        "chd"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "hommarepublic",
+    "name": "Homma Re public",
+    "game": "Heroes of Might and Magic V",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "livmaster-dev/HommaRe-public",
+        "asset": "(?i)^HommaRe\\-v?[0-9][0-9.]*\\-playable\\-457\\-macOS\\.dmg$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "livmaster-dev/HommaRe-public",
+        "asset": "(?i)^HommaRe\\-v?[0-9][0-9.]*\\-playable\\-457\\-iOS\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Heroes of Might and Magic V natively on iPhone and iPad with HommaRe, a static recompilation of the PC game. Official IPA, no emulator, bring your own…",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "cr1u",
+    "name": "CR1 U",
+    "game": "Chaos Rings",
+    "console": "Other",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "DuIslingr/CR1-U",
+        "asset": "(?i)^CR1\\-U\\-macos\\-universal\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "DuIslingr/CR1-U",
+        "asset": "(?i)^CR1\\-U\\-ios\\-unsigned\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Chaos Rings again on modern iPhone and iPad with CR1:U, a from-scratch native engine for the Square Enix RPG. No emulator; bring your own copy of the game.",
+    "input": {
+      "label": "Original Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "ignition",
+    "name": "ignition",
+    "game": "Ignition",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "xesf/ignition",
+        "asset": "(?i)^ignition\\-macos\\-v?[0-9][0-9.]*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "xesf/ignition",
+        "asset": "(?i)^ignition\\-ios\\-v?[0-9][0-9.]*\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Ignition natively on iPhone and iPad with Ignition (xesf), a native port of the PC game. Official IPA, no emulator, bring your own copy.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "mcla4ios",
+    "name": "MCLA 4i OS",
+    "game": "Midnight Club: Los Angeles",
+    "console": "Xbox 360",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "KoreanSeats1/MCLA-4iOS",
+        "asset": "(?i)^MCLA\\-Game\\-Prep\\-v?[0-9][0-9.]*\\-macOS\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "KoreanSeats1/MCLA-4iOS",
+        "asset": "(?i)^MCLA\\-4iOS\\-v?[0-9][0-9.]*\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Midnight Club: Los Angeles natively on iPhone and iPad with MCLA 4iOS, a static recompilation of the Xbox 360 game. Official IPA, no emulator, bring…",
+    "input": {
+      "label": "Xbox 360 Disc / ISO",
+      "extensions": [
+        "iso",
+        "xex"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "crou",
+    "name": "CRO U",
+    "game": "Chaos Rings Omega",
+    "console": "Other",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "DuIslingr/CRO-U",
+        "asset": "(?i)^CRO\\-U\\-macos\\-universal\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "DuIslingr/CRO-U",
+        "asset": "(?i)^CRO\\-U\\-ios\\-unsigned\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Chaos Rings Omega again on modern iPhone and iPad with CRO-U, a from-scratch native engine. No emulator; bring your own copy of the game.",
+    "input": {
+      "label": "Original Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "cr3u",
+    "name": "CR3 U",
+    "game": "Chaos Rings III",
+    "console": "Other",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "DuIslingr/CR3-U",
+        "asset": "(?i)^CR3\\-U\\-macos\\-universal\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "DuIslingr/CR3-U",
+        "asset": "(?i)^CR3\\-U\\-ios\\-unsigned\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Chaos Rings III on iPhone and iPad with CR3-U, a from-scratch native engine. Playable through the first chapter and in progress; bring your own copy.",
+    "input": {
+      "label": "Original Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
   }
 ]
