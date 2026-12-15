@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  models: read
 
 concurrency:
   group: update-recomp-hub
@@ -24,20 +25,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Refresh releases.json and discovered.json
+      - name: Refresh releases.json, discovered.json, and health.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/update_recomp_hub.py
 
       - name: Commit updated feeds if changed
         run: |
-          if git diff --quiet -- recomp-hub/releases.json recomp-hub/discovered.json && \
+          if git diff --quiet -- recomp-hub/releases.json recomp-hub/discovered.json recomp-hub/health.json && \
              [ -z "$(git ls-files --others --exclude-standard recomp-hub/)" ]; then
             echo "Feeds unchanged."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add recomp-hub/releases.json recomp-hub/discovered.json
+          git add recomp-hub/releases.json recomp-hub/discovered.json recomp-hub/health.json
           git commit -m "Update Recomp Hub feeds ($(date -u +'%Y-%m-%d %H:%M UTC'))"
           git push origin main

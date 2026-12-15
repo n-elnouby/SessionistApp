@@ -1,0 +1,83 @@
+name: Curate New Ports PR
+
+on:
+  schedule:
+    - cron: "15 9 * * *"
+  workflow_dispatch:
+    inputs:
+      max_ports:
+        description: "Maximum new ports to propose in this PR"
+        required: false
+        default: "12"
+
+permissions:
+  contents: write
+  pull-requests: write
+  models: read
+
+concurrency:
+  group: curate-recomp-hub
+  cancel-in-progress: true
+
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout SessionistApp
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Draft curated ports & check broken asset regexes
+        id: curate
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MAX_CURATE_PER_PR: ${{ inputs.max_ports || '12' }}
+          PR_BODY_PATH: /tmp/curate_pr_body.md
+        run: |
+          output=$(python3 scripts/curate_recomp_hub.py)
+          echo "$output"
+          curated=$(echo "$output" | awk -F= '/^CURATED_COUNT=/{print $2}')
+          fixes=$(echo "$output" | awk -F= '/^FIX_COUNT=/{print $2}')
+          echo "curated=${curated:-0}" >> "$GITHUB_OUTPUT"
+          echo "fixes=${fixes:-0}" >> "$GITHUB_OUTPUT"
+
+      - name: Open or update curation PR
+        if: steps.curate.outputs.curated != '0' || steps.curate.outputs.fixes != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CURATED: ${{ steps.curate.outputs.curated }}
+          FIXES: ${{ steps.curate.outputs.fixes }}
+        run: |
+          if git diff --quiet -- recomp-hub/ports.json; then
+            echo "No changes to ports.json."
+            exit 0
+          fi
+
+          BRANCH="bot/curate-ports"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add recomp-hub/ports.json
+
+          if [ "$CURATED" != "0" ] && [ "$FIXES" != "0" ]; then
+            TITLE="Curate ${CURATED} new ports & fix ${FIXES} asset patterns"
+          elif [ "$CURATED" != "0" ]; then
+            TITLE="Curate ${CURATED} new ports"
+          else
+            TITLE="Fix ${FIXES} broken port asset patterns"
+          fi
+
+          git commit -m "$TITLE"
+          git push --force origin "$BRANCH"
+
+          EXISTING=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh pr edit "$EXISTING" --title "$TITLE" --body-file /tmp/curate_pr_body.md
+            echo "Updated existing PR #${EXISTING}"
+          else
+            gh pr create --base main --head "$BRANCH" --title "$TITLE" --body-file /tmp/curate_pr_body.md
+          fi

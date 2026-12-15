@@ -1,0 +1,5 @@
+{
+  "_comment": "Add owner/repo strings (lowercase) to 'blocked' to hide them from both Discover and Browse Ports, or to 'skipCuration' to keep them in Discover without proposing them in curation PRs.",
+  "blocked": [],
+  "skipCuration": []
+}
