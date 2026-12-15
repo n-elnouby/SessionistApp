@@ -32,7 +32,7 @@ RELEASES_OUT = RECOMP_DIR / "releases.json"
 DISCOVERED_OUT = RECOMP_DIR / "discovered.json"
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
-USER_AGENT = "Sessionist-RecompHub-Indexer/1.0"
+USER_AGENT = "Sessionist-RecompHub-Indexer/1.1"
 
 QUERIES = [
     "topic:recompilation",
@@ -60,9 +60,30 @@ AWESOME_LISTS = [
 
 # Keep public Direct feeds strictly free of Switch/key/personal-only projects.
 BLOCKED_RE = re.compile(
-    r"nxnative|nx2apple|prod\.keys|title\.keys|skyrecomp|smm2recomp|nintendo\s+switch|\(switch\)|\bnsp\b|\bxci\b|switch\s+recomp",
+    r"nxnative|nx2apple|prod\.keys|title\.keys|skyrecomp|smm2recomp|nintendo\s+switch|\(switch\)|switch\s*2|\bnsp\b|\bxci\b|switch\s+recomp|s2arm|scarletnx|pokopia|donkey\s+kong\s+bananza|tears\s+of\s+the\s+kingdom|breath\s+of\s+the\s+wild|link.?s\s+awakening.*switch|bayonetta\s+3",
     re.IGNORECASE,
 )
+
+# Known non-game tools, launchers, emulators, and unrelated indie games that match "recomp"/"port".
+BLOCKED_REPOS = {
+    "dittobyte/recompia",
+    "ly05010419/macnativegames",
+    "kokagex/pob2-for-macos",
+    "boburning/portcove",
+    "sp00nznet/recomp-launcher",
+    "wheremyfoodat/panda3ds",
+    "rexglue/rexglue-sdk",
+    "jhaizhou-ops/s2arm",
+    "scarletnx/scarletnx",
+    "lucas-blip-png/dkb-pc-recomp",
+    "peiikai/lasrecomp",
+    "zexyen/witch-time",
+    "xfractals/pokopia-native",
+    "simon3sarkis/super-odyssey-pc-recomp",
+    "portlibrary/isolution",
+    "wie-project/ps4recomp",
+    "misteralex95/xrecomp",
+}
 
 MAC_ASSET_EXTS = (".zip", ".dmg", ".tar.gz", ".tar.xz", ".tgz")
 MAC_ASSET_HINT = re.compile(r"(mac|darwin|osx|apple)", re.IGNORECASE)
@@ -71,7 +92,7 @@ STRONG_PORT_RE = re.compile(
     re.IGNORECASE,
 )
 TOOL_RE = re.compile(
-    r"\b(emulator|sdk|toolkit|library|framework|mod manager|recompiler|decompiler|disassembler|tool for)\b",
+    r"\b(emulator|sdk|toolkit|library|framework|mod manager|recompiler|decompiler|disassembler|tool for|launcher for|installer for|manager for|path of building)\b",
     re.IGNORECASE,
 )
 NOT_EMULATOR_RE = re.compile(r"\b(not an|no|without( an)?) emulat", re.IGNORECASE)
@@ -120,6 +141,8 @@ def is_ipa(name: str) -> bool:
 
 
 def looks_like_port(repo: str, description: str, topics: list[str]) -> bool:
+    if repo.lower() in BLOCKED_REPOS:
+        return False
     text = f"{repo} {description} {' '.join(topics)}"
     if BLOCKED_RE.search(text):
         return False
@@ -200,7 +223,6 @@ def fetch_repo_releases(repo: str) -> tuple[str, list[dict]]:
     parsed = [r for r in (compact_release(x) for x in data) if r is not None]
     if not parsed:
         return repo, []
-    # Keep newest release + up to 6 releases carrying downloadable assets so Mac/iOS regexes always match.
     kept: list[dict] = []
     seen_tags: set[str] = set()
     for r in parsed:
@@ -228,13 +250,12 @@ def build_releases_index(catalog_repos: list[str]) -> dict:
     }
 
 
-def fetch_portlibrary_repos(max_pages: int = 120) -> set[str]:
-    """Best-effort harvest of non-Switch open-source GitHub repos listed on portlibrary.com."""
+def fetch_portlibrary_repos(max_pages: int = 200) -> set[str]:
+    """Harvests non-Switch open-source GitHub repos listed on portlibrary.com."""
     code, body = http_get("https://portlibrary.com/library/", timeout=15)
     if code != 200 or not body:
         return set()
     html = body.decode("utf-8", errors="replace")
-    # Extract cards and skip any Switch/nxnative entries.
     links: list[str] = []
     for m in re.finditer(r'data-n="([^"]+)"[^>]*>.*?href="(/port/[^"]+)"', html, re.S):
         meta, href = m.group(1), m.group(2)
@@ -243,7 +264,6 @@ def fetch_portlibrary_repos(max_pages: int = 120) -> set[str]:
         if href not in links:
             links.append(href)
     if not links:
-        # Fallback: collect /port/... hrefs directly (still filtered by BLOCKED_RE later on repo metadata)
         for href in sorted(set(re.findall(r'href="(/port/[^"]+)"', html))):
             if not BLOCKED_RE.search(href):
                 links.append(href)
@@ -259,7 +279,7 @@ def fetch_portlibrary_repos(max_pages: int = 120) -> set[str]:
         page_html = b.decode("utf-8", errors="replace")
         if BLOCKED_RE.search(page_html):
             return set()
-        return {r for r in extract_github_repos(page_html) if not r.lower().startswith("portlibrary/isolution")}
+        return {r for r in extract_github_repos(page_html) if r.lower() not in BLOCKED_REPOS}
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         for res in pool.map(scan_page, links):
@@ -268,9 +288,11 @@ def fetch_portlibrary_repos(max_pages: int = 120) -> set[str]:
     return found
 
 
-def build_discovered_index() -> dict:
-    since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=180)).strftime("%Y-%m-%d")
+def build_discovered_index(catalog_repos: list[str]) -> dict:
+    catalog_lower = {r.lower() for r in catalog_repos}
+    since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=240)).strftime("%Y-%m-%d")
     repos: dict[str, dict] = {}
+    curated_source: set[str] = set()
 
     print("Running GitHub search queries...")
     for q in QUERIES:
@@ -297,32 +319,50 @@ def build_discovered_index() -> dict:
         if code != 200 or not body:
             continue
         for r in extract_github_repos(body.decode("utf-8", errors="replace")):
+            curated_source.add(r.lower())
             if r not in repos:
                 repos[r] = {}
 
-    for r in fetch_portlibrary_repos(max_pages=150):
+    for r in fetch_portlibrary_repos(max_pages=200):
+        curated_source.add(r.lower())
         if r not in repos:
             repos[r] = {}
 
-    # Preserve existing discovered candidates if any so temporary hiccups don't wipe them.
+    # Preserve existing valid discovered candidates across runs so older gems don't disappear.
     prior: dict[str, dict] = {}
     if DISCOVERED_OUT.exists():
         try:
             old = json.loads(DISCOVERED_OUT.read_text(encoding="utf-8"))
             for c in old.get("candidates") or []:
-                if c.get("repo"):
-                    prior[c["repo"].lower()] = c
+                r = c.get("repo")
+                if r and looks_like_port(r, c.get("description") or "", c.get("topics") or []):
+                    prior[r.lower()] = c
+                    if r not in repos:
+                        repos[r] = {}
         except Exception:
             pass
 
-    # Prioritize repos with search metadata (recent pushes) first, cap at 380 to stay well within API limits.
-    ordered = sorted(
-        repos.keys(),
-        key=lambda r: (repos[r].get("pushed_at") or "", repos[r].get("stargazers_count") or 0),
-        reverse=True,
-    )[:380]
+    # Skip repos already in catalog (releases.json already covers them) and blocked repos.
+    # Prioritize curated sources (awesome lists + PortLibrary) AND recently pushed search hits equally.
+    unique_repos: dict[str, str] = {}
+    for r in repos:
+        rl = r.lower()
+        if rl in catalog_lower or rl in BLOCKED_REPOS:
+            continue
+        if rl not in unique_repos or (repos[r] and not repos.get(unique_repos[rl])):
+            unique_repos[rl] = r
 
-    print(f"Checking releases for {len(ordered)} candidate repos...")
+    ordered = sorted(
+        unique_repos.values(),
+        key=lambda r: (
+            1 if r.lower() in curated_source else 0,
+            repos[r].get("pushed_at") or "",
+            repos[r].get("stargazers_count") or 0,
+        ),
+        reverse=True,
+    )[:750]
+
+    print(f"Checking releases for {len(ordered)} non-catalog candidate repos...")
 
     def inspect_candidate(repo: str) -> dict | None:
         code, rels = gh_get_json(f"https://api.github.com/repos/{repo}/releases?per_page=8")
@@ -388,7 +428,7 @@ def build_discovered_index() -> dict:
         key=lambda c: (c.get("releaseDate") or "", c.get("stars") or 0),
         reverse=True,
     )
-    print(f"Found {len(candidates)} verified port candidates with Mac/iOS downloads.")
+    print(f"Found {len(candidates)} verified non-catalog port candidates with Mac/iOS downloads.")
     return {
         "updatedAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "candidates": candidates,
@@ -398,7 +438,7 @@ def build_discovered_index() -> dict:
 def main() -> int:
     catalog_repos = collect_catalog_repos()
     releases_data = build_releases_index(catalog_repos)
-    discovered_data = build_discovered_index()
+    discovered_data = build_discovered_index(catalog_repos)
 
     RECOMP_DIR.mkdir(parents=True, exist_ok=True)
     RELEASES_OUT.write_text(
