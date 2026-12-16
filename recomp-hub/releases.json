@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:56:25Z",
+  "updatedAt": "2026-12-16T17:13:42Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -1971,22 +1971,12 @@
         "name": "Spirited Drive 0.16.5",
         "date": "2026-12-15T17:36:38Z",
         "page": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.16.5",
-        "notes": "**Spirited Drive** 0.16.5 asks before the window closes, keeps your saves and replays in their own folders, and smooths the picture when traffic is moved.\r\n\r\n<p>\r\n<img width=\"385\" alt=\"Body shine: Soft on the left, Full on the right\" src=\"https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.5/spirited-drive-0.16.5-body-shine.png\" />\r\n<img width=\"322\" alt=\"the Exit question over the paused race\" src=\"https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.5/spirited-drive-0.16.5-exit-question.png\" />\r\n</p>\r\n\r\n## Install\r\n\r\nDownload the file for your system below:\r\n\r\n| System | File |\r\n|---|---|\r\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.16.5-macos.dmg` |\r\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.16.5-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\r\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.16.5-linux-amd64.deb` |\r\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.16.5-linux-x86_64.AppImage` |\r\n\r\nOn the first start, point the game at your CD, a folder with its files, or an ISO image of your own disc. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\r\n\r\n**Updating?** Install the new version over the old one; your profile, settings and records are kept. With the Windows zip, delete the old folder first: don't unzip over it.\r\n\r\n## New in 0.16.5\r\n\r\n- **No more jumps when traffic is moved.** Above 30 fps, the whole picture could jump ahead and stand still for a frame when the road moved a traffic car. Now only that car is affected and the rest stays smooth. This was the cause of the periodic stutter some of you reported (#417); let us know if you still see it.\r\n- **Closing the window asks first.** The window's close button (or Cmd-Q) now asks the game's Exit question on any screen after the first-run wizard. Yes leaves; No takes you back to exactly where you were. A race is paused first, and Customize and Controls Setup with unsaved changes say so. In a network race the race keeps running; a guest or host who closes the window leaves like the race's own Quit, and the others are told.\r\n- **Saves and replays in their own folders.** Saved games (.SAV, .VAR) go to a saves folder and replays (.RPL, .RPX) to a replays folder inside your player folder. What is at the root moves there once, at the first start; a file already in the way stays where it is and nothing is overwritten.\r\n- **Body shine in Customize.** A new row, Off / Soft / Full, sets the reflection on the cars' paint (glass and lamps are as before). Restomod only; Full by default.\r\n- **Audio sliders** move further the longer you hold Left or Right (and the pad), and dragging a knob with the mouse follows the pointer exactly.\r\n- **Rain on a slope.** A car sliding across its heading on a hill no longer makes the rain's centre jump from the sky to under the car.\r\n- **Ferrari 512 TR.** The rear marker lamp strip on its right side shines like glass instead of matte. Restomod only.\r\n- **Smaller:** a race's log now says its render scale and render threads, which helps when you send a log; the smooth sky is a little cheaper to draw, with the same picture.\r\n\r\n## Always in the workshop\r\n\r\nRestomod's car shine and colours and its track lighting are being tuned track by track and car by car. Expect some reflections in the wrong place, paint that does not take its colour, and tunnels or shadows that look off. The engine is solid; this is art and tuning, and it gets better with every update. Stock '96 and Restored '96 are not affected.\r\n\r\n## Known issues\r\n\r\n- The Windows app is not signed: Windows asks you to allow it t...",
+        "notes": "**Spirited Drive** 0.16.5 asks before the window closes, keeps your saves and replays in their own folders, and smooths the picture when traffic is moved.\r\n\r\n<p>\r\n<img width=\"385\" alt=\"Body shine: Soft on the left, Full on the right\" src=\"https://github.com/user-attachments/assets/dbabfe52-463a-41e1-b1cd-1761e2c9e08d\" />\r\n<img width=\"322\" alt=\"the Exit question over the paused race\" src=\"https://github.com/user-attachments/assets/5c359627-a6ab-4ec1-947a-62503b135cbd\" />\r\n</p>\r\n\r\n## Install\r\n\r\nDownload the file for your system below:\r\n\r\n| System | File |\r\n|---|---|\r\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.16.5-macos.dmg` |\r\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.16.5-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\r\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.16.5-linux-amd64.deb` |\r\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.16.5-linux-x86_64.AppImage` |\r\n\r\nOn the first start, point the game at your CD, a folder with its files, or an ISO image of your own disc. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\r\n\r\n**Updating?** Install the new version over the old one; your profile, settings and records are kept. With the Windows zip, delete the old folder first: don't unzip over it.\r\n\r\n## New in 0.16.5\r\n\r\n- **No more jumps when traffic is moved.** Above 30 fps, the whole picture could jump ahead and stand still for a frame when the road moved a traffic car. Now only that car is affected and the rest stays smooth. This was the cause of the periodic stutter some of you reported (#417); let us know if you still see it.\r\n- **Closing the window asks first.** The window's close button (or Cmd-Q) now asks the game's Exit question on any screen after the first-run wizard. Yes leaves; No takes you back to exactly where you were. A race is paused first, and Customize and Controls Setup with unsaved changes say so. In a network race the race keeps running; a guest or host who closes the window leaves like the race's own Quit, and the others are told.\r\n- **Saves and replays in their own folders.** Saved games (.SAV, .VAR) go to a saves folder and replays (.RPL, .RPX) to a replays folder inside your player folder. What is at the root moves there once, at the first start; a file already in the way stays where it is and nothing is overwritten.\r\n- **Body shine in Customize.** A new row, Off / Soft / Full, sets the reflection on the cars' paint (glass and lamps are as before). Restomod only; Full by default.\r\n- **Audio sliders** move further the longer you hold Left or Right (and the pad), and dragging a knob with the mouse follows the pointer exactly.\r\n- **Rain on a slope.** A car sliding across its heading on a hill no longer makes the rain's centre jump from the sky to under the car.\r\n- **Ferrari 512 TR.** The rear marker lamp strip on its right side shines like glass instead of matte. Restomod only.\r\n- **Smaller:** a race's log now says its render scale and render threads, which helps when you send a log; the smooth sky is a little cheaper to draw, with the same picture.\r\n\r\n## Always in the workshop\r\n\r\nRestomod's car shine and colours and its track lighting are being tuned track by track and car by car. Expect some reflections in the wrong place, paint that does not take its colour, and tunnels or shadows that look off. The engine is solid; this is art and tuning, and it gets better with every update. Stock '96 and Restored '96 are not affected.\r\n\r\n## Known issues\r\n\r\n- The Windows app is not signed: Windows asks you to allow it the first time (see Install).\r\n- **Network races** work in a...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.5/SHA256SUMS.txt",
             "size": 737
-          },
-          {
-            "name": "spirited-drive-0.16.5-body-shine.png",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.5/spirited-drive-0.16.5-body-shine.png",
-            "size": 1747039
-          },
-          {
-            "name": "spirited-drive-0.16.5-exit-question.png",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.5/spirited-drive-0.16.5-exit-question.png",
-            "size": 493319
           },
           {
             "name": "Spirited-Drive-0.16.5-linux-amd64.deb",
@@ -2757,6 +2747,60 @@
     ],
     "cheviman/outrunners-port": [
       {
+        "tag": "v1.4.5",
+        "name": "OutRunners v1.4.5",
+        "date": "2026-12-16T14:37:03Z",
+        "page": "https://github.com/cheviman/outrunners-port/releases/tag/v1.4.5",
+        "notes": "OutRunners 1.4.5: sound on TVs that had none, CONTROLS on the Switch, and the ChevimanPorts splash. As before,\nnothing of the game comes in these packages: keep your own `orunners.zip` (MAME's ROM set, World) beside the game,\nand it takes its assets out of it the first time it starts. The packages, each platform and device in its own:\n`outrunners-v1.4.5-windows-x64.zip`, `outrunners-v1.4.5-linux-x64.tar.gz`,\n`outrunners-v1.4.5-macos-universal.zip`, `outrunners-v1.4.5-raspberrypi-arm64.tar.gz`,\n`outrunners-v1.4.5-switch.zip`, `outrunners-v1.4.5-android.zip`, `outrunners-v1.4.5-ios.zip`,\n`outrunners-v1.4.5-anbernic.zip`, `outrunners-v1.4.5-r36s.zip`.\n\n**Added**\n\n- **The ChevimanPorts splash**: after the SEGA logo, the ChevimanPorts picture fades in and out on black for a\n  couple of seconds, as in the other ports. START or OK skips it, and a press during the SEGA logo skips both.\n  OutRunners Arcade does not show it.\n\n**Fixed**\n\n- **No sound over HDMI on some TVs** (#76): the game asked the system for the sound device at the game's own\n  rate, 55555 Hz, and on a Raspberry Pi 4 with PipeWire that took the HDMI to 88200 Hz, which some TVs do not take:\n  silence there, while a PC monitor played it. The device now opens at its own rate (48000 Hz as a rule) and the\n  game's sound is converted to it, as every other program does. `outrunners.log` says the device's rate.\n- **OPTIONS > CONTROLS on the Switch** (#72): the page was missing, so `controls.ini` was the only way to change\n  the controls. It is there now, with the Switch's letters. With no controller of the shown player plugged in,\n  another controller's button leaves the control as it was (as Escape does on a computer), where it waited for\n  ever.\n- **The little cars over the menus** (#73): the small car that crosses PRESS START went on driving over the\n  title's big cars while a menu was open. It is gone while a menu is open, and comes back from the right once the\n  menus close. BACK has a line's gap above it on every page.\n\nYour saves and settings stay as they are. The assets are 1.4.0's: on computers the game keeps them, and the\ndevices' games made with the tools of 1.4.0 to 1.4.4 are still taken.\n\nNot checked: a Raspberry Pi on a TV (on a computer the device opens at 48000 Hz and the sound plays), a Switch\nitself (CONTROLS was checked in the game's code and its build), and the splash on the devices (checked on a\ncomputer's build).\n\n`README.txt` in each package says what its tools need. What a tool makes is yours alone: never share it.\nOutRunners is a trademark of SEGA; this project is not affiliated with or endorsed by SEGA, Nintendo, Google,\nApple, Raspberry Pi or Anbernic.",
+        "assets": [
+          {
+            "name": "outrunners-v1.4.5-anbernic.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-anbernic.zip",
+            "size": 8363831
+          },
+          {
+            "name": "outrunners-v1.4.5-android.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-android.zip",
+            "size": 8388870
+          },
+          {
+            "name": "outrunners-v1.4.5-ios.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-ios.zip",
+            "size": 1303135
+          },
+          {
+            "name": "outrunners-v1.4.5-linux-x64.tar.gz",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-linux-x64.tar.gz",
+            "size": 4617847
+          },
+          {
+            "name": "outrunners-v1.4.5-macos-universal.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-macos-universal.zip",
+            "size": 7101773
+          },
+          {
+            "name": "outrunners-v1.4.5-r36s.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-r36s.zip",
+            "size": 8374194
+          },
+          {
+            "name": "outrunners-v1.4.5-raspberrypi-arm64.tar.gz",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-raspberrypi-arm64.tar.gz",
+            "size": 4041881
+          },
+          {
+            "name": "outrunners-v1.4.5-switch.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-switch.zip",
+            "size": 10215588
+          },
+          {
+            "name": "outrunners-v1.4.5-windows-x64.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-windows-x64.zip",
+            "size": 3293339
+          }
+        ]
+      },
+      {
         "tag": "v1.4.4",
         "name": "OutRunners v1.4.4",
         "date": "2026-12-04T23:19:27Z",
@@ -3023,45 +3067,6 @@
             "name": "outrunners-v1.4.0-windows-x64.zip",
             "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.0/outrunners-v1.4.0-windows-x64.zip",
             "size": 3208667
-          }
-        ]
-      },
-      {
-        "tag": "v1.3.2",
-        "name": "OutRunners v1.3.2",
-        "date": "2026-11-15T23:05:19Z",
-        "page": "https://github.com/cheviman/outrunners-port/releases/tag/v1.3.2",
-        "notes": "OutRunners 1.3.2: QUIT GAME stops the race's sound, WIDE follows your screen, and RecompLauncher can set the game\nup for you. As before, nothing of the game comes in these packages: keep your own `orunners.zip` (MAME's ROM set,\nWorld) beside the game, and it takes its assets out of it the first time it starts. The packages' names now carry\nthe version (`outrunners-v1.3.2-windows-x64.zip`).\n\n**Fixed**\n\n- **QUIT GAME** (#39): the engine and the race's music no longer go on at the title after QUIT GAME in the pause,\n  nor after RESTART.\n\n**New**\n\n- **OPTIONS > VIDEO > WIDE AUTO** (#40), the new default on computers: the picture's width follows the shape of\n  the screen the game is on, and changes with it: 16:10 on a Steam Deck in your hands, 16:9 docked to a TV.\n  Settings that already say another WIDE keep it.\n- **Jingle Bell**, the radio's hidden song, is on the way round of << and >>, between Last Wave and Magical Sound\n  Shower. The arcade plays it for both pressed together, which a controller's pad cannot do.\n- **A PlayStation controller's own buttons** on OPTIONS > CONTROLS: cross, circle, square, triangle, L1, R1, L2\n  and R2 for a DualShock or a DualSense.\n- **RecompLauncher** ([recomplauncher.com](https://recomplauncher.com/game/outrunners-port)): the packages for\n  computers carry `recomplauncher.json`, so the launcher asks for `orunners.zip` once, sets the game up and\n  shows its video settings on the game's page. Started with `--game` and the ROM set's path, the game takes its\n  assets from there, for a shortcut too.\n- **A log**: `outrunners.log` (`orunners.log` for OutRunners Arcade), with the two runs before it, beside the game\n  on Windows and in the game's folder elsewhere, to attach to a report when something goes wrong. A file\n  `portable.txt` beside the game keeps everything there on Linux and macOS too.\n\nYour saves stay as they are, and the devices' games made with 1.3.1's tools are still taken.\n\nNot checked on the devices themselves: WIDE AUTO on a Steam Deck (checked on Windows), a real DualSense (checked\nwith RecompLauncher's setting for it), the log and `portable.txt` on Linux and macOS, and the game inside\nRecompLauncher itself (checked as the launcher starts it).\n\nKnown, still open: in REVERSE's finish the kangaroos at the sides of the road are hidden behind the crowd (#29);\nsome changes of scenery in FULL and REVERSE still cut at once (#30).\n\n`README.txt` in each package says what its tools need. What a tool makes is yours alone: never share it.\nOutRunners is a trademark of SEGA; this project is not affiliated with or endorsed by SEGA, Nintendo, Google\nor Anbernic.",
-        "assets": [
-          {
-            "name": "outrunners-v1.3.2-anbernic.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.3.2/outrunners-v1.3.2-anbernic.zip",
-            "size": 5854101
-          },
-          {
-            "name": "outrunners-v1.3.2-android.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.3.2/outrunners-v1.3.2-android.zip",
-            "size": 5577868
-          },
-          {
-            "name": "outrunners-v1.3.2-linux-x64.tar.gz",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.3.2/outrunners-v1.3.2-linux-x64.tar.gz",
-            "size": 3008887
-          },
-          {
-            "name": "outrunners-v1.3.2-macos-universal.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.3.2/outrunners-v1.3.2-macos-universal.zip",
-            "size": 4838811
-          },
-          {
-            "name": "outrunners-v1.3.2-switch.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.3.2/outrunners-v1.3.2-switch.zip",
-            "size": 7811407
-          },
-          {
-            "name": "outrunners-v1.3.2-windows-x64.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.3.2/outrunners-v1.3.2-windows-x64.zip",
-            "size": 2260677
           }
         ]
       }
@@ -4045,105 +4050,105 @@
     "chupathingyce/chupathingyce": [
       {
         "tag": "nightly",
-        "name": "Chupathingy 0.9.3-nightly.202612160100",
-        "date": "2026-12-16T01:44:24Z",
+        "name": "Chupathingy 0.9.3-nightly.202612161507",
+        "date": "2026-12-16T15:50:26Z",
         "page": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/nightly",
-        "notes": "ChupathingyCE 0.9.3-nightly.202612160100: a nightly build of main (8fed2cbb1b575ed4cea3727b179907add19effab), for testing. It updates itself from the nightly channel (Settings, Updates); releases are the stable builds.\n\nupdates.json lists every file with its SHA-256, and updates.json.sig signs it; SHA256SUMS lists the same, unsigned.\n\nChupathingy is free software under the GNU GPL, version 3 or later, and comes with no warranty. The source of this build: https://github.com/ChupathingyCE/chupathingyce/tree/8fed2cbb1b575ed4cea3727b179907add19effab",
+        "notes": "ChupathingyCE 0.9.3-nightly.202612161507: a nightly build of main (45814e83a3bb7b52506ddcef8c6f3d243fce1134), for testing. It updates itself from the nightly channel (Settings, Updates); releases are the stable builds.\n\nupdates.json lists every file with its SHA-256, and updates.json.sig signs it; SHA256SUMS lists the same, unsigned.\n\nChupathingy is free software under the GNU GPL, version 3 or later, and comes with no warranty. The source of this build: https://github.com/ChupathingyCE/chupathingyce/tree/45814e83a3bb7b52506ddcef8c6f3d243fce1134",
         "assets": [
           {
             "name": "chupathingyce-android64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-android64-debug.zip",
-            "size": 47810048
+            "size": 47814144
           },
           {
             "name": "chupathingyce-android64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-android64-release.zip",
-            "size": 46167183
+            "size": 46171279
           },
           {
             "name": "chupathingyce-freebsd64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-freebsd64-debug.zip",
-            "size": 105342128
+            "size": 105351616
           },
           {
             "name": "chupathingyce-freebsd64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-freebsd64-release.zip",
-            "size": 107559632
+            "size": 107571672
           },
           {
             "name": "chupathingyce-linux-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux-debug.zip",
-            "size": 80106452
+            "size": 80112996
           },
           {
             "name": "chupathingyce-linux-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux-release.zip",
-            "size": 84909160
+            "size": 84923524
           },
           {
             "name": "chupathingyce-linux64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-debug.zip",
-            "size": 94863217
+            "size": 94874681
           },
           {
             "name": "chupathingyce-linux64-release.AppImage",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-release.AppImage",
-            "size": 43264504
+            "size": 43268600
           },
           {
             "name": "chupathingyce-linux64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-release.zip",
-            "size": 93317609
+            "size": 93328809
           },
           {
             "name": "chupathingyce-macos-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-macos-debug.zip",
-            "size": 48840855
+            "size": 48845835
           },
           {
             "name": "chupathingyce-macos-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-macos-release.zip",
-            "size": 48771143
+            "size": 48777257
           },
           {
             "name": "chupathingyce-server-linux-arm64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-arm64.zip",
-            "size": 24265738
+            "size": 24266666
           },
           {
             "name": "chupathingyce-server-linux-x64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-x64.zip",
-            "size": 24496786
+            "size": 24498458
           },
           {
             "name": "chupathingyce-server-linux-x86.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-x86.zip",
-            "size": 24304834
+            "size": 24306466
           },
           {
             "name": "chupathingyce-server-windows-x64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-windows-x64.zip",
-            "size": 23953217
+            "size": 23954753
           },
           {
             "name": "chupathingyce-windows-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows-debug.zip",
-            "size": 35415121
+            "size": 35418193
           },
           {
             "name": "chupathingyce-windows-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows-release.zip",
-            "size": 37035089
+            "size": 37039697
           },
           {
             "name": "chupathingyce-windows64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows64-debug.zip",
-            "size": 44529592
+            "size": 44532152
           },
           {
             "name": "chupathingyce-windows64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows64-release.zip",
-            "size": 44432312
+            "size": 44436920
           },
           {
             "name": "SHA256SUMS",
@@ -10128,6 +10133,322 @@
     ],
     "fthomys/resettlered4": [
       {
+        "tag": "v1.2.4",
+        "name": "ReSettlered IV v1.2.4",
+        "date": "2026-12-16T15:44:12Z",
+        "page": "https://github.com/fthomys/ReSettlered4/releases/tag/v1.2.4",
+        "notes": "## Changelog\n\n- The launcher's main page has a **Join Discord** button under GitHub. It opens the project's [Discord server](https://discord.gg/wuhdSvaYra).\n- When there is an update, **Update** is a button of its own in the main menu, in the row under Join Discord, with the new version below it.\n\nEarlier versions: [CHANGELOG.md](https://github.com/fthomys/ReSettlered4/blob/v1.2.4/CHANGELOG.md).\n\n## Install\n\nReSettlered IV plays The Settlers IV Gold Edition as a native program. The game is not included: you need your own copy, the Gold Edition from GOG.\n\n- Windows: the setup (`-setup.exe`) installs for your user; the zip runs from any folder. The program is not signed: if SmartScreen stops it, choose \"More info\", then \"Run anyway\".\n- Linux: take `-linux-x86_64` on a PC, `-linux-aarch64` on an ARM machine. Make the `.AppImage` executable (`chmod +x`) and start it, or unpack the `.tar.gz` and start `resettlered4` in it.\n- macOS 11 or newer: open the `-macos-arm64.dmg` (Apple Silicon) or the `-macos-x86_64.dmg` (Intel) and drag ReSettlered4.app into Applications. The app is not signed: open it once, then allow it under System Settings, Privacy & Security (\"Open Anyway\"). The macOS zip is the portable download for RecompLauncher.\n- Android 10 or newer (experimental): install `-android-arm64.apk` on a phone or tablet with a 64-bit ARM chip, `-android-x86_64.apk` on an x86_64 device, and allow your browser or file manager to install apps when Android asks.\n\nThe first start asks for the folder the game is installed in. Saved games, settings and the log go to the data folder (`%APPDATA%\\ReSettlered4`, `~/.local/share/ReSettlered4`, `~/Library/Application Support/ReSettlered4`; on Android the folder you choose, `Documents/ReSettlered4` by default).\n\n**Full Changelog**: https://github.com/fthomys/ReSettlered4/compare/v1.2.3...v1.2.4\n\n<!-- resettlered-build sha=0451f51 time=1797435451 version=v1.2.4 -->",
+        "assets": [
+          {
+            "name": "ReSettlered4-v1.2.4-android-arm64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.4/ReSettlered4-v1.2.4-android-arm64.apk",
+            "size": 71439229
+          },
+          {
+            "name": "ReSettlered4-v1.2.4-android-x86_64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.4/ReSettlered4-v1.2.4-android-x86_64.apk",
+            "size": 73510151
+          },
+          {
+            "name": "ReSettlered4-v1.2.4-linux-aarch64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.4/ReSettlered4-v1.2.4-linux-aarch64.AppImage",
+            "size": 19384840
+          },
+          {
+            "name": "ReSettlered4-v1.2.4-linux-aarch64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.4/ReSettlered4-v1.2.4-linux-aarch64.tar.gz",
+            "size": 20194077
+          },
+          {
+            "name": "ReSettlered4-v1.2.4-linux-x86_64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.4/ReSettlered4-v1.2.4-linux-x86_64.AppImage",
+            "size": 21916152
+          },
+          {
+            "name": "ReSettlered4-v1.2.4-linux-x86_64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.4/ReSettlered4-v1.2.4-linux-x86_64.tar.gz",
+            "size": 22638793
+          },
+          {
+            "name": "ReSettlered4-v1.2.4-macos-arm64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.4/ReSettlered4-v1.2.4-macos-arm64.dmg",
+            "size": 102439188
+          },
+          {
+            "name": "ReSettlered4-v1.2.4-macos-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.4/ReSettlered4-v1.2.4-macos-arm64.zip",
+            "size": 92165242
+          },
+          {
+            "name": "ReSettlered4-v1.2.4-macos-x86_64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.4/ReSettlered4-v1.2.4-macos-x86_64.dmg",
+            "size": 79712651
+          },
+          {
+            "name": "ReSettlered4-v1.2.4-macos-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.4/ReSettlered4-v1.2.4-macos-x86_64.zip",
+            "size": 70624410
+          },
+          {
+            "name": "ReSettlered4-v1.2.4-windows-arm64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.4/ReSettlered4-v1.2.4-windows-arm64-setup.exe",
+            "size": 50552474
+          },
+          {
+            "name": "ReSettlered4-v1.2.4-windows-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.4/ReSettlered4-v1.2.4-windows-arm64.zip",
+            "size": 76314486
+          },
+          {
+            "name": "ReSettlered4-v1.2.4-windows-x86_64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.4/ReSettlered4-v1.2.4-windows-x86_64-setup.exe",
+            "size": 22704887
+          },
+          {
+            "name": "ReSettlered4-v1.2.4-windows-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.4/ReSettlered4-v1.2.4-windows-x86_64.zip",
+            "size": 30486384
+          }
+        ]
+      },
+      {
+        "tag": "v1.2.3",
+        "name": "ReSettlered IV v1.2.3",
+        "date": "2026-12-16T11:52:32Z",
+        "page": "https://github.com/fthomys/ReSettlered4/releases/tag/v1.2.3",
+        "notes": "## Changelog\n\n- The game starts again. v1.2.2 translated it and then stopped on every system with \"TinyCC could not link the game code\" ([#18](https://github.com/fthomys/ReSettlered4/issues/18)).\n\nEarlier versions: [CHANGELOG.md](https://github.com/fthomys/ReSettlered4/blob/v1.2.3/CHANGELOG.md).\n\n## Install\n\nReSettlered IV plays The Settlers IV Gold Edition as a native program. The game is not included: you need your own copy, the Gold Edition from GOG.\n\n- Windows: the setup (`-setup.exe`) installs for your user; the zip runs from any folder. The program is not signed: if SmartScreen stops it, choose \"More info\", then \"Run anyway\".\n- Linux: take `-linux-x86_64` on a PC, `-linux-aarch64` on an ARM machine. Make the `.AppImage` executable (`chmod +x`) and start it, or unpack the `.tar.gz` and start `resettlered4` in it.\n- macOS 11 or newer: open the `-macos-arm64.dmg` (Apple Silicon) or the `-macos-x86_64.dmg` (Intel) and drag ReSettlered4.app into Applications. The app is not signed: open it once, then allow it under System Settings, Privacy & Security (\"Open Anyway\"). The macOS zip is the portable download for RecompLauncher.\n- Android 10 or newer (experimental): install `-android-arm64.apk` on a phone or tablet with a 64-bit ARM chip, `-android-x86_64.apk` on an x86_64 device, and allow your browser or file manager to install apps when Android asks.\n\nThe first start asks for the folder the game is installed in. Saved games, settings and the log go to the data folder (`%APPDATA%\\ReSettlered4`, `~/.local/share/ReSettlered4`, `~/Library/Application Support/ReSettlered4`; on Android the folder you choose, `Documents/ReSettlered4` by default).\n\n**Full Changelog**: https://github.com/fthomys/ReSettlered4/compare/v1.2.2...v1.2.3\n\n<!-- resettlered-build sha=721f7cf time=1797421569 version=v1.2.3 -->",
+        "assets": [
+          {
+            "name": "ReSettlered4-v1.2.3-android-arm64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.3/ReSettlered4-v1.2.3-android-arm64.apk",
+            "size": 71439105
+          },
+          {
+            "name": "ReSettlered4-v1.2.3-android-x86_64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.3/ReSettlered4-v1.2.3-android-x86_64.apk",
+            "size": 73509831
+          },
+          {
+            "name": "ReSettlered4-v1.2.3-linux-aarch64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.3/ReSettlered4-v1.2.3-linux-aarch64.AppImage",
+            "size": 19397128
+          },
+          {
+            "name": "ReSettlered4-v1.2.3-linux-aarch64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.3/ReSettlered4-v1.2.3-linux-aarch64.tar.gz",
+            "size": 20195077
+          },
+          {
+            "name": "ReSettlered4-v1.2.3-linux-x86_64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.3/ReSettlered4-v1.2.3-linux-x86_64.AppImage",
+            "size": 21920248
+          },
+          {
+            "name": "ReSettlered4-v1.2.3-linux-x86_64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.3/ReSettlered4-v1.2.3-linux-x86_64.tar.gz",
+            "size": 22638510
+          },
+          {
+            "name": "ReSettlered4-v1.2.3-macos-arm64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.3/ReSettlered4-v1.2.3-macos-arm64.dmg",
+            "size": 102438967
+          },
+          {
+            "name": "ReSettlered4-v1.2.3-macos-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.3/ReSettlered4-v1.2.3-macos-arm64.zip",
+            "size": 92165166
+          },
+          {
+            "name": "ReSettlered4-v1.2.3-macos-x86_64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.3/ReSettlered4-v1.2.3-macos-x86_64.dmg",
+            "size": 79712202
+          },
+          {
+            "name": "ReSettlered4-v1.2.3-macos-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.3/ReSettlered4-v1.2.3-macos-x86_64.zip",
+            "size": 70624208
+          },
+          {
+            "name": "ReSettlered4-v1.2.3-windows-arm64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.3/ReSettlered4-v1.2.3-windows-arm64-setup.exe",
+            "size": 50554654
+          },
+          {
+            "name": "ReSettlered4-v1.2.3-windows-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.3/ReSettlered4-v1.2.3-windows-arm64.zip",
+            "size": 76315112
+          },
+          {
+            "name": "ReSettlered4-v1.2.3-windows-x86_64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.3/ReSettlered4-v1.2.3-windows-x86_64-setup.exe",
+            "size": 22700667
+          },
+          {
+            "name": "ReSettlered4-v1.2.3-windows-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.3/ReSettlered4-v1.2.3-windows-x86_64.zip",
+            "size": 30484979
+          }
+        ]
+      },
+      {
+        "tag": "v1.2.2",
+        "name": "ReSettlered IV v1.2.2",
+        "date": "2026-12-16T10:17:49Z",
+        "page": "https://github.com/fthomys/ReSettlered4/releases/tag/v1.2.2",
+        "notes": "## Changelog\n\n- **Scrolling side panel** on the Patches page: when the side panel is taller than the screen, all its boxes stay open and everything below the minimap scrolls, with a bar beside the panel or the mouse wheel over it ([#14](https://github.com/fthomys/ReSettlered4/issues/14)). It is off by default; switched off, the game behaves exactly as before.\n- On Android, tapping a text field (a save's name, your player name, the chat) opens the keyboard. From Android 11 on, the picture moves up so the field stays above the keyboard. Enter takes the text and closes the keyboard, so Enter after a save's name saves the game. Back closes an open keyboard; a third finger still shows or hides it anywhere.\n\nEarlier versions: [CHANGELOG.md](https://github.com/fthomys/ReSettlered4/blob/v1.2.2/CHANGELOG.md).\n\n## Install\n\nReSettlered IV plays The Settlers IV Gold Edition as a native program. The game is not included: you need your own copy, the Gold Edition from GOG.\n\n- Windows: the setup (`-setup.exe`) installs for your user; the zip runs from any folder. The program is not signed: if SmartScreen stops it, choose \"More info\", then \"Run anyway\".\n- Linux: take `-linux-x86_64` on a PC, `-linux-aarch64` on an ARM machine. Make the `.AppImage` executable (`chmod +x`) and start it, or unpack the `.tar.gz` and start `resettlered4` in it.\n- macOS 11 or newer: open the `-macos-arm64.dmg` (Apple Silicon) or the `-macos-x86_64.dmg` (Intel) and drag ReSettlered4.app into Applications. The app is not signed: open it once, then allow it under System Settings, Privacy & Security (\"Open Anyway\"). The macOS zip is the portable download for RecompLauncher.\n- Android 10 or newer (experimental): install `-android-arm64.apk` on a phone or tablet with a 64-bit ARM chip, `-android-x86_64.apk` on an x86_64 device, and allow your browser or file manager to install apps when Android asks.\n\nThe first start asks for the folder the game is installed in. Saved games, settings and the log go to the data folder (`%APPDATA%\\ReSettlered4`, `~/.local/share/ReSettlered4`, `~/Library/Application Support/ReSettlered4`; on Android the folder you choose, `Documents/ReSettlered4` by default).\n\n**Full Changelog**: https://github.com/fthomys/ReSettlered4/compare/v1.2.1...v1.2.2\n\n<!-- resettlered-build sha=4a00f71 time=1797415207 version=v1.2.2 -->",
+        "assets": [
+          {
+            "name": "ReSettlered4-v1.2.2-android-arm64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-android-arm64.apk",
+            "size": 71438817
+          },
+          {
+            "name": "ReSettlered4-v1.2.2-android-x86_64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-android-x86_64.apk",
+            "size": 73509575
+          },
+          {
+            "name": "ReSettlered4-v1.2.2-linux-aarch64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-linux-aarch64.AppImage",
+            "size": 19388936
+          },
+          {
+            "name": "ReSettlered4-v1.2.2-linux-aarch64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-linux-aarch64.tar.gz",
+            "size": 20194561
+          },
+          {
+            "name": "ReSettlered4-v1.2.2-linux-x86_64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-linux-x86_64.AppImage",
+            "size": 21916152
+          },
+          {
+            "name": "ReSettlered4-v1.2.2-linux-x86_64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-linux-x86_64.tar.gz",
+            "size": 22635372
+          },
+          {
+            "name": "ReSettlered4-v1.2.2-macos-arm64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-macos-arm64.dmg",
+            "size": 101757606
+          },
+          {
+            "name": "ReSettlered4-v1.2.2-macos-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-macos-arm64.zip",
+            "size": 92164920
+          },
+          {
+            "name": "ReSettlered4-v1.2.2-macos-x86_64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-macos-x86_64.dmg",
+            "size": 79714898
+          },
+          {
+            "name": "ReSettlered4-v1.2.2-macos-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-macos-x86_64.zip",
+            "size": 70624042
+          },
+          {
+            "name": "ReSettlered4-v1.2.2-windows-arm64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-windows-arm64-setup.exe",
+            "size": 50535594
+          },
+          {
+            "name": "ReSettlered4-v1.2.2-windows-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-windows-arm64.zip",
+            "size": 76315074
+          },
+          {
+            "name": "ReSettlered4-v1.2.2-windows-x86_64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-windows-x86_64-setup.exe",
+            "size": 22700429
+          },
+          {
+            "name": "ReSettlered4-v1.2.2-windows-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-windows-x86_64.zip",
+            "size": 30484300
+          }
+        ]
+      },
+      {
+        "tag": "nightly",
+        "name": "ReSettlered IV nightly",
+        "date": "2026-12-16T16:22:43Z",
+        "page": "https://github.com/fthomys/ReSettlered4/releases/tag/nightly",
+        "notes": "The newest build of main, nightly-20261216-8febd0a, made by the CI for every push.\nIt may break things that worked; the releases are the tested versions.\n\n<!-- resettlered-build sha=8febd0a time=1797437743 version=nightly-20261216-8febd0a -->",
+        "assets": [
+          {
+            "name": "ReSettlered4-nightly-20261216-8febd0a-android-arm64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261216-8febd0a-android-arm64.apk",
+            "size": 71439233
+          },
+          {
+            "name": "ReSettlered4-nightly-20261216-8febd0a-android-x86_64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261216-8febd0a-android-x86_64.apk",
+            "size": 73510175
+          },
+          {
+            "name": "ReSettlered4-nightly-20261216-8febd0a-linux-aarch64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261216-8febd0a-linux-aarch64.AppImage",
+            "size": 19384840
+          },
+          {
+            "name": "ReSettlered4-nightly-20261216-8febd0a-linux-aarch64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261216-8febd0a-linux-aarch64.tar.gz",
+            "size": 20189588
+          },
+          {
+            "name": "ReSettlered4-nightly-20261216-8febd0a-linux-x86_64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261216-8febd0a-linux-x86_64.AppImage",
+            "size": 21916152
+          },
+          {
+            "name": "ReSettlered4-nightly-20261216-8febd0a-linux-x86_64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261216-8febd0a-linux-x86_64.tar.gz",
+            "size": 22638898
+          },
+          {
+            "name": "ReSettlered4-nightly-20261216-8febd0a-macos-arm64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261216-8febd0a-macos-arm64.dmg",
+            "size": 101758048
+          },
+          {
+            "name": "ReSettlered4-nightly-20261216-8febd0a-macos-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261216-8febd0a-macos-arm64.zip",
+            "size": 92165255
+          },
+          {
+            "name": "ReSettlered4-nightly-20261216-8febd0a-macos-x86_64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261216-8febd0a-macos-x86_64.dmg",
+            "size": 79712709
+          },
+          {
+            "name": "ReSettlered4-nightly-20261216-8febd0a-macos-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261216-8febd0a-macos-x86_64.zip",
+            "size": 70624486
+          },
+          {
+            "name": "ReSettlered4-nightly-20261216-8febd0a-windows-arm64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261216-8febd0a-windows-arm64-setup.exe",
+            "size": 50583747
+          },
+          {
+            "name": "ReSettlered4-nightly-20261216-8febd0a-windows-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261216-8febd0a-windows-arm64.zip",
+            "size": 76314527
+          },
+          {
+            "name": "ReSettlered4-nightly-20261216-8febd0a-windows-x86_64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261216-8febd0a-windows-x86_64-setup.exe",
+            "size": 22708770
+          },
+          {
+            "name": "ReSettlered4-nightly-20261216-8febd0a-windows-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261216-8febd0a-windows-x86_64.zip",
+            "size": 30486409
+          }
+        ]
+      },
+      {
         "tag": "v1.2.1",
         "name": "ReSettlered IV v1.2.1",
         "date": "2026-12-15T14:52:04Z",
@@ -10282,292 +10603,6 @@
             "name": "ReSettlered4-v1.2.0-windows-x86_64.zip",
             "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.0/ReSettlered4-v1.2.0-windows-x86_64.zip",
             "size": 30467995
-          }
-        ]
-      },
-      {
-        "tag": "v1.1.3",
-        "name": "ReSettlered IV v1.1.3",
-        "date": "2026-12-15T09:49:50Z",
-        "page": "https://github.com/fthomys/ReSettlered4/releases/tag/v1.1.3",
-        "notes": "## Changelog\n\n- The side panel shows only the boxes that fit on the screen whole, at any resolution and interface size, so nothing is cut off at the bottom any more ([#14](https://github.com/fthomys/ReSettlered4/issues/14)). At 1080p and 150 % it ends below the build menu, at 100 % the whole column is there.\n- The map goes on under the side panel and below its last box, as in the History Edition. The small map in the last box no longer stretches down to the bottom of the screen.\n- With an interface size above 100 %, every pixel of the interface grows by the same amount instead of some rows and columns doubling.\n- In the graphics panel, \"Low\" next to texture quality is no longer cut off.\n- Maps load about 1.5 s faster with the compiler the launcher sets up.\n- **Whole side panel**, **Map below the side panel** and **Even interface size** are on the Patches page; switched off, the game behaves as before.\n\nEarlier versions: [CHANGELOG.md](https://github.com/fthomys/ReSettlered4/blob/v1.1.3/CHANGELOG.md).\n\n## Install\n\nReSettlered IV plays The Settlers IV Gold Edition as a native program. The game is not included: you need your own copy, the Gold Edition from GOG.\n\n- Windows: the setup (`-setup.exe`) installs for your user; the zip runs from any folder. The program is not signed: if SmartScreen stops it, choose \"More info\", then \"Run anyway\".\n- Linux: take `-linux-x86_64` on a PC, `-linux-aarch64` on an ARM machine. Make the `.AppImage` executable (`chmod +x`) and start it, or unpack the `.tar.gz` and start `resettlered4` in it.\n- macOS 11 or newer: open the `-macos-arm64.dmg` (Apple Silicon) or the `-macos-x86_64.dmg` (Intel) and drag ReSettlered4.app into Applications. The app is not signed: open it once, then allow it under System Settings, Privacy & Security (\"Open Anyway\"). The macOS zip is the portable download for RecompLauncher.\n\nThe first start asks for the folder the game is installed in. Saved games, settings and the log go to the data folder (`%APPDATA%\\ReSettlered4`, `~/.local/share/ReSettlered4`, `~/Library/Application Support/ReSettlered4`).\n\n**Full Changelog**: https://github.com/fthomys/ReSettlered4/compare/v1.1.2...v1.1.3\n\n<!-- resettlered-build sha=45ce8dc time=1797327509 version=v1.1.3 -->",
-        "assets": [
-          {
-            "name": "ReSettlered4-v1.1.3-linux-aarch64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.3/ReSettlered4-v1.1.3-linux-aarch64.AppImage",
-            "size": 19368456
-          },
-          {
-            "name": "ReSettlered4-v1.1.3-linux-aarch64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.3/ReSettlered4-v1.1.3-linux-aarch64.tar.gz",
-            "size": 20173261
-          },
-          {
-            "name": "ReSettlered4-v1.1.3-linux-x86_64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.3/ReSettlered4-v1.1.3-linux-x86_64.AppImage",
-            "size": 21899768
-          },
-          {
-            "name": "ReSettlered4-v1.1.3-linux-x86_64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.3/ReSettlered4-v1.1.3-linux-x86_64.tar.gz",
-            "size": 22616268
-          },
-          {
-            "name": "ReSettlered4-v1.1.3-macos-arm64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.3/ReSettlered4-v1.1.3-macos-arm64.dmg",
-            "size": 102432580
-          },
-          {
-            "name": "ReSettlered4-v1.1.3-macos-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.3/ReSettlered4-v1.1.3-macos-arm64.zip",
-            "size": 92149621
-          },
-          {
-            "name": "ReSettlered4-v1.1.3-macos-x86_64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.3/ReSettlered4-v1.1.3-macos-x86_64.dmg",
-            "size": 79664087
-          },
-          {
-            "name": "ReSettlered4-v1.1.3-macos-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.3/ReSettlered4-v1.1.3-macos-x86_64.zip",
-            "size": 70611386
-          },
-          {
-            "name": "ReSettlered4-v1.1.3-windows-arm64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.3/ReSettlered4-v1.1.3-windows-arm64-setup.exe",
-            "size": 50534311
-          },
-          {
-            "name": "ReSettlered4-v1.1.3-windows-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.3/ReSettlered4-v1.1.3-windows-arm64.zip",
-            "size": 76295633
-          },
-          {
-            "name": "ReSettlered4-v1.1.3-windows-x86_64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.3/ReSettlered4-v1.1.3-windows-x86_64-setup.exe",
-            "size": 22687696
-          },
-          {
-            "name": "ReSettlered4-v1.1.3-windows-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.3/ReSettlered4-v1.1.3-windows-x86_64.zip",
-            "size": 30464973
-          }
-        ]
-      },
-      {
-        "tag": "nightly",
-        "name": "ReSettlered IV nightly",
-        "date": "2026-12-15T22:14:39Z",
-        "page": "https://github.com/fthomys/ReSettlered4/releases/tag/nightly",
-        "notes": "The newest build of main, nightly-20261215-5a7dfa0, made by the CI for every push.\nIt may break things that worked; the releases are the tested versions.\n\n<!-- resettlered-build sha=5a7dfa0 time=1797372390 version=nightly-20261215-5a7dfa0 -->",
-        "assets": [
-          {
-            "name": "ReSettlered4-nightly-20261215-5a7dfa0-android-arm64.apk",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261215-5a7dfa0-android-arm64.apk",
-            "size": 71438865
-          },
-          {
-            "name": "ReSettlered4-nightly-20261215-5a7dfa0-android-x86_64.apk",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261215-5a7dfa0-android-x86_64.apk",
-            "size": 73509587
-          },
-          {
-            "name": "ReSettlered4-nightly-20261215-5a7dfa0-linux-aarch64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261215-5a7dfa0-linux-aarch64.AppImage",
-            "size": 19388936
-          },
-          {
-            "name": "ReSettlered4-nightly-20261215-5a7dfa0-linux-aarch64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261215-5a7dfa0-linux-aarch64.tar.gz",
-            "size": 20194774
-          },
-          {
-            "name": "ReSettlered4-nightly-20261215-5a7dfa0-linux-x86_64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261215-5a7dfa0-linux-x86_64.AppImage",
-            "size": 21916152
-          },
-          {
-            "name": "ReSettlered4-nightly-20261215-5a7dfa0-linux-x86_64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261215-5a7dfa0-linux-x86_64.tar.gz",
-            "size": 22635403
-          },
-          {
-            "name": "ReSettlered4-nightly-20261215-5a7dfa0-macos-arm64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261215-5a7dfa0-macos-arm64.dmg",
-            "size": 101757630
-          },
-          {
-            "name": "ReSettlered4-nightly-20261215-5a7dfa0-macos-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261215-5a7dfa0-macos-arm64.zip",
-            "size": 92164967
-          },
-          {
-            "name": "ReSettlered4-nightly-20261215-5a7dfa0-macos-x86_64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261215-5a7dfa0-macos-x86_64.dmg",
-            "size": 79714886
-          },
-          {
-            "name": "ReSettlered4-nightly-20261215-5a7dfa0-macos-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261215-5a7dfa0-macos-x86_64.zip",
-            "size": 70624070
-          },
-          {
-            "name": "ReSettlered4-nightly-20261215-5a7dfa0-windows-arm64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261215-5a7dfa0-windows-arm64-setup.exe",
-            "size": 50547785
-          },
-          {
-            "name": "ReSettlered4-nightly-20261215-5a7dfa0-windows-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261215-5a7dfa0-windows-arm64.zip",
-            "size": 76315007
-          },
-          {
-            "name": "ReSettlered4-nightly-20261215-5a7dfa0-windows-x86_64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261215-5a7dfa0-windows-x86_64-setup.exe",
-            "size": 22710183
-          },
-          {
-            "name": "ReSettlered4-nightly-20261215-5a7dfa0-windows-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261215-5a7dfa0-windows-x86_64.zip",
-            "size": 30484190
-          }
-        ]
-      },
-      {
-        "tag": "v1.1.2",
-        "name": "ReSettlered IV v1.1.2",
-        "date": "2026-12-14T12:30:41Z",
-        "page": "https://github.com/fthomys/ReSettlered4/releases/tag/v1.1.2",
-        "notes": "## Changelog\n\n- **Interface size** from 100 to 200 %: the side panel, windows, tooltips and tutorial text grow while the map keeps your resolution. Set it in the launcher's **Settings** or in the game's **ReSettlered IV** menu. The resolution caps it: 1080 lines take up to 180 %, 200 % needs 1600x1200.\n- A new data folder starts maps at your monitor's resolution instead of 800x600. If you have played before and never chose a size, choose one once in the game's graphics panel and press Apply. The same goes for a game folder that already holds the original game's `GameSettings.cfg`.\n- At wide, low sizes such as 1280x720 the side panel is complete again: its second row of tabs and the box below the build menu were black.\n\nEarlier versions: [CHANGELOG.md](https://github.com/fthomys/ReSettlered4/blob/v1.1.2/CHANGELOG.md).\n\n## Install\n\nReSettlered IV plays The Settlers IV Gold Edition as a native program. The game is not included: you need your own copy, the Gold Edition from GOG.\n\n- Windows: the setup (`-setup.exe`) installs for your user; the zip runs from any folder. The program is not signed: if SmartScreen stops it, choose \"More info\", then \"Run anyway\".\n- Linux: take `-linux-x86_64` on a PC, `-linux-aarch64` on an ARM machine. Make the `.AppImage` executable (`chmod +x`) and start it, or unpack the `.tar.gz` and start `resettlered4` in it.\n- macOS 11 or newer: open the `-macos-arm64.dmg` (Apple Silicon) or the `-macos-x86_64.dmg` (Intel) and drag ReSettlered4.app into Applications. The app is not signed: open it once, then allow it under System Settings, Privacy & Security (\"Open Anyway\"). The macOS zip is the portable download for RecompLauncher.\n\nThe first start asks for the folder the game is installed in. Saved games, settings and the log go to the data folder (`%APPDATA%\\ReSettlered4`, `~/.local/share/ReSettlered4`, `~/Library/Application Support/ReSettlered4`).\n\n**Full Changelog**: https://github.com/fthomys/ReSettlered4/compare/v1.1.1...v1.1.2\n\n<!-- resettlered-build sha=0da77e7 time=1797250666 version=v1.1.2 -->",
-        "assets": [
-          {
-            "name": "ReSettlered4-v1.1.2-linux-aarch64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.2/ReSettlered4-v1.1.2-linux-aarch64.AppImage",
-            "size": 19364360
-          },
-          {
-            "name": "ReSettlered4-v1.1.2-linux-aarch64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.2/ReSettlered4-v1.1.2-linux-aarch64.tar.gz",
-            "size": 20158455
-          },
-          {
-            "name": "ReSettlered4-v1.1.2-linux-x86_64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.2/ReSettlered4-v1.1.2-linux-x86_64.AppImage",
-            "size": 21887480
-          },
-          {
-            "name": "ReSettlered4-v1.1.2-linux-x86_64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.2/ReSettlered4-v1.1.2-linux-x86_64.tar.gz",
-            "size": 22606449
-          },
-          {
-            "name": "ReSettlered4-v1.1.2-macos-arm64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.2/ReSettlered4-v1.1.2-macos-arm64.dmg",
-            "size": 102450228
-          },
-          {
-            "name": "ReSettlered4-v1.1.2-macos-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.2/ReSettlered4-v1.1.2-macos-arm64.zip",
-            "size": 92147647
-          },
-          {
-            "name": "ReSettlered4-v1.1.2-macos-x86_64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.2/ReSettlered4-v1.1.2-macos-x86_64.dmg",
-            "size": 79663940
-          },
-          {
-            "name": "ReSettlered4-v1.1.2-macos-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.2/ReSettlered4-v1.1.2-macos-x86_64.zip",
-            "size": 70605705
-          },
-          {
-            "name": "ReSettlered4-v1.1.2-windows-arm64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.2/ReSettlered4-v1.1.2-windows-arm64-setup.exe",
-            "size": 50548270
-          },
-          {
-            "name": "ReSettlered4-v1.1.2-windows-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.2/ReSettlered4-v1.1.2-windows-arm64.zip",
-            "size": 76257641
-          },
-          {
-            "name": "ReSettlered4-v1.1.2-windows-x86_64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.2/ReSettlered4-v1.1.2-windows-x86_64-setup.exe",
-            "size": 22685656
-          },
-          {
-            "name": "ReSettlered4-v1.1.2-windows-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.2/ReSettlered4-v1.1.2-windows-x86_64.zip",
-            "size": 30452027
-          }
-        ]
-      },
-      {
-        "tag": "v1.1.1",
-        "name": "ReSettlered IV v1.1.1",
-        "date": "2026-12-14T10:48:30Z",
-        "page": "https://github.com/fthomys/ReSettlered4/releases/tag/v1.1.1",
-        "notes": "## Changelog\n\n- The x86_64 Windows package runs on Windows 7 SP1, and its zip also on Windows XP x64 (the installer needs Windows 7). Before Windows 10 the launcher finds no updates. On XP x64, and on Windows 7 without update KB2999226, the game runs slower, as the optimizing step cannot run there ([#15](https://github.com/fthomys/ReSettlered4/pull/15), see [docs/windows.md](https://github.com/fthomys/ReSettlered4/blob/v1.1.1/docs/windows.md)).\n- Multiplayer is **experimental**: LAN games under **Multiplayer**, then **LAN**, between computers that all run ReSettlered IV. So far two copies on one Mac found each other and started a game. Windows, Linux and games between two computers are untested. [PRIVACY.md](https://github.com/fthomys/ReSettlered4/blob/v1.1.1/PRIVACY.md#lan-games) says what the game sends.\n\nEarlier versions: [CHANGELOG.md](https://github.com/fthomys/ReSettlered4/blob/v1.1.1/CHANGELOG.md).\n\n## Install\n\nReSettlered IV plays The Settlers IV Gold Edition as a native program. The game is not included: you need your own copy, the Gold Edition from GOG.\n\n- Windows: the setup (`-setup.exe`) installs for your user; the zip runs from any folder. The program is not signed: if SmartScreen stops it, choose \"More info\", then \"Run anyway\".\n- Linux: take `-linux-x86_64` on a PC, `-linux-aarch64` on an ARM machine. Make the `.AppImage` executable (`chmod +x`) and start it, or unpack the `.tar.gz` and start `resettlered4` in it.\n- macOS 11 or newer: open the `-macos-arm64.dmg` (Apple Silicon) or the `-macos-x86_64.dmg` (Intel) and drag ReSettlered4.app into Applications. The app is not signed: open it once, then allow it under System Settings, Privacy & Security (\"Open Anyway\"). The macOS zip is the portable download for RecompLauncher.\n\nThe first start asks for the folder the game is installed in. Saved games, settings and the log go to the data folder (`%APPDATA%\\ReSettlered4`, `~/.local/share/ReSettlered4`, `~/Library/Application Support/ReSettlered4`).\n\n**Full Changelog**: https://github.com/fthomys/ReSettlered4/compare/v1.1.0...v1.1.1\n\n<!-- resettlered-build sha=be6ef3f time=1797244728 version=v1.1.1 -->",
-        "assets": [
-          {
-            "name": "ReSettlered4-v1.1.1-linux-aarch64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.1/ReSettlered4-v1.1.1-linux-aarch64.AppImage",
-            "size": 19360264
-          },
-          {
-            "name": "ReSettlered4-v1.1.1-linux-aarch64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.1/ReSettlered4-v1.1.1-linux-aarch64.tar.gz",
-            "size": 20162338
-          },
-          {
-            "name": "ReSettlered4-v1.1.1-linux-x86_64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.1/ReSettlered4-v1.1.1-linux-x86_64.AppImage",
-            "size": 21883384
-          },
-          {
-            "name": "ReSettlered4-v1.1.1-linux-x86_64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.1/ReSettlered4-v1.1.1-linux-x86_64.tar.gz",
-            "size": 22602924
-          },
-          {
-            "name": "ReSettlered4-v1.1.1-macos-arm64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.1/ReSettlered4-v1.1.1-macos-arm64.dmg",
-            "size": 102448997
-          },
-          {
-            "name": "ReSettlered4-v1.1.1-macos-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.1/ReSettlered4-v1.1.1-macos-arm64.zip",
-            "size": 92144451
-          },
-          {
-            "name": "ReSettlered4-v1.1.1-macos-x86_64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.1/ReSettlered4-v1.1.1-macos-x86_64.dmg",
-            "size": 79667931
-          },
-          {
-            "name": "ReSettlered4-v1.1.1-macos-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.1/ReSettlered4-v1.1.1-macos-x86_64.zip",
-            "size": 70602374
-          },
-          {
-            "name": "ReSettlered4-v1.1.1-windows-arm64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.1/ReSettlered4-v1.1.1-windows-arm64-setup.exe",
-            "size": 50546394
-          },
-          {
-            "name": "ReSettlered4-v1.1.1-windows-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.1/ReSettlered4-v1.1.1-windows-arm64.zip",
-            "size": 76255228
-          },
-          {
-            "name": "ReSettlered4-v1.1.1-windows-x86_64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.1/ReSettlered4-v1.1.1-windows-x86_64-setup.exe",
-            "size": 22682982
-          },
-          {
-            "name": "ReSettlered4-v1.1.1-windows-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.1.1/ReSettlered4-v1.1.1-windows-x86_64.zip",
-            "size": 30448288
           }
         ]
       }
@@ -15262,22 +15297,22 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **4c5ed8027fac70cc4a89b9b13bfd27661c4e810b** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares hit a water surface (#7249)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n\n**Developer console**\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regression from 1.12)\n\n**Level and game data**\n- Added a `remove_item` game flow sequence event, which takes a given item from Lara's inventory as a level starts (TRX2010)\n- Added `door_9` - `door_12` and `trapdoor_4` - `trapdoor_12` for custom levels (TRX2026)\n- Added `train_ground` and `train_death_camera` game flow level properties, which set the height of the ground beside a moving train and the camera that shows Lara die on it. Enemies stay off this ground (TRX2025, TRX2050)\n- Added support for `display_picture` sequence events without a picture, which show a black screen for a script to draw on (#6929 / TRX1810)\n- Added a `respawn` property to pickups, which brings a pickup back each time Lara has none of it (TRX532)\n- Added a `setup_mirror` game flow sequence event, which makes a room show Lara's reflection in one of its walls (TRX688)\n- Added a `pulse_flip_group` game flow level property, which keeps the TR4 pulsing light...",
+        "notes": "**Unreleased** – **682516157471a34c6ce5bc4c28f7d8f0f874dd77** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares hit a water surface (#7249)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regression from 1.12)\n\n**Level and game data**\n- Added a `remove_item` game flow sequence event, which takes a given item from Lara's inventory as a level starts (TRX2010)\n- Added `door_9` - `door_12` and `trapdoor_4` - `trapdoor_12` for custom levels (TRX2026)\n- Added `train_ground` and `train_death_camera` game flow level properties, which set the height of the ground beside a moving train and the camera that shows Lara die on it. Enemies stay off this ground (TRX2025, TRX2050)\n- Added support for `display_picture` sequence events without a picture, which show a black screen for a script to draw on (#6929 / TRX1810)\n- Added a `respawn` property to pickups, ...",
         "assets": [
           {
-            "name": "TRX-1.12-257-g4c5ed80-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-257-g4c5ed80-Linux.zip",
-            "size": 67017169
+            "name": "TRX-1.12-265-g6825161-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-265-g6825161-Linux.zip",
+            "size": 67035020
           },
           {
-            "name": "TRX-1.12-257-g4c5ed80-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-257-g4c5ed80-TombEditor.zip",
-            "size": 77925550
+            "name": "TRX-1.12-265-g6825161-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-265-g6825161-TombEditor.zip",
+            "size": 77951772
           },
           {
-            "name": "TRX-1.12-257-g4c5ed80-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-257-g4c5ed80-Windows.zip",
-            "size": 82496906
+            "name": "TRX-1.12-265-g6825161-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-265-g6825161-Windows.zip",
+            "size": 82515715
           }
         ]
       },
@@ -17280,6 +17315,134 @@
     ],
     "misteralex95/xrecomp": [
       {
+        "tag": "xrecomp-v0.19.8",
+        "name": "XRecomp v0.19.8",
+        "date": "2026-12-16T10:14:56Z",
+        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-v0.19.8",
+        "notes": "# XRecomp 0.19.8\n\n<!-- Highlights: what changed, what works, known problems. Written by hand, kept across updates. -->\n\nPrivacy of the reports about a failed Prepare (« Send report », and the automatic ones when turned on).\n\n- **A Prepare failure report no longer names your files or folders.** Its message and the attached `prepare.log` now\n  say `<path>/<name>.iso` where your game's path, a document's `content://` address or a network share was written,\n  names with spaces and accents included, and the game's file name is masked wherever it appears. When the log cannot\n  be masked or read, the report goes without it, and a missing log no longer stops « Send report ». The log is still\n  at most 256 KB (its first 32 KB and its end). The same on the Mac launcher.\n- Game and « Report a problem » reports drop the folders of `content://` and network addresses too, as the privacy text\n  says.\n\nKnown: a name written alone in a log, with no path and no game file type, can still get through; the app's own folders\nand the toolkit's file names (`default.xbe`, `x.py`) stay, they are what the report is for. Reports waiting to be sent\nfrom before the update keep the old masking. Not checked on a device yet.\n\n## Changes\n\n<!-- release:changes start (generated from the commits; rewritten on every push to main) -->\n\n### Prepare reports\n\n- no folder or file name of the player's in the message and prepare.log (a500b1c0)\n\n<!-- release:changes end -->\n\n---\n\nBuilt by CI from ee30a536. arm64-v8a, Android 11+. No game inside.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\n\n### Desktop\n\n- `*-macos-arm64.zip`: the XRecomp app for Macs with Apple silicon (macOS 14+) in the toolkit folder it drives.\n  Keep `XRecomp.app` inside that folder. It is not notarized: before the first launch, run\n  `xattr -dr com.apple.quarantine <the XRecomp folder>` in Terminal (otherwise macOS blocks the app, or\n  runs it from a copy that cannot see its toolkit). Setup lists the Homebrew packages and Python it needs.\n- `*-linux-x86_64.tar.gz`, `*-linux-arm64.tar.gz`: the toolkit for Linux, with its prebuilt runtime and the\n  GBA / PS1 / N64 players: `bash tools/linux/install_deps.sh`, then `./xrecomp prepare /path/to/game.iso`,\n  `./xrecomp play <game>` (docs/desktop/cli.md « Install »).\n- `*-windows-x86_64.zip` (experimental, Xbox games only): the toolkit for Windows 10/11 x86-64. Python 3 and\n  Visual Studio's Build Tools (C++), then `xrecomp.cmd prepare C:\\path\\to\\game.iso` and\n  `xrecomp.cmd play <game>` (docs/desktop/windows.md).\n\nNo game inside: you prepare your own games on your computer.",
+        "assets": [
+          {
+            "name": "ffmpeg-7.0.2.tar.xz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/ffmpeg-7.0.2.tar.xz",
+            "size": 10795332
+          },
+          {
+            "name": "xrecomp-v0.19.8-linux-arm64.tar.gz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-linux-arm64.tar.gz",
+            "size": 28717432
+          },
+          {
+            "name": "xrecomp-v0.19.8-linux-arm64.tar.gz.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-linux-arm64.tar.gz.sha256",
+            "size": 101
+          },
+          {
+            "name": "xrecomp-v0.19.8-linux-x86_64.tar.gz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-linux-x86_64.tar.gz",
+            "size": 28828109
+          },
+          {
+            "name": "xrecomp-v0.19.8-linux-x86_64.tar.gz.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-linux-x86_64.tar.gz.sha256",
+            "size": 102
+          },
+          {
+            "name": "xrecomp-v0.19.8-macos-arm64.zip",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-macos-arm64.zip",
+            "size": 31373447
+          },
+          {
+            "name": "xrecomp-v0.19.8-macos-arm64.zip.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-macos-arm64.zip.sha256",
+            "size": 98
+          },
+          {
+            "name": "xrecomp-v0.19.8-symbols.tar.gz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-symbols.tar.gz",
+            "size": 46936505
+          },
+          {
+            "name": "xrecomp-v0.19.8-windows-x86_64.zip",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-windows-x86_64.zip",
+            "size": 27163833
+          },
+          {
+            "name": "xrecomp-v0.19.8-windows-x86_64.zip.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-windows-x86_64.zip.sha256",
+            "size": 101
+          },
+          {
+            "name": "xrecomp-v0.19.8.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8.apk",
+            "size": 59187931
+          },
+          {
+            "name": "xrecomp-v0.19.8.apk.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8.apk.sha256",
+            "size": 86
+          }
+        ]
+      },
+      {
+        "tag": "xrecomp-latest",
+        "name": "XRecomp, latest main (ee30a536)",
+        "date": "2026-12-16T09:13:04Z",
+        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
+        "notes": "XRecomp for Android built by CI from main at ee30a536: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-ee30a536.apk on the device, or adb install -r xrecomp-ee30a536.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.\n\n\n### Desktop\n\n- `*-macos-arm64.zip`: the XRecomp app for Macs with Apple silicon (macOS 14+) in the toolkit folder it drives.\n  Keep `XRecomp.app` inside that folder. It is not notarized: before the first launch, run\n  `xattr -dr com.apple.quarantine <the XRecomp folder>` in Terminal (otherwise macOS blocks the app, or\n  runs it from a copy that cannot see its toolkit). Setup lists the Homebrew packages and Python it needs.\n- `*-linux-x86_64.tar.gz`, `*-linux-arm64.tar.gz`: the toolkit for Linux, with its prebuilt runtime and the\n  GBA / PS1 / N64 players: `bash tools/linux/install_deps.sh`, then `./xrecomp prepare /path/to/game.iso`,\n  `./xrecomp play <game>` (docs/desktop/cli.md « Install »).\n- `*-windows-x86_64.zip` (experimental, Xbox games only): the toolkit for Windows 10/11 x86-64. Python 3 and\n  Visual Studio's Build Tools (C++), then `xrecomp.cmd prepare C:\\path\\to\\game.iso` and\n  `xrecomp.cmd play <game>` (docs/desktop/windows.md).\n\nNo game inside: you prepare your own games on your computer.",
+        "assets": [
+          {
+            "name": "ffmpeg-7.0.2.tar.xz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/ffmpeg-7.0.2.tar.xz",
+            "size": 10795332
+          },
+          {
+            "name": "xrecomp-ee30a536-linux-arm64.tar.gz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-ee30a536-linux-arm64.tar.gz",
+            "size": 28711951
+          },
+          {
+            "name": "xrecomp-ee30a536-linux-arm64.tar.gz.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-ee30a536-linux-arm64.tar.gz.sha256",
+            "size": 102
+          },
+          {
+            "name": "xrecomp-ee30a536-linux-x86_64.tar.gz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-ee30a536-linux-x86_64.tar.gz",
+            "size": 28829542
+          },
+          {
+            "name": "xrecomp-ee30a536-linux-x86_64.tar.gz.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-ee30a536-linux-x86_64.tar.gz.sha256",
+            "size": 103
+          },
+          {
+            "name": "xrecomp-ee30a536-macos-arm64.zip",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-ee30a536-macos-arm64.zip",
+            "size": 31373429
+          },
+          {
+            "name": "xrecomp-ee30a536-macos-arm64.zip.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-ee30a536-macos-arm64.zip.sha256",
+            "size": 99
+          },
+          {
+            "name": "xrecomp-ee30a536-windows-x86_64.zip",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-ee30a536-windows-x86_64.zip",
+            "size": 27163843
+          },
+          {
+            "name": "xrecomp-ee30a536-windows-x86_64.zip.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-ee30a536-windows-x86_64.zip.sha256",
+            "size": 102
+          },
+          {
+            "name": "xrecomp-ee30a536.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-ee30a536.apk",
+            "size": 63502343
+          }
+        ]
+      },
+      {
         "tag": "xrecomp-v0.19.7",
         "name": "XRecomp v0.19.7",
         "date": "2026-12-14T18:54:42Z",
@@ -17345,25 +17508,6 @@
             "name": "xrecomp-v0.19.7.apk.sha256",
             "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.7/xrecomp-v0.19.7.apk.sha256",
             "size": 86
-          }
-        ]
-      },
-      {
-        "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (86e47e5a)",
-        "date": "2026-12-14T18:57:59Z",
-        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at 86e47e5a: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-86e47e5a.apk on the device, or adb install -r xrecomp-86e47e5a.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
-        "assets": [
-          {
-            "name": "ffmpeg-7.0.2.tar.xz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/ffmpeg-7.0.2.tar.xz",
-            "size": 10795332
-          },
-          {
-            "name": "xrecomp-86e47e5a.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-86e47e5a.apk",
-            "size": 63491711
           }
         ]
       },
@@ -17570,75 +17714,6 @@
           {
             "name": "xrecomp-v0.19.4.apk.sha256",
             "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.4/xrecomp-v0.19.4.apk.sha256",
-            "size": 86
-          }
-        ]
-      },
-      {
-        "tag": "xrecomp-v0.19.3",
-        "name": "XRecomp v0.19.3",
-        "date": "2026-12-01T09:41:09Z",
-        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-v0.19.3",
-        "notes": "# XRecomp 0.19.3\n\n<!-- Highlights: what changed, what works, known problems. Written by hand, kept across updates. -->\n\nA fix from a crash report sent from the app since 0.19.2.\n\n- **N64 on a Vulkan 1.1 GPU** (Retroid Pocket Classic, XRECOMP-10): every N64 game, and its shader warm-up,\n  crashed at start. Below Vulkan 1.2, paraLLEl-RDP read the host query reset feature without enabling its\n  extension, then called the missing reset function. The extension is now enabled, and timestamps stay off when\n  that function is missing. A new test (`n64_rdp_vulkan_vk11`) runs the RDP tests on the Vulkan 1.1 path.\n- **Crash reports**: the top frame now comes from the crashed game's own backtrace, not the first one in the\n  crash buffer. A crash through a NULL pointer (« <unknown> ») now names its first caller. Reports also carry the\n  GPU's Vulkan version and the SoC.\n\nKnown: the black screen of D3D8 4361 titles stays until XBA-349 is done.\n\n## Changes\n\n<!-- release:changes start (generated from the commits; rewritten on every push to main) -->\n\n### N64 Vulkan RDP\n\n- no NULL call at start on a Vulkan 1.1 GPU; crash reports name the caller (3ee302e7)\n\n<!-- release:changes end -->\n\n---\n\nBuilt by CI from 66c26a0b. arm64-v8a, Android 11+. No game inside.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\n\n### Desktop\n\n- `*-macos-arm64.zip`: the XRecomp app for Macs with Apple silicon (macOS 14+) in the toolkit folder it drives.\n  Keep `XRecomp.app` inside that folder. It is not notarized: before the first launch, run\n  `xattr -dr com.apple.quarantine <the XRecomp folder>` in Terminal (otherwise macOS blocks the app, or\n  runs it from a copy that cannot see its toolkit). Setup lists the Homebrew packages and Python it needs.\n- `*-linux-x86_64.tar.gz`, `*-linux-arm64.tar.gz`: the toolkit for Linux, with its prebuilt runtime and the\n  GBA / PS1 / N64 players: `bash tools/linux/install_deps.sh`, then `./xrecomp prepare /path/to/game.iso`,\n  `./xrecomp play <game>` (docs/desktop/cli.md « Install »).\n- `*-windows-x86_64.zip` (experimental, Xbox games only): the toolkit for Windows 10/11 x86-64. Python 3 and\n  Visual Studio's Build Tools (C++), then `xrecomp.cmd prepare C:\\path\\to\\game.iso` and\n  `xrecomp.cmd play <game>` (docs/desktop/windows.md).\n\nNo game inside: you prepare your own games on your computer.",
-        "assets": [
-          {
-            "name": "ffmpeg-7.0.2.tar.xz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.3/ffmpeg-7.0.2.tar.xz",
-            "size": 10795332
-          },
-          {
-            "name": "xrecomp-v0.19.3-linux-arm64.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.3/xrecomp-v0.19.3-linux-arm64.tar.gz",
-            "size": 28678214
-          },
-          {
-            "name": "xrecomp-v0.19.3-linux-arm64.tar.gz.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.3/xrecomp-v0.19.3-linux-arm64.tar.gz.sha256",
-            "size": 101
-          },
-          {
-            "name": "xrecomp-v0.19.3-linux-x86_64.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.3/xrecomp-v0.19.3-linux-x86_64.tar.gz",
-            "size": 28787620
-          },
-          {
-            "name": "xrecomp-v0.19.3-linux-x86_64.tar.gz.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.3/xrecomp-v0.19.3-linux-x86_64.tar.gz.sha256",
-            "size": 102
-          },
-          {
-            "name": "xrecomp-v0.19.3-macos-arm64.zip",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.3/xrecomp-v0.19.3-macos-arm64.zip",
-            "size": 31310508
-          },
-          {
-            "name": "xrecomp-v0.19.3-macos-arm64.zip.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.3/xrecomp-v0.19.3-macos-arm64.zip.sha256",
-            "size": 98
-          },
-          {
-            "name": "xrecomp-v0.19.3-symbols.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.3/xrecomp-v0.19.3-symbols.tar.gz",
-            "size": 46936601
-          },
-          {
-            "name": "xrecomp-v0.19.3-windows-x86_64.zip",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.3/xrecomp-v0.19.3-windows-x86_64.zip",
-            "size": 27122619
-          },
-          {
-            "name": "xrecomp-v0.19.3-windows-x86_64.zip.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.3/xrecomp-v0.19.3-windows-x86_64.zip.sha256",
-            "size": 101
-          },
-          {
-            "name": "xrecomp-v0.19.3.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.3/xrecomp-v0.19.3.apk",
-            "size": 59170155
-          },
-          {
-            "name": "xrecomp-v0.19.3.apk.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.3/xrecomp-v0.19.3.apk.sha256",
             "size": 86
           }
         ]
@@ -19044,60 +19119,45 @@
       },
       {
         "tag": "devel-build",
-        "name": "Development build (main @ a5c319f, 2026-12-15)",
-        "date": "2026-12-15T21:59:04Z",
+        "name": "Development build (main @ 00d8b3c, 2026-12-16)",
+        "date": "2026-12-16T13:53:55Z",
         "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/devel-build",
-        "notes": "**Development build of main @ a5c319f: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(a5c319f) when you report a problem. The latest release is on the Releases page.\n\n## Changelog\n\nSee CHANGELOG.md.",
+        "notes": "**Development build of main @ 00d8b3c: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(00d8b3c) when you report a problem. The latest release is on the Releases page.\n\n## Changelog\n\nSee CHANGELOG.md.",
         "assets": [
           {
-            "name": "NSMBU-v0.15.0-devel.a5c319f9-android-arm64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.0-devel.a5c319f9-android-arm64.apk",
-            "size": 138370210
+            "name": "NSMBU-v0.15.1-devel.00d8b3c7-android-arm64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.1-devel.00d8b3c7-android-arm64.apk",
+            "size": 138430066
           },
           {
-            "name": "NSMBU-v0.15.0-devel.a5c319f9-android-x86_64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.0-devel.a5c319f9-android-x86_64.apk",
-            "size": 141361111
+            "name": "NSMBU-v0.15.1-devel.00d8b3c7-android-x86_64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.1-devel.00d8b3c7-android-x86_64.apk",
+            "size": 141414991
           },
           {
-            "name": "NSMBU-v0.15.0-devel.a5c319f9-linux-aarch64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.0-devel.a5c319f9-linux-aarch64.AppImage",
-            "size": 35170824
+            "name": "NSMBU-v0.15.1-devel.00d8b3c7-linux-aarch64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.1-devel.00d8b3c7-linux-aarch64.AppImage",
+            "size": 35367432
           },
           {
-            "name": "NSMBU-v0.15.0-devel.a5c319f9-linux-aarch64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.0-devel.a5c319f9-linux-aarch64.zip",
-            "size": 46653196
+            "name": "NSMBU-v0.15.1-devel.00d8b3c7-linux-aarch64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.1-devel.00d8b3c7-linux-aarch64.zip",
+            "size": 46918571
           },
           {
-            "name": "NSMBU-v0.15.0-devel.a5c319f9-linux-x86_64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.0-devel.a5c319f9-linux-x86_64.AppImage",
-            "size": 35215864
+            "name": "NSMBU-v0.15.1-devel.00d8b3c7-linux-x86_64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.1-devel.00d8b3c7-linux-x86_64.AppImage",
+            "size": 35420664
           },
           {
-            "name": "NSMBU-v0.15.0-devel.a5c319f9-linux-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.0-devel.a5c319f9-linux-x86_64.zip",
-            "size": 46434267
-          },
-          {
-            "name": "NSMBU-v0.15.0-devel.a5c319f9-macos-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.0-devel.a5c319f9-macos-arm64.zip",
-            "size": 5753329
-          },
-          {
-            "name": "NSMBU-v0.15.0-devel.a5c319f9-windows-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.0-devel.a5c319f9-windows-arm64.zip",
-            "size": 21623301
-          },
-          {
-            "name": "NSMBU-v0.15.0-devel.a5c319f9-windows-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.0-devel.a5c319f9-windows-x86_64.zip",
-            "size": 22985985
+            "name": "NSMBU-v0.15.1-devel.00d8b3c7-linux-x86_64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.1-devel.00d8b3c7-linux-x86_64.zip",
+            "size": 46699120
           },
           {
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/SHA256SUMS.txt",
-            "size": 1025
+            "size": 687
           }
         ]
       },
@@ -32155,6 +32215,45 @@
     ],
     "yuutatsubasa/chaotixrecompiled": [
       {
+        "tag": "v0.17.1",
+        "name": "0.17.1",
+        "date": "2026-12-16T15:47:04Z",
+        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.17.1",
+        "notes": "## What's new in 0.17.1\n\n- **Rumble** ([#194](https://github.com/YuutaTsubasa/ChaotixRecompiled/issues/194)): OPTIONS > INPUT > RUMBLE (OFF / LIGHT / STRONG, **off by default**) makes the controller rumble when you defeat an enemy (more for a boss), get hurt or lose rings, and when the ring tether is pulled hard. With two players, each player feels their own character's hits. On Android with no controller the phone vibrates (this version asks for the vibrate permission); on iPhone and iPad only controllers rumble. Nothing rumbles in the demo, menus or while paused, and the game itself plays exactly the same.\n\nSave states and ghosts from 0.17.0 still load. Read READ-ME-FIRST.txt in the Windows download first.",
+        "assets": [
+          {
+            "name": "ChaotixRecompiled-0.17.1-android-armeabi-v7a.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.1/ChaotixRecompiled-0.17.1-android-armeabi-v7a.apk",
+            "size": 12585985
+          },
+          {
+            "name": "ChaotixRecompiled-0.17.1-android.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.1/ChaotixRecompiled-0.17.1-android.apk",
+            "size": 34362748
+          },
+          {
+            "name": "ChaotixRecompiled-0.17.1-ios-arm64.ipa",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.1/ChaotixRecompiled-0.17.1-ios-arm64.ipa",
+            "size": 6358711
+          },
+          {
+            "name": "ChaotixRecompiled-0.17.1-linux-x64.tar.gz",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.1/ChaotixRecompiled-0.17.1-linux-x64.tar.gz",
+            "size": 5608653
+          },
+          {
+            "name": "ChaotixRecompiled-0.17.1-macos-arm64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.1/ChaotixRecompiled-0.17.1-macos-arm64.zip",
+            "size": 5466040
+          },
+          {
+            "name": "ChaotixRecompiled-0.17.1-windows-x64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.1/ChaotixRecompiled-0.17.1-windows-x64.zip",
+            "size": 10188865
+          }
+        ]
+      },
+      {
         "tag": "v0.17.0",
         "name": "0.17.0: RetroAchievements",
         "date": "2026-12-16T05:13:13Z",
@@ -32346,45 +32445,6 @@
             "name": "ChaotixRecompiled-0.16.4-windows-x64.zip",
             "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.4/ChaotixRecompiled-0.16.4-windows-x64.zip",
             "size": 10010640
-          }
-        ]
-      },
-      {
-        "tag": "v0.16.3",
-        "name": "0.16.3",
-        "date": "2026-12-12T18:46:44Z",
-        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.16.3",
-        "notes": "- **SMOOTH START in WORLD ENTRANCE** ([#136](https://github.com/YuutaTsubasa/ChaotixRecompiled/issues/136)): a character that falls into WORLD ENTRANCE on its own now glides into place instead of dropping there in one frame. (With SMOOTH START on, 0.16.2 even drew it below the screen for a moment.)\n\nFull test suite (195) passes on Windows, Linux and macOS; the 33-configuration lockstep sweep is bit-identical.\n\nAndroid: `ChaotixRecompiled-0.16.3-android.apk` (arm64 and x86_64), or `-android-armeabi-v7a.apk` for older 32-bit devices. Both update an existing install.",
-        "assets": [
-          {
-            "name": "ChaotixRecompiled-0.16.3-android-armeabi-v7a.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.3/ChaotixRecompiled-0.16.3-android-armeabi-v7a.apk",
-            "size": 12317365
-          },
-          {
-            "name": "ChaotixRecompiled-0.16.3-android.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.3/ChaotixRecompiled-0.16.3-android.apk",
-            "size": 33559096
-          },
-          {
-            "name": "ChaotixRecompiled-0.16.3-ios-arm64.ipa",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.3/ChaotixRecompiled-0.16.3-ios-arm64.ipa",
-            "size": 6209872
-          },
-          {
-            "name": "ChaotixRecompiled-0.16.3-linux-x64.tar.gz",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.3/ChaotixRecompiled-0.16.3-linux-x64.tar.gz",
-            "size": 5461049
-          },
-          {
-            "name": "ChaotixRecompiled-0.16.3-macos-arm64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.3/ChaotixRecompiled-0.16.3-macos-arm64.zip",
-            "size": 5317659
-          },
-          {
-            "name": "ChaotixRecompiled-0.16.3-windows-x64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.3/ChaotixRecompiled-0.16.3-windows-x64.zip",
-            "size": 10008291
           }
         ]
       }

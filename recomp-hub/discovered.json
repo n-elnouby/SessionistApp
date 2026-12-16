@@ -1,10 +1,276 @@
 {
-  "updatedAt": "2026-12-16T05:57:45Z",
+  "updatedAt": "2026-12-16T17:15:41Z",
   "candidates": [
+    {
+      "repo": "xmoezzz/CrySirror",
+      "description": "A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware.",
+      "stars": 56,
+      "topics": [
+        "game-engine",
+        "game-engine-2d",
+        "game-engine-3d",
+        "game-port",
+        "krkr",
+        "rpg-maker",
+        "unity",
+        "visual-novel"
+      ],
+      "pushed": "2026-12-16T16:40:29Z",
+      "releaseTag": "pre-release",
+      "releaseDate": "2026-12-16T16:40:29Z",
+      "macAsset": "crysirror-macos-arm64.tar.gz",
+      "iosAsset": null,
+      "displayName": "Cry Sirror",
+      "console": "Other",
+      "summary": "A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware."
+    },
+    {
+      "repo": "Alountk/OpenCrown-MAC",
+      "description": "Play Dragon's Crown Pro natively on Apple Silicon Macs from your own PS4 dump: a macOS contribution to OpenCrown PC, with a static recompiler, launcher, controllers and online co-op.",
+      "stars": 2,
+      "topics": [
+        "apple-silicon",
+        "arm64",
+        "cpp",
+        "dragons-crown",
+        "game-port",
+        "macos",
+        "multiplayer",
+        "opencrown",
+        "ps4",
+        "reverse-engineering",
+        "static-recompilation",
+        "vanillaware"
+      ],
+      "pushed": "2026-12-16T16:20:22Z",
+      "releaseTag": "v1.2-mac.4",
+      "releaseDate": "2026-12-16T16:22:06Z",
+      "macAsset": "OpenCrown-1.2-mac.4-macos-arm64.zip",
+      "iosAsset": null,
+      "displayName": "Open Crown MAC",
+      "console": "PS4",
+      "summary": "Play Dragon's Crown Pro natively on Apple Silicon Macs from your own PS4 dump: a macOS contribution to OpenCrown PC, with a static recompiler, launcher, controllers and online co-o"
+    },
+    {
+      "repo": "fthomys/ReSettlered2",
+      "description": "ReSettlered II: static recompilation of The Settlers II Gold Edition (Die Siedler II Gold Edition) to native C with SDL3",
+      "stars": 59,
+      "topics": [
+        "dos",
+        "dos-game",
+        "game-preservation",
+        "linux",
+        "recompiler",
+        "reverse-engineering",
+        "sdl3",
+        "settlers",
+        "settlers-2",
+        "static-recompilation",
+        "the-settlers",
+        "x86"
+      ],
+      "pushed": "2026-12-16T16:20:47Z",
+      "releaseTag": "v1.3.2",
+      "releaseDate": "2026-12-16T15:42:05Z",
+      "macAsset": "ReSettlered2-v1.3.2-macos-arm64.dmg",
+      "iosAsset": null,
+      "displayName": "Re Settlered2",
+      "game": "Settlers II Gold Edition",
+      "console": "PC",
+      "summary": "ReSettlered II: static recompilation of The Settlers II Gold Edition (Die Siedler II Gold Edition) to native C with SDL3"
+    },
+    {
+      "repo": "BatMahn/GBL-Port",
+      "description": "Native port of MechWarrior 2: Ghost Bear's Legacy",
+      "stars": 17,
+      "topics": [],
+      "pushed": "2026-12-16T15:16:59Z",
+      "releaseTag": "v1.0.24",
+      "releaseDate": "2026-12-16T15:28:14Z",
+      "macAsset": "GBL-Port-v1.0.24-macos-arm64.zip",
+      "iosAsset": null,
+      "game": "MechWarrior 2: Ghost Bear's Legacy",
+      "displayName": "GBL Port",
+      "console": "Other",
+      "summary": "Native port of MechWarrior 2: Ghost Bear's Legacy"
+    },
+    {
+      "repo": "SomeoneIsWorking/lf2-port",
+      "description": "Native Linux/macOS port of Little Fighter 2 v2.0a by static recompilation. Plays the game: menus, character select, VS matches, sound and music. Controller hotswap and borderless windowed. No game content redistributed.",
+      "stars": 7,
+      "topics": [],
+      "pushed": "2026-12-16T14:17:16Z",
+      "releaseTag": "v0.2.1",
+      "releaseDate": "2026-12-16T14:15:52Z",
+      "macAsset": "LF2-Port-macos-arm64.zip",
+      "iosAsset": null,
+      "game": "Little Fighter 2 v2",
+      "displayName": "lf2 port",
+      "console": "Other",
+      "summary": "Native Linux/macOS port of Little Fighter 2 v2.0a by static recompilation. Plays the game: menus, character select, VS matches, sound and music. Controller hotswap and borderless w"
+    },
+    {
+      "repo": "NostalgiaRealm/A2-Racer-4",
+      "description": "Browser and desktop port of A2 Racer 4 - De politie slaat terug! (Davilex, 2000) in WebGL and Three.js: spel.dat recompiled from x86 to WebAssembly, the menu rewritten by hand, original assets, Dutch. Includes the full decompile. Developed through AI-assisted reverse engineering with Claude.",
+      "stars": 3,
+      "topics": [
+        "decompilation",
+        "game-port",
+        "preservation",
+        "racing-game",
+        "reverse-engineering",
+        "threejs",
+        "webassembly",
+        "webgl"
+      ],
+      "pushed": "2026-12-16T12:34:52Z",
+      "releaseTag": "v1.2.3",
+      "releaseDate": "2026-12-16T12:07:36Z",
+      "macAsset": "A2-Racer-4-1.2.3-mac-arm64.dmg",
+      "iosAsset": null,
+      "displayName": "A2 Racer 4",
+      "game": "A2 Racer 4 - De politie slaat terug",
+      "console": "Other",
+      "summary": "Browser and desktop port of A2 Racer 4 - De politie slaat terug! (Davilex, 2000) in WebGL and Three.js: spel.dat recompiled from x86 to WebAssembly, the menu rewritten by hand, ori"
+    },
+    {
+      "repo": "DevOldSchool/conkers-bfd-recomp",
+      "description": "Native recompilation of Conker’s Bad Fur Day for macOS, Linux and Windows, with widescreen, online multiplayer, mod support and more. Requires your own ROM.",
+      "stars": 5,
+      "topics": [
+        "conker",
+        "conkers-bad-fur-day",
+        "game-port",
+        "modding",
+        "n64",
+        "n64recomp",
+        "nintendo-64",
+        "online-multiplayer",
+        "pc-port",
+        "recompilation",
+        "rt64"
+      ],
+      "pushed": "2026-12-16T13:27:34Z",
+      "releaseTag": "v0.1.3-beta.1",
+      "releaseDate": "2026-12-16T11:55:47Z",
+      "macAsset": "Conkers-Bad-Fur-Day-Recompiled-v0.1.3-beta.1-macos.zip",
+      "iosAsset": null,
+      "game": "Conker’s Bad Fur Day",
+      "displayName": "conkers bfd recomp",
+      "console": "N64",
+      "summary": "Native recompilation of Conker’s Bad Fur Day for macOS, Linux and Windows, with widescreen, online multiplayer, mod support and more. Requires your own ROM."
+    },
+    {
+      "repo": "tranducvuong03/Cataclysm-DDA-iOS",
+      "description": "(WORK 100%) Cataclysm: Dark Days Ahead (CDDA) iOS port of https://cataclysmdda.org/",
+      "stars": 2,
+      "topics": [
+        "c-plus-plus",
+        "cataclysm",
+        "cataclysm-dda",
+        "game",
+        "ios",
+        "ipa",
+        "zombies"
+      ],
+      "pushed": "2026-12-16T11:53:48Z",
+      "releaseTag": "ios-build-297",
+      "releaseDate": "2026-12-16T11:53:49Z",
+      "macAsset": null,
+      "iosAsset": "Cataclysm-iOS-cdda-experimental-2026-12-16-0713-build-297-unsigned.ipa",
+      "game": "Cataclysm: Dark Days Ahead",
+      "displayName": "Cataclysm DDA iOS",
+      "console": "PC",
+      "summary": "Play Cataclysm: Dark Days Ahead on iPhone and iPad: an unofficial port of the open-source survival roguelike with gesture controls.",
+      "source": "portlibrary"
+    },
+    {
+      "repo": "elipp/ctr-rs",
+      "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
+      "stars": 15,
+      "topics": [
+        "android",
+        "bevy",
+        "crash-team-racing",
+        "cross-platform",
+        "decompilation",
+        "game",
+        "iroh",
+        "recomp",
+        "recompilation",
+        "rust",
+        "wasm"
+      ],
+      "pushed": "2026-12-16T10:50:26Z",
+      "releaseTag": "v0.3.10",
+      "releaseDate": "2026-12-16T10:50:27Z",
+      "macAsset": "ctr-rs-aarch64-apple-darwin.zip",
+      "iosAsset": null,
+      "game": "CTR Native project",
+      "displayName": "ctr rs",
+      "console": "PS1",
+      "summary": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)"
+    },
+    {
+      "repo": "Arefaris/skyrim-ios",
+      "description": "Skyrim (32-bit LE) on iPad and iPhone: static recompilation to native ARM64 with a Direct3D 9 to Metal renderer and a touch overlay. Bring your own game.",
+      "stars": 2,
+      "topics": [],
+      "pushed": "2026-12-16T10:45:19Z",
+      "releaseTag": "v0.2",
+      "releaseDate": "2026-12-16T10:45:20Z",
+      "macAsset": null,
+      "iosAsset": "SKYgame.ipa",
+      "game": "The Elder Scrolls V: Skyrim",
+      "displayName": "skyrim ios",
+      "console": "PC",
+      "summary": "Play The Elder Scrolls V: Skyrim natively on iPhone and iPad with SKYgame: the 2011 PC game statically recompiled for arm64 with MetalFX and touch controls.",
+      "source": "portlibrary"
+    },
+    {
+      "repo": "NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That",
+      "description": "Browser and desktop port of Bear in the Big Blue House: Bear's Imagine That! (1999). The original Atlas engine and companion modules recompiled from x86 to WebAssembly.",
+      "stars": 0,
+      "topics": [
+        "bear-in-the-big-blue-house",
+        "game-port",
+        "preservation",
+        "reverse-engineering",
+        "webassembly"
+      ],
+      "pushed": "2026-12-16T08:38:15Z",
+      "releaseTag": "v1.0.4",
+      "releaseDate": "2026-12-16T08:45:53Z",
+      "macAsset": "Bears-Imagine-That-1.0.4-mac-arm64.zip",
+      "iosAsset": null,
+      "game": "Bear",
+      "displayName": "Bear in the Big Blue House Bears Imagine That",
+      "console": "Other",
+      "summary": "Browser and desktop port of Bear in the Big Blue House: Bear's Imagine That! (1999). The original Atlas engine and companion modules recompiled from x86 to WebAssembly."
+    },
+    {
+      "repo": "gminustwo/recomp-force",
+      "description": "Metroid Prime: Federation Force (3DS) as a native, single-screen PC game for Windows, macOS and Linux - bring your own dump",
+      "stars": 0,
+      "topics": [
+        "3ds",
+        "metroid",
+        "pc-port",
+        "recompilation"
+      ],
+      "pushed": "2026-12-16T09:51:51Z",
+      "releaseTag": "v0.0.1",
+      "releaseDate": "2026-12-16T06:48:39Z",
+      "macAsset": "recomp-force-0.0.1-macos-arm64.zip",
+      "iosAsset": null,
+      "displayName": "recomp force",
+      "console": "PC",
+      "summary": "Metroid Prime: Federation Force (3DS) as a native, single-screen PC game for Windows, macOS and Linux - bring your own dump"
+    },
     {
       "repo": "ogdanimal/FFDimensions-Recomp",
       "description": "Native port of Final Fantasy Dimensions (Android) for Windows, Linux, macOS and Android via static recompilation. Bring your own game.",
-      "stars": 28,
+      "stars": 32,
       "topics": [],
       "pushed": "2026-12-16T05:22:18Z",
       "releaseTag": "v0.5.1",
@@ -19,7 +285,7 @@
     {
       "repo": "vVKamiVv/persona-psp-recomp",
       "description": "Static recompilation of Shin Megami Tensei: Persona (PSP) to native Windows. No game data included.",
-      "stars": 4,
+      "stars": 6,
       "topics": [
         "c",
         "game-port",
@@ -40,8 +306,8 @@
       "releaseDate": "2026-12-16T05:20:41Z",
       "macAsset": "Persona-0.3.3-macos-arm64.zip",
       "iosAsset": null,
-      "displayName": "persona psp recomp",
       "game": "Shin Megami Tensei: Persona",
+      "displayName": "persona psp recomp",
       "console": "PSP",
       "summary": "Static recompilation of Shin Megami Tensei: Persona (PSP) to native Windows. No game data included."
     },
@@ -55,15 +321,15 @@
       "releaseDate": "2026-12-16T04:35:34Z",
       "macAsset": "Singularity-Mac-ARM64.zip",
       "iosAsset": null,
-      "displayName": "Alyx ML Singularity Mac OS Metal",
       "game": "Singularity",
+      "displayName": "Alyx ML Singularity Mac OS Metal",
       "console": "Other",
       "summary": "A static recompilation of Singularity to MacOS"
     },
     {
       "repo": "Pessegos/prince-of-persia-2-macintosh-native",
       "description": "Native reimplementation of the Macintosh version of Prince of Persia 2.",
-      "stars": 16,
+      "stars": 17,
       "topics": [
         "classic-mac-os",
         "game-port",
@@ -75,8 +341,8 @@
       "releaseDate": "2026-12-16T04:24:04Z",
       "macAsset": "PoP2Mac-v0.8-macos-arm64.zip",
       "iosAsset": null,
-      "displayName": "prince of persia 2 macintosh native",
       "game": "Macintosh version of Prince of Persia 2",
+      "displayName": "prince of persia 2 macintosh native",
       "console": "Other",
       "summary": "Native reimplementation of the Macintosh version of Prince of Persia 2."
     },
@@ -149,72 +415,6 @@
       "summary": "Browser and desktop port of Bear in the Big Blue House: Bear's Sense of Adventure (1999). The original Windows game and Smacker decoder recompiled from x86 to WebAssembly."
     },
     {
-      "repo": "aynthor-recomps/littlebigplanet-vita",
-      "description": "LittleBigPlanet PS Vita native on the AYN Thor, with both screens. An .apk that makes the game from your own copy: on the Thor, Windows or Mac.",
-      "stars": 0,
-      "topics": [
-        "android",
-        "ayn-thor",
-        "dual-screen",
-        "littlebigplanet",
-        "ps-vita",
-        "recompilation"
-      ],
-      "pushed": "2026-12-16T02:25:14Z",
-      "releaseTag": "v1.8",
-      "releaseDate": "2026-12-16T02:25:15Z",
-      "macAsset": "LittleBigPlanet-Converter-macOS.zip",
-      "iosAsset": null,
-      "displayName": "littlebigplanet vita",
-      "console": "PC",
-      "summary": "LittleBigPlanet PS Vita native on the AYN Thor, with both screens. An .apk that makes the game from your own copy: on the Thor, Windows or Mac."
-    },
-    {
-      "repo": "tranducvuong03/Cataclysm-DDA-iOS",
-      "description": "(WORK 100%) Cataclysm: Dark Days Ahead (CDDA) iOS port of https://cataclysmdda.org/",
-      "stars": 2,
-      "topics": [
-        "c-plus-plus",
-        "cataclysm",
-        "cataclysm-dda",
-        "game",
-        "ios",
-        "ipa",
-        "zombies"
-      ],
-      "pushed": "2026-12-16T01:45:06Z",
-      "releaseTag": "ios-build-293",
-      "releaseDate": "2026-12-16T01:44:59Z",
-      "macAsset": null,
-      "iosAsset": "Cataclysm-iOS-cdda-experimental-2026-12-15-1745-build-293-unsigned.ipa",
-      "source": "portlibrary",
-      "game": "Cataclysm: Dark Days Ahead",
-      "console": "PC",
-      "summary": "Play Cataclysm: Dark Days Ahead on iPhone and iPad: an unofficial port of the open-source survival roguelike with gesture controls.",
-      "displayName": "Cataclysm DDA iOS"
-    },
-    {
-      "repo": "NostalgiaRealm/Bear-in-the-Big-Blue-House-Bears-Imagine-That",
-      "description": "Browser and desktop port of Bear in the Big Blue House: Bear's Imagine That! (1999). The original Atlas engine and companion modules recompiled from x86 to WebAssembly.",
-      "stars": 0,
-      "topics": [
-        "bear-in-the-big-blue-house",
-        "game-port",
-        "preservation",
-        "reverse-engineering",
-        "webassembly"
-      ],
-      "pushed": "2026-12-16T01:32:51Z",
-      "releaseTag": "v1.0.3",
-      "releaseDate": "2026-12-16T01:40:49Z",
-      "macAsset": "Bears-Imagine-That-1.0.3-mac-arm64.zip",
-      "iosAsset": null,
-      "game": "Bear",
-      "displayName": "Bear in the Big Blue House Bears Imagine That",
-      "console": "Other",
-      "summary": "Browser and desktop port of Bear in the Big Blue House: Bear's Imagine That! (1999). The original Atlas engine and companion modules recompiled from x86 to WebAssembly."
-    },
-    {
       "repo": "GameRecomp/TheStingRecomp",
       "description": "Static recompilation of The Sting!",
       "stars": 2,
@@ -241,13 +441,13 @@
       "description": "PC-native port of Vagrant Story (PS1, SLUS_010.40) built on psxport — vendors the CC0 rood-reverse decomp",
       "stars": 5,
       "topics": [],
-      "pushed": "2026-12-16T00:38:53Z",
+      "pushed": "2026-12-16T06:23:50Z",
       "releaseTag": "v0.2.1",
       "releaseDate": "2026-12-16T00:39:11Z",
       "macAsset": "Vagrant_Story_Revamped-v0.2.1-macos-x86_64.zip",
       "iosAsset": null,
-      "displayName": "psx vagrant story",
       "game": "Vagrant Story",
+      "displayName": "psx vagrant story",
       "console": "PS1",
       "summary": "PC-native port of Vagrant Story (PS1, SLUS_010.40) built on psxport — vendors the CC0 rood-reverse decomp"
     },
@@ -256,20 +456,20 @@
       "description": "PC-native port of Toy Story 2: Buzz Lightyear to the Rescue! (PS1, SLUS_008.93) built on psxport — no decomp exists, so RE from zero",
       "stars": 2,
       "topics": [],
-      "pushed": "2026-12-16T00:48:05Z",
+      "pushed": "2026-12-16T16:46:11Z",
       "releaseTag": "v0.2.1",
       "releaseDate": "2026-12-16T00:08:03Z",
       "macAsset": "Toy_Story_2_Revamped-v0.2.1-macos-x86_64.zip",
       "iosAsset": null,
-      "displayName": "psx toy story 2",
       "game": "Toy Story 2: Buzz Lightyear",
+      "displayName": "psx toy story 2",
       "console": "PS1",
       "summary": "PC-native port of Toy Story 2: Buzz Lightyear to the Rescue! (PS1, SLUS_008.93) built on psxport — no decomp exists, so RE from zero"
     },
     {
       "repo": "ch1ppyone/shuffle-recomp",
       "description": "Sonic Shuffle recompiled for macOS Apple Silicon, Windows x64 and Android arm64. Linux support planned.",
-      "stars": 9,
+      "stars": 12,
       "topics": [
         "android",
         "arm64",
@@ -294,33 +494,6 @@
       "summary": "Sonic Shuffle recompiled for macOS Apple Silicon, Windows x64 and Android arm64. Linux support planned."
     },
     {
-      "repo": "ch1ppyone/jail-recomp",
-      "description": "Tokyo Ghoul: JAIL (PS Vita) recompiled for macOS Apple Silicon, Windows x64, Android arm64 and experimental Linux x86-64. Optional Hybrid HD 4× textures on all platforms.",
-      "stars": 2,
-      "topics": [
-        "android",
-        "game-preservation",
-        "linux",
-        "macos",
-        "psvita",
-        "pyqt6",
-        "reverse-engineering",
-        "sdl3",
-        "static-recompilation",
-        "texture-pack",
-        "vita",
-        "windows"
-      ],
-      "pushed": "2026-12-16T04:34:34Z",
-      "releaseTag": "v0.1.4",
-      "releaseDate": "2026-12-15T22:35:19Z",
-      "macAsset": "JAIL-v0.1.4-mac.dmg",
-      "iosAsset": null,
-      "displayName": "jail recomp",
-      "console": "PC",
-      "summary": "Tokyo Ghoul: JAIL (PS Vita) recompiled for macOS Apple Silicon, Windows x64, Android arm64 and experimental Linux x86-64. Optional Hybrid HD 4× textures on all platforms."
-    },
-    {
       "repo": "PortLibrary/DarkSoulsApple",
       "description": "Native ARM64 iOS recompilation project for Dark Souls, featuring Metal rendering, optimized SPU processing, accurate shaders, and controller support. By PortLibrary.com.",
       "stars": 0,
@@ -330,11 +503,11 @@
       "releaseDate": "2026-12-15T22:18:20Z",
       "macAsset": null,
       "iosAsset": "DarkSoulsApple-1.0-rc6.ipa",
-      "source": "portlibrary",
       "game": "Dark Souls",
+      "displayName": "Dark Souls Apple",
       "console": "PS3",
       "summary": "Play Dark Souls natively on iPhone and iPad: a PortLibrary exclusive that recompiles the PS3 game to ARM64, with Metal graphics at 720p, a 30 FPS target and…",
-      "displayName": "Dark Souls Apple"
+      "source": "portlibrary"
     },
     {
       "repo": "b4ttycre4se/Guitar-Hero-III-for-iOS",
@@ -346,27 +519,193 @@
       "releaseDate": "2026-12-15T22:09:44Z",
       "macAsset": null,
       "iosAsset": "Guitar.Hero.III.ipa",
-      "source": "portlibrary",
       "game": "Guitar Hero III: Legends of Rock",
+      "displayName": "Guitar Hero III for iOS",
       "console": "PC",
       "summary": "Play Guitar Hero III: Legends of Rock on iPhone and iPad from your own PC copy, with touch frets, portrait menus and a native app shell.",
-      "displayName": "Guitar Hero III for iOS"
+      "source": "portlibrary"
+    },
+    {
+      "repo": "Qilin1066/PunchOutWii--QilinRecomp",
+      "description": "Native PC, Mac, Linux and iPad/iPhone port of Punch-Out!! (Wii) by static recompilation: ultrawide, high frame rates, up to 8x resolution, texture packs.",
+      "stars": 9,
+      "topics": [
+        "cpp23",
+        "game-preservation",
+        "ios",
+        "ipad",
+        "recompilation",
+        "static-recompilation",
+        "vulkan",
+        "wii"
+      ],
+      "pushed": "2026-12-16T17:11:58Z",
+      "releaseTag": "v0.25.8",
+      "releaseDate": "2026-12-15T20:54:48Z",
+      "macAsset": "PunchOutWii--QilinRecomp-0.25.8-macos-universal.zip",
+      "iosAsset": null,
+      "displayName": "Punch Out Wii Qilin Recomp",
+      "game": "Punch-Out",
+      "console": "Wii",
+      "summary": "Native PC, Mac, Linux and iPad/iPhone port of Punch-Out!! (Wii) by static recompilation: ultrawide, high frame rates, up to 8x resolution, texture packs."
+    },
+    {
+      "repo": "Qilin1066/RhythmHeavenFever--QilinRecomp",
+      "description": "Native PC, Mac, Linux and iPad/iPhone port of Beat the Beat: Rhythm Paradise / Rhythm Heaven Fever (Wii) by static recompilation: up to 8x resolution, low-latency sound, texture packs.",
+      "stars": 6,
+      "topics": [
+        "cpp23",
+        "game-preservation",
+        "ios",
+        "ipad",
+        "recompilation",
+        "static-recompilation",
+        "vulkan",
+        "wii"
+      ],
+      "pushed": "2026-12-16T17:12:01Z",
+      "releaseTag": "v0.21.5",
+      "releaseDate": "2026-12-15T20:54:47Z",
+      "macAsset": "RhythmHeavenFever--QilinRecomp-0.21.5-macos-universal.zip",
+      "iosAsset": null,
+      "displayName": "Rhythm Heaven Fever Qilin Recomp",
+      "game": "Beat the Beat: Rhythm Paradise / Rhythm Heaven Fever",
+      "console": "Wii",
+      "summary": "Native PC, Mac, Linux and iPad/iPhone port of Beat the Beat: Rhythm Paradise / Rhythm Heaven Fever (Wii) by static recompilation: up to 8x resolution, low-latency sound, texture pa"
+    },
+    {
+      "repo": "Qilin1066/MarioKartDD--QilinRecomp",
+      "description": "Native PC, Mac, Linux and iPad/iPhone port of Mario Kart: Double Dash!! (GameCube) by static recompilation: any aspect ratio, high frame rates, FSR, texture packs.",
+      "stars": 9,
+      "topics": [
+        "gamecube",
+        "ios",
+        "ipad",
+        "mario-kart",
+        "recompilation",
+        "static-recompilation",
+        "vulkan"
+      ],
+      "pushed": "2026-12-16T17:14:04Z",
+      "releaseTag": "v0.7.8",
+      "releaseDate": "2026-12-15T20:54:46Z",
+      "macAsset": "MarioKartDD--QilinRecomp-0.7.8-macos-universal.zip",
+      "iosAsset": null,
+      "displayName": "Mario Kart DD Qilin Recomp",
+      "game": "Mario Kart: Double Dash",
+      "console": "GameCube",
+      "summary": "Native PC, Mac, Linux and iPad/iPhone port of Mario Kart: Double Dash!! (GameCube) by static recompilation: any aspect ratio, high frame rates, FSR, texture packs."
+    },
+    {
+      "repo": "Qilin1066/ToyCommander--QilinRecomp",
+      "description": "Native PC, Mac, Linux and iPad/iPhone ports of Toy Commander and Toy Racer (Dreamcast) by static recompilation: widescreen, up to 8x resolution, MSAA, texture packs, four players.",
+      "stars": 9,
+      "topics": [
+        "cpp23",
+        "dreamcast",
+        "game-preservation",
+        "ios",
+        "ipad",
+        "recompilation",
+        "static-recompilation",
+        "vulkan"
+      ],
+      "pushed": "2026-12-16T17:12:13Z",
+      "releaseTag": "v0.19.9",
+      "releaseDate": "2026-12-15T20:54:46Z",
+      "macAsset": "ToyCommander--QilinRecomp-0.19.9-macos-universal.zip",
+      "iosAsset": null,
+      "displayName": "Toy Commander Qilin Recomp",
+      "console": "Dreamcast",
+      "summary": "Native PC, Mac, Linux and iPad/iPhone ports of Toy Commander and Toy Racer (Dreamcast) by static recompilation: widescreen, up to 8x resolution, MSAA, texture packs, four players."
+    },
+    {
+      "repo": "Qilin1066/MetropolisStreetRacer--QilinRecomp",
+      "description": "Native PC, Mac, Linux and iPad/iPhone port of Metropolis Street Racer (Dreamcast) by static recompilation: races at 60 fps and beyond, up to 8x resolution, MSAA, SMAA, FSR 1.",
+      "stars": 12,
+      "topics": [
+        "cpp23",
+        "dreamcast",
+        "game-preservation",
+        "ios",
+        "ipad",
+        "recompilation",
+        "static-recompilation",
+        "vulkan"
+      ],
+      "pushed": "2026-12-16T17:11:54Z",
+      "releaseTag": "v0.13.9",
+      "releaseDate": "2026-12-15T20:54:40Z",
+      "macAsset": "MetropolisStreetRacer--QilinRecomp-0.13.9-macos-universal.zip",
+      "iosAsset": null,
+      "displayName": "Metropolis Street Racer Qilin Recomp",
+      "game": "Metropolis Street Racer",
+      "console": "Dreamcast",
+      "summary": "Native PC, Mac, Linux and iPad/iPhone port of Metropolis Street Racer (Dreamcast) by static recompilation: races at 60 fps and beyond, up to 8x resolution, MSAA, SMAA, FSR 1."
+    },
+    {
+      "repo": "Qilin1066/ApbArcade--QilinRecomp",
+      "description": "Native PC, Mac, Linux and iPad/iPhone port of APB (Atari arcade, 1987) by static recompilation: arcade-exact frames, CRT look, direct-drive wheel support, saved high scores.",
+      "stars": 1,
+      "topics": [
+        "arcade",
+        "cpp23",
+        "game-preservation",
+        "ios",
+        "ipad",
+        "recompilation",
+        "static-recompilation",
+        "vulkan"
+      ],
+      "pushed": "2026-12-16T17:13:50Z",
+      "releaseTag": "v0.26.6",
+      "releaseDate": "2026-12-15T20:54:40Z",
+      "macAsset": "ApbArcade--QilinRecomp-0.26.6-macos-universal.zip",
+      "iosAsset": null,
+      "displayName": "Apb Arcade Qilin Recomp",
+      "game": "APB",
+      "console": "Arcade",
+      "summary": "Native PC, Mac, Linux and iPad/iPhone port of APB (Atari arcade, 1987) by static recompilation: arcade-exact frames, CRT look, direct-drive wheel support, saved high scores."
+    },
+    {
+      "repo": "Qilin1066/SimsponsRoadRage--QilinRecomp",
+      "description": "Native PC, Mac, Linux and iPad/iPhone port of The Simpsons: Road Rage (Xbox) by static recompilation: ultrawide, high frame rates, SMAA, FSR 1, texture packs.",
+      "stars": 8,
+      "topics": [
+        "cpp23",
+        "game-preservation",
+        "ios",
+        "ipad",
+        "recompilation",
+        "static-recompilation",
+        "vulkan",
+        "xbox"
+      ],
+      "pushed": "2026-12-16T17:12:07Z",
+      "releaseTag": "v0.6.5",
+      "releaseDate": "2026-12-15T20:54:34Z",
+      "macAsset": "SimsponsRoadRage--QilinRecomp-0.6.5-macos-universal.zip",
+      "iosAsset": null,
+      "displayName": "Simspons Road Rage Qilin Recomp",
+      "game": "Simpsons: Road Rage",
+      "console": "Xbox",
+      "summary": "Native PC, Mac, Linux and iPad/iPhone port of The Simpsons: Road Rage (Xbox) by static recompilation: ultrawide, high frame rates, SMAA, FSR 1, texture packs."
     },
     {
       "repo": "Wahadinho/Splinter-Cell-Chaos-Theory-iOS-and-MacOS-Port-XBERecomp",
       "description": "Native port of Splinter Cell: Chaos Theory (OG Xbox, 2005) (XBERecomp) for iOS and MacOS, bring your own game data.",
-      "stars": 1,
+      "stars": 2,
       "topics": [],
       "pushed": "2026-12-15T20:51:24Z",
       "releaseTag": "v1.0.0",
       "releaseDate": "2026-12-15T20:51:24Z",
       "macAsset": null,
       "iosAsset": "SCCT_iOS_Lite.ipa",
-      "source": "portlibrary",
       "game": "Tom Clancy’s Splinter Cell: Chaos Theory",
+      "displayName": "Splinter Cell Chaos Theory iOS and Mac OS Port XBERecomp",
       "console": "Xbox",
       "summary": "Play Splinter Cell: Chaos Theory natively on iPhone and iPad: the original Xbox game recompiled for ARM64, at a locked 60 FPS with Metal graphics, touch…",
-      "displayName": "Splinter Cell Chaos Theory iOS and Mac OS Port XBERecomp"
+      "source": "portlibrary"
     },
     {
       "repo": "iblowmymind/cedar-port",
@@ -385,76 +724,58 @@
       "releaseDate": "2026-12-15T20:46:16Z",
       "macAsset": "cedar-csl93-macos-arm64.tar.gz",
       "iosAsset": null,
-      "displayName": "cedar port",
       "game": "Xerox Cedar 10",
+      "displayName": "cedar port",
       "console": "Other",
       "summary": "Port of Xerox Cedar 10.1 to modern UNIX platforms"
     },
     {
-      "repo": "xmoezzz/CrySirror",
-      "description": "A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware.",
-      "stars": 56,
+      "repo": "Qilin1066/GBTGhoulies--QilinRecomp",
+      "description": "Native PC, Mac, Linux and iPad/iPhone port of Grabbed by the Ghoulies (Xbox) by static recompilation: ultrawide, high frame rates, SMAA, FSR 1, texture packs.",
+      "stars": 7,
       "topics": [
-        "game-engine",
-        "game-engine-2d",
-        "game-engine-3d",
-        "game-port",
-        "krkr",
-        "rpg-maker",
-        "unity",
-        "visual-novel"
+        "cpp23",
+        "game-preservation",
+        "ios",
+        "ipad",
+        "recompilation",
+        "static-recompilation",
+        "vulkan",
+        "xbox"
       ],
-      "pushed": "2026-12-15T19:21:43Z",
-      "releaseTag": "pre-release",
-      "releaseDate": "2026-12-15T19:21:44Z",
-      "macAsset": "crysirror-macos-arm64.tar.gz",
+      "pushed": "2026-12-16T17:14:01Z",
+      "releaseTag": "v0.52.5",
+      "releaseDate": "2026-12-15T20:45:03Z",
+      "macAsset": "GBTGhoulies--QilinRecomp-0.52.5-macos-universal.zip",
       "iosAsset": null,
-      "displayName": "Cry Sirror",
-      "console": "Other",
-      "summary": "A data-driven, cross-platform 2D/3D game engine and compatibility layer for bringing legacy games to modern hardware."
+      "displayName": "GBTGhoulies Qilin Recomp",
+      "game": "Grabbed by the Ghoulies",
+      "console": "Xbox",
+      "summary": "Native PC, Mac, Linux and iPad/iPhone port of Grabbed by the Ghoulies (Xbox) by static recompilation: ultrawide, high frame rates, SMAA, FSR 1, texture packs."
     },
     {
-      "repo": "Tutez64/Dungeon-Rampage-Haxe",
-      "description": "A smoother native port of Dungeon Rampage for Windows, Linux, and macOS, with modding support.",
-      "stars": 18,
-      "topics": [
-        "dungeon-rampage",
-        "dungeon-rampage-haxe",
-        "haxe",
-        "openfl"
-      ],
-      "pushed": "2026-12-15T19:37:28Z",
-      "releaseTag": "V21",
-      "releaseDate": "2026-12-15T19:21:27Z",
-      "macAsset": "Dungeon.Rampage.Haxe.V21.macOS.zip",
-      "iosAsset": null,
-      "game": "Dungeon Rampage",
-      "displayName": "Dungeon Rampage Haxe",
-      "console": "PC",
-      "summary": "A smoother native port of Dungeon Rampage for Windows, Linux, and macOS, with modding support."
-    },
-    {
-      "repo": "gusdslara/supermonkeyballjr-recomp",
-      "description": "Super Monkey Ball Jr. (GBA) static recompilation for Wear OS, Android, desktop, iOS and web. Gyro tilt controls. Bring your own ROM.",
+      "repo": "Qilin1066/BarbieWildHorseRescue--QilinRecomp",
+      "description": "Native PC, Mac, Linux and iPad/iPhone port of Barbie Horse Adventures: Wild Horse Rescue (Xbox) by static recompilation: ultrawide, high frame rates, SMAA, FSR 1, texture packs.",
       "stars": 2,
       "topics": [
-        "android",
-        "game-port",
-        "gba",
-        "sdl3",
-        "smartwatch",
+        "cpp23",
+        "game-preservation",
+        "ios",
+        "ipad",
+        "recompilation",
         "static-recompilation",
-        "wear-os",
-        "webassembly"
+        "vulkan",
+        "xbox"
       ],
-      "pushed": "2026-12-15T18:43:17Z",
-      "releaseTag": "v1.0.5",
-      "releaseDate": "2026-12-15T18:43:18Z",
-      "macAsset": "smbjr-v1.0.5-macos-universal.zip",
-      "iosAsset": "smbjr-v1.0.5-ios-unsigned.ipa",
-      "displayName": "supermonkeyballjr recomp",
-      "console": "GBA",
-      "summary": "Super Monkey Ball Jr. (GBA) static recompilation for Wear OS, Android, desktop, iOS and web. Gyro tilt controls. Bring your own ROM."
+      "pushed": "2026-12-16T17:13:53Z",
+      "releaseTag": "v0.19.5",
+      "releaseDate": "2026-12-15T20:17:13Z",
+      "macAsset": "BarbieWildHorseRescue--QilinRecomp-0.19.5-macos-universal.zip",
+      "iosAsset": null,
+      "displayName": "Barbie Wild Horse Rescue Qilin Recomp",
+      "game": "Barbie Horse Adventures: Wild Horse Rescue",
+      "console": "Xbox",
+      "summary": "Native PC, Mac, Linux and iPad/iPhone port of Barbie Horse Adventures: Wild Horse Rescue (Xbox) by static recompilation: ultrawide, high frame rates, SMAA, FSR 1, texture packs."
     },
     {
       "repo": "mjs06-git/sde-for-mac",
@@ -473,7 +794,7 @@
         "nfip",
         "recompilation"
       ],
-      "pushed": "2026-12-16T03:00:11Z",
+      "pushed": "2026-12-16T14:10:30Z",
       "releaseTag": "v4.0.3",
       "releaseDate": "2026-12-15T18:30:02Z",
       "macAsset": "SDE-4.0.3-osx-arm64.zip",
@@ -498,21 +819,6 @@
       "console": "PC",
       "summary": "Play Quake natively on iPhone and iPad with vkQuake iOS, a native port of the PC game. Direct IPA download, no emulator, bring your own copy.",
       "source": "portlibrary"
-    },
-    {
-      "repo": "thypirate/syphon-filter-2-recomp",
-      "description": "Static recompilation of Syphon Filter 2 for PC",
-      "stars": 0,
-      "topics": [],
-      "pushed": "2026-12-15T17:32:12Z",
-      "releaseTag": "v0.1.3",
-      "releaseDate": "2026-12-15T17:32:13Z",
-      "macAsset": "SyphonFilter2-v0.1.3-macos-universal-build-kit.zip",
-      "iosAsset": null,
-      "game": "Syphon Filter 2",
-      "displayName": "syphon filter 2 recomp",
-      "console": "PC",
-      "summary": "Static recompilation of Syphon Filter 2 for Windows"
     },
     {
       "repo": "mattkuhnQAAI/sfiii-native",
@@ -543,48 +849,6 @@
       "summary": "Shining Force III Recomp: experimental native PC port for Sega Saturn Scenarios 1–3 and selected translations. Windows, Linux and Apple Silicon, with widescreen, controller and sav"
     },
     {
-      "repo": "Nycolazs/ProjectDodo",
-      "description": "Project Dodo (formerly ACNHRecomp): a fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android, by static recompilation. You need your own copy of the game.",
-      "stars": 514,
-      "topics": [],
-      "pushed": "2026-12-15T18:26:37Z",
-      "releaseTag": "v0.13.0",
-      "releaseDate": "2026-12-15T17:19:58Z",
-      "macAsset": "ACNHRecomp-v0.13.0-macOS-arm64.zip",
-      "iosAsset": null,
-      "displayName": "Project Dodo",
-      "game": "Animal Crossing: New Horizons",
-      "console": "PC",
-      "summary": "Project Dodo (formerly ACNHRecomp): a fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android, by static recompilation. You need your own copy o"
-    },
-    {
-      "repo": "elipp/ctr-rs",
-      "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
-      "stars": 14,
-      "topics": [
-        "android",
-        "bevy",
-        "crash-team-racing",
-        "cross-platform",
-        "decompilation",
-        "game",
-        "iroh",
-        "recomp",
-        "recompilation",
-        "rust",
-        "wasm"
-      ],
-      "pushed": "2026-12-15T16:46:34Z",
-      "releaseTag": "v0.3.9",
-      "releaseDate": "2026-12-15T16:46:34Z",
-      "macAsset": "ctr-rs-aarch64-apple-darwin.zip",
-      "iosAsset": null,
-      "game": "CTR Native project",
-      "displayName": "ctr rs",
-      "console": "PS1",
-      "summary": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)"
-    },
-    {
       "repo": "dfilin787/hl2-ios-port",
       "description": "Unofficial Half-Life 2 port for iOS (arm64) — Source engine via ANGLE/Metal. Engine code only; game content must be supplied from your own Steam copy. [EN/RU]",
       "stars": 2,
@@ -594,11 +858,11 @@
       "releaseDate": "2026-12-15T15:28:01Z",
       "macAsset": null,
       "iosAsset": "game-hl2-hl2.ipa",
-      "source": "portlibrary",
       "game": "Half-Life 2",
+      "displayName": "hl2 ios port",
       "console": "PC",
       "summary": "Play Half-Life 2 on iPhone and iPad: an unofficial native port of the Source engine that runs the full game code with Metal graphics through ANGLE, using…",
-      "displayName": "hl2 ios port"
+      "source": "portlibrary"
     },
     {
       "repo": "Keyaku/OpenGroove",
@@ -638,11 +902,11 @@
       "releaseDate": "2026-12-15T08:58:11Z",
       "macAsset": null,
       "iosAsset": "NFSMW-PAL-EU-0.6.2.ipa",
-      "source": "portlibrary",
       "game": "Need for Speed: Most Wanted (Xbox 360 Edition)",
-      "summary": "Need for Speed: Most Wanted Xbox 360 Edition on iPhone and iPad: compare 3 native iOS ports, SpeedBreaker, NFSMW iOS and its PAL Europe fork, with direct IPAs.",
       "displayName": "nfsmw ios",
-      "console": "Xbox 360"
+      "console": "Xbox 360",
+      "summary": "Need for Speed: Most Wanted Xbox 360 Edition on iPhone and iPad: compare 3 native iOS ports, SpeedBreaker, NFSMW iOS and its PAL Europe fork, with direct IPAs.",
+      "source": "portlibrary"
     },
     {
       "repo": "PortLibrary/DBZ-Budokai-iOS",
@@ -676,7 +940,7 @@
         "remaster",
         "vulkan"
       ],
-      "pushed": "2026-12-16T03:38:09Z",
+      "pushed": "2026-12-16T10:34:18Z",
       "releaseTag": "v1.1.2-preview",
       "releaseDate": "2026-12-15T06:12:06Z",
       "macAsset": "eod-macos-arm64.dmg",
@@ -685,63 +949,6 @@
       "displayName": "eod recomp",
       "console": "PS1",
       "summary": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track"
-    },
-    {
-      "repo": "idevslop/mass-attack-recomp",
-      "description": "Mass Attack Recomp: a native PC port of Kirby Mass Attack (Nintendo DS), built with static recompilation. Bring your own USA ROM. No BIOS dump required.",
-      "stars": 5,
-      "topics": [
-        "kirby",
-        "ndsrecomp",
-        "nintendo-ds",
-        "pc-port",
-        "reverse-engineering",
-        "static-recompilation"
-      ],
-      "pushed": "2026-12-15T05:04:39Z",
-      "releaseTag": "v0.2.0",
-      "releaseDate": "2026-12-15T05:03:04Z",
-      "macAsset": "MassAttackRecomp-0.2.0-macOS-universal.zip",
-      "iosAsset": null,
-      "game": "Kirby Mass Attack",
-      "displayName": "mass attack recomp",
-      "console": "NDS",
-      "summary": "Mass Attack Recomp: a native PC port of Kirby Mass Attack (Nintendo DS), built with static recompilation. Bring your own USA ROM. No BIOS dump required."
-    },
-    {
-      "repo": "BatMahn/GBL-Port",
-      "description": "Native port of MechWarrior 2: Ghost Bear's Legacy",
-      "stars": 17,
-      "topics": [],
-      "pushed": "2026-12-16T02:06:55Z",
-      "releaseTag": "v1.0.23",
-      "releaseDate": "2026-12-15T01:28:45Z",
-      "macAsset": "GBL-Port-v1.0.23-macos-arm64.zip",
-      "iosAsset": null,
-      "game": "MechWarrior 2: Ghost Bear's Legacy",
-      "displayName": "GBL Port",
-      "console": "Other",
-      "summary": "Native port of MechWarrior 2: Ghost Bear's Legacy"
-    },
-    {
-      "repo": "LetramChi/kofxi-port",
-      "description": "Native Windows x64 recompiled port of The King of Fighters XI (Atomiswave) powered by Vulkan and SDL3, featuring an in-game F2 menu, controller remapping, custom overlays, Flycast save import.",
-      "stars": 7,
-      "topics": [
-        "arcade-port",
-        "atomiswave",
-        "kofxi",
-        "recompilation"
-      ],
-      "pushed": "2026-12-16T03:26:12Z",
-      "releaseTag": "v0.9.14",
-      "releaseDate": "2026-12-15T01:23:17Z",
-      "macAsset": "KOFXI_0.9.14_macOS_arm64.zip",
-      "iosAsset": null,
-      "displayName": "kofxi port",
-      "game": "King of Fighters XI",
-      "console": "Arcade",
-      "summary": "Native Windows x64 recompiled port of The King of Fighters XI (Atomiswave) powered by Vulkan and SDL3, featuring an in-game F2 menu, controller remapping, custom overlays, Flycast "
     },
     {
       "repo": "Mauryln/Bakugan-Battle-Brawlers-iOS-recomp",
@@ -793,106 +1000,6 @@
       "source": "portlibrary"
     },
     {
-      "repo": "tmcleroy/neogecomp",
-      "description": "Unofficial native PC ports of Neo Geo MVS games (static recompilation), with online rollback play, training mode and replays",
-      "stars": 8,
-      "topics": [],
-      "pushed": "2026-12-16T05:49:23Z",
-      "releaseTag": "v0.2.0-beta.1",
-      "releaseDate": "2026-12-14T18:46:55Z",
-      "macAsset": "Neogecomp-macOS.zip",
-      "iosAsset": null,
-      "displayName": "neogecomp",
-      "console": "Other",
-      "summary": "Unofficial native PC ports of Neo Geo MVS games (static recompilation), with online rollback play, training mode and replays"
-    },
-    {
-      "repo": "antonellof/saetta",
-      "description": "A local coding agent and inference engine for Apple Silicon (M1 or later, 32 GB+), in C with hand-written Metal kernels: Saetta Code (a native port of pi), an OpenAI and Anthropic API server for Claude Code and pi, and Saetta.app, a Mac app for the model, your agents and terminals. Qwen4-35B-A3B with 1M context, Inkling 2 Mini, Qwen3.8 and more.",
-      "stars": 29,
-      "topics": [
-        "apple-silicon",
-        "c",
-        "claude-code",
-        "coding-agent",
-        "coding-agents",
-        "inference",
-        "inkling-2-mini",
-        "llm",
-        "llm-inference",
-        "local-llm",
-        "lora",
-        "macos",
-        "metal",
-        "mlx",
-        "openai-api",
-        "pi-agent",
-        "qwen",
-        "qwen3",
-        "qwen4",
-        "swiftui"
-      ],
-      "pushed": "2026-12-14T18:29:46Z",
-      "releaseTag": "v0.44.1",
-      "releaseDate": "2026-12-14T17:39:50Z",
-      "macAsset": "saetta-macos-arm64.tar.gz",
-      "iosAsset": null,
-      "game": "pi",
-      "displayName": "saetta",
-      "console": "Other",
-      "summary": "A local coding agent and inference engine for Apple Silicon (M1 or later, 32 GB+), in C with hand-written Metal kernels: Saetta Code (a native port of pi), an OpenAI and Anthropic "
-    },
-    {
-      "repo": "Gliou/Oricutron-1.2-macOS-Silicon",
-      "description": "Oricutron 1.2 – Oric-1 / Oric Atmos / Telestrat emulator for Apple Silicon Macs, iPhone and iPad (native port)",
-      "stars": 0,
-      "topics": [
-        "6502",
-        "apple-silicon",
-        "emulator",
-        "emulators",
-        "ios",
-        "ipad",
-        "ipad-app",
-        "iphone",
-        "macos",
-        "macos-app",
-        "macos-swift",
-        "oric",
-        "oric-1",
-        "oric-atmos",
-        "oric-emulator",
-        "oric1",
-        "oricutron",
-        "retrocomputing",
-        "sdl2",
-        "swift"
-      ],
-      "pushed": "2026-12-14T16:58:44Z",
-      "releaseTag": "v1.2.0-midi-20261214",
-      "releaseDate": "2026-12-14T16:27:41Z",
-      "macAsset": "Oricutron-macOS-arm64-MIDI.zip",
-      "iosAsset": "Oricutron-iOS-unsigned.ipa",
-      "displayName": "Oricutron 1.2 mac OS Silicon",
-      "console": "Other",
-      "summary": "Oricutron 1.2 – Oric-1 / Oric Atmos / Telestrat emulator for Apple Silicon Macs, iPhone and iPad (native port)"
-    },
-    {
-      "repo": "kcin1107/bioforge-reforged",
-      "description": "A faithful native port of BioForge (Origin, 1995) for macOS, with previews for Windows, Linux and the Steam Deck. Bring your own copy of the game.",
-      "stars": 4,
-      "topics": [],
-      "pushed": "2026-12-14T21:33:08Z",
-      "releaseTag": "v0.2.1",
-      "releaseDate": "2026-12-14T15:21:08Z",
-      "macAsset": "BioForge-mac.zip",
-      "iosAsset": null,
-      "game": "BioForge",
-      "displayName": "bioforge reforged",
-      "console": "PC",
-      "summary": "A faithful native port of BioForge (Origin, 1995) for macOS, with previews for Windows, Linux and the Steam Deck. Bring your own copy of the game."
-    },
-    {
       "repo": "kin137069-lgtm/bazomba-ios",
       "description": "bazomba iOS port - app and guide only, no game data. Bring your own Steam copy.",
       "stars": 7,
@@ -902,11 +1009,11 @@
       "releaseDate": "2026-12-14T13:19:03Z",
       "macAsset": null,
       "iosAsset": "bazomba-build-201.ipa",
+      "game": "Call of Duty: Black Ops",
       "displayName": "bazomba ios",
       "console": "PC",
       "summary": "bazomba iOS port - app and guide only, no game data. Bring your own Steam copy.",
-      "source": "portlibrary",
-      "game": "Call of Duty: Black Ops"
+      "source": "portlibrary"
     },
     {
       "repo": "LLCOOLT/paper-cut",
@@ -938,54 +1045,53 @@
       "summary": "Paper Cut brings a paper adventure to PC and mobile platforms with a variety of fixes and improvements (AI-assisted)"
     },
     {
-      "repo": "iblowmymind/gvx-port",
-      "description": "Port of Xerox GlobalView for X to modern UNIX platforms",
-      "stars": 1,
+      "repo": "Qilin1066/RidgeRacer7--QilinRecomp",
+      "description": "Native PC, Mac, Linux and iPad/iPhone port of Ridge Racer 7 (PS3) by static recompilation: 21:9 and 32:9, up to 4x resolution, 120 fps, SMAA, AMD FSR 1, texture packs.",
+      "stars": 13,
       "topics": [
-        "globalview",
-        "recomp",
+        "cpp23",
+        "game-preservation",
+        "ios",
+        "ipad",
+        "ps3",
         "recompilation",
-        "viewpoint",
-        "xerox",
-        "xerox-star"
+        "static-recompilation",
+        "vulkan"
       ],
-      "pushed": "2026-12-15T13:59:52Z",
-      "releaseTag": "v0.1.3",
-      "releaseDate": "2026-12-14T12:35:19Z",
-      "macAsset": "gvx-port-0.1.3-macos-arm64.tar.gz",
+      "pushed": "2026-12-16T17:12:04Z",
+      "releaseTag": "v0.16.2",
+      "releaseDate": "2026-12-14T11:00:38Z",
+      "macAsset": "RidgeRacer7--QilinRecomp-0.16.2-macos-universal.zip",
       "iosAsset": null,
-      "game": "Xerox GlobalView",
-      "displayName": "gvx port",
-      "console": "Other",
-      "summary": "Port of Xerox GlobalView for X to modern UNIX platforms"
+      "displayName": "Ridge Racer7 Qilin Recomp",
+      "game": "Ridge Racer 7",
+      "console": "PS3",
+      "summary": "Native PC, Mac, Linux and iPad/iPhone port of Ridge Racer 7 (PS3) by static recompilation: 21:9 and 32:9, up to 4x resolution, 120 fps, SMAA, AMD FSR 1, texture packs."
     },
     {
-      "repo": "OpenGP-dev/opengp-launcher",
-      "description": "The OpenGP launcher: play, set up and manage Mario Kart Arcade GP 1 and 2 on OpenGP",
-      "stars": 3,
+      "repo": "Thijs2004/CyPort",
+      "description": "Run your own copy of Cyberpunk 2077 for Mac natively on iPhone and iPad (no game files included)",
+      "stars": 153,
       "topics": [
-        "cpp",
-        "game-launcher",
-        "launcher",
-        "linux",
-        "macos",
-        "mario-kart",
-        "mario-kart-arcade-gp",
-        "mario-kart-arcade-gp-2",
-        "qt-quick",
-        "qt6",
-        "recomp",
-        "static-recompilation",
-        "windows"
+        "cyberpunk-2077",
+        "ios",
+        "ipad",
+        "ipados",
+        "iphone",
+        "metal",
+        "porting",
+        "reverse-engineering"
       ],
-      "pushed": "2026-12-14T09:57:20Z",
-      "releaseTag": "v1.1.2",
-      "releaseDate": "2026-12-14T10:14:44Z",
-      "macAsset": "OpenGP-1.1.2-macos-arm64.tar.gz",
-      "iosAsset": null,
-      "displayName": "opengp launcher",
-      "console": "Arcade",
-      "summary": "The OpenGP launcher: play, set up and manage Mario Kart Arcade GP 1 and 2 on OpenGP"
+      "pushed": "2026-12-14T11:02:07Z",
+      "releaseTag": "v1.8",
+      "releaseDate": "2026-12-14T10:50:17Z",
+      "macAsset": null,
+      "iosAsset": "CyPort-1.8-2.3.1+2.5+2.51-unsigned.ipa",
+      "source": "portlibrary",
+      "game": "Cyberpunk 2077",
+      "console": "PC",
+      "summary": "Play Cyberpunk 2077 natively on iPhone and iPad with CyPort: the Apple silicon build runs on iOS through a macOS shim.",
+      "displayName": "Cy Port"
     },
     {
       "repo": "arewhyand/subahibi-mobile-port",
@@ -1020,6 +1126,20 @@
       "source": "portlibrary"
     },
     {
+      "repo": "Vyzroh/smg2-recomp",
+      "description": "Static recompilation project for Super Mario Galaxy 2 (USA SB4E01, Europe SB4P01, and Japan SB4J01) using DolRecomp and ModernGekko (zero game files)",
+      "stars": 5,
+      "topics": [],
+      "pushed": "2026-12-16T16:12:01Z",
+      "releaseTag": "v0.1.2",
+      "releaseDate": "2026-12-14T08:45:19Z",
+      "macAsset": "SMG2Recomp-v0.1.2-macOS-arm64.tar.xz",
+      "iosAsset": null,
+      "displayName": "smg2 recomp",
+      "console": "Other",
+      "summary": "Static recompilation project for Super Mario Galaxy 2 (USA SB4E01, Europe SB4P01, and Japan SB4J01) using DolRecomp and ModernGekko (zero game files)"
+    },
+    {
       "repo": "LeSinclair/horizon-ios",
       "description": "Unofficial iPhone/iPad port of Horizon (Minecraft: Java Edition 26.3 in Rust): IPA, AltStore source, credits",
       "stars": 4,
@@ -1029,16 +1149,16 @@
       "releaseDate": "2026-12-14T02:55:27Z",
       "macAsset": null,
       "iosAsset": "Horizon-0.5.0.ipa",
-      "source": "portlibrary",
       "game": "Minecraft: Java Edition",
+      "displayName": "horizon ios",
       "console": "PC",
       "summary": "Play Minecraft: Java Edition natively on iPhone and iPad. Compare 5 iOS ports built on the Horizon Rust engine, from Horizon iOS to Horizon Pocket Edition…",
-      "displayName": "horizon ios"
+      "source": "portlibrary"
     },
     {
       "repo": "emptystill/gta-lcs-recomp",
       "description": "A native Windows, Linux and macOS port of Grand Theft Auto: Liberty City Stories (PS2, USA), made by recompiling the game's PS2 executable into C++. Bring your own disc.",
-      "stars": 32,
+      "stars": 33,
       "topics": [],
       "pushed": "2026-12-14T02:24:13Z",
       "releaseTag": "v0.1.7",
@@ -1060,11 +1180,35 @@
       "releaseDate": "2026-12-14T02:14:17Z",
       "macAsset": null,
       "iosAsset": "Silent_Hill_RR_Lite.ipa",
-      "source": "portlibrary",
       "game": "Silent Hill",
+      "displayName": "Silent Hill Rust Remaster iOS Port",
       "console": "PS1",
       "summary": "Play Silent Hill natively on iPhone and iPad: sh1pc for single-player, Silent Hill Online for co-op, or the Silent Hill: RR remaster.",
-      "displayName": "Silent Hill Rust Remaster iOS Port"
+      "source": "portlibrary"
+    },
+    {
+      "repo": "NostalgiaRealm/Autobahn-Raser-III",
+      "description": "Browser and desktop port of Autobahn Raser III - Die Polizei schlägt zurück! (Davilex, 2000) in WebGL and Three.js: spel.dat recompiled from x86 to WebAssembly, the menu rebuilt from the A2 Racer 4 port, original assets, German. Includes the full decompile. Developed through AI-assisted reverse engineering with Claude.",
+      "stars": 0,
+      "topics": [
+        "decompilation",
+        "game-port",
+        "preservation",
+        "racing-game",
+        "reverse-engineering",
+        "threejs",
+        "webassembly",
+        "webgl"
+      ],
+      "pushed": "2026-12-16T12:34:54Z",
+      "releaseTag": "v1.0.1",
+      "releaseDate": "2026-12-14T00:51:55Z",
+      "macAsset": "Autobahn-Raser-III-1.0.1-mac-arm64.dmg",
+      "iosAsset": null,
+      "displayName": "Autobahn Raser III",
+      "game": "Autobahn Raser III - Die Polizei schlägt zurück",
+      "console": "Other",
+      "summary": "Browser and desktop port of Autobahn Raser III - Die Polizei schlägt zurück! (Davilex, 2000) in WebGL and Three.js: spel.dat recompiled from x86 to WebAssembly, the menu rebuilt fr"
     },
     {
       "repo": "springah/daytona_recomp",
@@ -1082,7 +1226,7 @@
         "windows",
         "xbox-360"
       ],
-      "pushed": "2026-12-16T03:57:30Z",
+      "pushed": "2026-12-16T07:33:13Z",
       "releaseTag": "v1.2.7",
       "releaseDate": "2026-12-13T22:10:35Z",
       "macAsset": "Daytona-USA-macOS-v1.2.7.zip",
@@ -1180,37 +1324,11 @@
       "source": "portlibrary"
     },
     {
-      "repo": "eliasm4r/WondersBeyondRecomp",
-      "description": "WondersBeyondRecomp: PokéPark 2: Wonders Beyond running natively on PC (static recompilation of the Wii game, up to 240 fps, 21:9, HD textures)",
-      "stars": 33,
-      "topics": [
-        "pc-port",
-        "pc-port-wii",
-        "pokemon",
-        "pokepark",
-        "pokepark-2",
-        "pokepark2",
-        "recomp",
-        "recompilation",
-        "static-recompilation",
-        "wii"
-      ],
-      "pushed": "2026-12-15T03:09:41Z",
-      "releaseTag": "v0.8.0-alpha",
-      "releaseDate": "2026-12-13T15:53:18Z",
-      "macAsset": "WondersBeyondRecomp-Setup-macOS.zip",
-      "iosAsset": null,
-      "game": "game, up",
-      "displayName": "Wonders Beyond Recomp",
-      "console": "Wii",
-      "summary": "WondersBeyondRecomp: PokéPark 2: Wonders Beyond running natively on PC (static recompilation of the Wii game, up to 240 fps, 21:9, HD textures)"
-    },
-    {
       "repo": "krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
       "description": "Native decompilation and recompilation of Yu-Gi-Oh! Forbidden Memories",
       "stars": 365,
       "topics": [],
-      "pushed": "2026-12-16T04:28:54Z",
+      "pushed": "2026-12-16T16:54:39Z",
       "releaseTag": "v0.3.1-preview.4",
       "releaseDate": "2026-12-13T13:50:38Z",
       "macAsset": "fm-editor-v0.3.1-preview.4-macos-arm64.zip",
@@ -1303,39 +1421,11 @@
       "releaseDate": "2026-12-13T04:52:41Z",
       "macAsset": null,
       "iosAsset": "Knights_and_Merchants_Lite_.ipa",
-      "source": "portlibrary",
       "game": "Knights and Merchants",
+      "displayName": "Knights and Merchants iOS Port",
       "console": "PC",
       "summary": "Play Knights and Merchants natively on iPhone and iPad with the KaM Remake, compiled for ARM64 with touch controls.",
-      "displayName": "Knights and Merchants iOS Port"
-    },
-    {
-      "repo": "chrissotraidis/kartpad",
-      "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
-      "stars": 788,
-      "topics": [
-        "android",
-        "ios",
-        "ipad",
-        "ipados",
-        "iphone",
-        "macos",
-        "mario-kart-wii",
-        "padmint",
-        "retro-rewind",
-        "static-recompilation",
-        "touch-controls",
-        "tvos",
-        "wii"
-      ],
-      "pushed": "2026-12-16T03:21:10Z",
-      "releaseTag": "v0.8.14",
-      "releaseDate": "2026-12-13T02:09:46Z",
-      "macAsset": null,
-      "iosAsset": "KartPad-v0.8.14-ios-for-padmint.ipa",
-      "displayName": "kartpad",
-      "console": "Wii",
-      "summary": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview."
+      "source": "portlibrary"
     },
     {
       "repo": "Wahadinho/iTheft-Auto---Native-Metal-Port-of-Grand-Theft-Auto-IV-for-iOS",
@@ -1412,9 +1502,31 @@
       "source": "awesome"
     },
     {
+      "repo": "Drashi/sacred-native",
+      "description": "Sacred Gold running natively on Apple Silicon Macs and Linux (ARM64 and x86_64). Bring your own copy of Sacred Gold 2.28.",
+      "stars": 14,
+      "topics": [
+        "apple-silicon",
+        "arm64",
+        "game-port",
+        "linux",
+        "macos",
+        "sacred",
+        "sacred-gold"
+      ],
+      "pushed": "2026-12-16T13:09:56Z",
+      "releaseTag": "v0.6.1",
+      "releaseDate": "2026-12-12T10:29:19Z",
+      "macAsset": "sacred-native-macos-arm64.zip",
+      "iosAsset": null,
+      "displayName": "sacred native",
+      "console": "Other",
+      "summary": "Sacred Gold running natively on Apple Silicon Macs and Linux (ARM64 and x86_64). Bring your own copy of Sacred Gold 2.28."
+    },
+    {
       "repo": "NassCT/ie-recomp",
       "description": "Inazuma Eleven 2 (Firestorm / Blizzard) and Inazuma Eleven on PC: unofficial native port of the Nintendo DS games for Windows and Linux. HD, widescreen, 60 fps, mods. Free and open source, from your own cartridge.",
-      "stars": 8,
+      "stars": 10,
       "topics": [
         "fan-project",
         "game-preservation",
@@ -1437,7 +1549,7 @@
         "widescreen",
         "windows"
       ],
-      "pushed": "2026-12-16T04:53:05Z",
+      "pushed": "2026-12-16T09:45:35Z",
       "releaseTag": "launcher-v0.1.32",
       "releaseDate": "2026-12-12T01:19:00Z",
       "macAsset": "IE-Recomp-Launcher-0.1.32-macOS-universal.dmg",
@@ -1446,21 +1558,6 @@
       "displayName": "ie recomp",
       "console": "NDS",
       "summary": "Inazuma Eleven 2 (Firestorm / Blizzard) and Inazuma Eleven on PC: unofficial native port of the Nintendo DS games for Windows and Linux. HD, widescreen, 60 fps, mods. Free and open"
-    },
-    {
-      "repo": "ProjectHorizons/Horizons",
-      "description": "Project Horizons: a fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android, by static recompilation.",
-      "stars": 8,
-      "topics": [],
-      "pushed": "2026-12-16T05:09:46Z",
-      "releaseTag": "v1.1.0",
-      "releaseDate": "2026-12-11T23:40:12Z",
-      "macAsset": "ProjectHorizons-1.1.0-macOS-arm64.zip",
-      "iosAsset": null,
-      "game": "Animal Crossing: New Horizons",
-      "displayName": "Horizons",
-      "console": "PC",
-      "summary": "Project Horizons: a fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android, by static recompilation."
     },
     {
       "repo": "nayo186/TimeGateClassicReborn",
@@ -1559,13 +1656,13 @@
         "windows",
         "xbox"
       ],
-      "pushed": "2026-12-15T21:53:19Z",
+      "pushed": "2026-12-16T13:32:12Z",
       "releaseTag": "v0.7.6",
       "releaseDate": "2026-12-10T21:22:30Z",
       "macAsset": "DOA2U-0.7.6-macOS.zip",
       "iosAsset": null,
-      "displayName": "Shizzo2U",
       "game": "an Xbox game",
+      "displayName": "Shizzo2U",
       "console": "Xbox",
       "summary": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game."
     },
@@ -1586,25 +1683,10 @@
       "releaseDate": "2026-12-10T19:35:03Z",
       "macAsset": "Whorld-1.0.0-rc.2.dmg",
       "iosAsset": null,
-      "displayName": "Whorld mac",
       "game": "Chris Korda's free sacred-geometry visualizer",
+      "displayName": "Whorld mac",
       "console": "Other",
       "summary": "Whorld for macOS: a native port of Chris Korda's free sacred-geometry visualizer"
-    },
-    {
-      "repo": "SomeoneIsWorking/lf2-port",
-      "description": "Native Linux/macOS port of Little Fighter 2 v2.0a by static recompilation. Plays the game: menus, character select, VS matches, sound and music. Controller hotswap and borderless windowed. No game content redistributed.",
-      "stars": 7,
-      "topics": [],
-      "pushed": "2026-12-10T18:51:17Z",
-      "releaseTag": "v0.2.0",
-      "releaseDate": "2026-12-10T12:24:51Z",
-      "macAsset": "LF2-Port-macos-arm64.zip",
-      "iosAsset": null,
-      "game": "Little Fighter 2 v2",
-      "displayName": "lf2 port",
-      "console": "Other",
-      "summary": "Native Linux/macOS port of Little Fighter 2 v2.0a by static recompilation. Plays the game: menus, character select, VS matches, sound and music. Controller hotswap and borderless w"
     },
     {
       "repo": "ale-ehp/eduke32-metal",
@@ -1633,7 +1715,7 @@
     {
       "repo": "spitzdano/AidynReChronicled",
       "description": "Aidyn Chronicles: The First Mage (N64) as a native Linux and Windows game: HD and widescreen, newly painted art, smooth frame rates, quicksaves and Aidyn Patch / Aidyn Plus support. Bring your own ROM.",
-      "stars": 14,
+      "stars": 15,
       "topics": [
         "aidyn-chronicles",
         "fan-project",
@@ -1650,7 +1732,7 @@
         "steam-deck",
         "windows"
       ],
-      "pushed": "2026-12-10T06:50:28Z",
+      "pushed": "2026-12-16T06:25:36Z",
       "releaseTag": "v1.1.5",
       "releaseDate": "2026-12-10T06:51:59Z",
       "macAsset": "AidynReChronicled-1.1.5-macos-arm64.dmg",
@@ -1687,6 +1769,30 @@
       "summary": "GoldenEye 007 (N64) online: deathmatch and the co-op campaign for up to four players across Windows, macOS and Linux, with its own launcher, match server and installers. Built on t"
     },
     {
+      "repo": "fthdgn-gh/Engstrom",
+      "description": "An open, readable reimplementation of the 2005 street-racing game Juiced (PC), aiming at a native port for Windows, Linux and macOS. Bring your own copy, because no game data is included.",
+      "stars": 1,
+      "topics": [
+        "cpp",
+        "cross-platform",
+        "game-engine",
+        "juiced",
+        "racing-game",
+        "reimplementation",
+        "reverse-engineering",
+        "sdl3"
+      ],
+      "pushed": "2026-12-16T16:07:55Z",
+      "releaseTag": "v0.2.0",
+      "releaseDate": "2026-12-09T17:47:00Z",
+      "macAsset": "engstrom-0.2.0-macos-arm64.zip",
+      "iosAsset": null,
+      "displayName": "Engstrom",
+      "game": "street-racing game Juiced",
+      "console": "PC",
+      "summary": "An open, readable reimplementation of the 2005 street-racing game Juiced (PC), aiming at a native port for Windows, Linux and macOS. Bring your own copy, because no game data is in"
+    },
+    {
       "repo": "sithewok13-dev/TheForceEngine",
       "description": "Star Wars: Dark Forces for iPhone and iPad: an unofficial iOS port of The Force Engine, with touch controls. Bring your own game files.",
       "stars": 0,
@@ -1696,11 +1802,11 @@
       "releaseDate": "2026-12-09T04:26:46Z",
       "macAsset": null,
       "iosAsset": "DarkForces-iOS-unsigned.ipa",
-      "source": "portlibrary",
       "game": "Star Wars: Dark Forces",
+      "displayName": "The Force Engine",
       "console": "PC",
       "summary": "Play Star Wars: Dark Forces on iPhone and iPad: an unofficial port of The Force Engine that plays the Remaster in HD or the original 1995 game.",
-      "displayName": "The Force Engine"
+      "source": "portlibrary"
     },
     {
       "repo": "Prams43/Midnight3Metal",
@@ -1741,8 +1847,8 @@
       "releaseDate": "2026-12-08T21:13:30Z",
       "macAsset": "DQ9Recompiled-v1.1.4-mac-arm64.dmg",
       "iosAsset": null,
-      "displayName": "DQ9Recompiled",
       "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+      "displayName": "DQ9Recompiled",
       "console": "Other",
       "summary": "Static recompilation of Dragon Quest IX: Sentinels of the Starry Skies."
     },
@@ -1751,16 +1857,16 @@
       "description": "Halo: Combat Evolved for Apple devices, built on the OpenCE decompilation",
       "stars": 4,
       "topics": [],
-      "pushed": "2026-12-16T03:04:09Z",
+      "pushed": "2026-12-16T14:16:10Z",
       "releaseTag": "visr-v0.6.25",
       "releaseDate": "2026-12-08T13:56:13Z",
       "macAsset": "VISR-macOS-unsigned.zip",
       "iosAsset": "VISR-iOS-unsigned.ipa",
-      "source": "portlibrary",
       "game": "Halo: Combat Evolved",
+      "displayName": "visr",
       "console": "Xbox",
       "summary": "Play Halo: Combat Evolved natively on iPhone and iPad. Compare 5 iOS ports of the Xbox game, including Halo CE iOS, VISR, ChupathingyCE and OpenCE for Apple.",
-      "displayName": "visr"
+      "source": "portlibrary"
     },
     {
       "repo": "rages4calm/earthbound-companion",
@@ -1869,11 +1975,11 @@
       "releaseDate": "2026-12-06T22:24:37Z",
       "macAsset": null,
       "iosAsset": "Halo2-run31.ipa",
-      "source": "portlibrary",
       "game": "Halo 2",
+      "displayName": "halo2 ios port",
       "console": "Xbox",
       "summary": "Play Halo 2 natively on iPhone and iPad: the original Xbox game statically recompiled for ARM64, with its graphics drawn in Metal, MetalFX upscaling and…",
-      "displayName": "halo2 ios port"
+      "source": "portlibrary"
     },
     {
       "repo": "ansinerd/GodOfWar-iOS",
@@ -1971,7 +2077,7 @@
         "port",
         "recompilation"
       ],
-      "pushed": "2026-12-16T01:46:57Z",
+      "pushed": "2026-12-16T14:59:58Z",
       "releaseTag": "v0.1.0",
       "releaseDate": "2026-12-04T21:17:49Z",
       "macAsset": "portemon-nitro-0.1.0-macos-universal.zip",
@@ -1981,20 +2087,29 @@
       "summary": "Getting HeartGold/SoulSilver out of the DS"
     },
     {
-      "repo": "Arefaris/skyrim-ios",
-      "description": "Skyrim (32-bit LE) on iPad and iPhone: static recompilation to native ARM64 with a Direct3D 9 to Metal renderer and a touch overlay. Bring your own game.",
-      "stars": 2,
-      "topics": [],
-      "pushed": "2026-12-12T17:12:30Z",
-      "releaseTag": "v0.1",
-      "releaseDate": "2026-12-04T13:52:01Z",
-      "macAsset": null,
-      "iosAsset": "SKYgame.ipa",
-      "source": "portlibrary",
-      "game": "The Elder Scrolls V: Skyrim",
+      "repo": "MTG9T4/strikers-recomp",
+      "description": "Static recompilation of Mario Strikers: Battle League to native Windows. Bring your own game: setup takes the ExeFS and RomFS you extracted from your own Switch; no game code, data, artwork or keys included, and nothing is decrypted.",
+      "stars": 26,
+      "topics": [
+        "aarch64",
+        "mario-strikers",
+        "nintendo-switch",
+        "pc-port",
+        "recomp",
+        "recompilation",
+        "static-recompilation",
+        "vulkan",
+        "windows"
+      ],
+      "pushed": "2026-12-16T16:01:18Z",
+      "releaseTag": "v0.3.0-rc.2",
+      "releaseDate": "2026-12-04T08:18:30Z",
+      "macAsset": "StrikersRecomp-0.3.0-rc.2-macos-arm64.zip",
+      "iosAsset": null,
+      "displayName": "strikers recomp",
+      "game": "Mario Strikers: Battle League",
       "console": "PC",
-      "summary": "Play The Elder Scrolls V: Skyrim natively on iPhone and iPad with SKYgame: the 2011 PC game statically recompiled for arm64 with MetalFX and touch controls.",
-      "displayName": "skyrim ios"
+      "summary": "Static recompilation of Mario Strikers: Battle League to native Windows. Bring your own game: setup takes the ExeFS and RomFS you extracted from your own Switch; no game code, data"
     },
     {
       "repo": "arieco57/bo3-recomp",
@@ -2060,7 +2175,7 @@
     {
       "repo": "TanookiStudios/decomp-buddy",
       "description": "Decomp Buddy: set up fan-made PC ports and decomps of your games from your own game files. Free, GPL-3.0. Downloads: https://decompbuddy.com",
-      "stars": 370,
+      "stars": 371,
       "topics": [
         "decomp",
         "decompilation",
@@ -2097,7 +2212,7 @@
     {
       "repo": "n0madic/KopruluSector",
       "description": "A from-scratch reimplementation of StarCraft + Brood War",
-      "stars": 33,
+      "stars": 35,
       "topics": [],
       "pushed": "2026-12-14T22:51:44Z",
       "releaseTag": "v0.1.1",
@@ -2127,34 +2242,6 @@
       "source": "portlibrary"
     },
     {
-      "repo": "sonicnext-dev/MarathonRecomp",
-      "description": "An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation",
-      "stars": 1057,
-      "topics": [
-        "06",
-        "pc",
-        "recomp",
-        "recompilation",
-        "sonic",
-        "sonic-06",
-        "sonic-2006",
-        "sonic-next-gen",
-        "sonic-the-hedgehog",
-        "sonic06",
-        "sonic2006",
-        "xbox360"
-      ],
-      "pushed": "2026-12-15T03:53:21Z",
-      "releaseTag": "v1.0.1",
-      "releaseDate": "2026-12-03T01:13:03Z",
-      "macAsset": "MarathonRecomp-macOS-arm64.zip",
-      "iosAsset": null,
-      "game": "360 version of Sonic the Hedgehog",
-      "displayName": "Marathon Recomp",
-      "console": "Xbox 360",
-      "summary": "An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation"
-    },
-    {
       "repo": "shopifygav222/horizon-pocket-edition-ios",
       "description": "Horizon Pocket Edition (iOS): Minecraft Java Edition 26.3 on iPhone and iPad. An iOS port of Horizon (Minecraft rewritten in Rust), based on the Starling Android port.",
       "stars": 45,
@@ -2175,7 +2262,7 @@
       "description": "Fighting Vipers (Sega Saturn) native port by static recompilation, on satrecomp. No game is included.",
       "stars": 10,
       "topics": [],
-      "pushed": "2026-12-15T23:48:04Z",
+      "pushed": "2026-12-16T17:12:04Z",
       "releaseTag": "v0.3.1",
       "releaseDate": "2026-12-02T22:31:47Z",
       "macAsset": "FightingVipers-macos.zip",
@@ -2194,11 +2281,11 @@
       "releaseDate": "2026-12-02T21:32:27Z",
       "macAsset": null,
       "iosAsset": "Warcraft_III_TfT_Lite_v1.1.0.ipa",
-      "source": "portlibrary",
       "game": "Warcraft III: Reign of Chaos & The Frozen Throne",
+      "displayName": "Warcraft III The Frozen Throne Native i Pad i Os Port of a PC game v1.26a",
       "console": "PC",
       "summary": "Play Warcraft III: Reign of Chaos and The Frozen Throne natively on iPad: version 1.26a recompiled for ARM64 with Metal graphics and touch controls.",
-      "displayName": "Warcraft III The Frozen Throne Native i Pad i Os Port of a PC game v1.26a"
+      "source": "portlibrary"
     },
     {
       "repo": "LoveRecompWithAI/bf3-pocket",
@@ -2247,15 +2334,15 @@
     {
       "repo": "rob646464/luigis-mansion-recompiled",
       "description": "Luigi's Mansion Recompiled: a PC port of Luigi's Mansion (GameCube) built from your own disc",
-      "stars": 406,
+      "stars": 407,
       "topics": [],
       "pushed": "2026-12-16T05:06:03Z",
       "releaseTag": "v1.1.7",
       "releaseDate": "2026-12-02T00:11:02Z",
       "macAsset": "LuigisMansionRecompiled-1.1.7-macos-arm64.tar.gz",
       "iosAsset": null,
-      "displayName": "luigis mansion recompiled",
       "game": "Luigi's Mansion",
+      "displayName": "luigis mansion recompiled",
       "console": "GameCube",
       "summary": "Luigi's Mansion Recompiled: a PC port of Luigi's Mansion (GameCube) built from your own disc"
     },
@@ -2420,7 +2507,7 @@
     {
       "repo": "marinohardin/AwayTeamEF",
       "description": "Star Trek: Voyager - Elite Force, AwayTeam Edition: Single player, Co-Op Campaign, and Holomatch multiplayer in one app on Mac/Windows/Linux, with native feel and modern networking. Unofficial; fork of VoyagerSP-Android. Requires the retail game data.",
-      "stars": 36,
+      "stars": 38,
       "topics": [
         "apple-silicon",
         "co-op",
@@ -2462,11 +2549,11 @@
       "releaseDate": "2026-11-30T23:54:13Z",
       "macAsset": null,
       "iosAsset": "NFSPorsche_iOS_Lite.ipa",
-      "source": "portlibrary",
       "game": "Need for Speed: Porsche Unleashed",
+      "displayName": "NFS Porsche Unleashed Native iOS Port",
       "console": "PC",
       "summary": "Play Need for Speed: Porsche Unleashed natively on iPhone and iPad: the 2000 PC game recompiled for ARM64 with Metal graphics and touch controls.",
-      "displayName": "NFS Porsche Unleashed Native iOS Port"
+      "source": "portlibrary"
     },
     {
       "repo": "qiangnanbie/Coda",
@@ -2491,36 +2578,6 @@
       "displayName": "Coda",
       "console": "Other",
       "summary": "Coda 源码移植重建版：面向 Mac / iPhone / iPad 的原生 SwiftUI 音乐客户端（基于 Wow-CaiCai/Coda 0.1.4，AGPL-3.0）"
-    },
-    {
-      "repo": "etroimcasso/Kirpich",
-      "description": "Gameboy Tetris multi-platform PC port with multiple quality-of-life enhancements, written in C++, built on the Polyrhythm engine",
-      "stars": 17,
-      "topics": [
-        "achievements",
-        "bring-your-own-rom",
-        "cpp",
-        "custom-engine",
-        "customization",
-        "enhancements",
-        "faithful",
-        "gameboy",
-        "native",
-        "port",
-        "recompilation",
-        "reimplementation",
-        "retro",
-        "retrogaming",
-        "tetris"
-      ],
-      "pushed": "2026-12-16T05:40:59Z",
-      "releaseTag": "v0.10.4",
-      "releaseDate": "2026-11-30T18:43:14Z",
-      "macAsset": "Kirpich-macOS-arm64.dmg",
-      "iosAsset": null,
-      "displayName": "Kirpich",
-      "console": "Other",
-      "summary": "Gameboy Tetris multi-platform PC port with multiple quality-of-life enhancements, written in C++, built on the Polyrhythm engine"
     },
     {
       "repo": "sithewok13-dev/xash3d-fwgs",
@@ -2569,11 +2626,11 @@
       "releaseDate": "2026-11-29T16:33:42Z",
       "macAsset": null,
       "iosAsset": "iDelta_v68.ipa",
-      "source": "portlibrary",
       "game": "DELTARUNE",
+      "displayName": "i Delta",
       "console": "PC",
       "summary": "Play DELTARUNE natively on iPhone and iPad with iDelta: all five chapters on the GameMaker iOS engine, with touch controls and your own Steam copy.",
-      "displayName": "i Delta"
+      "source": "portlibrary"
     },
     {
       "repo": "datcao2011/BBTUD-Unoffical-iOS-Port",
@@ -2830,11 +2887,11 @@
       "releaseDate": "2026-11-27T00:23:44Z",
       "macAsset": null,
       "iosAsset": "ETPad-unsigned.ipa",
-      "source": "portlibrary",
       "game": "Wolfenstein: Enemy Territory",
+      "displayName": "etpad",
       "console": "PC",
       "summary": "Play Wolfenstein: Enemy Territory on iPad with ETPad, an unofficial port of ET: Legacy that joins live public servers or plays bots offline.",
-      "displayName": "etpad"
+      "source": "portlibrary"
     },
     {
       "repo": "chrissotraidis/vaultpad",
@@ -2881,11 +2938,11 @@
       "releaseDate": "2026-11-27T00:11:23Z",
       "macAsset": null,
       "iosAsset": "DevilTouch-1.5.6-build7.ipa",
-      "source": "portlibrary",
       "game": "Diablo",
+      "displayName": "deviltouch",
       "console": "PC",
       "summary": "Play Diablo and Hellfire natively on iPhone and iPad. Compare 2 ports built on DevilutionX, the source port and DevilTouch for iPad, with direct IPAs.",
-      "displayName": "deviltouch"
+      "source": "portlibrary"
     },
     {
       "repo": "chrissotraidis/dinopad",
@@ -3121,33 +3178,6 @@
       "summary": "Native macOS (Apple Silicon) port of Shogo: Mobile Armor Division. Bring your own GOG or Steam copy."
     },
     {
-      "repo": "DevOldSchool/conkers-bfd-recomp",
-      "description": "Native recompilation of Conker’s Bad Fur Day for macOS, Linux and Windows, with widescreen, online multiplayer, mod support and more. Requires your own ROM.",
-      "stars": 5,
-      "topics": [
-        "conker",
-        "conkers-bad-fur-day",
-        "game-port",
-        "modding",
-        "n64",
-        "n64recomp",
-        "nintendo-64",
-        "online-multiplayer",
-        "pc-port",
-        "recompilation",
-        "rt64"
-      ],
-      "pushed": "2026-12-15T12:58:54Z",
-      "releaseTag": "v0.1.2-beta.1",
-      "releaseDate": "2026-11-24T10:17:17Z",
-      "macAsset": "Conkers-Bad-Fur-Day-Recompiled-v0.1.2-beta.1-macos.zip",
-      "iosAsset": null,
-      "game": "Conker’s Bad Fur Day",
-      "displayName": "conkers bfd recomp",
-      "console": "N64",
-      "summary": "Native recompilation of Conker’s Bad Fur Day for macOS, Linux and Windows, with widescreen, online multiplayer, mod support and more. Requires your own ROM."
-    },
-    {
       "repo": "Goaisim/Peggle-2-Recomp",
       "description": "Peggle 2 Recomp for iOS, Android, Windows, and Linux",
       "stars": 3,
@@ -3196,33 +3226,17 @@
     {
       "repo": "sp00nznet/ps3recomp",
       "description": "Static recompilation runtime libraries for PlayStation 3 titles.",
-      "stars": 789,
+      "stars": 790,
       "topics": [],
       "pushed": "2026-12-07T04:18:36Z",
       "releaseTag": "v0.20.0",
       "releaseDate": "2026-11-21T20:30:34Z",
       "macAsset": "ps3recomp-v0.20.0-mac-arm64.zip",
       "iosAsset": null,
-      "source": "portlibrary",
       "game": "Dark Souls",
+      "displayName": "ps3recomp",
       "console": "PS3",
       "summary": "Play Dark Souls natively on iPhone and iPad: a PortLibrary exclusive that recompiles the PS3 game to ARM64, with Metal graphics at 720p, a 30 FPS target and…",
-      "displayName": "ps3recomp"
-    },
-    {
-      "repo": "Ke619/WWE-SvR11-IOS",
-      "description": "Unofficial native iOS port of WWE SmackDown vs. Raw 2011 (Xbox 360). Bring your own disc.",
-      "stars": 10,
-      "topics": [],
-      "pushed": "2026-11-28T07:58:06Z",
-      "releaseTag": "2.2.6",
-      "releaseDate": "2026-11-21T10:04:58Z",
-      "macAsset": null,
-      "iosAsset": "SvR11.unsigned.ipa",
-      "game": "WWE SmackDown vs. Raw 2011",
-      "displayName": "WWE Sv R11 IOS",
-      "console": "Xbox 360",
-      "summary": "Play WWE SmackDown vs. Raw 2011 natively on iPhone and iPad with WWE SvR11 iOS, a static recompilation of the Xbox 360 game. Official IPA, no emulator…",
       "source": "portlibrary"
     },
     {
@@ -3235,11 +3249,11 @@
       "releaseDate": "2026-11-21T01:55:14Z",
       "macAsset": null,
       "iosAsset": "MirrorsEdge_iOS_Lite_v0.6.1.ipa",
-      "source": "portlibrary",
       "game": "Mirror’s Edge",
+      "displayName": "Mirrors Edge iOS Native Port",
       "console": "PC",
       "summary": "Play Mirror’s Edge natively on iPhone and iPad: the 2008 PC game recompiled for ARM64 with Metal graphics and a Liquid Glass virtual controller.",
-      "displayName": "Mirrors Edge iOS Native Port"
+      "source": "portlibrary"
     },
     {
       "repo": "yikalchev/blood-omen-2-ios-port",
@@ -3260,7 +3274,7 @@
     {
       "repo": "arcanite24/pinyon-shift",
       "description": "A playable preview of Forza Horizon static recompilation",
-      "stars": 1125,
+      "stars": 1127,
       "topics": [
         "forza-horizon",
         "rexglue",
@@ -3268,7 +3282,7 @@
         "windows",
         "xbox-360"
       ],
-      "pushed": "2026-11-20T02:06:35Z",
+      "pushed": "2026-12-16T16:35:56Z",
       "releaseTag": "v0.9.5",
       "releaseDate": "2026-11-20T02:38:00Z",
       "macAsset": "PinyonShift-Launcher-macos-arm64.zip",
@@ -3321,11 +3335,11 @@
       "releaseDate": "2026-11-19T15:11:22Z",
       "macAsset": "WA2-macOS.dmg",
       "iosAsset": "WA2-A10X-issue9-test.ipa",
-      "source": "portlibrary",
       "game": "White Album 2",
+      "displayName": "White Album2 iOS",
       "console": "PC",
       "summary": "Play White Album 2 natively on iPhone and iPad. Compare 2 ports that read your own PC copy, White Album 2 Mobile and the Godot-based Apple port.",
-      "displayName": "White Album2 iOS"
+      "source": "portlibrary"
     },
     {
       "repo": "sciaschi/CBFD-Recompiled",
@@ -3585,11 +3599,11 @@
       "releaseDate": "2026-11-14T12:59:15Z",
       "macAsset": null,
       "iosAsset": "BeatSaber.ipa",
-      "source": "portlibrary",
       "game": "Beat Saber",
+      "displayName": "Beat Saber iOS",
       "console": "PC",
       "summary": "Play Beat Saber on iPhone and iPad without a headset: an unofficial flat-screen port of the PC game 1.29.1, played by touch from your own copy.",
-      "displayName": "Beat Saber iOS"
+      "source": "portlibrary"
     },
     {
       "repo": "sithewok13-dev/OpenJKDF2-iOS",
@@ -3743,11 +3757,11 @@
       "releaseDate": "2026-11-08T13:53:56Z",
       "macAsset": null,
       "iosAsset": "fallout-launcher.ipa",
-      "source": "portlibrary",
       "game": "Fallout 2",
+      "displayName": "Fallout 1 2 iOS",
       "console": "PC",
       "summary": "Play Fallout 2 natively on iPhone and iPad. Compare 3 ports on the Community Edition engines, including VaultPad and a launcher that also plays Fallout 1.",
-      "displayName": "Fallout 1 2 iOS"
+      "source": "portlibrary"
     },
     {
       "repo": "trishatiqui1224-ai/L4D2_IOS",
@@ -3844,11 +3858,11 @@
       "releaseDate": "2026-11-08T01:02:50Z",
       "macAsset": null,
       "iosAsset": "NFS-Carbon-iOS-unsigned.ipa",
-      "source": "portlibrary",
       "game": "Need for Speed: Carbon",
-      "summary": "Play Need for Speed: Carbon natively on iPhone and iPad. Compare 2 recompilations of the Xbox 360 game, SpeedBreaker Carbon and NFS Carbon Recompiled, with…",
       "displayName": "NFSC IOS",
-      "console": "Xbox 360"
+      "console": "Xbox 360",
+      "summary": "Play Need for Speed: Carbon natively on iPhone and iPad. Compare 2 recompilations of the Xbox 360 game, SpeedBreaker Carbon and NFS Carbon Recompiled, with…",
+      "source": "portlibrary"
     },
     {
       "repo": "flyingsquirrel0419/Theft4",
@@ -3860,11 +3874,11 @@
       "releaseDate": "2026-11-07T15:12:11Z",
       "macAsset": null,
       "iosAsset": "Theft4-0.3.3-145-ios-arm64.ipa",
-      "source": "portlibrary",
       "game": "Grand Theft Auto IV",
-      "summary": "Play GTA IV natively on iPhone and iPad. Compare 3 iOS recompilations of the Xbox 360 game, Theft4, a Theft4 fork and iTheft Auto, with direct IPAs; bring…",
       "displayName": "Theft4",
-      "console": "Xbox 360"
+      "console": "Xbox 360",
+      "summary": "Play GTA IV natively on iPhone and iPad. Compare 3 iOS recompilations of the Xbox 360 game, Theft4, a Theft4 fork and iTheft Auto, with direct IPAs; bring…",
+      "source": "portlibrary"
     },
     {
       "repo": "gmaxpwnage/mappy-rust",
@@ -3937,7 +3951,7 @@
       "description": "Unofficial Horizon iOS port",
       "stars": 2,
       "topics": [],
-      "pushed": "2026-11-03T08:12:30Z",
+      "pushed": "2026-12-16T13:05:49Z",
       "releaseTag": "ios-latest",
       "releaseDate": "2026-11-03T08:12:30Z",
       "macAsset": null,
@@ -4015,7 +4029,7 @@
     {
       "repo": "pablonolascoo/nfs-mw-2005-ps2-port",
       "description": "Native Mac port of Need for Speed: Most Wanted (2005, PS2) built from your own ISO: Swift + Metal engine with the original physics, AI, story and Lua scripts. Open source, no game data included. Port nativo para Mac de NFS Most Wanted.",
-      "stars": 4,
+      "stars": 5,
       "topics": [
         "apple-silicon",
         "decompilation",
@@ -4255,11 +4269,11 @@
       "releaseDate": "2026-10-24T10:04:44Z",
       "macAsset": "Clannad-mac.zip",
       "iosAsset": "Clannad-ios.ipa",
-      "source": "portlibrary",
       "game": "CLANNAD",
+      "displayName": "Clannad iOS",
       "console": "PC",
       "summary": "Play CLANNAD natively on iPhone and iPad: an unofficial port on the open-source siglus_rs engine that runs your own Steam copy.",
-      "displayName": "Clannad iOS"
+      "source": "portlibrary"
     },
     {
       "repo": "DevZer0D4Y/TheChoicerVoicer-iOS",
@@ -4271,11 +4285,11 @@
       "releaseDate": "2026-10-23T16:41:25Z",
       "macAsset": null,
       "iosAsset": "TheChoicerVoicer-iOS.ipa",
-      "source": "portlibrary",
       "game": "The Choicer Voicer",
+      "displayName": "The Choicer Voicer iOS",
       "console": "PC",
       "summary": "Play The Choicer Voicer on iPhone and iPad: an unofficial port that runs your own itch.io copy on a patched Godot engine with working microphone input.",
-      "displayName": "The Choicer Voicer iOS"
+      "source": "portlibrary"
     },
     {
       "repo": "djrobson5/bloodborne-for-macos",
@@ -4325,11 +4339,11 @@
       "releaseDate": "2026-10-21T23:11:12Z",
       "macAsset": "NFS-Most-Wanted-Native-Setup-v4.5-ios.dmg",
       "iosAsset": "NFSMWIOS-NGF.ipa",
-      "source": "portlibrary",
       "game": "Need for Speed: Most Wanted (PC Edition)",
+      "displayName": "nfsmw ios",
       "console": "PC",
       "summary": "Play Need for Speed: Most Wanted (2005) on iPhone from your own PC copy: the PC game statically recompiled for Apple chips with a Metal renderer.",
-      "displayName": "nfsmw ios"
+      "source": "portlibrary"
     },
     {
       "repo": "iagodemacedo/OpenPopTB-MacOS",
@@ -4478,11 +4492,11 @@
       "releaseDate": "2026-10-14T03:34:33Z",
       "macAsset": null,
       "iosAsset": "UnleashedRecompiled-iOS-0.1.0-unsigned.ipa",
-      "source": "portlibrary",
       "game": "Sonic Unleashed",
-      "summary": "Play Sonic Unleashed natively on iPhone and iPad. Compare 4 iOS builds of Unleashed Recompiled, the Xbox 360 game’s static recompilation, with direct IPAs.",
       "displayName": "unleashed recompiled ios",
-      "console": "Xbox 360"
+      "console": "Xbox 360",
+      "summary": "Play Sonic Unleashed natively on iPhone and iPad. Compare 4 iOS builds of Unleashed Recompiled, the Xbox 360 game’s static recompilation, with direct IPAs.",
+      "source": "portlibrary"
     },
     {
       "repo": "HAB3X/Crash-Twinsanity-Mac",
@@ -4637,11 +4651,11 @@
       "releaseDate": "2026-10-11T14:54:04Z",
       "macAsset": null,
       "iosAsset": "Halo-CE-iOS-unsigned.ipa",
-      "source": "portlibrary",
       "game": "Halo: Combat Evolved",
+      "displayName": "halo ce universal",
       "console": "Xbox",
       "summary": "Play Halo: Combat Evolved natively on iPhone and iPad. Compare 5 iOS ports of the Xbox game, including Halo CE iOS, VISR, ChupathingyCE and OpenCE for Apple.",
-      "displayName": "halo ce universal"
+      "source": "portlibrary"
     },
     {
       "repo": "channelramble/OpenCE-macOS",
@@ -4692,11 +4706,11 @@
       "releaseDate": "2026-10-07T20:53:57Z",
       "macAsset": null,
       "iosAsset": "openOMSI-v0.2.16-ios-arm64.ipa",
-      "source": "portlibrary",
       "game": "OMSI 2",
+      "displayName": "open OMSI ios",
       "console": "PC",
       "summary": "Drive OMSI 2 buses on iPhone and iPad with openOMSI iOS, an unofficial port of the Rust rewrite of the bus simulator, rendering with Metal.",
-      "displayName": "open OMSI ios"
+      "source": "portlibrary"
     },
     {
       "repo": "chrisjenkynw/iw4l-ios",
@@ -4722,11 +4736,11 @@
       "releaseDate": "2026-10-03T08:36:24Z",
       "macAsset": null,
       "iosAsset": "UnleashedRecomp.ipa",
-      "source": "portlibrary",
       "game": "Sonic Unleashed",
-      "summary": "Play Sonic Unleashed natively on iPhone and iPad. Compare 4 iOS builds of Unleashed Recompiled, the Xbox 360 game’s static recompilation, with direct IPAs.",
       "displayName": "Unleashed Recompi OS",
-      "console": "Xbox 360"
+      "console": "Xbox 360",
+      "summary": "Play Sonic Unleashed natively on iPhone and iPad. Compare 4 iOS builds of Unleashed Recompiled, the Xbox 360 game’s static recompilation, with direct IPAs.",
+      "source": "portlibrary"
     },
     {
       "repo": "Markos-Th09/UnleashedRecomp-iOS",
@@ -4799,7 +4813,7 @@
     {
       "repo": "JRickey/BattleShip",
       "description": "A smashin' port for PC, Mac, and Linux!",
-      "stars": 553,
+      "stars": 554,
       "topics": [],
       "pushed": "2026-12-16T03:47:10Z",
       "releaseTag": "v1.6",
@@ -4883,7 +4897,7 @@
     {
       "repo": "Zhes-20/R.E.P.O.E.V.R",
       "description": "Unofficial Android/iOS port for R.E.P.O. featuring Touch and Smartphone-VR modes. Requires original PC game files (REPO_Data) to play. Crossplay with Steam is supported via EVRMod!",
-      "stars": 44,
+      "stars": 45,
       "topics": [],
       "pushed": "2026-06-03T17:20:31Z",
       "releaseTag": "R.E.P.O.E.V.R.-1.0.0",
@@ -4915,7 +4929,7 @@
     {
       "repo": "Zelda64Recomp/Zelda64Recomp",
       "description": "Static recompilation of Majora's Mask (and soon Ocarina of Time) for PC (Windows/Linux/Mac)",
-      "stars": 7822,
+      "stars": 7823,
       "topics": [],
       "pushed": "2026-09-25T18:57:57Z",
       "releaseTag": "v1.2.2",
