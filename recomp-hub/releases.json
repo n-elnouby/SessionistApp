@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:00:32Z",
+  "updatedAt": "2026-12-17T22:03:38Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -808,6 +808,55 @@
     ],
     "artemnikonov/hpengine": [
       {
+        "tag": "v1.3.2",
+        "name": "HPEngine 1.3.2",
+        "date": "2026-12-17T18:44:00Z",
+        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.3.2",
+        "notes": "# HPEngine 1.3.2\n\n**All three games run lighter.**\n\n- All three games: the game's own work per logic tick is cheaper (measured on the Steam Deck: Prisoner of Azkaban about 15 % in the hubs, Chamber of Secrets and Philosopher's Stone about 5 to 10 %).\n- Prisoner of Azkaban: with smooth motion on, the game logic no longer drops to half rate when drawing is slow (#21).\n- Prisoner of Azkaban: character shadows cost less to draw and empty render passes are skipped (a small GPU saving).\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
+        "assets": [
+          {
+            "name": "HPEngine-Launcher-macOS.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-Launcher-macOS.zip",
+            "size": 108596767
+          },
+          {
+            "name": "HPEngine-Launcher-macOS.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-Launcher-macOS.zip.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-linux-x64.tar.gz",
+            "size": 99959248
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-linux-x64.tar.gz.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-osx-arm64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-osx-arm64.tar.gz",
+            "size": 45202210
+          },
+          {
+            "name": "HPEngine-osx-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-osx-x64.tar.gz",
+            "size": 48469428
+          },
+          {
+            "name": "HPEngine-win-x64.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-win-x64.zip",
+            "size": 100767617
+          },
+          {
+            "name": "HPEngine-win-x64.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-win-x64.zip.sig",
+            "size": 88
+          }
+        ]
+      },
+      {
         "tag": "v1.3.1",
         "name": "HPEngine 1.3.1",
         "date": "2026-12-17T09:03:02Z",
@@ -1048,55 +1097,6 @@
           {
             "name": "HPEngine-win-x64.zip.sig",
             "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.1/HPEngine-win-x64.zip.sig",
-            "size": 88
-          }
-        ]
-      },
-      {
-        "tag": "v1.2.0",
-        "name": "HPEngine 1.2.0",
-        "date": "2026-12-12T11:15:45Z",
-        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.2.0",
-        "notes": "New:\n\n- Anti-aliasing (MSAA) of the 3D world in Improved graphics: smooth edges at the device's highest supported level\n  (up to 8x, `[HPEngine] Msaa` in the ini; 1 turns it off). Original graphics stay single-sampled, as in the original.\n  Not original.\n- Chamber of Secrets: Move While Casting (Options → Controls, on by default): Harry keeps walking while he casts. Not\n  original.\n- Chamber of Secrets: Interface Size (Options, under Sound Volume), the same setting as in Philosopher's Stone. Not\n  original.\n\nFixed:\n\n- Chamber of Secrets: in Fred and George's shop, the d-pad and left stick now move between Yes and No.\n\nFaster: the Chamber of Secrets game tick takes less time (collision, name lookups and math paths), with the same\nresults as before.",
-        "assets": [
-          {
-            "name": "HPEngine-Launcher-macOS.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.0/HPEngine-Launcher-macOS.zip",
-            "size": 101529602
-          },
-          {
-            "name": "HPEngine-Launcher-macOS.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.0/HPEngine-Launcher-macOS.zip.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.0/HPEngine-linux-x64.tar.gz",
-            "size": 96327956
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.0/HPEngine-linux-x64.tar.gz.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-osx-arm64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.0/HPEngine-osx-arm64.tar.gz",
-            "size": 41876855
-          },
-          {
-            "name": "HPEngine-osx-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.0/HPEngine-osx-x64.tar.gz",
-            "size": 44895644
-          },
-          {
-            "name": "HPEngine-win-x64.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.0/HPEngine-win-x64.zip",
-            "size": 97227299
-          },
-          {
-            "name": "HPEngine-win-x64.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.0/HPEngine-win-x64.zip.sig",
             "size": 88
           }
         ]
@@ -3848,6 +3848,40 @@
     ],
     "chrissotraidis/padmint": [
       {
+        "tag": "v0.6.17",
+        "name": "PadMint 0.6.17",
+        "date": "2026-12-17T13:33:49Z",
+        "page": "https://github.com/chrissotraidis/padmint/releases/tag/v0.6.17",
+        "notes": "[Montezuma’s Return!](https://github.com/chrissotraidis/montezumasreturn) joins the builder and the iPhone and iPad library. On an **Apple Silicon Mac**, choose your own U.S. Windows retail V1.29W ISO and build a personal copy for Mac, iPhone and iPad, or Nintendo 64.\n\n- **Mac** — Open the app and select the same ISO.\n- **iPhone and iPad** — Sign and install the IPA, then import your ISO in Files.\n- **Nintendo 64** — The ZIP includes the full campaign and standalone Temple for emulators. **Physical N64 hardware is untested.** [Emulator settings](https://github.com/chrissotraidis/montezumasreturn/blob/main/docs/BUILD_AND_PLAY.md#which-file-for-which-emulator)\n\nExtract the builder ZIP for your computer into a new folder and open its launcher. The optional library app is PadMint 0.6.17, build 23. With this update, PaperPad uses **Tap Play to check** because the library can check only 25 apps automatically.\n\nThis update also fixes release asset lookup for explicit tags and refreshes KartPad’s fallback recipe. No game files are included. See `SHA256SUMS` to verify the downloads.",
+        "assets": [
+          {
+            "name": "PadMint-ios-unsigned.ipa",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.17/PadMint-ios-unsigned.ipa",
+            "size": 1137548
+          },
+          {
+            "name": "PadMint-linux.zip",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.17/PadMint-linux.zip",
+            "size": 4589417
+          },
+          {
+            "name": "PadMint-macos.zip",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.17/PadMint-macos.zip",
+            "size": 4589961
+          },
+          {
+            "name": "PadMint-windows.zip",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.17/PadMint-windows.zip",
+            "size": 15601139
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.17/SHA256SUMS",
+            "size": 345
+          }
+        ]
+      },
+      {
         "tag": "v0.6.16",
         "name": "PadMint 0.6.16",
         "date": "2026-12-11T14:51:41Z",
@@ -4016,144 +4050,110 @@
             "size": 345
           }
         ]
-      },
-      {
-        "tag": "v0.6.11",
-        "name": "PadMint 0.6.11 — SunPad on its new engine",
-        "date": "2026-11-28T11:08:50Z",
-        "page": "https://github.com/chrissotraidis/padmint/releases/tag/v0.6.11",
-        "notes": "PadMint 0.6.11 moves SunPad to its new engine.\n\n- **SunPad 0.4.0:** [Super Mario Sunshine on iPhone and iPad](https://github.com/chrissotraidis/sunpad/releases/tag/v0.4.0) now runs the game's decompilation as native code instead of a translated module. On an Apple Silicon Mac with Xcode and `brew install cmake ninja llvm`, choose SunPad and PadMint builds the engine and adds it to the published app. The disc is no longer read during the build: choose it in SunPad afterwards (••• → Game Data → Import or Reimport Game Data). Installing over SunPad 0.3 with the same signing setup keeps your saves and settings.\n- **SunPad needs a Mac for now:** Windows PCs and Linux list SunPad under *Needs Apple Silicon Mac*, and SunPad's Mac app is withdrawn until the new engine has one. Copies of SunPad 0.3 you already made keep working.\n\nDownload the ZIP for your computer, extract it into a new folder and open its launcher. Keep your existing game files, personal builds, caches and saves. The optional iPhone/iPad library is `PadMint-ios-unsigned.ipa` (build 17).\n\nSunPad's player check passed against its clean checkout before tagging and against the published release, with Apple's Python 3.9 and an empty PadMint folder. The copy PadMint built from the release installed over SunPad 0.4.0 on an iPad Pro 12.9-inch (6th generation), where a save migrated from 0.3.3 loaded at 30 FPS. The release files pass PadMint's audit and the private reference gate. The packaged Mac app starts natively and under Rosetta. The Python suite passes with three skips, and the catalog check reads every game's latest recipe. See `SHA256SUMS` for file hashes.",
-        "assets": [
-          {
-            "name": "PadMint-ios-unsigned.ipa",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.11/PadMint-ios-unsigned.ipa",
-            "size": 1106323
-          },
-          {
-            "name": "PadMint-linux.zip",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.11/PadMint-linux.zip",
-            "size": 4484969
-          },
-          {
-            "name": "PadMint-macos.zip",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.11/PadMint-macos.zip",
-            "size": 4485513
-          },
-          {
-            "name": "PadMint-windows.zip",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.11/PadMint-windows.zip",
-            "size": 15496691
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.11/SHA256SUMS",
-            "size": 345
-          }
-        ]
       }
     ],
     "chupathingyce/chupathingyce": [
       {
         "tag": "nightly",
-        "name": "Chupathingy 0.9.3-nightly.202612162233",
-        "date": "2026-12-16T23:50:24Z",
+        "name": "Chupathingy 0.9.3-nightly.202612171515",
+        "date": "2026-12-17T16:25:44Z",
         "page": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/nightly",
-        "notes": "ChupathingyCE 0.9.3-nightly.202612162233: a nightly build of main (fb33649e92e5b1664d9c02bf4f29dea1441aac43), for testing. It updates itself from the nightly channel (Settings, Updates); releases are the stable builds.\n\nupdates.json lists every file with its SHA-256, and updates.json.sig signs it; SHA256SUMS lists the same, unsigned.\n\nChupathingy is free software under the GNU GPL, version 3 or later, and comes with no warranty. The source of this build: https://github.com/ChupathingyCE/chupathingyce/tree/fb33649e92e5b1664d9c02bf4f29dea1441aac43",
+        "notes": "ChupathingyCE 0.9.3-nightly.202612171515: a nightly build of main (380e687fea7543639e67d5a78ba04790c1fe2f74), for testing. It updates itself from the nightly channel (Settings, Updates); releases are the stable builds.\n\nupdates.json lists every file with its SHA-256, and updates.json.sig signs it; SHA256SUMS lists the same, unsigned.\n\nChupathingy is free software under the GNU GPL, version 3 or later, and comes with no warranty. The source of this build: https://github.com/ChupathingyCE/chupathingyce/tree/380e687fea7543639e67d5a78ba04790c1fe2f74",
         "assets": [
           {
             "name": "chupathingyce-android64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-android64-debug.zip",
-            "size": 47814144
+            "size": 48223744
           },
           {
             "name": "chupathingyce-android64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-android64-release.zip",
-            "size": 46175375
+            "size": 46625935
           },
           {
             "name": "chupathingyce-freebsd64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-freebsd64-debug.zip",
-            "size": 105353512
+            "size": 106260656
           },
           {
             "name": "chupathingyce-freebsd64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-freebsd64-release.zip",
-            "size": 107580960
+            "size": 108755992
           },
           {
             "name": "chupathingyce-linux-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux-debug.zip",
-            "size": 80113840
+            "size": 80836516
           },
           {
             "name": "chupathingyce-linux-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux-release.zip",
-            "size": 84931092
+            "size": 85981892
           },
           {
             "name": "chupathingyce-linux64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-debug.zip",
-            "size": 94875729
+            "size": 95650721
           },
           {
             "name": "chupathingyce-linux64-release.AppImage",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-release.AppImage",
-            "size": 43252216
+            "size": 43653624
           },
           {
             "name": "chupathingyce-linux64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-release.zip",
-            "size": 93335913
+            "size": 94268721
           },
           {
             "name": "chupathingyce-macos-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-macos-debug.zip",
-            "size": 48867978
+            "size": 49096456
           },
           {
             "name": "chupathingyce-macos-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-macos-release.zip",
-            "size": 48800213
+            "size": 49026520
           },
           {
             "name": "chupathingyce-server-linux-arm64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-arm64.zip",
-            "size": 24266666
+            "size": 24549291
           },
           {
             "name": "chupathingyce-server-linux-x64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-x64.zip",
-            "size": 24498458
+            "size": 24786411
           },
           {
             "name": "chupathingyce-server-linux-x86.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-x86.zip",
-            "size": 24306466
+            "size": 24578907
           },
           {
             "name": "chupathingyce-server-windows-x64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-windows-x64.zip",
-            "size": 23954753
+            "size": 24202595
           },
           {
             "name": "chupathingyce-windows-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows-debug.zip",
-            "size": 35418193
+            "size": 35621969
           },
           {
             "name": "chupathingyce-windows-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows-release.zip",
-            "size": 37040721
+            "size": 37338705
           },
           {
             "name": "chupathingyce-windows64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows64-debug.zip",
-            "size": 44532152
+            "size": 44748216
           },
           {
             "name": "chupathingyce-windows64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows64-release.zip",
-            "size": 44437432
+            "size": 44701112
           },
           {
             "name": "SHA256SUMS",
@@ -7485,6 +7485,164 @@
     ],
     "ff-on-anything/xi-on-anything": [
       {
+        "tag": "v0.4.26",
+        "name": "XI on Anything 0.4.26",
+        "date": "2026-12-17T19:12:13Z",
+        "page": "https://github.com/ff-on-anything/xi-on-anything/releases/tag/v0.4.26",
+        "notes": "**macOS** (Apple silicon): paste into Terminal\n\n```bash\ncurl -fsSL https://raw.githubusercontent.com/ff-on-anything/xi-on-anything/main/install.sh | bash\n```\n\n**Windows**: download and run [XI-on-Anything-windows-x64-setup.exe](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Anything-windows-x64-setup.exe). If Windows says it protected your PC, click *More info*, then *Run anyway*.\n\n**Linux and the Steam Deck**: download [XI-on-Anything-linux-x86_64.AppImage](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Anything-linux-x86_64.AppImage) (or [the aarch64 one](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Anything-linux-aarch64.AppImage) for arm64), make it executable and run it.\n\nInstalled launchers update themselves. Built from commit `2571359136dc`.",
+        "assets": [
+          {
+            "name": "latest.json",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/latest.json",
+            "size": 2526
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/SHA256SUMS",
+            "size": 1219
+          },
+          {
+            "name": "XI-on-Anything-android-arm64.apk",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Anything-android-arm64.apk",
+            "size": 482082086
+          },
+          {
+            "name": "XI-on-Anything-android-arm64.apk.idsig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Anything-android-arm64.apk.idsig",
+            "size": 3807653
+          },
+          {
+            "name": "XI-on-Anything-ios.ipa",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Anything-ios.ipa",
+            "size": 142897019
+          },
+          {
+            "name": "XI-on-Anything-linux-aarch64.AppImage",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Anything-linux-aarch64.AppImage",
+            "size": 576969224
+          },
+          {
+            "name": "XI-on-Anything-linux-aarch64.AppImage.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Anything-linux-aarch64.AppImage.sig",
+            "size": 432
+          },
+          {
+            "name": "XI-on-Anything-linux-x86_64.AppImage",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Anything-linux-x86_64.AppImage",
+            "size": 592521720
+          },
+          {
+            "name": "XI-on-Anything-linux-x86_64.AppImage.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Anything-linux-x86_64.AppImage.sig",
+            "size": 428
+          },
+          {
+            "name": "XI-on-Anything-windows-x64-setup.exe",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Anything-windows-x64-setup.exe",
+            "size": 132425177
+          },
+          {
+            "name": "XI-on-Anything-windows-x64-setup.exe.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Anything-windows-x64-setup.exe.sig",
+            "size": 448
+          },
+          {
+            "name": "XI-on-Mac-macos-arm64.app.tar.gz",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Mac-macos-arm64.app.tar.gz",
+            "size": 240980163
+          },
+          {
+            "name": "XI-on-Mac-macos-arm64.app.tar.gz.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Mac-macos-arm64.app.tar.gz.sig",
+            "size": 424
+          },
+          {
+            "name": "XI-on-Mac-macos-arm64.zip",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Mac-macos-arm64.zip",
+            "size": 241930301
+          }
+        ]
+      },
+      {
+        "tag": "v0.4.25",
+        "name": "XI on Anything 0.4.25",
+        "date": "2026-12-17T16:50:49Z",
+        "page": "https://github.com/ff-on-anything/xi-on-anything/releases/tag/v0.4.25",
+        "notes": "**macOS** (Apple silicon): paste into Terminal\n\n```bash\ncurl -fsSL https://raw.githubusercontent.com/ff-on-anything/xi-on-anything/main/install.sh | bash\n```\n\n**Windows**: download and run [XI-on-Anything-windows-x64-setup.exe](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-windows-x64-setup.exe). If Windows says it protected your PC, click *More info*, then *Run anyway*.\n\n**Linux and the Steam Deck**: download [XI-on-Anything-linux-x86_64.AppImage](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-linux-x86_64.AppImage) (or [the aarch64 one](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-linux-aarch64.AppImage) for arm64), make it executable and run it.\n\nInstalled launchers update themselves. Built from commit `18314825cff3`.",
+        "assets": [
+          {
+            "name": "latest.json",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/latest.json",
+            "size": 2526
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/SHA256SUMS",
+            "size": 1219
+          },
+          {
+            "name": "XI-on-Anything-android-arm64.apk",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-android-arm64.apk",
+            "size": 482086182
+          },
+          {
+            "name": "XI-on-Anything-android-arm64.apk.idsig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-android-arm64.apk.idsig",
+            "size": 3807653
+          },
+          {
+            "name": "XI-on-Anything-ios.ipa",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-ios.ipa",
+            "size": 142895807
+          },
+          {
+            "name": "XI-on-Anything-linux-aarch64.AppImage",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-linux-aarch64.AppImage",
+            "size": 576969224
+          },
+          {
+            "name": "XI-on-Anything-linux-aarch64.AppImage.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-linux-aarch64.AppImage.sig",
+            "size": 432
+          },
+          {
+            "name": "XI-on-Anything-linux-x86_64.AppImage",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-linux-x86_64.AppImage",
+            "size": 592513528
+          },
+          {
+            "name": "XI-on-Anything-linux-x86_64.AppImage.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-linux-x86_64.AppImage.sig",
+            "size": 428
+          },
+          {
+            "name": "XI-on-Anything-windows-x64-setup.exe",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-windows-x64-setup.exe",
+            "size": 132442538
+          },
+          {
+            "name": "XI-on-Anything-windows-x64-setup.exe.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-windows-x64-setup.exe.sig",
+            "size": 448
+          },
+          {
+            "name": "XI-on-Mac-macos-arm64.app.tar.gz",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Mac-macos-arm64.app.tar.gz",
+            "size": 240981371
+          },
+          {
+            "name": "XI-on-Mac-macos-arm64.app.tar.gz.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Mac-macos-arm64.app.tar.gz.sig",
+            "size": 424
+          },
+          {
+            "name": "XI-on-Mac-macos-arm64.zip",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Mac-macos-arm64.zip",
+            "size": 241930968
+          }
+        ]
+      },
+      {
         "tag": "v0.4.24",
         "name": "XI on Anything 0.4.24",
         "date": "2026-12-17T08:31:22Z",
@@ -7797,164 +7955,6 @@
             "name": "XI-on-Mac-macos-arm64.zip",
             "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.20/XI-on-Mac-macos-arm64.zip",
             "size": 54432434
-          }
-        ]
-      },
-      {
-        "tag": "v0.4.19",
-        "name": "XI on Anything 0.4.19",
-        "date": "2026-12-13T04:58:27Z",
-        "page": "https://github.com/ff-on-anything/xi-on-anything/releases/tag/v0.4.19",
-        "notes": "**macOS** (Apple silicon): paste into Terminal\n\n```bash\ncurl -fsSL https://raw.githubusercontent.com/ff-on-anything/xi-on-anything/main/install.sh | bash\n```\n\n**Windows**: download and run [XI-on-Anything-windows-x64-setup.exe](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Anything-windows-x64-setup.exe). If Windows says it protected your PC, click *More info*, then *Run anyway*.\n\n**Linux and the Steam Deck**: download [XI-on-Anything-linux-x86_64.AppImage](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Anything-linux-x86_64.AppImage) (or [the aarch64 one](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Anything-linux-aarch64.AppImage) for arm64), make it executable and run it.\n\nInstalled launchers update themselves. Built from commit `07973fc04139`.",
-        "assets": [
-          {
-            "name": "latest.json",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/latest.json",
-            "size": 2526
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/SHA256SUMS",
-            "size": 1219
-          },
-          {
-            "name": "XI-on-Anything-android-arm64.apk",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Anything-android-arm64.apk",
-            "size": 94024381
-          },
-          {
-            "name": "XI-on-Anything-android-arm64.apk.idsig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Anything-android-arm64.apk.idsig",
-            "size": 752037
-          },
-          {
-            "name": "XI-on-Anything-ios.ipa",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Anything-ios.ipa",
-            "size": 51781669
-          },
-          {
-            "name": "XI-on-Anything-linux-aarch64.AppImage",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Anything-linux-aarch64.AppImage",
-            "size": 132078088
-          },
-          {
-            "name": "XI-on-Anything-linux-aarch64.AppImage.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Anything-linux-aarch64.AppImage.sig",
-            "size": 432
-          },
-          {
-            "name": "XI-on-Anything-linux-x86_64.AppImage",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Anything-linux-x86_64.AppImage",
-            "size": 134281720
-          },
-          {
-            "name": "XI-on-Anything-linux-x86_64.AppImage.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Anything-linux-x86_64.AppImage.sig",
-            "size": 428
-          },
-          {
-            "name": "XI-on-Anything-windows-x64-setup.exe",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Anything-windows-x64-setup.exe",
-            "size": 50741690
-          },
-          {
-            "name": "XI-on-Anything-windows-x64-setup.exe.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Anything-windows-x64-setup.exe.sig",
-            "size": 448
-          },
-          {
-            "name": "XI-on-Mac-macos-arm64.app.tar.gz",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Mac-macos-arm64.app.tar.gz",
-            "size": 53420593
-          },
-          {
-            "name": "XI-on-Mac-macos-arm64.app.tar.gz.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Mac-macos-arm64.app.tar.gz.sig",
-            "size": 424
-          },
-          {
-            "name": "XI-on-Mac-macos-arm64.zip",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.19/XI-on-Mac-macos-arm64.zip",
-            "size": 54361902
-          }
-        ]
-      },
-      {
-        "tag": "v0.4.18",
-        "name": "XI on Anything 0.4.18",
-        "date": "2026-12-12T20:57:27Z",
-        "page": "https://github.com/ff-on-anything/xi-on-anything/releases/tag/v0.4.18",
-        "notes": "**macOS** (Apple silicon): paste into Terminal\n\n```bash\ncurl -fsSL https://raw.githubusercontent.com/ff-on-anything/xi-on-anything/main/install.sh | bash\n```\n\n**Windows**: download and run [XI-on-Anything-windows-x64-setup.exe](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Anything-windows-x64-setup.exe). If Windows says it protected your PC, click *More info*, then *Run anyway*.\n\n**Linux and the Steam Deck**: download [XI-on-Anything-linux-x86_64.AppImage](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Anything-linux-x86_64.AppImage) (or [the aarch64 one](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Anything-linux-aarch64.AppImage) for arm64), make it executable and run it.\n\nInstalled launchers update themselves. Built from commit `8d7749df379e`.",
-        "assets": [
-          {
-            "name": "latest.json",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/latest.json",
-            "size": 2526
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/SHA256SUMS",
-            "size": 1219
-          },
-          {
-            "name": "XI-on-Anything-android-arm64.apk",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Anything-android-arm64.apk",
-            "size": 93692605
-          },
-          {
-            "name": "XI-on-Anything-android-arm64.apk.idsig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Anything-android-arm64.apk.idsig",
-            "size": 747941
-          },
-          {
-            "name": "XI-on-Anything-ios.ipa",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Anything-ios.ipa",
-            "size": 51442058
-          },
-          {
-            "name": "XI-on-Anything-linux-aarch64.AppImage",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Anything-linux-aarch64.AppImage",
-            "size": 131738120
-          },
-          {
-            "name": "XI-on-Anything-linux-aarch64.AppImage.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Anything-linux-aarch64.AppImage.sig",
-            "size": 432
-          },
-          {
-            "name": "XI-on-Anything-linux-x86_64.AppImage",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Anything-linux-x86_64.AppImage",
-            "size": 133945848
-          },
-          {
-            "name": "XI-on-Anything-linux-x86_64.AppImage.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Anything-linux-x86_64.AppImage.sig",
-            "size": 428
-          },
-          {
-            "name": "XI-on-Anything-windows-x64-setup.exe",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Anything-windows-x64-setup.exe",
-            "size": 50400362
-          },
-          {
-            "name": "XI-on-Anything-windows-x64-setup.exe.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Anything-windows-x64-setup.exe.sig",
-            "size": 448
-          },
-          {
-            "name": "XI-on-Mac-macos-arm64.app.tar.gz",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Mac-macos-arm64.app.tar.gz",
-            "size": 53071567
-          },
-          {
-            "name": "XI-on-Mac-macos-arm64.app.tar.gz.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Mac-macos-arm64.app.tar.gz.sig",
-            "size": 424
-          },
-          {
-            "name": "XI-on-Mac-macos-arm64.zip",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.18/XI-on-Mac-macos-arm64.zip",
-            "size": 54010616
           }
         ]
       }
@@ -12483,79 +12483,79 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-17T05:42:13Z",
+        "date": "2026-12-17T21:58:14Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/49983975126",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50164066390",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 13737535
+            "size": 13742482
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12662620
+            "size": 12668423
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23654030
+            "size": 23656107
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24160320
+            "size": 24158492
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2398920
+            "size": 2400140
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1107581
+            "size": 1046456
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3494304
+            "size": 3495585
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2432851
+            "size": 2433878
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4227937
+            "size": 4228876
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2254002
+            "size": 2254795
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20143246
+            "size": 20144379
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21418622
+            "size": 21419606
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1472420
+            "size": 1472927
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2317500
+            "size": 2320918
           },
           {
             "name": "isle-assets.zip",
@@ -12570,37 +12570,37 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3074768
+            "size": 3076228
           },
           {
             "name": "isle.cia",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-            "size": 2209216
+            "size": 2210240
           },
           {
             "name": "isle.nro",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.nro",
-            "size": 8846043
+            "size": 8850139
           },
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7211801
+            "size": 7212432
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/Isle_Portable-x86_64.AppImage",
-            "size": 31193592
+            "size": 31197688
           },
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2477072
+            "size": 2475056
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2697552
+            "size": 2702096
           }
         ]
       }
@@ -13314,36 +13314,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-17-ed0b58571868ceb80e1c5f0838e041c91f4f2ce7",
-        "name": "Pre-release-GR2port-2026-12-17-ed0b58571",
-        "date": "2026-12-17T06:28:13Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-17-ed0b58571868ceb80e1c5f0838e041c91f4f2ce7",
-        "notes": "Commit: [ed0b58571868ceb80e1c5f0838e041c91f4f2ce7](https://github.com/junminlee2004/GR2port/commit/ed0b58571868ceb80e1c5f0838e041c91f4f2ce7)",
+        "tag": "Pre-release-GR2port-2026-12-17-aaecd1e1be21bf0fd177705f62252c9ce946cb2b",
+        "name": "Pre-release-GR2port-2026-12-17-aaecd1e1b",
+        "date": "2026-12-17T20:06:08Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-17-aaecd1e1be21bf0fd177705f62252c9ce946cb2b",
+        "notes": "Commit: [aaecd1e1be21bf0fd177705f62252c9ce946cb2b](https://github.com/junminlee2004/GR2port/commit/aaecd1e1be21bf0fd177705f62252c9ce946cb2b)",
         "assets": [
           {
-            "name": "GR2port.build.ed0b5857.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-ed0b58571868ceb80e1c5f0838e041c91f4f2ce7/GR2port.build.ed0b5857.Android.zip",
-            "size": 104546691
+            "name": "GR2port.build.aaecd1e1.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-aaecd1e1be21bf0fd177705f62252c9ce946cb2b/GR2port.build.aaecd1e1.Android.zip",
+            "size": 104550241
           },
           {
-            "name": "GR2port.build.ed0b5857.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-ed0b58571868ceb80e1c5f0838e041c91f4f2ce7/GR2port.build.ed0b5857.Linux.ARM64.zip",
-            "size": 69502602
+            "name": "GR2port.build.aaecd1e1.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-aaecd1e1be21bf0fd177705f62252c9ce946cb2b/GR2port.build.aaecd1e1.Linux.ARM64.zip",
+            "size": 69512435
           },
           {
-            "name": "GR2port.build.ed0b5857.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-ed0b58571868ceb80e1c5f0838e041c91f4f2ce7/GR2port.build.ed0b5857.Linux.zip",
-            "size": 102002364
+            "name": "GR2port.build.aaecd1e1.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-aaecd1e1be21bf0fd177705f62252c9ce946cb2b/GR2port.build.aaecd1e1.Linux.zip",
+            "size": 101999085
           },
           {
-            "name": "GR2port.build.ed0b5857.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-ed0b58571868ceb80e1c5f0838e041c91f4f2ce7/GR2port.build.ed0b5857.macOS.zip",
-            "size": 74950443
+            "name": "GR2port.build.aaecd1e1.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-aaecd1e1be21bf0fd177705f62252c9ce946cb2b/GR2port.build.aaecd1e1.macOS.zip",
+            "size": 74955178
           },
           {
-            "name": "GR2port.build.ed0b5857.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-ed0b58571868ceb80e1c5f0838e041c91f4f2ce7/GR2port.build.ed0b5857.Windows.zip",
-            "size": 141016085
+            "name": "GR2port.build.aaecd1e1.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-aaecd1e1be21bf0fd177705f62252c9ce946cb2b/GR2port.build.aaecd1e1.Windows.zip",
+            "size": 141022998
           }
         ]
       },
@@ -15606,50 +15606,55 @@
     "matt-pulsipher/gt3-revisited": [
       {
         "tag": "nightly",
-        "name": "GT3 Revisited nightly 0.9.7-nightly.20261216",
-        "date": "2026-12-16T03:56:26Z",
+        "name": "GT3 Revisited nightly 0.9.7-nightly.20261217",
+        "date": "2026-12-17T16:16:14Z",
         "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.9.7-nightly.20261216**, made automatically from master as of 2026-12-16 08:00 UTC (11103df522527b30e47446c218a6400fd6c8bd9b) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.9.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.9.6\n- Release notes: 0.9.6 in full detail (4920d74)\n- Merge pull request #720 from matt-pulsipher/t3/notes-0.9.6-detail (cb5c9ae)\n- Faster CI and test runs: ccache, Ninja iOS, docs-only skip, parallel tests (6754651)\n- iOS: allow an unsigned build with another generator (CI's Ninja check) (9500788)\n- iOS: libtool's -no_warning_for_no_symbols only with the Xcode generator (687b7cc)\n- Merge pull request #723 from matt-pulsipher/t3/optimize-build-test-process (b916c7c)\n- The game's own file browser where the system's file window can't be used (f0726a3)\n- Linux arm64 VR package: gt3r-linux-arm64-vr.AppImage (fe4f70d)\n- Merge pull request #725 from matt-pulsipher/t3/steamframe-disc-browser (250c30b)\n- Android picked folders: list a texture pack's folder tree in linear time (ed00fc9)\n- Merge pull request #726 from matt-pulsipher/t3/saf-walk-fast (4bdb554)\n- Mod cars: brand and maker from the disc's cars of the named maker; sold at the brand's dealer, else the maker's (eb3f9ed)\n- Mod cars: an unknown maker name keeps the donor's maker, with a warning; prize cars from another mod (0472ce6)\n- Off-screen particles: the late items drawn at a fraction of the view's size (c44af6a)\n- Smoother lamp and sun occlusion; cars hide the sun; cut-outs let light through (2e3a398)\n- render: optional HDR/ICtCp tone mapping, GTAO/DoF/MBlur, PBR/48 lights/CSM, and 3D GPU fluid spray (6a1370a)\n- Merge pull request #728 from matt-pulsipher/t3/mod-car-brand-dealers (072db74)\n- Mod events: time limits, dirt tires and the shared entry-limit keys (GT4R #569) (9c5a7ec)\n- Mods screen: each mod's events, with what GT3 leaves out of them (GT4R #569) (3e3cea1)\n- Mod car makers: an apostrophe doesn't count when names are matched (6f7edc4)\n- Mod events: tires keeps no key apart from `tires = any` (7bed110)\n- Cinema passes on Metal: MSL for every cinema shader, built by compile_shaders.py (1e44445)\n- Merge pull request #731 from gtpdz/light-visibility (903b8dc)\n- Occluder: the cut-outs' alpha test thresholds from DrawOptions' defaults (ec78e5a)\n- gtm1: keep shell reflection lookup from grazing adjoining seams (579f50d)\n- Off-screen particles: fresh targets each frame; the passes they leave out drawn in the view (50ef680)\n- region_uv: skip border insets and keep unclamped gradients (GT4R #245) (9343446)\n- Tyre smoke: the course's puff blend (Env0 +0x918) from a game that supplies it (65cd0f8)\n- Cinema passes built in the background: no stall when a race starts with them on (07f4e19)\n- Cinema passes: comments in the project's voice (7ad6ff2)\n- Merge pull request #727 from matt-pulsipher/t3/mod-event-limits (da671b7)\n- Merge pull request #734 from matt-pulsipher/t3/mod-maker-apostrophe (42be7fd)\n- Merge pull request #729 from gtpdz/offscreen-particles (f263e3f)\n- Merge pull request #735 from matt-pulsipher/t3/smoke-course-blend (f7e823a)\n- Merge pull request #736 from matt-pulsipher/t3/occluder-alpha-thresholds (532985e)\n- Merge master into feat/cinema-replay (c6606bf)\n- GT3's races drawn with the optional rendering passes (9a7342a)\n- Replays: add keyframe snapshots, timeline scrubbing, and playback speed (809e47a)\n- Base: add signal-safe crash flight-recorder ring buffer (1d72643)\n- Merge pull request #724 from keylimesoda/feat/cinema-replay (273704d)\n- Cinema passes: each model's index buffer bound at its own size (3be76fc)\n- Merge pull request #739 from matt-pulsipher/t3/cinema-gt3 (8483f8a)\n- GpuModel: prepare a model...",
+        "notes": "Nightly build **0.9.7-nightly.20261217**, made automatically from master as of 2026-12-17 08:00 UTC (8707d75c6dd1d2166c830a3db1a9841e7380ea01) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.9.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.9.6\n- Release notes: 0.9.6 in full detail (4920d74)\n- Merge pull request #720 from matt-pulsipher/t3/notes-0.9.6-detail (cb5c9ae)\n- Faster CI and test runs: ccache, Ninja iOS, docs-only skip, parallel tests (6754651)\n- iOS: allow an unsigned build with another generator (CI's Ninja check) (9500788)\n- iOS: libtool's -no_warning_for_no_symbols only with the Xcode generator (687b7cc)\n- Merge pull request #723 from matt-pulsipher/t3/optimize-build-test-process (b916c7c)\n- The game's own file browser where the system's file window can't be used (f0726a3)\n- Linux arm64 VR package: gt3r-linux-arm64-vr.AppImage (fe4f70d)\n- Merge pull request #725 from matt-pulsipher/t3/steamframe-disc-browser (250c30b)\n- Android picked folders: list a texture pack's folder tree in linear time (ed00fc9)\n- Merge pull request #726 from matt-pulsipher/t3/saf-walk-fast (4bdb554)\n- Mod cars: brand and maker from the disc's cars of the named maker; sold at the brand's dealer, else the maker's (eb3f9ed)\n- Mod cars: an unknown maker name keeps the donor's maker, with a warning; prize cars from another mod (0472ce6)\n- Off-screen particles: the late items drawn at a fraction of the view's size (c44af6a)\n- Smoother lamp and sun occlusion; cars hide the sun; cut-outs let light through (2e3a398)\n- render: optional HDR/ICtCp tone mapping, GTAO/DoF/MBlur, PBR/48 lights/CSM, and 3D GPU fluid spray (6a1370a)\n- Merge pull request #728 from matt-pulsipher/t3/mod-car-brand-dealers (072db74)\n- Mod events: time limits, dirt tires and the shared entry-limit keys (GT4R #569) (9c5a7ec)\n- Mods screen: each mod's events, with what GT3 leaves out of them (GT4R #569) (3e3cea1)\n- Mod car makers: an apostrophe doesn't count when names are matched (6f7edc4)\n- Mod events: tires keeps no key apart from `tires = any` (7bed110)\n- Cinema passes on Metal: MSL for every cinema shader, built by compile_shaders.py (1e44445)\n- Merge pull request #731 from gtpdz/light-visibility (903b8dc)\n- Occluder: the cut-outs' alpha test thresholds from DrawOptions' defaults (ec78e5a)\n- gtm1: keep shell reflection lookup from grazing adjoining seams (579f50d)\n- Off-screen particles: fresh targets each frame; the passes they leave out drawn in the view (50ef680)\n- region_uv: skip border insets and keep unclamped gradients (GT4R #245) (9343446)\n- Tyre smoke: the course's puff blend (Env0 +0x918) from a game that supplies it (65cd0f8)\n- Cinema passes built in the background: no stall when a race starts with them on (07f4e19)\n- Cinema passes: comments in the project's voice (7ad6ff2)\n- Merge pull request #727 from matt-pulsipher/t3/mod-event-limits (da671b7)\n- Merge pull request #734 from matt-pulsipher/t3/mod-maker-apostrophe (42be7fd)\n- Merge pull request #729 from gtpdz/offscreen-particles (f263e3f)\n- Merge pull request #735 from matt-pulsipher/t3/smoke-course-blend (f7e823a)\n- Merge pull request #736 from matt-pulsipher/t3/occluder-alpha-thresholds (532985e)\n- Merge master into feat/cinema-replay (c6606bf)\n- GT3's races drawn with the optional rendering passes (9a7342a)\n- Replays: add keyframe snapshots, timeline scrubbing, and playback speed (809e47a)\n- Base: add signal-safe crash flight-recorder ring buffer (1d72643)\n- Merge pull request #724 from keylimesoda/feat/cinema-replay (273704d)\n- Cinema passes: each model's index buffer bound at its own size (3be76fc)\n- Merge pull request #739 from matt-pulsipher/t3/cinema-gt3 (8483f8a)\n- GpuModel: prepare a model...",
         "assets": [
           {
             "name": "gt3r-android.apk",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-android.apk",
-            "size": 35003573
+            "size": 36401077
           },
           {
             "name": "gt3r-linux-arm64-vr.AppImage",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-arm64-vr.AppImage",
-            "size": 14760456
+            "size": 15104520
           },
           {
             "name": "gt3r-linux-x86_64.tar.gz",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-x86_64.tar.gz",
-            "size": 15544353
+            "size": 15964859
           },
           {
             "name": "gt3r-macos-arm64.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-macos-arm64.zip",
-            "size": 11808120
+            "size": 12209702
           },
           {
             "name": "gt3r-quest.apk",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-quest.apk",
-            "size": 18533581
+            "size": 19205325
           },
           {
             "name": "gt3r-windows-x64-vr.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64-vr.zip",
-            "size": 12252349
+            "size": 12451646
           },
           {
             "name": "gt3r-windows-x64.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64.zip",
-            "size": 11343818
+            "size": 11543221
+          },
+          {
+            "name": "gt3r-x86_64.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-x86_64.AppImage",
+            "size": 15600120
           },
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/SHA256SUMS",
-            "size": 614
+            "size": 701
           }
         ]
       },
@@ -15877,50 +15882,55 @@
     "matt-pulsipher/gt4-revisited": [
       {
         "tag": "nightly",
-        "name": "GT4 Revisited nightly 0.2.2-nightly.20261216",
+        "name": "GT4 Revisited nightly 0.2.2-nightly.20261217",
         "date": "2026-12-03T10:58:39Z",
         "page": "https://github.com/matt-pulsipher/GT4-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.2.2-nightly.20261216**, made automatically from master (d677c5eefc31c34ac4c1ad077a558f4ddad1bddc) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.2.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.2.1\n- v20261212_1138 Extend GT Mode mod events to regional, Endurance, Rally and one-make lists (4c69df2)\n- v20261212_1138 Fix championship grid initialization and final Next button with fewer than six cars (645f46a)\n- Let a mod car's maker name a tuner so its dealer sells it among its complete cars (513f439)\n- Add clutch pedal and H-pattern controls (134a9f6)\n- Fix H-pattern shifter ownership (6939210)\n- Fix split-screen H-pattern ownership (bb74767)\n- Fix H-pattern test frame type (362d40d)\n- Expose clutch and H-pattern controls (672a791)\n- Match clutch sliders to GT4R menu API (19b3547)\n- Add clutch pedal HUD indicators (0c51685)\n- Add clutch gauge to alternate HUD (a405ef5)\n- Move clutch gauge under HUD speed readout (560d33a)\n- Center clutch gauge in alternate HUD (9dfd6cc)\n- v20261212_2142 Let mod car bodies animate GLB layers with the car's speed part slots (daf8451)\n- Race: the gap's car pictures made once as the race loads (2aa4895)\n- Menus: the held loading page fades out over the race's menus (13476a2)\n- Race: the start's camera dissolves into the race's view at its end (bdd3fea)\n- Race log: dynamic resolution's mean and lowest share beside the frame times; GT4R_DYNAMIC=1 keeps it in a scripted run (c8b79b8)\n- Allow Windows non-VR package-only workflow (2db87bb)\n- Release notes: 0.2.1 in full detail (3a349e6)\n- Merge pull request #588 from matt-pulsipher/t3/notes-0.2.1-detail (a4d9815)\n- Race: the cars' shadows in the original's colors, the lamps' as it chooses them (5c0e177)\n- Faster CI and test runs: ccache, Ninja iOS, docs-only skip, parallel tests (81d0a5a)\n- iOS: allow an unsigned build with another generator (CI's Ninja check) (c8b821a)\n- iOS: libtool's -no_warning_for_no_symbols only with the Xcode generator (4e4ac99)\n- iOS: an empty STATIC_LIBRARY_OPTIONS when the generator is not Xcode (911c367)\n- Merge pull request #594 from matt-pulsipher/t3/optimize-build-test-process (2a6fc4d)\n- The game's own file browser where the system's file window can't be used (a5cb9ea)\n- Linux arm64 VR package: gt4r-linux-arm64-vr.AppImage (805360d)\n- Race display: the rev counter's face by the engine's running rev limit (55bd533)\n- Merge pull request #598 from matt-pulsipher/t3/steamframe-gt3-gt4 (5d34dc7)\n- Merge pull request #586 from matt-pulsipher/t3/perf-dynamic-scale-log (51523da)\n- Race display: the rev counter's numbers from the car's set-up; the red zone and needles as the original draws them (e6f6492)\n- Stretch images to 16:9's check reads at most 400 pictures, through the host file functions (198ed2e)\n- Merge pull request #600 from matt-pulsipher/t3/optimize-mod-pack-loading (73e289b)\n- Clutch bar only with a clutch bound; Prologue's pedal monitor as on the disc (039a1be)\n- Clutch pedal let out: the clutch worked as without one; reverse gate keeps a button a button (5cc1c1c)\n- Merge pull request #589 from gtpdz/car-shadow-colors (c99de56)\n- Race display docs: the rev counter's numbers as the car's run-time state keeps them (f951705)\n- Merge pull request #580 from MrGarapablo/mod-glb-speed-parts (daa4f64)\n- Mod car speed part poses pair with the body's own levels when LODs are generated (#579) (8828613)\n- Mod events: Endurance's default base is the disc's first lap-based Endurance race; one-make events name the maker (#568) (47b25d1)\n- Put mod cars on their brand's dealer lists, as the disc's cars are (#571) (dbf1a03)\n- Race: a rolling start's opening shots dissolve into the player's view (#476) ...",
+        "notes": "Nightly build **0.2.2-nightly.20261217**, made automatically from master (0b6a3bd5debfafba81973155ccc9f227041e35a1) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.2.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.2.1\n- v20261212_1138 Extend GT Mode mod events to regional, Endurance, Rally and one-make lists (4c69df2)\n- v20261212_1138 Fix championship grid initialization and final Next button with fewer than six cars (645f46a)\n- Let a mod car's maker name a tuner so its dealer sells it among its complete cars (513f439)\n- Add clutch pedal and H-pattern controls (134a9f6)\n- Fix H-pattern shifter ownership (6939210)\n- Fix split-screen H-pattern ownership (bb74767)\n- Fix H-pattern test frame type (362d40d)\n- Expose clutch and H-pattern controls (672a791)\n- Match clutch sliders to GT4R menu API (19b3547)\n- Add clutch pedal HUD indicators (0c51685)\n- Add clutch gauge to alternate HUD (a405ef5)\n- Move clutch gauge under HUD speed readout (560d33a)\n- Center clutch gauge in alternate HUD (9dfd6cc)\n- v20261212_2142 Let mod car bodies animate GLB layers with the car's speed part slots (daf8451)\n- Race: the gap's car pictures made once as the race loads (2aa4895)\n- Menus: the held loading page fades out over the race's menus (13476a2)\n- Race: the start's camera dissolves into the race's view at its end (bdd3fea)\n- Race log: dynamic resolution's mean and lowest share beside the frame times; GT4R_DYNAMIC=1 keeps it in a scripted run (c8b79b8)\n- Allow Windows non-VR package-only workflow (2db87bb)\n- Release notes: 0.2.1 in full detail (3a349e6)\n- Merge pull request #588 from matt-pulsipher/t3/notes-0.2.1-detail (a4d9815)\n- Race: the cars' shadows in the original's colors, the lamps' as it chooses them (5c0e177)\n- Faster CI and test runs: ccache, Ninja iOS, docs-only skip, parallel tests (81d0a5a)\n- iOS: allow an unsigned build with another generator (CI's Ninja check) (c8b821a)\n- iOS: libtool's -no_warning_for_no_symbols only with the Xcode generator (4e4ac99)\n- iOS: an empty STATIC_LIBRARY_OPTIONS when the generator is not Xcode (911c367)\n- Merge pull request #594 from matt-pulsipher/t3/optimize-build-test-process (2a6fc4d)\n- The game's own file browser where the system's file window can't be used (a5cb9ea)\n- Linux arm64 VR package: gt4r-linux-arm64-vr.AppImage (805360d)\n- Race display: the rev counter's face by the engine's running rev limit (55bd533)\n- Merge pull request #598 from matt-pulsipher/t3/steamframe-gt3-gt4 (5d34dc7)\n- Merge pull request #586 from matt-pulsipher/t3/perf-dynamic-scale-log (51523da)\n- Race display: the rev counter's numbers from the car's set-up; the red zone and needles as the original draws them (e6f6492)\n- Stretch images to 16:9's check reads at most 400 pictures, through the host file functions (198ed2e)\n- Merge pull request #600 from matt-pulsipher/t3/optimize-mod-pack-loading (73e289b)\n- Clutch bar only with a clutch bound; Prologue's pedal monitor as on the disc (039a1be)\n- Clutch pedal let out: the clutch worked as without one; reverse gate keeps a button a button (5cc1c1c)\n- Merge pull request #589 from gtpdz/car-shadow-colors (c99de56)\n- Race display docs: the rev counter's numbers as the car's run-time state keeps them (f951705)\n- Merge pull request #580 from MrGarapablo/mod-glb-speed-parts (daa4f64)\n- Mod car speed part poses pair with the body's own levels when LODs are generated (#579) (8828613)\n- Mod events: Endurance's default base is the disc's first lap-based Endurance race; one-make events name the maker (#568) (47b25d1)\n- Put mod cars on their brand's dealer lists, as the disc's cars are (#571) (dbf1a03)\n- Race: a rolling start's opening shots dissolve into the player's view (#476) ...",
         "assets": [
           {
             "name": "gt4r-android.apk",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-android.apk",
-            "size": 53739133
+            "size": 54960717
           },
           {
             "name": "gt4r-linux-arm64-vr.AppImage",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-arm64-vr.AppImage",
-            "size": 22915592
+            "size": 23271944
+          },
+          {
+            "name": "gt4r-linux-x86_64.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.AppImage",
+            "size": 25197048
           },
           {
             "name": "gt4r-linux-x86_64.tar.gz",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.tar.gz",
-            "size": 25879589
+            "size": 26298890
           },
           {
             "name": "gt4r-macos-arm64.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-macos-arm64.zip",
-            "size": 19001872
+            "size": 19369165
           },
           {
             "name": "gt4r-quest.apk",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-quest.apk",
-            "size": 27445705
+            "size": 28035529
           },
           {
             "name": "gt4r-windows-x64-vr.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64-vr.zip",
-            "size": 15850822
+            "size": 16031174
           },
           {
             "name": "gt4r-windows-x64.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64.zip",
-            "size": 14934793
+            "size": 15114740
           },
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/SHA256SUMS",
-            "size": 614
+            "size": 707
           }
         ]
       },
@@ -17286,6 +17296,94 @@
     ],
     "misteralex95/xrecomp": [
       {
+        "tag": "xrecomp-v0.19.10",
+        "name": "XRecomp v0.19.10",
+        "date": "2026-12-17T18:19:50Z",
+        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-v0.19.10",
+        "notes": "# XRecomp 0.19.10\n\n<!-- Highlights: what changed, what works, known problems. Written by hand, kept across updates. -->\n\nOne change from a report sent from the app (XRECOMP-17).\n\n- **Closing a game from the recent apps is no longer counted as a failure (Xiaomi, HyperOS / MIUI)**: these systems\n  record a game swiped away from the recent apps (or cleared with the clear-all button) as an unnamed end, « reason\n  13 ». The app counted those runs as abnormal in its automatic reports, and a report about the last game came out as\n  an error. They now read « closed from recents », count as a normal exit, and a report you send about such a game is\n  marked as information, with its log as before. Crashes, « not responding », low-memory kills and the system's own\n  cleaning are still reported as they were.\n\nKnown: this does not change whether a game runs. Tested with unit tests, not on a device.\n\n## Changes\n\n<!-- release:changes start (generated from the commits; rewritten on every push to main) -->\n\n### Reports\n\n- a game swiped away from recents is the player's close (XRECOMP-17) (c11944f3)\n\n<!-- release:changes end -->\n\n---\n\nBuilt by CI from 0a364495. arm64-v8a, Android 11+. No game inside.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\n\n### Desktop\n\n- `*-macos-arm64.zip`: the XRecomp app for Macs with Apple silicon (macOS 14+) in the toolkit folder it drives.\n  Keep `XRecomp.app` inside that folder. It is not notarized: before the first launch, run\n  `xattr -dr com.apple.quarantine <the XRecomp folder>` in Terminal (otherwise macOS blocks the app, or\n  runs it from a copy that cannot see its toolkit). Setup lists the Homebrew packages and Python it needs.\n- `*-linux-x86_64.tar.gz`, `*-linux-arm64.tar.gz`: the toolkit for Linux, with its prebuilt runtime and the\n  GBA / PS1 / N64 players: `bash tools/linux/install_deps.sh`, then `./xrecomp prepare /path/to/game.iso`,\n  `./xrecomp play <game>` (docs/desktop/cli.md « Install »).\n- `*-windows-x86_64.zip` (experimental, Xbox games only): the toolkit for Windows 10/11 x86-64. Python 3 and\n  Visual Studio's Build Tools (C++), then `xrecomp.cmd prepare C:\\path\\to\\game.iso` and\n  `xrecomp.cmd play <game>` (docs/desktop/windows.md).\n\nNo game inside: you prepare your own games on your computer.",
+        "assets": [
+          {
+            "name": "ffmpeg-7.0.2.tar.xz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.10/ffmpeg-7.0.2.tar.xz",
+            "size": 10795332
+          },
+          {
+            "name": "xrecomp-v0.19.10-linux-arm64.tar.gz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.10/xrecomp-v0.19.10-linux-arm64.tar.gz",
+            "size": 28715554
+          },
+          {
+            "name": "xrecomp-v0.19.10-linux-arm64.tar.gz.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.10/xrecomp-v0.19.10-linux-arm64.tar.gz.sha256",
+            "size": 102
+          },
+          {
+            "name": "xrecomp-v0.19.10-linux-x86_64.tar.gz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.10/xrecomp-v0.19.10-linux-x86_64.tar.gz",
+            "size": 28839636
+          },
+          {
+            "name": "xrecomp-v0.19.10-linux-x86_64.tar.gz.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.10/xrecomp-v0.19.10-linux-x86_64.tar.gz.sha256",
+            "size": 103
+          },
+          {
+            "name": "xrecomp-v0.19.10-macos-arm64.zip",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.10/xrecomp-v0.19.10-macos-arm64.zip",
+            "size": 31381162
+          },
+          {
+            "name": "xrecomp-v0.19.10-macos-arm64.zip.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.10/xrecomp-v0.19.10-macos-arm64.zip.sha256",
+            "size": 99
+          },
+          {
+            "name": "xrecomp-v0.19.10-symbols.tar.gz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.10/xrecomp-v0.19.10-symbols.tar.gz",
+            "size": 46935873
+          },
+          {
+            "name": "xrecomp-v0.19.10-windows-x86_64.zip",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.10/xrecomp-v0.19.10-windows-x86_64.zip",
+            "size": 27171336
+          },
+          {
+            "name": "xrecomp-v0.19.10-windows-x86_64.zip.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.10/xrecomp-v0.19.10-windows-x86_64.zip.sha256",
+            "size": 102
+          },
+          {
+            "name": "xrecomp-v0.19.10.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.10/xrecomp-v0.19.10.apk",
+            "size": 59188479
+          },
+          {
+            "name": "xrecomp-v0.19.10.apk.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.10/xrecomp-v0.19.10.apk.sha256",
+            "size": 87
+          }
+        ]
+      },
+      {
+        "tag": "xrecomp-latest",
+        "name": "XRecomp, latest main (0a364495)",
+        "date": "2026-12-17T18:17:34Z",
+        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
+        "notes": "XRecomp for Android built by CI from main at 0a364495: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-0a364495.apk on the device, or adb install -r xrecomp-0a364495.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "assets": [
+          {
+            "name": "ffmpeg-7.0.2.tar.xz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/ffmpeg-7.0.2.tar.xz",
+            "size": 10795332
+          },
+          {
+            "name": "xrecomp-0a364495.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-0a364495.apk",
+            "size": 63502799
+          }
+        ]
+      },
+      {
         "tag": "xrecomp-v0.19.9",
         "name": "XRecomp v0.19.9",
         "date": "2026-12-16T20:10:11Z",
@@ -17424,25 +17522,6 @@
         ]
       },
       {
-        "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (71d49150)",
-        "date": "2026-12-16T19:23:10Z",
-        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at 71d49150: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-71d49150.apk on the device, or adb install -r xrecomp-71d49150.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
-        "assets": [
-          {
-            "name": "ffmpeg-7.0.2.tar.xz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/ffmpeg-7.0.2.tar.xz",
-            "size": 10795332
-          },
-          {
-            "name": "xrecomp-71d49150.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-71d49150.apk",
-            "size": 63502415
-          }
-        ]
-      },
-      {
         "tag": "xrecomp-v0.19.7",
         "name": "XRecomp v0.19.7",
         "date": "2026-12-14T18:54:42Z",
@@ -17576,75 +17655,6 @@
           {
             "name": "xrecomp-v0.19.6.apk.sha256",
             "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.6/xrecomp-v0.19.6.apk.sha256",
-            "size": 86
-          }
-        ]
-      },
-      {
-        "tag": "xrecomp-v0.19.5",
-        "name": "XRecomp v0.19.5",
-        "date": "2026-12-02T18:25:57Z",
-        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-v0.19.5",
-        "notes": "# XRecomp 0.19.5\n\n<!-- Highlights: what changed, what works, known problems. Written by hand, kept across updates. -->\n\nA fix from a failure report sent from the app since 0.19.4.\n\n- **Prepare on Android 11** (XRECOMP-12): every Prepare failed within a second with « PACK_INVALID: the pack made\n  is not usable ». The program Prepare is started with (`setsid`) behaves differently on Android 11 than on later\n  versions: the app took it for a Prepare that had ended, and stopped listening before it had begun. It is now\n  waited for. Android 12 and later were not affected.\n- **Clearer failures**: a Prepare that ends without a result and without a pack is reported as `NO_RESULT`, with\n  what was seen of it, not as an invalid pack; `PACK_INVALID` names the check that failed.\n\nKnown: this was found from the report's log and Android 11's sources, and not run on an Android 11 device;\nwhether a whole Prepare then completes there is not confirmed. The black screen of D3D8 4361 titles stays until\nXBA-349 is done.\n\n## Changes\n\n<!-- release:changes start (generated from the commits; rewritten on every push to main) -->\n\n### Prepare\n\n- it no longer ends before it starts on Android 11 (setsid -w); an exit without a result is not « PACK_INVALID » (87fb051e)\n\n<!-- release:changes end -->\n\n---\n\nBuilt by CI from 2127f534. arm64-v8a, Android 11+. No game inside.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\n\n### Desktop\n\n- `*-macos-arm64.zip`: the XRecomp app for Macs with Apple silicon (macOS 14+) in the toolkit folder it drives.\n  Keep `XRecomp.app` inside that folder. It is not notarized: before the first launch, run\n  `xattr -dr com.apple.quarantine <the XRecomp folder>` in Terminal (otherwise macOS blocks the app, or\n  runs it from a copy that cannot see its toolkit). Setup lists the Homebrew packages and Python it needs.\n- `*-linux-x86_64.tar.gz`, `*-linux-arm64.tar.gz`: the toolkit for Linux, with its prebuilt runtime and the\n  GBA / PS1 / N64 players: `bash tools/linux/install_deps.sh`, then `./xrecomp prepare /path/to/game.iso`,\n  `./xrecomp play <game>` (docs/desktop/cli.md « Install »).\n- `*-windows-x86_64.zip` (experimental, Xbox games only): the toolkit for Windows 10/11 x86-64. Python 3 and\n  Visual Studio's Build Tools (C++), then `xrecomp.cmd prepare C:\\path\\to\\game.iso` and\n  `xrecomp.cmd play <game>` (docs/desktop/windows.md).\n\nNo game inside: you prepare your own games on your computer.",
-        "assets": [
-          {
-            "name": "ffmpeg-7.0.2.tar.xz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.5/ffmpeg-7.0.2.tar.xz",
-            "size": 10795332
-          },
-          {
-            "name": "xrecomp-v0.19.5-linux-arm64.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.5/xrecomp-v0.19.5-linux-arm64.tar.gz",
-            "size": 28685209
-          },
-          {
-            "name": "xrecomp-v0.19.5-linux-arm64.tar.gz.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.5/xrecomp-v0.19.5-linux-arm64.tar.gz.sha256",
-            "size": 101
-          },
-          {
-            "name": "xrecomp-v0.19.5-linux-x86_64.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.5/xrecomp-v0.19.5-linux-x86_64.tar.gz",
-            "size": 28801411
-          },
-          {
-            "name": "xrecomp-v0.19.5-linux-x86_64.tar.gz.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.5/xrecomp-v0.19.5-linux-x86_64.tar.gz.sha256",
-            "size": 102
-          },
-          {
-            "name": "xrecomp-v0.19.5-macos-arm64.zip",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.5/xrecomp-v0.19.5-macos-arm64.zip",
-            "size": 31320092
-          },
-          {
-            "name": "xrecomp-v0.19.5-macos-arm64.zip.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.5/xrecomp-v0.19.5-macos-arm64.zip.sha256",
-            "size": 98
-          },
-          {
-            "name": "xrecomp-v0.19.5-symbols.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.5/xrecomp-v0.19.5-symbols.tar.gz",
-            "size": 46937003
-          },
-          {
-            "name": "xrecomp-v0.19.5-windows-x86_64.zip",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.5/xrecomp-v0.19.5-windows-x86_64.zip",
-            "size": 27131669
-          },
-          {
-            "name": "xrecomp-v0.19.5-windows-x86_64.zip.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.5/xrecomp-v0.19.5-windows-x86_64.zip.sha256",
-            "size": 101
-          },
-          {
-            "name": "xrecomp-v0.19.5.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.5/xrecomp-v0.19.5.apk",
-            "size": 59173907
-          },
-          {
-            "name": "xrecomp-v0.19.5.apk.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.5/xrecomp-v0.19.5.apk.sha256",
             "size": 86
           }
         ]
@@ -18936,6 +18946,109 @@
     ],
     "nsmbu-recomp/nsmbu-recomp": [
       {
+        "tag": "v0.16.0",
+        "name": "v0.16.0",
+        "date": "2026-12-17T21:56:01Z",
+        "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.16.0",
+        "notes": "## Changelog\n\nPress <kbd>L</kbd> for a debug dump, the Peach's Castle finale intro starts when you walk in, directed course boots use `--open` with `--save` only, the game no longer crashes mid-course on some actor updates, and Mali phones skip render-target mip chains that corrupted backgrounds after pipes (#77, #137).\n\n### New\n\n- **Press L for a debug dump.**\n  In a game window, <kbd>L</kbd> writes `debug.txt` in the logs folder next to `nsmbu.log`.\n  The file has scene, pack, course file, entrance, player state, UI, nearby actors, and recent log lines.\n  It also takes a screenshot.\n\n### Changed\n\n- **Frame rate settings label.** **Settings → Graphics → Frame rate** no longer says experimental.\n\n- **Noclip keeps Mario alive.**\n  With **Noclip** on, hits and pits do not kill Mario.\n  This is not **Super Star**.\n  There is no star music and no rainbow.\n\n- **`--open` takes only the course pack.** Use `--open 1-1` with `--save 2` or `--save 3` for the other Mario save files.\n  Forms like `1-1:2` on `--open` no longer work.\n\n### Fixed\n\n- **Peach's Castle finale intro (#77).**\n  Walking into the final arena now starts the Bowser intro cutscene instead of leaving Mario stuck before the fight.\n\n- **Mid-course crash.**\n  The game no longer stops with a crash while actors update during a course.\n  That includes a long finale session and chaining courses.\n\n- **Backgrounds after a pipe or a level finish on Mali (#137).**\n  On Mali GPUs, the game skips render-target mip chains that left backgrounds and terrain corrupted after a pipe exit or a level finish.\n  Set `NSMBU_NO_RT_MIPS=0` only when you need those chains for debugging.\n  A Mali phone retest is still open.",
+        "assets": [
+          {
+            "name": "NSMBU-v0.16.0-android-arm64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.0/NSMBU-v0.16.0-android-arm64.apk",
+            "size": 138479494
+          },
+          {
+            "name": "NSMBU-v0.16.0-android-x86_64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.0/NSMBU-v0.16.0-android-x86_64.apk",
+            "size": 141464499
+          },
+          {
+            "name": "NSMBU-v0.16.0-linux-aarch64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.0/NSMBU-v0.16.0-linux-aarch64.AppImage",
+            "size": 35605000
+          },
+          {
+            "name": "NSMBU-v0.16.0-linux-aarch64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.0/NSMBU-v0.16.0-linux-aarch64.zip",
+            "size": 47207222
+          },
+          {
+            "name": "NSMBU-v0.16.0-linux-x86_64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.0/NSMBU-v0.16.0-linux-x86_64.AppImage",
+            "size": 35654136
+          },
+          {
+            "name": "NSMBU-v0.16.0-linux-x86_64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.0/NSMBU-v0.16.0-linux-x86_64.zip",
+            "size": 46980054
+          },
+          {
+            "name": "NSMBU-v0.16.0-windows-arm64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.0/NSMBU-v0.16.0-windows-arm64.zip",
+            "size": 21712293
+          },
+          {
+            "name": "NSMBU-v0.16.0-windows-x86_64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.0/NSMBU-v0.16.0-windows-x86_64.zip",
+            "size": 23075004
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.0/SHA256SUMS.txt",
+            "size": 794
+          }
+        ]
+      },
+      {
+        "tag": "issue-137",
+        "name": "Test build issue-137 (7db2889, 2026-12-17)",
+        "date": "2026-12-17T18:55:38Z",
+        "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/issue-137",
+        "notes": "**Test build `issue-137` @ 7db2889: not a release.** It is a pre-release for trying one fix.\nIt does not replace the development build. Include the commit (7db2889) when you report a problem.\nThe latest release is on the Releases page.\n\n## Changelog\n\nPress <kbd>L</kbd> for a debug dump, the Peach's Castle finale intro starts when you walk in, directed course boots use `--open` with `--save` only, the game no longer crashes mid-course on some actor updates, Mali phones skip render-target mip chains that corrupted backgrounds after pipes (#137), and high-resolution course clouds keep smooth shadows (#77, #69).\n\n### New\n\n- **Press L for a debug dump.**\n  In a game window, <kbd>L</kbd> writes `debug.txt` in the logs folder next to `nsmbu.log`.\n  The file has scene, pack, course file, entrance, player state, UI, nearby actors, and recent log lines.\n  It also takes a screenshot.\n\n### Changed\n\n- **Frame rate settings label.** **Settings → Graphics → Frame rate** no longer says experimental.\n\n- **Noclip keeps Mario alive.**\n  With **Noclip** on, hits and pits do not kill Mario.\n  This is not **Super Star**.\n  There is no star music and no rainbow.\n\n- **`--open` takes only the course pack.** Use `--open 1-1` with `--save 2` or `--save 3` for the other Mario save files.\n  Forms like `1-1:2` on `--open` no longer work.\n\n### Fixed\n\n- **Peach's Castle finale intro (#77).**\n  Walking into the final arena now starts the Bowser intro cutscene instead of leaving Mario stuck before the fight.\n\n- **Mid-course crash.**\n  The game no longer stops with a crash while actors update during a course.\n  That includes a long finale session and chaining courses.\n\n- **Backgrounds after a pipe or a level finish on Mali (#137).**\n  On Mali GPUs, the game skips render-target mip chains that left backgrounds and terrain corrupted after a pipe exit or a level finish.\n  Set `NSMBU_NO_RT_MIPS=0` only when you need those chains for debugging.\n  A Mali phone retest is still open.\n\n- **Course cloud sampling above 720p (#69).**\n  At Internal resolution above 720p, soft-cloud BC samples use a stronger mip bias so atlas steps do not thicken into banding.\n  Scaled render targets report guest size to lighting math.\n  Those surfaces keep more color detail.",
+        "assets": [
+          {
+            "name": "NSMBU-v0.15.1-test.issue-137.7db28898-android-arm64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/issue-137/NSMBU-v0.15.1-test.issue-137.7db28898-android-arm64.apk",
+            "size": 138479554
+          },
+          {
+            "name": "NSMBU-v0.15.1-test.issue-137.7db28898-android-x86_64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/issue-137/NSMBU-v0.15.1-test.issue-137.7db28898-android-x86_64.apk",
+            "size": 141464571
+          },
+          {
+            "name": "NSMBU-v0.15.1-test.issue-137.7db28898-linux-aarch64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/issue-137/NSMBU-v0.15.1-test.issue-137.7db28898-linux-aarch64.AppImage",
+            "size": 35605000
+          },
+          {
+            "name": "NSMBU-v0.15.1-test.issue-137.7db28898-linux-aarch64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/issue-137/NSMBU-v0.15.1-test.issue-137.7db28898-linux-aarch64.zip",
+            "size": 47216094
+          },
+          {
+            "name": "NSMBU-v0.15.1-test.issue-137.7db28898-linux-x86_64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/issue-137/NSMBU-v0.15.1-test.issue-137.7db28898-linux-x86_64.AppImage",
+            "size": 35654136
+          },
+          {
+            "name": "NSMBU-v0.15.1-test.issue-137.7db28898-linux-x86_64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/issue-137/NSMBU-v0.15.1-test.issue-137.7db28898-linux-x86_64.zip",
+            "size": 46988939
+          },
+          {
+            "name": "NSMBU-v0.15.1-test.issue-137.7db28898-macos-arm64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/issue-137/NSMBU-v0.15.1-test.issue-137.7db28898-macos-arm64.zip",
+            "size": 5818196
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/issue-137/SHA256SUMS.txt",
+            "size": 861
+          }
+        ]
+      },
+      {
         "tag": "devel-build",
         "name": "Development build (main @ f44b4e3, 2026-12-17)",
         "date": "2026-12-17T08:44:40Z",
@@ -19152,124 +19265,6 @@
           {
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.14.0/SHA256SUMS.txt",
-            "size": 890
-          }
-        ]
-      },
-      {
-        "tag": "v0.13.3",
-        "name": "v0.13.3",
-        "date": "2026-12-10T21:28:48Z",
-        "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.13.3",
-        "notes": "## Changelog\n\n### Changed\n\n- The game log records the pace about every 5 seconds. The line has swaps per second, logic steps per second, the slowest swap, and how many swaps were slow.\n- A swap that is much slower than the recent pace writes one line. The log writes at most one of those lines each second.\n\n### Fixed\n\n- The world map is faster again. It slowed down in 0.13.0 because every graphics command did extra work (#125).\n- The game log no longer writes a block of null bytes that hides the later lines (#125).\n- On a GPU with no depth clamp, the game draws the picture after the first cinematic (#124).\n- File select no longer crashes when a content mod leaves out a menu part (#126).",
-        "assets": [
-          {
-            "name": "NSMBU-v0.13.3-android-arm64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.3/NSMBU-v0.13.3-android-arm64.apk",
-            "size": 138202810
-          },
-          {
-            "name": "NSMBU-v0.13.3-android-x86_64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.3/NSMBU-v0.13.3-android-x86_64.apk",
-            "size": 141190903
-          },
-          {
-            "name": "NSMBU-v0.13.3-linux-aarch64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.3/NSMBU-v0.13.3-linux-aarch64.AppImage",
-            "size": 34142728
-          },
-          {
-            "name": "NSMBU-v0.13.3-linux-aarch64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.3/NSMBU-v0.13.3-linux-aarch64.zip",
-            "size": 45281526
-          },
-          {
-            "name": "NSMBU-v0.13.3-linux-x86_64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.3/NSMBU-v0.13.3-linux-x86_64.AppImage",
-            "size": 34220536
-          },
-          {
-            "name": "NSMBU-v0.13.3-linux-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.3/NSMBU-v0.13.3-linux-x86_64.zip",
-            "size": 45101416
-          },
-          {
-            "name": "NSMBU-v0.13.3-macos-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.3/NSMBU-v0.13.3-macos-arm64.zip",
-            "size": 5668518
-          },
-          {
-            "name": "NSMBU-v0.13.3-windows-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.3/NSMBU-v0.13.3-windows-arm64.zip",
-            "size": 21412083
-          },
-          {
-            "name": "NSMBU-v0.13.3-windows-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.3/NSMBU-v0.13.3-windows-x86_64.zip",
-            "size": 22770591
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.3/SHA256SUMS.txt",
-            "size": 890
-          }
-        ]
-      },
-      {
-        "tag": "v0.13.2",
-        "name": "v0.13.2",
-        "date": "2026-12-10T01:50:48Z",
-        "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.13.2",
-        "notes": "## Changelog\n\n### Added\n\n- Settings shows the recomp version and game region and version above the tabs (for example `0.13.2 USA 1.3.0`).\n- Setup can skip shader precompile. Leave \"Compile shaders before you play\" off, or choose Skip while that step runs. The game compiles a shader the first time a scene needs it.\n- In Recomp Launcher, turn on \"Skip shader precompile\" before setup. The launcher setup screen has no Skip button (#123).\n\n### Changed\n\n- The window title is only the game name. Version and region details are in Settings.\n- Display settings choose the performance readout: Off, FPS, or Full.\n  Shader recompile time is no longer measured or shown.\n- Settings, Debug, Logs can record performance, graphics, input, audio, or stalls.\n  These logs slow the game and the log file grows quickly. Turn the box off after you save the log.\n- The log lists every saved setting when the game starts. The log records each later change.\n\n### Fixed\n\n- Shader precompile finishes, and setup continues. It no longer stops or closes when that step ends.\n- Shader precompile counts the shaders for this computer first, then compiles that number. The bar shows how many of that count are done. The step ends if that count stops moving, or if the game stops responding. On Android, the bar uses that same count (#123).\n- On Android, shader precompile is the last setup step. The setup progress screen stays up, and the game stays hidden. The bar is a normal progress bar, and the count is the shaders saved for this device. Gamepad and stick input do not reach the game during that step.\n- On Android, Settings shows the recomp and game version on the same row as the close button, on the right, the same as on desktop. The tabs start on the next row.\n- On Linux, the TV window no longer stays black when it opens without keyboard focus.\n- Above 720p, the TV picture shows. The higher-detail TV target no longer stops the frame.\n- The game no longer hangs or closes after a graphics copy fails during a course, including the Ludwig airship boss (#110).\n- Above 720p, cloud shadows stay smooth. The TV picture keeps more color detail for those surfaces (#69).\n- Setup downloads the compiler again when a saved copy has no compiler program.\n  If that program is still missing, the error names it (#113, #121).\n- On Windows, setup continues past the start of translation when RecompLauncher starts it (#116).",
-        "assets": [
-          {
-            "name": "NSMBU-v0.13.2-android-arm64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.2/NSMBU-v0.13.2-android-arm64.apk",
-            "size": 138198274
-          },
-          {
-            "name": "NSMBU-v0.13.2-android-x86_64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.2/NSMBU-v0.13.2-android-x86_64.apk",
-            "size": 141185027
-          },
-          {
-            "name": "NSMBU-v0.13.2-linux-aarch64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.2/NSMBU-v0.13.2-linux-aarch64.AppImage",
-            "size": 34134536
-          },
-          {
-            "name": "NSMBU-v0.13.2-linux-aarch64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.2/NSMBU-v0.13.2-linux-aarch64.zip",
-            "size": 45267319
-          },
-          {
-            "name": "NSMBU-v0.13.2-linux-x86_64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.2/NSMBU-v0.13.2-linux-x86_64.AppImage",
-            "size": 34204152
-          },
-          {
-            "name": "NSMBU-v0.13.2-linux-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.2/NSMBU-v0.13.2-linux-x86_64.zip",
-            "size": 45091879
-          },
-          {
-            "name": "NSMBU-v0.13.2-macos-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.2/NSMBU-v0.13.2-macos-arm64.zip",
-            "size": 5664928
-          },
-          {
-            "name": "NSMBU-v0.13.2-windows-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.2/NSMBU-v0.13.2-windows-arm64.zip",
-            "size": 21406614
-          },
-          {
-            "name": "NSMBU-v0.13.2-windows-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.2/NSMBU-v0.13.2-windows-x86_64.zip",
-            "size": 22765333
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.13.2/SHA256SUMS.txt",
             "size": 890
           }
         ]
@@ -24715,11 +24710,6 @@
         "notes": "Older automatic builds. The newest build of each platform is on [Realtime builds](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime).\n\n- Windows: the last 30 builds, `SHPC_rt-<version>.zip`. The launcher's **Build Settings → Realtime updates** can roll back to any of them for you.\n- Linux, macOS, iOS, Android: the last 15 builds of each, named `<platform>_<date>-<commit>`.\n\nThese are untested builds. Back up `gamedata/save` before going back to an older one.",
         "assets": [
           {
-            "name": "SHPC-linux-x64_2026.12.12-9fcd5312b.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.12-9fcd5312b.tar.gz",
-            "size": 28790352
-          },
-          {
             "name": "SHPC-linux-x64_2026.12.13-156cb699e.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.13-156cb699e.tar.gz",
             "size": 28825043
@@ -24738,11 +24728,6 @@
             "name": "SHPC-linux-x64_2026.12.13-d9d6e7d0d.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.13-d9d6e7d0d.tar.gz",
             "size": 28825037
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.13-e18064575.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.13-e18064575.tar.gz",
-            "size": 28790508
           },
           {
             "name": "SHPC-linux-x64_2026.12.14-af7578aea.tar.gz",
@@ -24790,9 +24775,14 @@
             "size": 28848067
           },
           {
-            "name": "SHPC-macos-arm64_2026.12.12-9fcd5312b.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.12-9fcd5312b.zip",
-            "size": 15073007
+            "name": "SHPC-linux-x64_2026.12.17-959938307.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-959938307.tar.gz",
+            "size": 28821864
+          },
+          {
+            "name": "SHPC-linux-x64_2026.12.17-d39f5e0ce.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-d39f5e0ce.tar.gz",
+            "size": 28822174
           },
           {
             "name": "SHPC-macos-arm64_2026.12.13-156cb699e.zip",
@@ -24813,11 +24803,6 @@
             "name": "SHPC-macos-arm64_2026.12.13-d9d6e7d0d.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.13-d9d6e7d0d.zip",
             "size": 15086573
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.13-e18064575.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.13-e18064575.zip",
-            "size": 15073111
           },
           {
             "name": "SHPC-macos-arm64_2026.12.14-af7578aea.zip",
@@ -24865,24 +24850,14 @@
             "size": 15088618
           },
           {
-            "name": "SHPC_rt-2026.11.27.5.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.11.27.5.zip",
-            "size": 39014676
+            "name": "SHPC-macos-arm64_2026.12.17-959938307.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-959938307.zip",
+            "size": 15064041
           },
           {
-            "name": "SHPC_rt-2026.11.27.6.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.11.27.6.zip",
-            "size": 39022049
-          },
-          {
-            "name": "SHPC_rt-2026.11.27.7.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.11.27.7.zip",
-            "size": 39019256
-          },
-          {
-            "name": "SHPC_rt-2026.11.27.8.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.11.27.8.zip",
-            "size": 39023497
+            "name": "SHPC-macos-arm64_2026.12.17-d39f5e0ce.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-d39f5e0ce.zip",
+            "size": 15064051
           },
           {
             "name": "SHPC_rt-2026.11.30.1.zip",
@@ -25015,14 +24990,24 @@
             "size": 46292445
           },
           {
-            "name": "SilentHill-android_2026.12.10-9233608ec.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.10-9233608ec.apk",
-            "size": 15429682
+            "name": "SHPC_rt-2026.12.17.2.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.2.zip",
+            "size": 46272094
           },
           {
-            "name": "SilentHill-android_2026.12.13-013b5ae06.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.13-013b5ae06.apk",
-            "size": 15434621
+            "name": "SHPC_rt-2026.12.17.3.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.3.zip",
+            "size": 46272137
+          },
+          {
+            "name": "SHPC_rt-2026.12.17.4.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.4.zip",
+            "size": 46272123
+          },
+          {
+            "name": "SHPC_rt-2026.12.17.5.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.5.zip",
+            "size": 46272857
           },
           {
             "name": "SilentHill-android_2026.12.13-16a28e6a5.apk",
@@ -25090,19 +25075,19 @@
             "size": 15500082
           },
           {
-            "name": "SilentHill-ios-unsigned_2026.12.10-54534450a.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.10-54534450a.ipa",
-            "size": 9003134
+            "name": "SilentHill-android_2026.12.17-041cd4e71.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.17-041cd4e71.apk",
+            "size": 15481666
+          },
+          {
+            "name": "SilentHill-android_2026.12.17-858915b78.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.17-858915b78.apk",
+            "size": 15481808
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.13-18bd4bbbc.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-18bd4bbbc.ipa",
             "size": 9031342
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.13-41e5afb99.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-41e5afb99.ipa",
-            "size": 9015044
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.13-6a386efce.ipa",
@@ -25163,6 +25148,16 @@
             "name": "SilentHill-ios-unsigned_2026.12.16-72950440a.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.16-72950440a.ipa",
             "size": 9035621
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2026.12.17-572620d23.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-572620d23.ipa",
+            "size": 9009365
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2026.12.17-58dc3969d.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-58dc3969d.ipa",
+            "size": 9009408
           }
         ]
       },
@@ -25171,47 +25166,47 @@
         "name": "Realtime builds (every push)",
         "date": "2026-10-25T07:20:45Z",
         "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/realtime",
-        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.17.1** (`8bdef0d45`, 2026-12-17 11:51:53 UTC)\n- Windows: [SHPC_rt-2026.12.17.1.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.1.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
+        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.17.5** (`4f2e01bd3`, 2026-12-17 21:20:11 UTC)\n- Windows: [SHPC_rt-2026.12.17.5.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.5.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
         "assets": [
           {
             "name": "altstore-source.json",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json",
-            "size": 1479
+            "size": 1499
           },
           {
             "name": "CHANGELOG_REALTIME.md",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/CHANGELOG_REALTIME.md",
-            "size": 28791
+            "size": 30364
           },
           {
             "name": "realtime.json",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/realtime.json",
-            "size": 793731
+            "size": 865886
           },
           {
             "name": "SHPC-linux-x64.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-linux-x64.tar.gz",
-            "size": 28848067
+            "size": 28821864
           },
           {
             "name": "SHPC-macos-arm64.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-macos-arm64.zip",
-            "size": 15088618
+            "size": 15064041
           },
           {
-            "name": "SHPC_rt-2026.12.17.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.17.1.zip",
-            "size": 46292445
+            "name": "SHPC_rt-2026.12.17.5.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.17.5.zip",
+            "size": 46272857
           },
           {
             "name": "SilentHill-android.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-android.apk",
-            "size": 15500082
+            "size": 15481666
           },
           {
             "name": "SilentHill-ios-unsigned.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-ios-unsigned.ipa",
-            "size": 9035621
+            "size": 9009408
           }
         ]
       }
@@ -25336,11 +25331,6 @@
         "notes": "Older automatic builds. The newest build of each platform is on [Realtime builds](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime).\n\n- Windows: the last 30 builds, `SHPC_rt-<version>.zip`. The launcher's **Build Settings → Realtime updates** can roll back to any of them for you.\n- Linux, macOS, iOS, Android: the last 15 builds of each, named `<platform>_<date>-<commit>`.\n\nThese are untested builds. Back up `gamedata/save` before going back to an older one.",
         "assets": [
           {
-            "name": "SHPC-linux-x64_2026.12.12-9fcd5312b.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.12-9fcd5312b.tar.gz",
-            "size": 28790352
-          },
-          {
             "name": "SHPC-linux-x64_2026.12.13-156cb699e.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.13-156cb699e.tar.gz",
             "size": 28825043
@@ -25359,11 +25349,6 @@
             "name": "SHPC-linux-x64_2026.12.13-d9d6e7d0d.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.13-d9d6e7d0d.tar.gz",
             "size": 28825037
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.13-e18064575.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.13-e18064575.tar.gz",
-            "size": 28790508
           },
           {
             "name": "SHPC-linux-x64_2026.12.14-af7578aea.tar.gz",
@@ -25411,9 +25396,14 @@
             "size": 28848067
           },
           {
-            "name": "SHPC-macos-arm64_2026.12.12-9fcd5312b.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.12-9fcd5312b.zip",
-            "size": 15073007
+            "name": "SHPC-linux-x64_2026.12.17-959938307.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-959938307.tar.gz",
+            "size": 28821864
+          },
+          {
+            "name": "SHPC-linux-x64_2026.12.17-d39f5e0ce.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-d39f5e0ce.tar.gz",
+            "size": 28822174
           },
           {
             "name": "SHPC-macos-arm64_2026.12.13-156cb699e.zip",
@@ -25434,11 +25424,6 @@
             "name": "SHPC-macos-arm64_2026.12.13-d9d6e7d0d.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.13-d9d6e7d0d.zip",
             "size": 15086573
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.13-e18064575.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.13-e18064575.zip",
-            "size": 15073111
           },
           {
             "name": "SHPC-macos-arm64_2026.12.14-af7578aea.zip",
@@ -25486,24 +25471,14 @@
             "size": 15088618
           },
           {
-            "name": "SHPC_rt-2026.11.27.5.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.11.27.5.zip",
-            "size": 39014676
+            "name": "SHPC-macos-arm64_2026.12.17-959938307.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-959938307.zip",
+            "size": 15064041
           },
           {
-            "name": "SHPC_rt-2026.11.27.6.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.11.27.6.zip",
-            "size": 39022049
-          },
-          {
-            "name": "SHPC_rt-2026.11.27.7.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.11.27.7.zip",
-            "size": 39019256
-          },
-          {
-            "name": "SHPC_rt-2026.11.27.8.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.11.27.8.zip",
-            "size": 39023497
+            "name": "SHPC-macos-arm64_2026.12.17-d39f5e0ce.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-d39f5e0ce.zip",
+            "size": 15064051
           },
           {
             "name": "SHPC_rt-2026.11.30.1.zip",
@@ -25636,14 +25611,24 @@
             "size": 46292445
           },
           {
-            "name": "SilentHill-android_2026.12.10-9233608ec.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.10-9233608ec.apk",
-            "size": 15429682
+            "name": "SHPC_rt-2026.12.17.2.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.2.zip",
+            "size": 46272094
           },
           {
-            "name": "SilentHill-android_2026.12.13-013b5ae06.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.13-013b5ae06.apk",
-            "size": 15434621
+            "name": "SHPC_rt-2026.12.17.3.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.3.zip",
+            "size": 46272137
+          },
+          {
+            "name": "SHPC_rt-2026.12.17.4.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.4.zip",
+            "size": 46272123
+          },
+          {
+            "name": "SHPC_rt-2026.12.17.5.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.5.zip",
+            "size": 46272857
           },
           {
             "name": "SilentHill-android_2026.12.13-16a28e6a5.apk",
@@ -25711,19 +25696,19 @@
             "size": 15500082
           },
           {
-            "name": "SilentHill-ios-unsigned_2026.12.10-54534450a.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.10-54534450a.ipa",
-            "size": 9003134
+            "name": "SilentHill-android_2026.12.17-041cd4e71.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.17-041cd4e71.apk",
+            "size": 15481666
+          },
+          {
+            "name": "SilentHill-android_2026.12.17-858915b78.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.17-858915b78.apk",
+            "size": 15481808
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.13-18bd4bbbc.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-18bd4bbbc.ipa",
             "size": 9031342
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.13-41e5afb99.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-41e5afb99.ipa",
-            "size": 9015044
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.13-6a386efce.ipa",
@@ -25784,6 +25769,16 @@
             "name": "SilentHill-ios-unsigned_2026.12.16-72950440a.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.16-72950440a.ipa",
             "size": 9035621
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2026.12.17-572620d23.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-572620d23.ipa",
+            "size": 9009365
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2026.12.17-58dc3969d.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-58dc3969d.ipa",
+            "size": 9009408
           }
         ]
       },
@@ -25792,47 +25787,47 @@
         "name": "Realtime builds (every push)",
         "date": "2026-10-25T07:20:45Z",
         "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/realtime",
-        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.17.1** (`8bdef0d45`, 2026-12-17 11:51:53 UTC)\n- Windows: [SHPC_rt-2026.12.17.1.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.1.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
+        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.17.5** (`4f2e01bd3`, 2026-12-17 21:20:11 UTC)\n- Windows: [SHPC_rt-2026.12.17.5.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.5.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
         "assets": [
           {
             "name": "altstore-source.json",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json",
-            "size": 1479
+            "size": 1499
           },
           {
             "name": "CHANGELOG_REALTIME.md",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/CHANGELOG_REALTIME.md",
-            "size": 28791
+            "size": 30364
           },
           {
             "name": "realtime.json",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/realtime.json",
-            "size": 793731
+            "size": 865886
           },
           {
             "name": "SHPC-linux-x64.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-linux-x64.tar.gz",
-            "size": 28848067
+            "size": 28821864
           },
           {
             "name": "SHPC-macos-arm64.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-macos-arm64.zip",
-            "size": 15088618
+            "size": 15064041
           },
           {
-            "name": "SHPC_rt-2026.12.17.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.17.1.zip",
-            "size": 46292445
+            "name": "SHPC_rt-2026.12.17.5.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.17.5.zip",
+            "size": 46272857
           },
           {
             "name": "SilentHill-android.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-android.apk",
-            "size": 15500082
+            "size": 15481666
           },
           {
             "name": "SilentHill-ios-unsigned.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-ios-unsigned.ipa",
-            "size": 9035621
+            "size": 9009408
           }
         ]
       }
@@ -32241,6 +32236,84 @@
     ],
     "yuutatsubasa/chaotixrecompiled": [
       {
+        "tag": "v0.18.2",
+        "name": "0.18.2",
+        "date": "2026-12-17T19:44:57Z",
+        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.18.2",
+        "notes": "- The SPEED SHOES cheat no longer stops the game (issue #216). In AMAZING\n  ARENA 1 with PARTNER SOLO it froze two seconds in; it now finds the\n  characters wherever the level puts them, so it also really speeds you up\n  in every level.\n\n\nDownloads: Windows (zip), Android (APK; armeabi-v7a for older 32-bit phones), Linux (tar.gz), macOS (Apple Silicon zip), iOS (ipa, sideload). You need your own Knuckles' Chaotix (32X) ROM.",
+        "assets": [
+          {
+            "name": "ChaotixRecompiled-0.18.2-android-armeabi-v7a.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.2/ChaotixRecompiled-0.18.2-android-armeabi-v7a.apk",
+            "size": 12708065
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.2-android.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.2/ChaotixRecompiled-0.18.2-android.apk",
+            "size": 34734812
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.2-ios-arm64.ipa",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.2/ChaotixRecompiled-0.18.2-ios-arm64.ipa",
+            "size": 6416629
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.2-linux-x64.tar.gz",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.2/ChaotixRecompiled-0.18.2-linux-x64.tar.gz",
+            "size": 5670624
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.2-macos-arm64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.2/ChaotixRecompiled-0.18.2-macos-arm64.zip",
+            "size": 5522761
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.2-windows-x64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.2/ChaotixRecompiled-0.18.2-windows-x64.zip",
+            "size": 10271577
+          }
+        ]
+      },
+      {
+        "tag": "v0.18.1",
+        "name": "0.18.1",
+        "date": "2026-12-17T15:08:29Z",
+        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.18.1",
+        "notes": "- RetroAchievements pop-ups (issue #207) are about half their old size and\n  sit in the top-right corner, under the speedrun timer, SHOW FPS and the\n  touch award counter. OPTIONS > EXTRAS > RETROACHIEVEMENTS has POP-UP SIZE\n  (SMALL / NORMAL) and POP-UP CORNER (TOP RIGHT / BOTTOM LEFT).\n- VS RACE (issue #203): a bonus-stage ring no longer counts as leaving the\n  race; you go through the bonus stage and come back, and the clock keeps\n  running. The winner's time now shows on the result.\n- PARTNER SOLO (issues #206, #208): AMAZING ARENA's springs and floating\n  platforms that wait for two characters now take you alone. At BOTANIC\n  BASE 5's boss a notice says to hold CALL to bring your partner back.\n- Widescreen (issue #136): the camera no longer jumps at a level's start,\n  so the ball falling into ISOLATED ISLAND stays put, and level title cards\n  come in where they do in 4:3.\n- Rumble (issue #194): TECHNO TOWER's drilling machine rumbles while it\n  drills a wall and when it blows up.\n\n\nDownloads: Windows (zip), Android (APK; armeabi-v7a for older 32-bit phones), Linux (tar.gz), macOS (Apple Silicon zip), iOS (ipa, sideload). You need your own Knuckles' Chaotix (32X) ROM.",
+        "assets": [
+          {
+            "name": "ChaotixRecompiled-0.18.1-android-armeabi-v7a.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.1/ChaotixRecompiled-0.18.1-android-armeabi-v7a.apk",
+            "size": 12707769
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.1-android.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.1/ChaotixRecompiled-0.18.1-android.apk",
+            "size": 34734012
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.1-ios-arm64.ipa",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.1/ChaotixRecompiled-0.18.1-ios-arm64.ipa",
+            "size": 6416464
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.1-linux-x64.tar.gz",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.1/ChaotixRecompiled-0.18.1-linux-x64.tar.gz",
+            "size": 5671643
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.1-macos-arm64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.1/ChaotixRecompiled-0.18.1-macos-arm64.zip",
+            "size": 5522587
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.1-windows-x64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.1/ChaotixRecompiled-0.18.1-windows-x64.zip",
+            "size": 10271277
+          }
+        ]
+      },
+      {
         "tag": "v0.18.0",
         "name": "0.18.0",
         "date": "2026-12-17T06:54:43Z",
@@ -32393,84 +32466,6 @@
             "name": "ChaotixRecompiled-0.17.1-windows-x64.zip",
             "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.1/ChaotixRecompiled-0.17.1-windows-x64.zip",
             "size": 10188865
-          }
-        ]
-      },
-      {
-        "tag": "v0.17.0",
-        "name": "0.17.0: RetroAchievements",
-        "date": "2026-12-16T05:13:13Z",
-        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.17.0",
-        "notes": "## What's new in 0.17.0\n\n- **RetroAchievements** ([#167](https://github.com/YuutaTsubasa/ChaotixRecompiled/issues/167)): OPTIONS > EXTRAS > RETROACHIEVEMENTS logs in to your own [RetroAchievements](https://retroachievements.org) account and runs the existing Knuckles' Chaotix set, in **casual (softcore) mode only**.\n  - Off until you turn it on.\n  - Your password is sent once to log in and never kept; only RA's login token is saved, and LOG OUT forgets it.\n  - Achievements pause (STATUS says why) while cheats, LEVEL SELECT, TIME ATTACK, ZONE TOUR, netplay or other changes to the original game are on.\n  - Tested with a real account on Windows: login, automatic login, casual unlocks, rich presence, pausing with cheats, logout. Android, iOS, macOS and Linux use the same code with their own network layer; please report anything that doesn't work there.\n\nDetails: [docs/RETROACHIEVEMENTS.md](https://github.com/YuutaTsubasa/ChaotixRecompiled/blob/main/docs/RETROACHIEVEMENTS.md).\n\nSave states and ghosts from 0.16.7 still load. Read READ-ME-FIRST.txt in the Windows download first.",
-        "assets": [
-          {
-            "name": "ChaotixRecompiled-0.17.0-android-armeabi-v7a.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.0/ChaotixRecompiled-0.17.0-android-armeabi-v7a.apk",
-            "size": 12577557
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.0-android.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.0/ChaotixRecompiled-0.17.0-android.apk",
-            "size": 34331944
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.0-ios-arm64.ipa",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.0/ChaotixRecompiled-0.17.0-ios-arm64.ipa",
-            "size": 6350251
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.0-linux-x64.tar.gz",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.0/ChaotixRecompiled-0.17.0-linux-x64.tar.gz",
-            "size": 5603226
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.0-macos-arm64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.0/ChaotixRecompiled-0.17.0-macos-arm64.zip",
-            "size": 5459612
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.0-windows-x64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.0/ChaotixRecompiled-0.17.0-windows-x64.zip",
-            "size": 10183624
-          }
-        ]
-      },
-      {
-        "tag": "v0.16.7",
-        "name": "0.16.7",
-        "date": "2026-12-15T18:51:35Z",
-        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.16.7",
-        "notes": "## What's new in 0.16.7\n\n- **Windows: no more hang before the game opens.** Some USB devices (for example certain keyboards) never answer when Windows' DirectInput asks them for their name, and the game used to wait for them forever before opening its window. Now it waits at most 3 seconds and then starts without DirectInput; XInput, Raw Input and HIDAPI controllers (Xbox, PlayStation, Switch pads and most others) still work. A line in the log says when this happens.\n\nSave states and ghosts from 0.16.6 still load. Read READ-ME-FIRST.txt in the Windows download first.",
-        "assets": [
-          {
-            "name": "ChaotixRecompiled-0.16.7-android-armeabi-v7a.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.7/ChaotixRecompiled-0.16.7-android-armeabi-v7a.apk",
-            "size": 12344253
-          },
-          {
-            "name": "ChaotixRecompiled-0.16.7-android.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.7/ChaotixRecompiled-0.16.7-android.apk",
-            "size": 33631064
-          },
-          {
-            "name": "ChaotixRecompiled-0.16.7-ios-arm64.ipa",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.7/ChaotixRecompiled-0.16.7-ios-arm64.ipa",
-            "size": 6216016
-          },
-          {
-            "name": "ChaotixRecompiled-0.16.7-linux-x64.tar.gz",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.7/ChaotixRecompiled-0.16.7-linux-x64.tar.gz",
-            "size": 5474262
-          },
-          {
-            "name": "ChaotixRecompiled-0.16.7-macos-arm64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.7/ChaotixRecompiled-0.16.7-macos-arm64.zip",
-            "size": 5329752
-          },
-          {
-            "name": "ChaotixRecompiled-0.16.7-windows-x64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.16.7/ChaotixRecompiled-0.16.7-windows-x64.zip",
-            "size": 10026767
           }
         ]
       }
@@ -33015,10 +33010,10 @@
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
         "tag": "devel-build",
-        "name": "Development build (devel @ 49ceb7f, 2026-12-15)",
-        "date": "2026-12-15T23:34:04Z",
+        "name": "Development build (devel @ 9303f34, 2026-12-17)",
+        "date": "2026-12-17T20:52:01Z",
         "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ 49ceb7f: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(49ceb7f) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Anti-aliasing: Temporal (experimental)** (#1033). **Graphics › Anti-aliasing** has a fourth choice on both\n  renderers: each frame is drawn shifted by a fraction of a pixel and the frames are blended over time, which also smooths\n  what edge-based anti-aliasing can't (thin lines, shimmering detail at a distance). The Metal renderer uses Apple's\n  MetalFX (macOS 13 or newer; the choice is hidden on older systems), the Vulkan renderer AMD FidelityFX Super\n  Resolution 3, both at the game's own resolution, before the HUD. It is experimental: only the camera's movement is fed\n  in, so quick moving things can leave faint trails, and the picture is a little softer than with SMAA. Costs about\n  0.5 ms a frame (MetalFX) and about 2 ms (FSR 3) at 1280x720 on an M3 Max. With 60 fps and more every presented frame\n  gets its own shift and is blended in.\n- **Anti-aliasing: SMAA** (#1033). **Graphics › Anti-aliasing** is now Off, FXAA or SMAA (the reference SMAA by\n  Jimenez et al., preset High, with colour edge detection), on both renderers. SMAA finds the edges and blends along\n  them: jagged outlines and silhouettes go smooth while the cel-shaded colours and textures stay as sharp as without\n  anti-aliasing (FXAA softens them a little). Like FXAA it works on the 3D picture before the HUD, so the HUD and text are\n  not touched. About 0.3 to 0.5 ms a frame on an M3 Max. **8** goes round Off, FXAA and SMAA; a saved FXAA setting\n  stays FXAA.\n- **Android GamePad** (#1067, #1071, #1078). `android-gamepad/` is a small Android app that makes a phone the Wii U\n  GamePad, as the iPhone GamePad does: the GamePad picture at 60 fps, touch, an on-screen pad laid out as a GamePad\n  (or a controller attached to the phone), gyro aiming, sound and rumble. It connects to the game by address and pairs\n  with the code the game shows; on Linux it plays wit...",
+        "notes": "**Development build of devel @ 9303f34: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(9303f34) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Depth of field can be switched off** (#1048). **Graphics › Depth of field**, on both renderers: off removes the game's\n  blur of distant objects (and of near ones where a scene has it), so far islands and scenery are sharp. On by default, as\n  the original game. The Telescope's dark ring stays, and the black-and-white scenes and scenes that blur the edges of the\n  picture are drawn as before. `WWHD_DOF=0` turns it off for one run.\n- **Anti-aliasing: Temporal (experimental)** (#1033). **Graphics › Anti-aliasing** has a fourth choice on both\n  renderers: each frame is drawn shifted by a fraction of a pixel and the frames are blended over time, which also smooths\n  what edge-based anti-aliasing can't (thin lines, shimmering detail at a distance). The Metal renderer uses Apple's\n  MetalFX (macOS 13 or newer; the choice is hidden on older systems), the Vulkan renderer AMD FidelityFX Super\n  Resolution 3, both at the game's own resolution, before the HUD. It is experimental: only the camera's movement is fed\n  in, so quick moving things can leave faint trails, and the picture is a little softer than with SMAA. Costs about\n  0.5 ms a frame (MetalFX) and about 2 ms (FSR 3) at 1280x720 on an M3 Max. With 60 fps and more every presented frame\n  gets its own shift and is blended in.\n- **Anti-aliasing: SMAA** (#1033). **Graphics › Anti-aliasing** is now Off, FXAA or SMAA (the reference SMAA by\n  Jimenez et al., preset High, with colour edge detection), on both renderers. SMAA finds the edges and blends along\n  them: jagged outlines and silhouettes go smooth while the cel-shaded colours and textures stay as sharp as without\n  anti-aliasing (FXAA softens them a little). Like FXAA it works on the 3D picture before the HUD, so the HUD and text are\n  not touched. About 0.3 to 0.5 ms a frame on an M3 Max. **8** goes round Off, FXAA and SMAA; ...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -33026,49 +33021,49 @@
             "size": 1070
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.49ceb7f8-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.49ceb7f8-android-arm64.apk",
-            "size": 179186036
+            "name": "WindWakerHD-v0.6.2-devel.9303f349-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-android-arm64.apk",
+            "size": 179196316
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.49ceb7f8-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.49ceb7f8-android-x86_64.apk",
-            "size": 182623333
+            "name": "WindWakerHD-v0.6.2-devel.9303f349-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-android-x86_64.apk",
+            "size": 182636353
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.49ceb7f8-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.49ceb7f8-linux-aarch64.AppImage",
-            "size": 379976200
+            "name": "WindWakerHD-v0.6.2-devel.9303f349-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-linux-aarch64.AppImage",
+            "size": 380070408
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.49ceb7f8-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.49ceb7f8-linux-aarch64.zip",
-            "size": 447574031
+            "name": "WindWakerHD-v0.6.2-devel.9303f349-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-linux-aarch64.zip",
+            "size": 447651747
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.49ceb7f8-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.49ceb7f8-linux-x86_64.AppImage",
-            "size": 375073272
+            "name": "WindWakerHD-v0.6.2-devel.9303f349-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-linux-x86_64.AppImage",
+            "size": 375118328
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.49ceb7f8-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.49ceb7f8-linux-x86_64.zip",
-            "size": 437267855
+            "name": "WindWakerHD-v0.6.2-devel.9303f349-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-linux-x86_64.zip",
+            "size": 437344166
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.49ceb7f8-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.49ceb7f8-macos-arm64.zip",
-            "size": 40670982
+            "name": "WindWakerHD-v0.6.2-devel.9303f349-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-macos-arm64.zip",
+            "size": 40685434
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.49ceb7f8-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.49ceb7f8-windows-arm64.zip",
-            "size": 65965509
+            "name": "WindWakerHD-v0.6.2-devel.9303f349-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-windows-arm64.zip",
+            "size": 65975288
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.49ceb7f8-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.49ceb7f8-windows-x86_64.zip",
-            "size": 90430661
+            "name": "WindWakerHD-v0.6.2-devel.9303f349-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-windows-x86_64.zip",
+            "size": 90445976
           }
         ]
       },
