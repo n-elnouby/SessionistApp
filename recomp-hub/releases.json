@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:21:06Z",
+  "updatedAt": "2026-12-18T12:43:14Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -4055,105 +4055,105 @@
     "chupathingyce/chupathingyce": [
       {
         "tag": "nightly",
-        "name": "Chupathingy 0.9.3-nightly.202612171515",
-        "date": "2026-12-17T16:25:44Z",
+        "name": "Chupathingy 0.9.3-nightly.202612180619",
+        "date": "2026-12-18T06:56:15Z",
         "page": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/nightly",
-        "notes": "ChupathingyCE 0.9.3-nightly.202612171515: a nightly build of main (380e687fea7543639e67d5a78ba04790c1fe2f74), for testing. It updates itself from the nightly channel (Settings, Updates); releases are the stable builds.\n\nupdates.json lists every file with its SHA-256, and updates.json.sig signs it; SHA256SUMS lists the same, unsigned.\n\nChupathingy is free software under the GNU GPL, version 3 or later, and comes with no warranty. The source of this build: https://github.com/ChupathingyCE/chupathingyce/tree/380e687fea7543639e67d5a78ba04790c1fe2f74",
+        "notes": "ChupathingyCE 0.9.3-nightly.202612180619: a nightly build of main (b6175e247b16a7bfc41e6856c411a0ac49db57cc), for testing. It updates itself from the nightly channel (Settings, Updates); releases are the stable builds.\n\nupdates.json lists every file with its SHA-256, and updates.json.sig signs it; SHA256SUMS lists the same, unsigned.\n\nChupathingy is free software under the GNU GPL, version 3 or later, and comes with no warranty. The source of this build: https://github.com/ChupathingyCE/chupathingyce/tree/b6175e247b16a7bfc41e6856c411a0ac49db57cc",
         "assets": [
           {
             "name": "chupathingyce-android64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-android64-debug.zip",
-            "size": 48223744
+            "size": 48301568
           },
           {
             "name": "chupathingyce-android64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-android64-release.zip",
-            "size": 46625935
+            "size": 46744719
           },
           {
             "name": "chupathingyce-freebsd64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-freebsd64-debug.zip",
-            "size": 106260656
+            "size": 106413688
           },
           {
             "name": "chupathingyce-freebsd64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-freebsd64-release.zip",
-            "size": 108755992
+            "size": 109035400
           },
           {
             "name": "chupathingyce-linux-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux-debug.zip",
-            "size": 80836516
+            "size": 80966292
           },
           {
             "name": "chupathingyce-linux-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux-release.zip",
-            "size": 85981892
+            "size": 86144368
           },
           {
             "name": "chupathingyce-linux64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-debug.zip",
-            "size": 95650721
+            "size": 95795929
           },
           {
             "name": "chupathingyce-linux64-release.AppImage",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-release.AppImage",
-            "size": 43653624
+            "size": 43788792
           },
           {
             "name": "chupathingyce-linux64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-release.zip",
-            "size": 94268721
+            "size": 94477089
           },
           {
             "name": "chupathingyce-macos-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-macos-debug.zip",
-            "size": 49096456
+            "size": 49151497
           },
           {
             "name": "chupathingyce-macos-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-macos-release.zip",
-            "size": 49026520
+            "size": 49082241
           },
           {
             "name": "chupathingyce-server-linux-arm64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-arm64.zip",
-            "size": 24549291
+            "size": 24588891
           },
           {
             "name": "chupathingyce-server-linux-x64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-x64.zip",
-            "size": 24786411
+            "size": 24844331
           },
           {
             "name": "chupathingyce-server-linux-x86.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-x86.zip",
-            "size": 24578907
+            "size": 24630083
           },
           {
             "name": "chupathingyce-server-windows-x64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-windows-x64.zip",
-            "size": 24202595
+            "size": 24250211
           },
           {
             "name": "chupathingyce-windows-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows-debug.zip",
-            "size": 35621969
+            "size": 35666001
           },
           {
             "name": "chupathingyce-windows-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows-release.zip",
-            "size": 37338705
+            "size": 37405265
           },
           {
             "name": "chupathingyce-windows64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows64-debug.zip",
-            "size": 44748216
+            "size": 44796856
           },
           {
             "name": "chupathingyce-windows64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows64-release.zip",
-            "size": 44701112
+            "size": 44764600
           },
           {
             "name": "SHA256SUMS",
@@ -13314,36 +13314,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-17-d8efd63cc8b3664c1da67c3314b52659e3a4f5e3",
-        "name": "Pre-release-GR2port-2026-12-17-d8efd63cc",
-        "date": "2026-12-17T23:09:40Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-17-d8efd63cc8b3664c1da67c3314b52659e3a4f5e3",
-        "notes": "Commit: [d8efd63cc8b3664c1da67c3314b52659e3a4f5e3](https://github.com/junminlee2004/GR2port/commit/d8efd63cc8b3664c1da67c3314b52659e3a4f5e3)",
+        "tag": "Pre-release-GR2port-2026-12-18-8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d",
+        "name": "Pre-release-GR2port-2026-12-18-8dbb9bf00",
+        "date": "2026-12-18T06:10:27Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-18-8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d",
+        "notes": "Commit: [8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d](https://github.com/junminlee2004/GR2port/commit/8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d)",
         "assets": [
           {
-            "name": "GR2port.build.d8efd63c.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-d8efd63cc8b3664c1da67c3314b52659e3a4f5e3/GR2port.build.d8efd63c.Android.zip",
-            "size": 104555986
+            "name": "GR2port.build.8dbb9bf0.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d/GR2port.build.8dbb9bf0.Android.zip",
+            "size": 104574996
           },
           {
-            "name": "GR2port.build.d8efd63c.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-d8efd63cc8b3664c1da67c3314b52659e3a4f5e3/GR2port.build.d8efd63c.Linux.ARM64.zip",
-            "size": 69549630
+            "name": "GR2port.build.8dbb9bf0.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d/GR2port.build.8dbb9bf0.Linux.ARM64.zip",
+            "size": 69575012
           },
           {
-            "name": "GR2port.build.d8efd63c.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-d8efd63cc8b3664c1da67c3314b52659e3a4f5e3/GR2port.build.d8efd63c.Linux.zip",
-            "size": 102001890
+            "name": "GR2port.build.8dbb9bf0.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d/GR2port.build.8dbb9bf0.Linux.zip",
+            "size": 102014125
           },
           {
-            "name": "GR2port.build.d8efd63c.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-d8efd63cc8b3664c1da67c3314b52659e3a4f5e3/GR2port.build.d8efd63c.macOS.zip",
-            "size": 74952268
+            "name": "GR2port.build.8dbb9bf0.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d/GR2port.build.8dbb9bf0.macOS.zip",
+            "size": 74962717
           },
           {
-            "name": "GR2port.build.d8efd63c.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-d8efd63cc8b3664c1da67c3314b52659e3a4f5e3/GR2port.build.d8efd63c.Windows.zip",
-            "size": 141024310
+            "name": "GR2port.build.8dbb9bf0.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d/GR2port.build.8dbb9bf0.Windows.zip",
+            "size": 141042216
           }
         ]
       },
@@ -18970,6 +18970,65 @@
         ]
       },
       {
+        "tag": "devel-build",
+        "name": "Development build (main @ f927361, 2026-12-18)",
+        "date": "2026-12-18T08:39:08Z",
+        "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/devel-build",
+        "notes": "**Development build of main @ f927361: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(f927361) when you report a problem. The latest release is on the Releases page.\n\n## Changelog\n\nSprites, backgrounds, and menus stay correct after a pipe exit, a level finish, death, or a return to the world map on phones with low memory (#137).\n\n### Fixed\n\n- **Garbage or missing graphics after a scene change (#137).**\n  On a phone with low memory, sprites could turn black or show noise.\n  Backgrounds and menu panels could go blank.\n  This could happen after a pipe exit, a level finish, or a return to the world map.\n  The game now reloads each picture when it needs it again.",
+        "assets": [
+          {
+            "name": "NSMBU-v0.16.0-devel.f9273614-android-arm64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-android-arm64.apk",
+            "size": 138479546
+          },
+          {
+            "name": "NSMBU-v0.16.0-devel.f9273614-android-x86_64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-android-x86_64.apk",
+            "size": 141464711
+          },
+          {
+            "name": "NSMBU-v0.16.0-devel.f9273614-linux-aarch64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-linux-aarch64.AppImage",
+            "size": 35600904
+          },
+          {
+            "name": "NSMBU-v0.16.0-devel.f9273614-linux-aarch64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-linux-aarch64.zip",
+            "size": 47213203
+          },
+          {
+            "name": "NSMBU-v0.16.0-devel.f9273614-linux-x86_64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-linux-x86_64.AppImage",
+            "size": 35650040
+          },
+          {
+            "name": "NSMBU-v0.16.0-devel.f9273614-linux-x86_64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-linux-x86_64.zip",
+            "size": 46985577
+          },
+          {
+            "name": "NSMBU-v0.16.0-devel.f9273614-macos-arm64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-macos-arm64.zip",
+            "size": 5815375
+          },
+          {
+            "name": "NSMBU-v0.16.0-devel.f9273614-windows-arm64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-windows-arm64.zip",
+            "size": 21719166
+          },
+          {
+            "name": "NSMBU-v0.16.0-devel.f9273614-windows-x86_64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-windows-x86_64.zip",
+            "size": 23081452
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/SHA256SUMS.txt",
+            "size": 1025
+          }
+        ]
+      },
+      {
         "tag": "v0.16.0",
         "name": "v0.16.0",
         "date": "2026-12-17T21:56:01Z",
@@ -19074,55 +19133,6 @@
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/issue-137/SHA256SUMS.txt",
             "size": 861
-          }
-        ]
-      },
-      {
-        "tag": "devel-build",
-        "name": "Development build (main @ f44b4e3, 2026-12-17)",
-        "date": "2026-12-17T08:44:40Z",
-        "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/devel-build",
-        "notes": "**Development build of main @ f44b4e3: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(f44b4e3) when you report a problem. The latest release is on the Releases page.\n\n## Changelog\n\nDirected course boots use `--open` with `--save` only, and backgrounds stay correct after pipes and level finishes on strict Android GPUs (#137).\n\n### Changed\n\n- **Frame rate settings label.** **Settings → Graphics → Frame rate** no longer says experimental.\n\n- **`--open` takes only the course pack.** Use `--open 1-1` with `--save 2` or `--save 3` for the other Mario save files.\n  Forms like `1-1:2` on `--open` no longer work.\n\n### Fixed\n\n- **Backgrounds after a pipe or a level finish.** The background and terrain no longer glitch or turn black when you leave a pipe or finish a level on Android (#137).",
-        "assets": [
-          {
-            "name": "NSMBU-v0.15.1-devel.f44b4e3e-android-arm64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.1-devel.f44b4e3e-android-arm64.apk",
-            "size": 138429954
-          },
-          {
-            "name": "NSMBU-v0.15.1-devel.f44b4e3e-android-x86_64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.1-devel.f44b4e3e-android-x86_64.apk",
-            "size": 141415239
-          },
-          {
-            "name": "NSMBU-v0.15.1-devel.f44b4e3e-linux-aarch64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.1-devel.f44b4e3e-linux-aarch64.AppImage",
-            "size": 35367432
-          },
-          {
-            "name": "NSMBU-v0.15.1-devel.f44b4e3e-linux-aarch64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.1-devel.f44b4e3e-linux-aarch64.zip",
-            "size": 46919076
-          },
-          {
-            "name": "NSMBU-v0.15.1-devel.f44b4e3e-linux-x86_64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.1-devel.f44b4e3e-linux-x86_64.AppImage",
-            "size": 35416568
-          },
-          {
-            "name": "NSMBU-v0.15.1-devel.f44b4e3e-linux-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.1-devel.f44b4e3e-linux-x86_64.zip",
-            "size": 46699331
-          },
-          {
-            "name": "NSMBU-v0.15.1-devel.f44b4e3e-macos-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.15.1-devel.f44b4e3e-macos-arm64.zip",
-            "size": 5775132
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/SHA256SUMS.txt",
-            "size": 798
           }
         ]
       },
@@ -23008,6 +23018,45 @@
     ],
     "power-pudu/egg-of-time": [
       {
+        "tag": "v1.8.1",
+        "name": "Egg of Time v1.8.1: Hotfixes rain from the heavens!",
+        "date": "2026-12-18T07:05:15Z",
+        "page": "https://github.com/power-pudu/egg-of-time/releases/tag/v1.8.1",
+        "notes": "## Features\r\n- Android: RetroAchievements login works (#123).\r\n- Android: Second display has a new Top screen choice, to swap for handheld devices with second screen add-ons like the Retroid Pocket's.\r\n- Android: Translation patches in xdelta format (.delta, .xdelta) now apply (#124).\r\n\r\n## Fixes\r\n- Fast forward: The Epoch's time travel menu transition is shorter (#127).\r\n- RetroAchievements: The password stays typed until the login succeeds.\r\n- Steam languages: Switching language changes the game's text at once, with no restart prompt, and Load Game keeps working.\r\n- Extras: The movies' top screen is right in widescreen, and the bottom screen shows beside Steam movies on a second screen (#121).\r\n- Widescreen and zoom out:\r\n  - Magus's castle stairs: The moonlit sky beside the tower stays whole, with no cut clouds, black bands or second moon (#74).\r\n  - Parked Epoch: No extra wing piece, no dark strip in its fade (#119).\r\n  - The Black Omen's appearance has no gaps at the view's ends (#120).\r\n  - Dimensional Vortex: The fog is right after pausing and unpausing (#126).\r\n  - Lavos's spikes are no longer cut off in Magus's flashback and after the fight (#129).\r\n  - Magus's flashback: The trees reach the bottom corners in the Cursed Woods (#128).\r\n  - Lavos's lasers: No holes or yellow band in the battle panel.\r\n  - Steam room edges: No mirrored lamp glows beside the room.\r\n  - Camera smoothing: No slowdown flying the Epoch diagonally.\r\n\r\n## From 1.8.0\r\n### Features\r\n- System Settings: New Audio settings page, with Master, Music and Effects volume (#109).\r\n- System Settings: New Exit game option, below Quit to title. It saves the resume point when Resume point is on.\r\n- Android and macOS: Connect Steam version now works there too (You just need resource.bin and the .dat files).\r\n- Android: Cutscene, music and sound mods now play (#111).\r\n\r\n### Fixes\r\n- Text boxes show their text in rooms with drifting fog, like the domes of 2300 AD (#118).\r\n- World map: No more slipping diagonally between two walls that meet at a corner (#115).\r\n- Translation mods: Patches that drop part of the game's data, like the ChronoS Spanish translation, build again (#113).\r\n- Steam music: Leene's Bell keeps ringing instead of playing once (#82).\r\n- One screen Bestiary: The Elements and Techs tabs fit all their text (#108).\r\n- Android: The second display is sharp with the Sharp and LCD filters (#112).\r\n- Android: The system bars are hidden again whenever the game comes back to the front (#110).\r\n- Widescreen and zoom out:\r\n  - Rooms stay in place while they fade to the next scene (#67).\r\n  - Denadoro Mountains: No seam in the tree shadows at the entrance (#85).\r\n  - Dimensional Vortex: No more flickering (#86).\r\n  - Mountain of Woe: The fog stays whole beside text boxes, and the summit is no longer cut off (#87, #88).\r\n  - Dalton's pillar of light shows correctly (#92).\r\n  - Lavos fight: Form changes, the Dragon Tank scene and the robot room no longer repeat or show stray tiles (#93).\r\n  - Ocean Palace: The scenes after losing to Lavos, the falling islands and the tidal wave fill the view, with unbroken beams and the camera's shake (#94).\r\n  - Blackbird: Fixed the party after Dalton's trick, the cell's dark tiles, the left wing, the grates' light, the conveyor buttons' flicker, the clouds and Dalton's hangar (#96, #97, #98, #99, #100, #101, #102).\r\n  - The Epoch's landing after Dalton's scenes has no gaps at the top (#103).\r\n  - The Black Omen's appearance fills the view and draws correctly (#114).\r\n  - Death Peak: The snow stays steady beside text boxes, and the bridge view has no garbage tiles (#116, #117).\r\n\r\n---\r\n\r\n```\r\nEgg of Time\r\n===========\r\n\r\nA native PC port of Chrono Trigger (Nintendo DS), made by static recompilation.\r\n\r\nThis download contains no part of the game. You need your own dump of Chrono Trigger for the\r\nNintendo DS, one of:\r\n  USA     YQUE  SHA-1 11f9e8204e484eab42181b210c9f214584be75bf\r\n  Europe  YQUP  SHA-1 a6c69d789a6f2e31b27fba9...",
+        "assets": [
+          {
+            "name": "EggOfTime-v1.8.1-android-beta.apk",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.8.1/EggOfTime-v1.8.1-android-beta.apk",
+            "size": 19105197
+          },
+          {
+            "name": "EggOfTime-v1.8.1-linux-x64.tar.gz",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.8.1/EggOfTime-v1.8.1-linux-x64.tar.gz",
+            "size": 130573772
+          },
+          {
+            "name": "EggOfTime-v1.8.1-macos-arm64.zip",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.8.1/EggOfTime-v1.8.1-macos-arm64.zip",
+            "size": 108007513
+          },
+          {
+            "name": "EggOfTime-v1.8.1-windows-x64.zip",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.8.1/EggOfTime-v1.8.1-windows-x64.zip",
+            "size": 133296461
+          },
+          {
+            "name": "EggOfTime-v1.8.1-x86_64.AppImage",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.8.1/EggOfTime-v1.8.1-x86_64.AppImage",
+            "size": 119949816
+          },
+          {
+            "name": "EggOfTime-v1.8.1-x86_64.AppImage.zsync",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.8.1/EggOfTime-v1.8.1-x86_64.AppImage.zsync",
+            "size": 205231
+          }
+        ]
+      },
+      {
         "tag": "v1.8.0",
         "name": "Egg of Time v1.8.0: Bug fixes rain from the heavens!",
         "date": "2026-12-16T20:09:39Z",
@@ -23199,20 +23248,6 @@
             "name": "EggOfTime-v1.7.3-x86_64.AppImage.zsync",
             "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.3/EggOfTime-v1.7.3-x86_64.AppImage.zsync",
             "size": 205105
-          }
-        ]
-      },
-      {
-        "tag": "test-dual-screen",
-        "name": "Test build: Android dual screen and gamepad",
-        "date": "2026-12-06T17:01:04Z",
-        "page": "https://github.com/power-pudu/egg-of-time/releases/tag/test-dual-screen",
-        "notes": "Test APK for #58 (second screen on dual-screen devices) and #59 (built-in gamepad). Not a release; installs over v1.7.3.",
-        "assets": [
-          {
-            "name": "EggOfTime-test-dual-screen-android.apk",
-            "url": "https://github.com/power-pudu/egg-of-time/releases/download/test-dual-screen/EggOfTime-test-dual-screen-android.apk",
-            "size": 12591566
           }
         ]
       }
@@ -24685,11 +24720,6 @@
             "size": 28825043
           },
           {
-            "name": "SHPC-linux-x64_2026.12.13-30bdbac9f.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.13-30bdbac9f.tar.gz",
-            "size": 28825035
-          },
-          {
             "name": "SHPC-linux-x64_2026.12.13-60e2c7347.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.13-60e2c7347.tar.gz",
             "size": 28825943
@@ -24755,14 +24785,14 @@
             "size": 28822174
           },
           {
+            "name": "SHPC-linux-x64_2026.12.18-c877c815f.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.18-c877c815f.tar.gz",
+            "size": 28837887
+          },
+          {
             "name": "SHPC-macos-arm64_2026.12.13-156cb699e.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.13-156cb699e.zip",
             "size": 15086527
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.13-30bdbac9f.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.13-30bdbac9f.zip",
-            "size": 15086539
           },
           {
             "name": "SHPC-macos-arm64_2026.12.13-60e2c7347.zip",
@@ -24830,9 +24860,9 @@
             "size": 15064051
           },
           {
-            "name": "SHPC_rt-2026.11.30.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.11.30.2.zip",
-            "size": 39023758
+            "name": "SHPC-macos-arm64_2026.12.18-c877c815f.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.18-c877c815f.zip",
+            "size": 15066851
           },
           {
             "name": "SHPC_rt-2026.12.03.1.zip",
@@ -24980,9 +25010,9 @@
             "size": 46273359
           },
           {
-            "name": "SilentHill-android_2026.12.13-16a28e6a5.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.13-16a28e6a5.apk",
-            "size": 15481859
+            "name": "SHPC_rt-2026.12.18.1.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.18.1.zip",
+            "size": 46292175
           },
           {
             "name": "SilentHill-android_2026.12.13-42e115668.apk",
@@ -25055,6 +25085,11 @@
             "size": 15481849
           },
           {
+            "name": "SilentHill-android_2026.12.18-cd23d3374.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.18-cd23d3374.apk",
+            "size": 15489833
+          },
+          {
             "name": "SilentHill-ios-unsigned_2026.12.13-18bd4bbbc.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-18bd4bbbc.ipa",
             "size": 9031342
@@ -25068,11 +25103,6 @@
             "name": "SilentHill-ios-unsigned_2026.12.13-74e01b44a.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-74e01b44a.ipa",
             "size": 9031176
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.13-931d80496.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-931d80496.ipa",
-            "size": 9031450
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.14-643f8455c.ipa",
@@ -25128,6 +25158,11 @@
             "name": "SilentHill-ios-unsigned_2026.12.17-7dbf4e6ba.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-7dbf4e6ba.ipa",
             "size": 9009386
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2026.12.18-2c54af08b.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.18-2c54af08b.ipa",
+            "size": 9012729
           }
         ]
       },
@@ -25136,7 +25171,7 @@
         "name": "Realtime builds (every push)",
         "date": "2026-10-25T07:20:45Z",
         "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/realtime",
-        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.17.6** (`af58fd50f`, 2026-12-17 22:49:20 UTC)\n- Windows: [SHPC_rt-2026.12.17.6.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.6.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
+        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.18.1** (`c877c815f`, 2026-12-18 06:37:36 UTC)\n- Windows: [SHPC_rt-2026.12.18.1.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.18.1.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
         "assets": [
           {
             "name": "altstore-source.json",
@@ -25146,37 +25181,37 @@
           {
             "name": "CHANGELOG_REALTIME.md",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/CHANGELOG_REALTIME.md",
-            "size": 30527
+            "size": 31844
           },
           {
             "name": "realtime.json",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/realtime.json",
-            "size": 883784
+            "size": 902314
           },
           {
             "name": "SHPC-linux-x64.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-linux-x64.tar.gz",
-            "size": 28821928
+            "size": 28837887
           },
           {
             "name": "SHPC-macos-arm64.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-macos-arm64.zip",
-            "size": 15063943
+            "size": 15066851
           },
           {
-            "name": "SHPC_rt-2026.12.17.6.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.17.6.zip",
-            "size": 46273359
+            "name": "SHPC_rt-2026.12.18.1.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.18.1.zip",
+            "size": 46292175
           },
           {
             "name": "SilentHill-android.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-android.apk",
-            "size": 15481849
+            "size": 15489833
           },
           {
             "name": "SilentHill-ios-unsigned.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-ios-unsigned.ipa",
-            "size": 9009386
+            "size": 9012729
           }
         ]
       }
@@ -25306,11 +25341,6 @@
             "size": 28825043
           },
           {
-            "name": "SHPC-linux-x64_2026.12.13-30bdbac9f.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.13-30bdbac9f.tar.gz",
-            "size": 28825035
-          },
-          {
             "name": "SHPC-linux-x64_2026.12.13-60e2c7347.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.13-60e2c7347.tar.gz",
             "size": 28825943
@@ -25376,14 +25406,14 @@
             "size": 28822174
           },
           {
+            "name": "SHPC-linux-x64_2026.12.18-c877c815f.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.18-c877c815f.tar.gz",
+            "size": 28837887
+          },
+          {
             "name": "SHPC-macos-arm64_2026.12.13-156cb699e.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.13-156cb699e.zip",
             "size": 15086527
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.13-30bdbac9f.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.13-30bdbac9f.zip",
-            "size": 15086539
           },
           {
             "name": "SHPC-macos-arm64_2026.12.13-60e2c7347.zip",
@@ -25451,9 +25481,9 @@
             "size": 15064051
           },
           {
-            "name": "SHPC_rt-2026.11.30.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.11.30.2.zip",
-            "size": 39023758
+            "name": "SHPC-macos-arm64_2026.12.18-c877c815f.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.18-c877c815f.zip",
+            "size": 15066851
           },
           {
             "name": "SHPC_rt-2026.12.03.1.zip",
@@ -25601,9 +25631,9 @@
             "size": 46273359
           },
           {
-            "name": "SilentHill-android_2026.12.13-16a28e6a5.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.13-16a28e6a5.apk",
-            "size": 15481859
+            "name": "SHPC_rt-2026.12.18.1.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.18.1.zip",
+            "size": 46292175
           },
           {
             "name": "SilentHill-android_2026.12.13-42e115668.apk",
@@ -25676,6 +25706,11 @@
             "size": 15481849
           },
           {
+            "name": "SilentHill-android_2026.12.18-cd23d3374.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.18-cd23d3374.apk",
+            "size": 15489833
+          },
+          {
             "name": "SilentHill-ios-unsigned_2026.12.13-18bd4bbbc.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-18bd4bbbc.ipa",
             "size": 9031342
@@ -25689,11 +25724,6 @@
             "name": "SilentHill-ios-unsigned_2026.12.13-74e01b44a.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-74e01b44a.ipa",
             "size": 9031176
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.13-931d80496.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-931d80496.ipa",
-            "size": 9031450
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.14-643f8455c.ipa",
@@ -25749,6 +25779,11 @@
             "name": "SilentHill-ios-unsigned_2026.12.17-7dbf4e6ba.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-7dbf4e6ba.ipa",
             "size": 9009386
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2026.12.18-2c54af08b.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.18-2c54af08b.ipa",
+            "size": 9012729
           }
         ]
       },
@@ -25757,7 +25792,7 @@
         "name": "Realtime builds (every push)",
         "date": "2026-10-25T07:20:45Z",
         "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/realtime",
-        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.17.6** (`af58fd50f`, 2026-12-17 22:49:20 UTC)\n- Windows: [SHPC_rt-2026.12.17.6.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.6.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
+        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.18.1** (`c877c815f`, 2026-12-18 06:37:36 UTC)\n- Windows: [SHPC_rt-2026.12.18.1.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.18.1.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
         "assets": [
           {
             "name": "altstore-source.json",
@@ -25767,37 +25802,37 @@
           {
             "name": "CHANGELOG_REALTIME.md",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/CHANGELOG_REALTIME.md",
-            "size": 30527
+            "size": 31844
           },
           {
             "name": "realtime.json",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/realtime.json",
-            "size": 883784
+            "size": 902314
           },
           {
             "name": "SHPC-linux-x64.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-linux-x64.tar.gz",
-            "size": 28821928
+            "size": 28837887
           },
           {
             "name": "SHPC-macos-arm64.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-macos-arm64.zip",
-            "size": 15063943
+            "size": 15066851
           },
           {
-            "name": "SHPC_rt-2026.12.17.6.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.17.6.zip",
-            "size": 46273359
+            "name": "SHPC_rt-2026.12.18.1.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.18.1.zip",
+            "size": 46292175
           },
           {
             "name": "SilentHill-android.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-android.apk",
-            "size": 15481849
+            "size": 15489833
           },
           {
             "name": "SilentHill-ios-unsigned.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-ios-unsigned.ipa",
-            "size": 9009386
+            "size": 9012729
           }
         ]
       }
