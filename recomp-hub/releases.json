@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:03:38Z",
+  "updatedAt": "2026-12-18T05:21:06Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -12483,79 +12483,79 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-17T21:58:14Z",
+        "date": "2026-12-17T23:29:31Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50164066390",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50180957162",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 13742482
+            "size": 13743264
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12668423
+            "size": 12669087
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23656107
+            "size": 23655774
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24158492
+            "size": 24158632
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2400140
+            "size": 2400035
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1046456
+            "size": 1046443
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3495585
+            "size": 3495422
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2433878
+            "size": 2434084
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4228876
+            "size": 4228854
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2254795
+            "size": 2254854
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20144379
+            "size": 20144407
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21419606
+            "size": 21419548
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1472927
+            "size": 1473000
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2320918
+            "size": 2317406
           },
           {
             "name": "isle-assets.zip",
@@ -12570,7 +12570,7 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3076228
+            "size": 3076256
           },
           {
             "name": "isle.cia",
@@ -12585,7 +12585,7 @@
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7212432
+            "size": 7212712
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
@@ -12595,12 +12595,12 @@
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2475056
+            "size": 2471752
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2702096
+            "size": 2693752
           }
         ]
       }
@@ -13314,36 +13314,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-17-aaecd1e1be21bf0fd177705f62252c9ce946cb2b",
-        "name": "Pre-release-GR2port-2026-12-17-aaecd1e1b",
-        "date": "2026-12-17T20:06:08Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-17-aaecd1e1be21bf0fd177705f62252c9ce946cb2b",
-        "notes": "Commit: [aaecd1e1be21bf0fd177705f62252c9ce946cb2b](https://github.com/junminlee2004/GR2port/commit/aaecd1e1be21bf0fd177705f62252c9ce946cb2b)",
+        "tag": "Pre-release-GR2port-2026-12-17-d8efd63cc8b3664c1da67c3314b52659e3a4f5e3",
+        "name": "Pre-release-GR2port-2026-12-17-d8efd63cc",
+        "date": "2026-12-17T23:09:40Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-17-d8efd63cc8b3664c1da67c3314b52659e3a4f5e3",
+        "notes": "Commit: [d8efd63cc8b3664c1da67c3314b52659e3a4f5e3](https://github.com/junminlee2004/GR2port/commit/d8efd63cc8b3664c1da67c3314b52659e3a4f5e3)",
         "assets": [
           {
-            "name": "GR2port.build.aaecd1e1.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-aaecd1e1be21bf0fd177705f62252c9ce946cb2b/GR2port.build.aaecd1e1.Android.zip",
-            "size": 104550241
+            "name": "GR2port.build.d8efd63c.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-d8efd63cc8b3664c1da67c3314b52659e3a4f5e3/GR2port.build.d8efd63c.Android.zip",
+            "size": 104555986
           },
           {
-            "name": "GR2port.build.aaecd1e1.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-aaecd1e1be21bf0fd177705f62252c9ce946cb2b/GR2port.build.aaecd1e1.Linux.ARM64.zip",
-            "size": 69512435
+            "name": "GR2port.build.d8efd63c.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-d8efd63cc8b3664c1da67c3314b52659e3a4f5e3/GR2port.build.d8efd63c.Linux.ARM64.zip",
+            "size": 69549630
           },
           {
-            "name": "GR2port.build.aaecd1e1.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-aaecd1e1be21bf0fd177705f62252c9ce946cb2b/GR2port.build.aaecd1e1.Linux.zip",
-            "size": 101999085
+            "name": "GR2port.build.d8efd63c.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-d8efd63cc8b3664c1da67c3314b52659e3a4f5e3/GR2port.build.d8efd63c.Linux.zip",
+            "size": 102001890
           },
           {
-            "name": "GR2port.build.aaecd1e1.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-aaecd1e1be21bf0fd177705f62252c9ce946cb2b/GR2port.build.aaecd1e1.macOS.zip",
-            "size": 74955178
+            "name": "GR2port.build.d8efd63c.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-d8efd63cc8b3664c1da67c3314b52659e3a4f5e3/GR2port.build.d8efd63c.macOS.zip",
+            "size": 74952268
           },
           {
-            "name": "GR2port.build.aaecd1e1.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-aaecd1e1be21bf0fd177705f62252c9ce946cb2b/GR2port.build.aaecd1e1.Windows.zip",
-            "size": 141022998
+            "name": "GR2port.build.d8efd63c.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-17-d8efd63cc8b3664c1da67c3314b52659e3a4f5e3/GR2port.build.d8efd63c.Windows.zip",
+            "size": 141024310
           }
         ]
       },
@@ -14255,6 +14255,35 @@
     ],
     "kirby-letsgo/oracles-decomp": [
       {
+        "tag": "v1.0.19",
+        "name": "Oracles 1.0.19",
+        "date": "2026-12-17T22:44:05Z",
+        "page": "https://github.com/kirby-letsgo/oracles-decomp/releases/tag/v1.0.19",
+        "notes": "## What’s new\n\n- **RetroAchievements for Ages and Seasons.** Sign in under **Settings → RetroAchievements** or on the companion screen. Open **Pause → Achievements** to check your progress and see your badges.\n- **Achievements on the second screen.** The Android and desktop companion screens now show earned badges in color and locked badges in grayscale.\n- **Offline play.** Start each game online once while signed in. Unlocks earned offline are saved locally and sync when you reconnect.\n\nThis release supports softcore achievements. Using cheats pauses tracking for the rest of that game session.\n\n## Updating from an earlier version\n\nTo enable achievements for a game you already imported, choose **Add ROM** once and select the same original ROM again. This lets Oracles identify the game for RetroAchievements. You can keep playing without reimporting if you don’t use achievements.\n\n## Installation\n\nChoose **Add ROM** in the launcher to import your own supported Oracle of Ages or Oracle of Seasons ROM. ZIP and GZ files are supported.\n\n- **Android** (8+, arm64) — install the APK.\n- **macOS** (11+, Apple Silicon and Intel) — open the DMG and drag Oracles into Applications.\n- **Windows** (64-bit) — unzip the download and run Oracles.exe.\n- **Linux** (x86_64) — run `chmod +x Oracles-v1.0.19-linux-x86_64.AppImage`, then open the AppImage.",
+        "assets": [
+          {
+            "name": "Oracles-v1.0.19-android.apk",
+            "url": "https://github.com/kirby-letsgo/oracles-decomp/releases/download/v1.0.19/Oracles-v1.0.19-android.apk",
+            "size": 28233640
+          },
+          {
+            "name": "Oracles-v1.0.19-linux-x86_64.AppImage",
+            "url": "https://github.com/kirby-letsgo/oracles-decomp/releases/download/v1.0.19/Oracles-v1.0.19-linux-x86_64.AppImage",
+            "size": 10459640
+          },
+          {
+            "name": "Oracles-v1.0.19-macOS.dmg",
+            "url": "https://github.com/kirby-letsgo/oracles-decomp/releases/download/v1.0.19/Oracles-v1.0.19-macOS.dmg",
+            "size": 20528871
+          },
+          {
+            "name": "Oracles-v1.0.19-windows-x64.zip",
+            "url": "https://github.com/kirby-letsgo/oracles-decomp/releases/download/v1.0.19/Oracles-v1.0.19-windows-x64.zip",
+            "size": 11245197
+          }
+        ]
+      },
+      {
         "tag": "v1.0.18",
         "name": "Oracles 1.0.18",
         "date": "2026-12-14T15:02:35Z",
@@ -14396,35 +14425,6 @@
             "name": "Oracles-windows-x64.zip",
             "url": "https://github.com/kirby-letsgo/oracles-decomp/releases/download/v1.0.14/Oracles-windows-x64.zip",
             "size": 11013647
-          }
-        ]
-      },
-      {
-        "tag": "v1.0.13",
-        "name": "Oracles 1.0.13",
-        "date": "2026-11-28T10:42:31Z",
-        "page": "https://github.com/kirby-letsgo/oracles-decomp/releases/tag/v1.0.13",
-        "notes": "You need your own ROMs: The Legend of Zelda: Oracle of Ages and/or Oracle of Seasons (USA).\nThe app opens on its launcher; ADD ROM there asks for one (a .zip or .gz is fine). It keeps\nthe graphics, sound and data and never needs the ROM again.\n\n- **macOS** (Apple Silicon and Intel, 11+): open the DMG, drag Oracles out, then right-click > Open the first time (the app is not notarized).\n- **Windows** (64-bit): unzip and run Oracles.exe (SmartScreen: More info > Run anyway).\n- **Linux** (x86_64): `chmod +x Oracles-linux-x86_64.AppImage` and run it.\n- **Android** (8+, arm64): install the APK (allow installs from your browser or file manager).\n\nThe app's main menu says when a newer version is out and links its download.\n\n## Changes since v1.0.12\n\n- Release 1.0.13\n- Add a four-on-top widescreen HUD and balance item and heart spacing\n- Match the six-item HUD to controller bindings and add a visibility toggle\n- Target settings by name in crash-log and hidden Mods tests",
-        "assets": [
-          {
-            "name": "Oracles-android.apk",
-            "url": "https://github.com/kirby-letsgo/oracles-decomp/releases/download/v1.0.13/Oracles-android.apk",
-            "size": 27856480
-          },
-          {
-            "name": "Oracles-linux-x86_64.AppImage",
-            "url": "https://github.com/kirby-letsgo/oracles-decomp/releases/download/v1.0.13/Oracles-linux-x86_64.AppImage",
-            "size": 10324472
-          },
-          {
-            "name": "Oracles-macOS.dmg",
-            "url": "https://github.com/kirby-letsgo/oracles-decomp/releases/download/v1.0.13/Oracles-macOS.dmg",
-            "size": 20232375
-          },
-          {
-            "name": "Oracles-windows-x64.zip",
-            "url": "https://github.com/kirby-letsgo/oracles-decomp/releases/download/v1.0.13/Oracles-windows-x64.zip",
-            "size": 11013986
           }
         ]
       }
@@ -18946,6 +18946,30 @@
     ],
     "nsmbu-recomp/nsmbu-recomp": [
       {
+        "tag": "issue-137-2",
+        "name": "Test build issue-137-2 (3634bdd, 2026-12-18)",
+        "date": "2026-12-18T02:54:18Z",
+        "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/issue-137-2",
+        "notes": "**Test build `issue-137-2` @ 3634bdd: not a release.** It is a pre-release for trying one fix.\nIt does not replace the development build. Include the commit (3634bdd) when you report a problem.\nThe latest release is on the Releases page.\n\n## Changelog\n\nSprites, backgrounds, and menus stay correct after a pipe exit, a level finish, death, or a return to the world map on phones with low memory (#137).\n\n### Fixed\n\n- **Garbage or missing graphics after a scene change (#137).**\n  On a phone with low memory, sprites could turn black or show noise.\n  Backgrounds and menu panels could go blank.\n  This could happen after a pipe exit, a level finish, or a return to the world map.\n  The game now reloads each picture when it needs it again.",
+        "assets": [
+          {
+            "name": "NSMBU-v0.16.0-test.issue-137-2.3634bdd5-android-arm64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/issue-137-2/NSMBU-v0.16.0-test.issue-137-2.3634bdd5-android-arm64.apk",
+            "size": 138479590
+          },
+          {
+            "name": "NSMBU-v0.16.0-test.issue-137-2.3634bdd5-android-x86_64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/issue-137-2/NSMBU-v0.16.0-test.issue-137-2.3634bdd5-android-x86_64.apk",
+            "size": 141464727
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/issue-137-2/SHA256SUMS.txt",
+            "size": 249
+          }
+        ]
+      },
+      {
         "tag": "v0.16.0",
         "name": "v0.16.0",
         "date": "2026-12-17T21:56:01Z",
@@ -18983,6 +19007,11 @@
             "size": 46980054
           },
           {
+            "name": "NSMBU-v0.16.0-macos-arm64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.0/NSMBU-v0.16.0-macos-arm64.zip",
+            "size": 5810576
+          },
+          {
             "name": "NSMBU-v0.16.0-windows-arm64.zip",
             "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.0/NSMBU-v0.16.0-windows-arm64.zip",
             "size": 21712293
@@ -18995,7 +19024,7 @@
           {
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.0/SHA256SUMS.txt",
-            "size": 794
+            "size": 890
           }
         ]
       },
@@ -19207,65 +19236,6 @@
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.15.0/SHA256SUMS.txt",
             "size": 794
-          }
-        ]
-      },
-      {
-        "tag": "v0.14.0",
-        "name": "v0.14.0",
-        "date": "2026-12-13T21:55:21Z",
-        "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.14.0",
-        "notes": "## Changelog\n\nFrame rate can follow the display, setup compiles course shaders before you play, the sound keeps its highs, and the cannon close-up before Morton no longer closes the game (#133).\n\n### New\n\n- **Match display frame rate.**\n  **Settings → Graphics → Frame rate (experimental)** can follow your monitor refresh rate.\n  The button shows the detected rate in parentheses, for example **Match display (120)**.\n  The cap updates when the game window moves to another display.\n\n- **Course shaders before you play.** Setup compiles the shaders for the course entrances in worlds 1 through 9, so the first visit to those courses waits on fewer shaders. A shader that is not in the game files, or a room the entrance did not draw, can still wait once the first time it appears. After a graphics driver update, **Recompile shaders** builds those pipelines again. The translated shaders from the last run stay.\n\n### Changed\n\n- **Settings → Debug keeps a short Advanced list.**\n  Useful switches for bug reports and special setups stay there.\n  Logs, collision viewer, and world-map settings stay.\n  **Advanced** keeps a small curated set (for example no GamePad window, save states on disk, dump each presented picture, Vulkan validation).\n  The long developer catalog is docs-only unless you turn on **Show automation variables** or filter by name.\n  Saved `dbg.*` lines still apply on the next start when you set them by hand.\n\n### Removed\n\n- **Unlocked frame rate.**\n  Settings and the launcher no longer offer drawing as fast as the device can while logic stays at 60 steps per second.\n  A saved choice there goes back to 60 fps.\n  Presets, custom caps, and Fast forward (debug) are unchanged.\n\n### Fixed\n\n- **The game's sound has its highs back.** Each voice was mixed with a straight line between two samples, and the step from 32 kHz to 48 kHz used that same line. Highs were quieter, and the top of the sound was gritty. The mix now uses the audio chip's own sample-rate conversion.\n- **The cannon close-up before Morton no longer closes the game** (#133). That shot read an empty spot in memory, and the game closed. The close-up plays, and the game stays open.\n- **A shader that crashes while it compiles no longer stops the next start.** The game leaves that shader out and starts. A later update can try it again.\n- **A graphics card you chose that cannot show the window goes back to the automatic choice.** The game tells you, then uses the automatic card. On Windows and iOS it shows that notice and stops, because those systems cannot restart the game for you.\n- **On Wayland, an NVIDIA card shows the picture without a stall.** The game turns off a sync step that card waits on. A value you set yourself is kept.\n- **On Android, low memory frees pictures the game can draw again, and a save does not start.** The save says that slot was not saved because memory is low.\n- **Above 60 fps, the ground stays with the characters when the camera moves.** Some ground was drawn from an older camera moment than the characters, so it slid. Both now use the same moment.\n- **`--open` starts the course, and leaving it returns you to that spot on the world map.**\n  `--open 1-1` skips the intro and starts at that course's entrance with the players from save file 1.\n  `--open 1-1:2` uses save file 2, and `:3` uses save file 3.\n  After you leave, the map takes the stick, the tower is open, and the coin row does not show a checkpoint you did not collect.\n  For a course numbered 42 or higher, the map camera frames that course.\n  The game opened that course again while the first open was still loading, and the game closed.\n  The course now opens once.\n- **A loaded save state on the world map frames that course.** Loading the state puts the map camera on the course in that state.",
-        "assets": [
-          {
-            "name": "NSMBU-v0.14.0-android-arm64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.14.0/NSMBU-v0.14.0-android-arm64.apk",
-            "size": 138314198
-          },
-          {
-            "name": "NSMBU-v0.14.0-android-x86_64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.14.0/NSMBU-v0.14.0-android-x86_64.apk",
-            "size": 141303323
-          },
-          {
-            "name": "NSMBU-v0.14.0-linux-aarch64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.14.0/NSMBU-v0.14.0-linux-aarch64.AppImage",
-            "size": 34810376
-          },
-          {
-            "name": "NSMBU-v0.14.0-linux-aarch64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.14.0/NSMBU-v0.14.0-linux-aarch64.zip",
-            "size": 46173980
-          },
-          {
-            "name": "NSMBU-v0.14.0-linux-x86_64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.14.0/NSMBU-v0.14.0-linux-x86_64.AppImage",
-            "size": 34867704
-          },
-          {
-            "name": "NSMBU-v0.14.0-linux-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.14.0/NSMBU-v0.14.0-linux-x86_64.zip",
-            "size": 45989134
-          },
-          {
-            "name": "NSMBU-v0.14.0-macos-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.14.0/NSMBU-v0.14.0-macos-arm64.zip",
-            "size": 5707917
-          },
-          {
-            "name": "NSMBU-v0.14.0-windows-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.14.0/NSMBU-v0.14.0-windows-arm64.zip",
-            "size": 21527911
-          },
-          {
-            "name": "NSMBU-v0.14.0-windows-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.14.0/NSMBU-v0.14.0-windows-x86_64.zip",
-            "size": 22890270
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.14.0/SHA256SUMS.txt",
-            "size": 890
           }
         ]
       }
@@ -24725,11 +24695,6 @@
             "size": 28825943
           },
           {
-            "name": "SHPC-linux-x64_2026.12.13-d9d6e7d0d.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.13-d9d6e7d0d.tar.gz",
-            "size": 28825037
-          },
-          {
             "name": "SHPC-linux-x64_2026.12.14-af7578aea.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.14-af7578aea.tar.gz",
             "size": 28846906
@@ -24780,6 +24745,11 @@
             "size": 28821864
           },
           {
+            "name": "SHPC-linux-x64_2026.12.17-af58fd50f.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-af58fd50f.tar.gz",
+            "size": 28821928
+          },
+          {
             "name": "SHPC-linux-x64_2026.12.17-d39f5e0ce.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-d39f5e0ce.tar.gz",
             "size": 28822174
@@ -24798,11 +24768,6 @@
             "name": "SHPC-macos-arm64_2026.12.13-60e2c7347.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.13-60e2c7347.zip",
             "size": 15086619
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.13-d9d6e7d0d.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.13-d9d6e7d0d.zip",
-            "size": 15086573
           },
           {
             "name": "SHPC-macos-arm64_2026.12.14-af7578aea.zip",
@@ -24855,14 +24820,14 @@
             "size": 15064041
           },
           {
+            "name": "SHPC-macos-arm64_2026.12.17-af58fd50f.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-af58fd50f.zip",
+            "size": 15063943
+          },
+          {
             "name": "SHPC-macos-arm64_2026.12.17-d39f5e0ce.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-d39f5e0ce.zip",
             "size": 15064051
-          },
-          {
-            "name": "SHPC_rt-2026.11.30.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.11.30.1.zip",
-            "size": 39023640
           },
           {
             "name": "SHPC_rt-2026.11.30.2.zip",
@@ -25010,6 +24975,11 @@
             "size": 46272857
           },
           {
+            "name": "SHPC_rt-2026.12.17.6.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.6.zip",
+            "size": 46273359
+          },
+          {
             "name": "SilentHill-android_2026.12.13-16a28e6a5.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.13-16a28e6a5.apk",
             "size": 15481859
@@ -25028,11 +24998,6 @@
             "name": "SilentHill-android_2026.12.13-6fce8406d.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.13-6fce8406d.apk",
             "size": 15481645
-          },
-          {
-            "name": "SilentHill-android_2026.12.13-9a9ee8b7e.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.13-9a9ee8b7e.apk",
-            "size": 15436208
           },
           {
             "name": "SilentHill-android_2026.12.14-28382621a.apk",
@@ -25085,6 +25050,11 @@
             "size": 15481808
           },
           {
+            "name": "SilentHill-android_2026.12.17-b72a5445d.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.17-b72a5445d.apk",
+            "size": 15481849
+          },
+          {
             "name": "SilentHill-ios-unsigned_2026.12.13-18bd4bbbc.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-18bd4bbbc.ipa",
             "size": 9031342
@@ -25103,11 +25073,6 @@
             "name": "SilentHill-ios-unsigned_2026.12.13-931d80496.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-931d80496.ipa",
             "size": 9031450
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.13-d74ce29a2.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-d74ce29a2.ipa",
-            "size": 9015067
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.14-643f8455c.ipa",
@@ -25158,6 +25123,11 @@
             "name": "SilentHill-ios-unsigned_2026.12.17-58dc3969d.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-58dc3969d.ipa",
             "size": 9009408
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2026.12.17-7dbf4e6ba.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-7dbf4e6ba.ipa",
+            "size": 9009386
           }
         ]
       },
@@ -25166,47 +25136,47 @@
         "name": "Realtime builds (every push)",
         "date": "2026-10-25T07:20:45Z",
         "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/realtime",
-        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.17.5** (`4f2e01bd3`, 2026-12-17 21:20:11 UTC)\n- Windows: [SHPC_rt-2026.12.17.5.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.5.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
+        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.17.6** (`af58fd50f`, 2026-12-17 22:49:20 UTC)\n- Windows: [SHPC_rt-2026.12.17.6.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.6.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
         "assets": [
           {
             "name": "altstore-source.json",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json",
-            "size": 1499
+            "size": 1497
           },
           {
             "name": "CHANGELOG_REALTIME.md",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/CHANGELOG_REALTIME.md",
-            "size": 30364
+            "size": 30527
           },
           {
             "name": "realtime.json",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/realtime.json",
-            "size": 865886
+            "size": 883784
           },
           {
             "name": "SHPC-linux-x64.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-linux-x64.tar.gz",
-            "size": 28821864
+            "size": 28821928
           },
           {
             "name": "SHPC-macos-arm64.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-macos-arm64.zip",
-            "size": 15064041
+            "size": 15063943
           },
           {
-            "name": "SHPC_rt-2026.12.17.5.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.17.5.zip",
-            "size": 46272857
+            "name": "SHPC_rt-2026.12.17.6.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.17.6.zip",
+            "size": 46273359
           },
           {
             "name": "SilentHill-android.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-android.apk",
-            "size": 15481666
+            "size": 15481849
           },
           {
             "name": "SilentHill-ios-unsigned.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-ios-unsigned.ipa",
-            "size": 9009408
+            "size": 9009386
           }
         ]
       }
@@ -25346,11 +25316,6 @@
             "size": 28825943
           },
           {
-            "name": "SHPC-linux-x64_2026.12.13-d9d6e7d0d.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.13-d9d6e7d0d.tar.gz",
-            "size": 28825037
-          },
-          {
             "name": "SHPC-linux-x64_2026.12.14-af7578aea.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.14-af7578aea.tar.gz",
             "size": 28846906
@@ -25401,6 +25366,11 @@
             "size": 28821864
           },
           {
+            "name": "SHPC-linux-x64_2026.12.17-af58fd50f.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-af58fd50f.tar.gz",
+            "size": 28821928
+          },
+          {
             "name": "SHPC-linux-x64_2026.12.17-d39f5e0ce.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-d39f5e0ce.tar.gz",
             "size": 28822174
@@ -25419,11 +25389,6 @@
             "name": "SHPC-macos-arm64_2026.12.13-60e2c7347.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.13-60e2c7347.zip",
             "size": 15086619
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.13-d9d6e7d0d.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.13-d9d6e7d0d.zip",
-            "size": 15086573
           },
           {
             "name": "SHPC-macos-arm64_2026.12.14-af7578aea.zip",
@@ -25476,14 +25441,14 @@
             "size": 15064041
           },
           {
+            "name": "SHPC-macos-arm64_2026.12.17-af58fd50f.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-af58fd50f.zip",
+            "size": 15063943
+          },
+          {
             "name": "SHPC-macos-arm64_2026.12.17-d39f5e0ce.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-d39f5e0ce.zip",
             "size": 15064051
-          },
-          {
-            "name": "SHPC_rt-2026.11.30.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.11.30.1.zip",
-            "size": 39023640
           },
           {
             "name": "SHPC_rt-2026.11.30.2.zip",
@@ -25631,6 +25596,11 @@
             "size": 46272857
           },
           {
+            "name": "SHPC_rt-2026.12.17.6.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.6.zip",
+            "size": 46273359
+          },
+          {
             "name": "SilentHill-android_2026.12.13-16a28e6a5.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.13-16a28e6a5.apk",
             "size": 15481859
@@ -25649,11 +25619,6 @@
             "name": "SilentHill-android_2026.12.13-6fce8406d.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.13-6fce8406d.apk",
             "size": 15481645
-          },
-          {
-            "name": "SilentHill-android_2026.12.13-9a9ee8b7e.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.13-9a9ee8b7e.apk",
-            "size": 15436208
           },
           {
             "name": "SilentHill-android_2026.12.14-28382621a.apk",
@@ -25706,6 +25671,11 @@
             "size": 15481808
           },
           {
+            "name": "SilentHill-android_2026.12.17-b72a5445d.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.17-b72a5445d.apk",
+            "size": 15481849
+          },
+          {
             "name": "SilentHill-ios-unsigned_2026.12.13-18bd4bbbc.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-18bd4bbbc.ipa",
             "size": 9031342
@@ -25724,11 +25694,6 @@
             "name": "SilentHill-ios-unsigned_2026.12.13-931d80496.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-931d80496.ipa",
             "size": 9031450
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.13-d74ce29a2.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.13-d74ce29a2.ipa",
-            "size": 9015067
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.14-643f8455c.ipa",
@@ -25779,6 +25744,11 @@
             "name": "SilentHill-ios-unsigned_2026.12.17-58dc3969d.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-58dc3969d.ipa",
             "size": 9009408
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2026.12.17-7dbf4e6ba.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-7dbf4e6ba.ipa",
+            "size": 9009386
           }
         ]
       },
@@ -25787,47 +25757,47 @@
         "name": "Realtime builds (every push)",
         "date": "2026-10-25T07:20:45Z",
         "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/realtime",
-        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.17.5** (`4f2e01bd3`, 2026-12-17 21:20:11 UTC)\n- Windows: [SHPC_rt-2026.12.17.5.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.5.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
+        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.17.6** (`af58fd50f`, 2026-12-17 22:49:20 UTC)\n- Windows: [SHPC_rt-2026.12.17.6.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.6.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
         "assets": [
           {
             "name": "altstore-source.json",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json",
-            "size": 1499
+            "size": 1497
           },
           {
             "name": "CHANGELOG_REALTIME.md",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/CHANGELOG_REALTIME.md",
-            "size": 30364
+            "size": 30527
           },
           {
             "name": "realtime.json",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/realtime.json",
-            "size": 865886
+            "size": 883784
           },
           {
             "name": "SHPC-linux-x64.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-linux-x64.tar.gz",
-            "size": 28821864
+            "size": 28821928
           },
           {
             "name": "SHPC-macos-arm64.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-macos-arm64.zip",
-            "size": 15064041
+            "size": 15063943
           },
           {
-            "name": "SHPC_rt-2026.12.17.5.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.17.5.zip",
-            "size": 46272857
+            "name": "SHPC_rt-2026.12.17.6.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.17.6.zip",
+            "size": 46273359
           },
           {
             "name": "SilentHill-android.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-android.apk",
-            "size": 15481666
+            "size": 15481849
           },
           {
             "name": "SilentHill-ios-unsigned.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-ios-unsigned.ipa",
-            "size": 9009408
+            "size": 9009386
           }
         ]
       }
@@ -26783,6 +26753,180 @@
       }
     ],
     "sprucey149/openbf": [
+      {
+        "tag": "v0.3.0",
+        "name": "OpenBF v0.3.0",
+        "date": "2026-12-18T04:10:01Z",
+        "page": "https://github.com/sprucey149/openbf/releases/tag/v0.3.0",
+        "notes": "Better sound, smaller updates, a simpler launcher, and Galactic Conquest\nscreens that match the original.\n\nOpenBF is an open-source remake of Star Wars: Battlefront (2004) and\nStar Wars: Battlefront II (2005), combined into one game for Windows, Linux\nand macOS. You supply your own copy of the games, and the launcher builds the\ngame from it on your own machine. No game files are included in this release.\n\nUnofficial fan project. Not affiliated with or endorsed by Lucasfilm, Disney,\nElectronic Arts, LucasArts or Pandemic Studios.\n\nThe launcher offers this update by itself. This one update downloads the whole\nrelease and asks you to rebuild the game once; keep your game files at hand. Your profiles, saves and mods are kept.\nEveryone in a LAN game needs this version.\n\n## What's New\n\n- Galactic Conquest: build and move fleets right on the galaxy map\n- Clearer sound for effects, voices, music and movies\n- A simpler launcher, with one list for all your game copies\n- Smaller updates: from now on only the files that changed are downloaded\n\n**Graphics**\n\nHigh and Ultra are not finished. They have known visible bugs, and they will\nchange in later versions.\n\n- High and Ultra add HDR light, glow and better water\n- High and Ultra also add soft smoke and dust, smoother edges, shadows that\n  reach farther and better light from lamps\n- High and Ultra darken corners and the ground under objects, so things sit in\n  the scene instead of floating\n- Medium and up smooth jagged edges; the HUD stays sharp\n- HD texture packs use about a quarter of the video memory they did\n- Texture packs can set their own colours, brightness and glow for each map on\n  High and Ultra\n\n**Sound**\n\n- Distant sounds are muffled by the air, and a close explosion briefly dips\n  the music\n- Battlefront II battles load their sounds faster and use far less memory\n\n**Galactic Conquest**\n\n- The Units screen shows your soldiers on a turning ring, with their idle\n  animations\n- The planet screen shows the planet's own description\n- A turn summary before your turn ends, and a **Help** prompt with tips\n- The victory movie plays when a campaign ends\n- In splitscreen, each player picks a side and readies with their own\n  controller\n- Credits are paid as in the original game\n\n**Launcher and options**\n\n- **Play** is the home page, and **Game files** shows what was found in each\n  folder or disc image you add\n- Updates download only the files that changed, compressed, or the whole\n  release when that is smaller\n- After later updates, only the parts of the game data that changed are\n  rebuilt\n- Import mods from a `.zip`, with a progress bar and **Cancel**\n- Separate field of view options for vehicles and starfighters\n- Friendly key names on the Controls pages, and Switch Pro button icons\n- A new launcher logo\n\n## Bug Fixes\n\n- Controller shots go exactly where the reticle is drawn\n- Battle droid head shots count where the head is drawn\n- Turret bots settle on a target instead of swinging past it\n- A finished Galactic Conquest campaign no longer reloads its end screen\n- Turret and charge weapon shots from a controller also follow the reticle\n- Bots find their way through tunnels and rooms under the ground, such as on\n  Hoth and Polis Massa\n- Hoth's Echo Base: walking under a small hole in the hangar roof no longer\n  throws you up onto the snow\n- First-person arms and weapons are lit correctly at any field of view\n- A gunner's camera no longer sinks into the ground behind a parked bomber\n- Galactic Conquest: planet names no longer cover the menus, and the sky no\n  longer turns white\n- Galactic Conquest: the bonus card on the Choose Bonus screen is no longer\n  hidden behind the planet\n- The soldiers on the team and class screens no longer disappear when the\n  battle's start view is next to a wall, as on the Death Star\n- The launcher reads the game's list of extensions again\n\n## Known issues\n\n- Galactic Conquest still has a few gaps to the PS2 screens\n  ([#214](https://github.com/sprucey14...",
+        "assets": [
+          {
+            "name": "ffmpeg-8.1.4.tar.xz",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/ffmpeg-8.1.4.tar.xz",
+            "size": 11782376
+          },
+          {
+            "name": "libogg-1.3.6.tar.xz",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/libogg-1.3.6.tar.xz",
+            "size": 439952
+          },
+          {
+            "name": "libvorbis-1.3.7.tar.xz",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/libvorbis-1.3.7.tar.xz",
+            "size": 1203792
+          },
+          {
+            "name": "openbf-linux-x64--licenses--FFMPEG_LICENSE.LGPL.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-linux-x64--licenses--FFMPEG_LICENSE.LGPL.zst",
+            "size": 8940
+          },
+          {
+            "name": "openbf-linux-x64--licenses--FFMPEG_NOTICE.txt.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-linux-x64--licenses--FFMPEG_NOTICE.txt.zst",
+            "size": 2058
+          },
+          {
+            "name": "openbf-linux-x64-ffmpeg.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-linux-x64-ffmpeg.zst",
+            "size": 1559406
+          },
+          {
+            "name": "openbf-linux-x64-openbf-bake.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-linux-x64-openbf-bake.zst",
+            "size": 4103616
+          },
+          {
+            "name": "openbf-linux-x64-openbf-engine.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-linux-x64-openbf-engine.zst",
+            "size": 14725141
+          },
+          {
+            "name": "openbf-linux-x64-OpenBF.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-linux-x64-OpenBF.zst",
+            "size": 8465786
+          },
+          {
+            "name": "openbf-linux-x64-THIRD_PARTY_LICENSES.txt.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-linux-x64-THIRD_PARTY_LICENSES.txt.zst",
+            "size": 33088
+          },
+          {
+            "name": "openbf-linux-x64.tar.gz",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-linux-x64.tar.gz",
+            "size": 37259172
+          },
+          {
+            "name": "openbf-macos-arm64--OpenBF.app--Contents--Info.plist.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-macos-arm64--OpenBF.app--Contents--Info.plist.zst",
+            "size": 294
+          },
+          {
+            "name": "openbf-macos-arm64--OpenBF.app--Contents--Resources--licenses--FFMPEG_LICENSE.LGPL.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-macos-arm64--OpenBF.app--Contents--Resources--licenses--FFMPEG_LICENSE.LGPL.zst",
+            "size": 8940
+          },
+          {
+            "name": "openbf-macos-arm64--OpenBF.app--Contents--Resources--licenses--FFMPEG_NOTICE.txt.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-macos-arm64--OpenBF.app--Contents--Resources--licenses--FFMPEG_NOTICE.txt.zst",
+            "size": 2093
+          },
+          {
+            "name": "openbf-macos-arm64--OpenBF.app--Contents--Resources--OpenBF.icns.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-macos-arm64--OpenBF.app--Contents--Resources--OpenBF.icns.zst",
+            "size": 217102
+          },
+          {
+            "name": "openbf-macos-arm64-CodeResources.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-macos-arm64-CodeResources.zst",
+            "size": 1094
+          },
+          {
+            "name": "openbf-macos-arm64-ffmpeg.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-macos-arm64-ffmpeg.zst",
+            "size": 1614135
+          },
+          {
+            "name": "openbf-macos-arm64-openbf-bake.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-macos-arm64-openbf-bake.zst",
+            "size": 3697985
+          },
+          {
+            "name": "openbf-macos-arm64-openbf-engine.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-macos-arm64-openbf-engine.zst",
+            "size": 11711919
+          },
+          {
+            "name": "openbf-macos-arm64-OpenBF.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-macos-arm64-OpenBF.zst",
+            "size": 6048290
+          },
+          {
+            "name": "openbf-macos-arm64-THIRD_PARTY_LICENSES.txt.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-macos-arm64-THIRD_PARTY_LICENSES.txt.zst",
+            "size": 33122
+          },
+          {
+            "name": "openbf-macos-arm64.tar.gz",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-macos-arm64.tar.gz",
+            "size": 29781042
+          },
+          {
+            "name": "openbf-windows-x64--licenses--FFMPEG_LICENSE.LGPL.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-windows-x64--licenses--FFMPEG_LICENSE.LGPL.zst",
+            "size": 8940
+          },
+          {
+            "name": "openbf-windows-x64--licenses--FFMPEG_NOTICE.txt.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-windows-x64--licenses--FFMPEG_NOTICE.txt.zst",
+            "size": 2107
+          },
+          {
+            "name": "openbf-windows-x64-ffmpeg.exe.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-windows-x64-ffmpeg.exe.zst",
+            "size": 1544777
+          },
+          {
+            "name": "openbf-windows-x64-openbf-bake.exe.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-windows-x64-openbf-bake.exe.zst",
+            "size": 4194295
+          },
+          {
+            "name": "openbf-windows-x64-openbf-engine.exe.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-windows-x64-openbf-engine.exe.zst",
+            "size": 13476051
+          },
+          {
+            "name": "openbf-windows-x64-OpenBF.exe.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-windows-x64-OpenBF.exe.zst",
+            "size": 7278065
+          },
+          {
+            "name": "openbf-windows-x64-THIRD_PARTY_LICENSES.txt.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-windows-x64-THIRD_PARTY_LICENSES.txt.zst",
+            "size": 33235
+          },
+          {
+            "name": "openbf-windows-x64.zip",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/openbf-windows-x64.zip",
+            "size": 33738716
+          },
+          {
+            "name": "release-manifest.json",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/release-manifest.json",
+            "size": 11264
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/SHA256SUMS.txt",
+            "size": 3032
+          },
+          {
+            "name": "SHA256SUMS.txt.minisig",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.3.0/SHA256SUMS.txt.minisig",
+            "size": 313
+          }
+        ]
+      },
       {
         "tag": "v0.2.0",
         "name": "OpenBF v0.2.0",
@@ -28889,6 +29033,70 @@
     ],
     "tmcleroy/cps2recomp": [
       {
+        "tag": "v2.7.0",
+        "name": "v2.7.0",
+        "date": "2026-12-18T00:22:22Z",
+        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.7.0",
+        "notes": "**Capcom Sports Club and Warriors of Fate, online co-op for three and four players, and controls you can change while\nplaying.** Two new games join the collection: Capcom's soccer, basketball and tennis, with soccer co-op and golden goal,\nand Warriors of Fate for up to four. Every beat-'em-up now plays online with all its players, you can pick your side\nonline, and the in-game menu has a Controls tab. strygo's Street Fighter Alpha 3 Upper, Night Warriors EX and Ultra\nStreet Fighter II play as versions of their games, and Super Street Fighter II EX moves to rc16. **Online, both players\nneed this version.**\n\nUnofficial native ports of Capcom's CPS-2 (and CPS-1) arcade games, in one download with one launcher. **No game\nis included: you need your own ROM sets** ([which ones](https://github.com/tmcleroy/cps2recomp#what-you-need)).\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 10.15 Catalina or later, Apple silicon or Intel | **CPS2Recomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **CPS2Recomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **CPS2Recomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64: ARM handhelds, single-board computers) | **CPS2Recomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM phones and tablets | **CPS2Recomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **CPS-2 Recomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"CPS-2 Recomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `CPS2Recomp` folder, open **cps2recomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**. If Windows Security takes a game\n   away as `Program:Win32/Wacapew.A!ml` (its guess about new programs, not something it found in it), restore it\n   from **Protection history**; the programs are built in public from this repository.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf CPS2Recomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `CPS2Recomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/CPS2Recomp/cps2recomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Android\n1. Download the APK on your phone or tablet and open it to install it (allow installs from your browser or file\n   manager when asked).\n2. Copy your ROM sets to the phone (USB, or any file manager). In the app, on the **Games** page, press **Add ROM\n   sets…** and choose them. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux file. In the file manager (Dolphin), right-click it, choose **Extract → Extract archive\n   here**, and move the `CPS2Recomp` folder where it can stay (for example a new `Applications` folder in your\n   home folder).\n3. Put your ROM sets in one folder on the devic...",
+        "assets": [
+          {
+            "name": "CPS2Recomp-android.apk",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/CPS2Recomp-android.apk",
+            "size": 363040974
+          },
+          {
+            "name": "CPS2Recomp-linux-arm64.tar.gz",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/CPS2Recomp-linux-arm64.tar.gz",
+            "size": 482414576
+          },
+          {
+            "name": "CPS2Recomp-linux-x86_64.tar.gz",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/CPS2Recomp-linux-x86_64.tar.gz",
+            "size": 482470575
+          },
+          {
+            "name": "CPS2Recomp-macOS.zip",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/CPS2Recomp-macOS.zip",
+            "size": 823458857
+          },
+          {
+            "name": "CPS2Recomp-windows-x64.zip",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/CPS2Recomp-windows-x64.zip",
+            "size": 375256559
+          },
+          {
+            "name": "csl-patcher.html",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/csl-patcher.html",
+            "size": 153926
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/SHA256SUMS.txt",
+            "size": 462
+          },
+          {
+            "name": "update-linux-arm64.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/update-linux-arm64.txt",
+            "size": 18171
+          },
+          {
+            "name": "update-linux-x86_64.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/update-linux-x86_64.txt",
+            "size": 18173
+          },
+          {
+            "name": "update-macos.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/update-macos.txt",
+            "size": 21184
+          },
+          {
+            "name": "update-windows-x64.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/update-windows-x64.txt",
+            "size": 18833
+          }
+        ]
+      },
+      {
         "tag": "test-2026-12-14-macos",
         "name": "Test build 2026-12-14 (macOS, Catalina)",
         "date": "2026-12-15T02:33:17Z",
@@ -29154,70 +29362,6 @@
           {
             "name": "update-windows-x64.txt",
             "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.1/update-windows-x64.txt",
-            "size": 17986
-          }
-        ]
-      },
-      {
-        "tag": "v2.3.0",
-        "name": "v2.3.0",
-        "date": "2026-12-06T01:55:36Z",
-        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.3.0",
-        "notes": "**Captain Commando, the Slam Masters games, strygo's EX patches and English Restorations, and the Japanese and other\nregions' versions.** Captain Commando and Saturday Night Slam Masters join the collection, with early versions of Muscle\nBomber Duo and Ring of Destruction. The EX patches and English Restorations from arcadepatches.com play as sets of the\ngames they patch, and many more Japanese, USA and other regions' versions are in their games' tiles, chosen in the\nlauncher. The launcher has a Tools tab, a Start up card for a computer that only plays, card sizes and a banner for a new\nversion; the picture can have bezels beside it and go full screen as a borderless window. Matches connect more often\nwhen either player hosts, and the waiting room shows everyone. **Online, both players need this version.**\n\nUnofficial native ports of Capcom's CPS-2 (and CPS-1) arcade games, in one download with one launcher. **No game\nis included: you need your own ROM sets** ([which ones](https://github.com/tmcleroy/cps2recomp#what-you-need)).\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 13 or later, Apple silicon or Intel | **CPS2Recomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **CPS2Recomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **CPS2Recomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64: ARM handhelds, single-board computers) | **CPS2Recomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM phones and tablets | **CPS2Recomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **CPS-2 Recomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"CPS-2 Recomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `CPS2Recomp` folder, open **cps2recomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**. If Windows Security takes a game\n   away as `Program:Win32/Wacapew.A!ml` (its guess about new programs, not something it found in it), restore it\n   from **Protection history**; the programs are built in public from this repository.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf CPS2Recomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `CPS2Recomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/CPS2Recomp/cps2recomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Android\n1. Download the APK on your phone or tablet and open it to install it (allow installs from your browser or file\n   manager when asked).\n2. Copy your ROM sets to the phone (USB, or any file manager). In the app, on the **Games** page, press **Add ROM\n   sets…** and choose them. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux file. In the file manager (Dolphin), right-click it, choose **Extract ...",
-        "assets": [
-          {
-            "name": "CPS2Recomp-android.apk",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.0/CPS2Recomp-android.apk",
-            "size": 296948266
-          },
-          {
-            "name": "CPS2Recomp-linux-arm64.tar.gz",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.0/CPS2Recomp-linux-arm64.tar.gz",
-            "size": 401491401
-          },
-          {
-            "name": "CPS2Recomp-linux-x86_64.tar.gz",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.0/CPS2Recomp-linux-x86_64.tar.gz",
-            "size": 401815537
-          },
-          {
-            "name": "CPS2Recomp-macOS.zip",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.0/CPS2Recomp-macOS.zip",
-            "size": 629928959
-          },
-          {
-            "name": "CPS2Recomp-windows-x64.zip",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.0/CPS2Recomp-windows-x64.zip",
-            "size": 306189205
-          },
-          {
-            "name": "csl-patcher.html",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.0/csl-patcher.html",
-            "size": 153926
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.0/SHA256SUMS.txt",
-            "size": 462
-          },
-          {
-            "name": "update-linux-arm64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.0/update-linux-arm64.txt",
-            "size": 17358
-          },
-          {
-            "name": "update-linux-x86_64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.0/update-linux-x86_64.txt",
-            "size": 17360
-          },
-          {
-            "name": "update-macos.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.0/update-macos.txt",
-            "size": 20232
-          },
-          {
-            "name": "update-windows-x64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.0/update-windows-x64.txt",
             "size": 17986
           }
         ]
@@ -30038,6 +30182,55 @@
     ],
     "twilitrealm/dusklight": [
       {
+        "tag": "v2.0.4",
+        "name": "v2.0.4",
+        "date": "2026-12-18T00:11:13Z",
+        "page": "https://github.com/TwilitRealm/dusklight/releases/tag/v2.0.4",
+        "notes": "**Player-facing**:\r\n\r\n* **Added**: Infinite Epona stamina cheat. ([PR](https://github.com/TwilitRealm/dusklight/pull/2644))\r\n* **Added**: Setting to disable hit stun freeze frames ([PR](https://github.com/TwilitRealm/dusklight/pull/2697))\r\n* **Added**: Setting to disable culling objects by distance ([Commit](https://github.com/TwilitRealm/dusklight/commit/cc279a3f3098c91caedced0031e3462bdfa2373b))\r\n* **Fixed**: Crash when entering Malo Mart after completing the side-quest ([PR](https://github.com/TwilitRealm/dusklight/pull/2867))\r\n* **Fixed**: Crash for people in certain time zones. ([PR](https://github.com/TwilitRealm/dusklight/pull/2868), [Aurora PR](https://github.com/encounter/aurora/pull/292))\r\n\r\n**Developers/mod API**:\r\n\r\n* **Fixed**: `audio_res` music sample wave replacements not working. ([PR](https://github.com/TwilitRealm/dusklight/pull/2671))\r\n* **Changed**: We now compile against C++23. ([PR](https://github.com/TwilitRealm/dusklight/pull/2705))\r\n* **Fixed**: Compile warning from lacking `delete` overload for placement new ([PR](https://github.com/TwilitRealm/dusklight/pull/2724))\r\n* **Fixed**: Random spelling fix ([PR](https://github.com/TwilitRealm/dusklight/pull/2764))\r\n* **Fixed**: Fix Apple builds due to SDK version issues ([PR](https://github.com/TwilitRealm/dusklight/pull/2755))\r\n* **Fixed**: Skip `LOAD_COPYDATE` as it produced a warning on some discs ([PR](https://github.com/TwilitRealm/dusklight/pull/2741))\r\n* **Changed**: Disable Sentry crash reporting in release builds ([PR](https://github.com/TwilitRealm/dusklight/pull/2838))\r\n* **Changed**: Modding documentation now lives at a [new site](https://docs.twilitrealm.dev) ([PR](https://github.com/TwilitRealm/dusklight/pull/2859))\r\n* **Fixed**: Android build ([PR](https://github.com/TwilitRealm/dusklight/pull/2870))\r\n* **Changed**: Endian helpers now rely on C++23 `std::byteswap` ([PR](https://github.com/TwilitRealm/dusklight/pull/2706))\r\n\r\nThanks to all contributors:\r\n\r\n* @GiorgioMendieta\r\n* @PJB3005\r\n* @SuperDude88\r\n* @TakaRikka\r\n\r\nFull history: https://github.com/TwilitRealm/dusklight/compare/v2.0.3...v2.0.4",
+        "assets": [
+          {
+            "name": "Dusklight-v2.0.4-android-arm64.apk",
+            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-android-arm64.apk",
+            "size": 58704800
+          },
+          {
+            "name": "Dusklight-v2.0.4-ios-arm64.ipa",
+            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-ios-arm64.ipa",
+            "size": 37094188
+          },
+          {
+            "name": "Dusklight-v2.0.4-linux-arm64.AppImage",
+            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-linux-arm64.AppImage",
+            "size": 41323016
+          },
+          {
+            "name": "Dusklight-v2.0.4-linux-x86_64.AppImage",
+            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-linux-x86_64.AppImage",
+            "size": 43010552
+          },
+          {
+            "name": "Dusklight-v2.0.4-macos-arm64.zip",
+            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-macos-arm64.zip",
+            "size": 37805184
+          },
+          {
+            "name": "Dusklight-v2.0.4-macos-x86_64.zip",
+            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-macos-x86_64.zip",
+            "size": 39455778
+          },
+          {
+            "name": "Dusklight-v2.0.4-win32-arm64.zip",
+            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-win32-arm64.zip",
+            "size": 52110170
+          },
+          {
+            "name": "Dusklight-v2.0.4-win32-x86_64.zip",
+            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-win32-x86_64.zip",
+            "size": 54725959
+          }
+        ]
+      },
+      {
         "tag": "v2.0.3",
         "name": "v2.0.3",
         "date": "2026-09-30T07:06:44Z",
@@ -30281,74 +30474,74 @@
             "size": 37592954
           }
         ]
-      },
-      {
-        "tag": "v1.4.0",
-        "name": "v1.4.0",
-        "date": "2026-06-16T02:14:15Z",
-        "page": "https://github.com/TwilitRealm/dusklight/releases/tag/v1.4.0",
-        "notes": "With the release of Dusklight, it's been our goal to raise the bar for quality and polish in ports. First, we focused our efforts on accuracy, stability and quality of life. Now, we're excited to bring some long-awaited features and improvements: **full mouse controls**, **mobile touch controls**, and **a complete performance overhaul**, among many others! And don't worry, we still have some even bigger features coming soon. Please stay posted!\r\n\r\n**What's new:**\r\n\r\n* **Added:** Mobile touch controls & customization\r\n* **Added:** Mouse control for third-person camera\r\n* **Added:** Mouse/touch support for in-game menus (disable via \"Mouse/Touch in Menus\" setting)\r\n* **Added:** Native gyro/rumble support on Android and iOS\r\n* **Added:** Overhauled performance; up to **4x** improvement on CPU-bottlenecked devices\r\n  - We've optimized **every** part of the renderer, from game particles to GPU frame submission\r\n  - Framerates should be much more stable across areas and with heavy effects\r\n* **Added:** ASTC DDS support for texture replacements\r\n  - Texture pack authors can now ship desktop packs with BC7, and mobile packs with ASTC\r\n* **Added:** Load mipmaps from DDS files\r\n  - Texture pack authors can now ship mipmaps _within_ DDS files, rather than requiring separate `_mip*` sidecars\r\n  - Recent Dolphin versions also support this\r\n* **Added:** \"Swap Direct Select Input\" option: enables Direct Select by default for item wheel\r\n* **Added:** Improved scaling for Memory Card and Name Select screens\r\n* **Added:** Individual X and Y sensitivity settings for Free Camera\r\n* **Added:** \"Enable Controller LED\" setting for supported controllers\r\n* **Added:** Preview when changing \"Enable Texture Replacements\"\r\n* **Added:** \"Button Fishing\" QoL option from TPHD\r\n* **Added:** Interpolate most particles, fishing rod line, door chains, hookshot chains\r\n* **Added:** \"Glitched\" acheivements count beyond 100% completion (no longer requires Glitched for 100%) \r\n* **Added:** \"HUD Scale\" setting for in-game HUD\r\n* **Added:** \"Freeze Time\" setting for debug camera\r\n* **Added:** \"Restore Wii 1.0 Glitches\" now restores Green Chu merging\r\n* **Added:** \"Magic Armor Behavior\" cheat: Normal, On Damage, Double Defense, Invincible, Cosmetic\r\n* **Added:** \"Remember Window Size\" setting\r\n* **Added:** Automatically initialize Memory Card when \"Instant Saves\" is enabled\r\n* **Added:** Automatically prune `dawn_cache.db`\r\n* **Fixed:** Crash when talking to the Zora under the waterfall in Zora's Domain\r\n* **Fixed:** Snowpeak avalanche not triggering with bloom disabled (yes, you read that right)\r\n* **Fixed:** Hidden Village crash after getting Ilia's Charm from Impaz\r\n* **Fixed:** Monkey loading crash in Forest Temple\r\n* **Fixed:** Ganondorf's cape texture & tearing\r\n* **Fixed:** Poe Counter in Mirror Mode\r\n* **Fixed:** Respawning in final Zant fight phase\r\n* **Fixed:** Mirror mode sign arrows\r\n* **Fixed:** Issues with Unicode in data folder paths\r\n* **Fixed:** macOS 12 support\r\n* **Fixed:** Package Visual C++ Redistributable DLLs on Windows\r\n* **Fixed:** Performance issues & crashes with map rendering\r\n* **Fixed:** Texture LOD bias & sampler settings for replaced textures\r\n* **Fixed:** Crash with incorrectly-sized texture replacements\r\n* **Fixed:** Issues with pipeline cache sometimes not populating, causing pop-in\r\n* **Changed:** Remove embedded `gamecontrollerdb.txt`\r\n  - This broke mappings for various controllers, notably Switch Pro controller on Android\r\n  - The game now loads custom controller mappings from `<data folder>/gamecontrollerdb.txt` if manually created\r\n\r\nThanks to all contributors:\r\n@SuperDude88\r\n@PJB3005\r\n@Abzol\r\n@GiorgioMendieta\r\n@JaxonKEKW\r\n@tangzero\r\n@superyu1337\r\n@flash-computer\r\n@encounter\r\n@Sirius902\r\n@5upern1ce\r\n@tomlube\r\n@qubitnano\r\n@ReillyBrogan\r\n@Irastris\r\n@MelonSpeedruns\r\n@jtrees\r\n@dooplecks\r\n@KevinLemaMartinez\r\n@ZipoLabs\r\n@itssecretnate\r\n@BoLThompson\r\n@Kyrio\r\n@matthewdavidrichardanderson\r\n@Ahmad8864\r\n@R0dn3yS\r\n\r\n**Full Changelog**: ...",
-        "assets": [
-          {
-            "name": "Dusklight-v1.4.0-android-arm64.apk",
-            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v1.4.0/Dusklight-v1.4.0-android-arm64.apk",
-            "size": 59648715
-          },
-          {
-            "name": "Dusklight-v1.4.0-ios-arm64.ipa",
-            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v1.4.0/Dusklight-v1.4.0-ios-arm64.ipa",
-            "size": 27116827
-          },
-          {
-            "name": "Dusklight-v1.4.0-linux-arm64.AppImage",
-            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v1.4.0/Dusklight-v1.4.0-linux-arm64.AppImage",
-            "size": 32221704
-          },
-          {
-            "name": "Dusklight-v1.4.0-linux-x86_64.AppImage",
-            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v1.4.0/Dusklight-v1.4.0-linux-x86_64.AppImage",
-            "size": 33593848
-          },
-          {
-            "name": "Dusklight-v1.4.0-macos-arm64.zip",
-            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v1.4.0/Dusklight-v1.4.0-macos-arm64.zip",
-            "size": 28650608
-          },
-          {
-            "name": "Dusklight-v1.4.0-macos-x86_64.zip",
-            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v1.4.0/Dusklight-v1.4.0-macos-x86_64.zip",
-            "size": 30377083
-          },
-          {
-            "name": "Dusklight-v1.4.0-win32-arm64.zip",
-            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v1.4.0/Dusklight-v1.4.0-win32-arm64.zip",
-            "size": 34592033
-          },
-          {
-            "name": "Dusklight-v1.4.0-win32-x86_64.zip",
-            "url": "https://github.com/TwilitRealm/dusklight/releases/download/v1.4.0/Dusklight-v1.4.0-win32-x86_64.zip",
-            "size": 37581407
-          }
-        ]
       }
     ],
     "uzdoom/uzdoom": [
       {
+        "tag": "5.0.4",
+        "name": "UZDoom 5.0.4",
+        "date": "2026-12-18T04:34:08Z",
+        "page": "https://github.com/UZDoom/UZDoom/releases/tag/5.0.4",
+        "notes": "This is the official release build for UZDoom 5.0.4\r\n\r\n[Forum thread]\r\n\r\n**Security fixes**: \r\n- Fix potential buffer overflow in DECORATE user variables\r\n- Fix potential buffer overflow in multiplayer lobby\r\n- Fix potential buffer overflow in voxel renderer\r\n\r\n**Bugfixes**:\r\n- Fix DORMANT flag being turned into fire damage when set by dehacked\r\n- Fix MBF21 Dropped item = 0\r\n- Fix ThingCountSector and ThingCountNameSector ACS functions always returning zero if the tag argument is zero\r\n- Fix VM Abort with Strife Crusader\r\n- Fix a codegen assertion\r\n- Fix binds being cleared by writeini\r\n- Fix launch ui responsiveness on macOS\r\n- Fix missing PathList check for IWAD search\r\n- Fix missing Tyrant pain and active sounds\r\n- Fix various desktop-related issues with updated SDL\r\n- Fix various minor textual issues\r\n- Fix xinput haptics save\r\n\r\n**Minor additions**:\r\n- Add hack to make loading feel as fast as 4.14\r\n- Add offsets to PHFIRE dynamic lights\r\n- Release builds are more debuggable\r\n- Save SSAO settings\r\n\r\n[Source Code] - [Manifest] - [Logs] - [Artifacts]\r\n\r\n<table>\r\n<tr><td></td><td><strong>Download</strong></td><td><strong>Notes</strong></td></tr>\r\n<tr><td><strong>Windows</strong></td><td>\r\n\r\n[Release (x86_64)]\r\n\r\n<td><sub></sub></td>\r\n</td></tr>\r\n<tr><td><strong>Linux</strong></td><td>\r\n\r\n[AppImage (x86)]\r\n[Flatpak (via FlatHub)]\r\n\r\n</td><td>\r\n\r\n\\- Flatpak typically takes an extra day to receive an update\r\n\r\n</td></tr>\r\n<tr><td><strong>Mac OS</strong></td><td>\r\n\r\n[DMG installer (ARM)]\r\n[Universal (via MSP)]\r\n\r\n</td><td>\r\n\r\n\\- Release is not notarized, so it must be allowed through security settings.\r\n\\- Mac Source Ports build is provided by a third-party and therefore may be out-of-date.\r\n\r\n</td></tr>\r\n</table>\r\n\r\n[Forum thread]: https://forum.zdoom.org/viewtopic.php?t=81662\r\n[Flatpak (via FlatHub)]: https://flathub.org/en/apps/org.zdoom.UZDoom\r\n[Universal (via MSP)]: https://www.macsourceports.com/sourceport/uzdoom\r\n[logs]: https://github.com/UZDoom/UZDoom/actions/runs/50214943927\r\n[artifacts]: https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/50214943927\r\n\r\n[source code]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/source.tar.lz\r\n[manifest]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/_release.json\r\n[Release (x86_64)]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/Windows-UZDoom-Release-x86_64.zip\r\n[AppImage (x86)]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/Linux-UZDoom-Release-x86_64.AppImage\r\n[DMG installer (ARM)]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/MacOS-UZDoom-Release-ARM64.dmg",
+        "assets": [
+          {
+            "name": "Linux-UZDoom-Release-x86_64.AppImage",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.4/Linux-UZDoom-Release-x86_64.AppImage",
+            "size": 40454648
+          },
+          {
+            "name": "Linux-UZDoom-Release-x86_64.AppImage.zsync",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.4/Linux-UZDoom-Release-x86_64.AppImage.zsync",
+            "size": 138493
+          },
+          {
+            "name": "MacOS-UZDoom-Release-ARM64.dmg",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.4/MacOS-UZDoom-Release-ARM64.dmg",
+            "size": 31931904
+          },
+          {
+            "name": "source.tar.lz",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.4/source.tar.lz",
+            "size": 43418061
+          },
+          {
+            "name": "Windows-UZDoom-Release-x86_64.pdb.zip",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.4/Windows-UZDoom-Release-x86_64.pdb.zip",
+            "size": 36058856
+          },
+          {
+            "name": "Windows-UZDoom-Release-x86_64.zip",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.4/Windows-UZDoom-Release-x86_64.zip",
+            "size": 29655758
+          },
+          {
+            "name": "_release.json",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.4/_release.json",
+            "size": 1456
+          },
+          {
+            "name": "_release.json.asc",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.4/_release.json.asc",
+            "size": 228
+          }
+        ]
+      },
+      {
         "tag": "x-preview",
         "name": "UZDoom Preview",
-        "date": "2026-12-15T22:17:32Z",
+        "date": "2026-12-18T04:26:08Z",
         "page": "https://github.com/UZDoom/UZDoom/releases/tag/x-preview",
-        "notes": "These builds are automatically generated based on the latest commit to `trunk`.\n\nThey are development builds, so they may be unstable and have issues. Please report any problems you find.\n\n**Version:** `5.1.0-pre.379+5e3372b`\n**Message:** Make string.filter const\n**Workflow:** [Logs](https://github.com/UZDoom/UZDoom/actions/runs/49657753899) - [Artifacts](https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/49657753899)",
+        "notes": "These builds are automatically generated based on the latest commit to `trunk`.\n\nThey are development builds, so they may be unstable and have issues. Please report any problems you find.\n\n**Version:** `5.1.0-pre.380+7f1fde4`\n**Message:** Place dll files in proper dir\n**Workflow:** [Logs](https://github.com/UZDoom/UZDoom/actions/runs/50221258161) - [Artifacts](https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/50221258161)",
         "assets": [
           {
             "name": "Linux-UZDoom-Preview-x86_64.AppImage",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Linux-UZDoom-Preview-x86_64.AppImage",
-            "size": 51223032
+            "size": 51214840
           },
           {
             "name": "Linux-UZDoom-Preview-x86_64.AppImage.zsync",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Linux-UZDoom-Preview-x86_64.AppImage.zsync",
-            "size": 175299
+            "size": 175271
           },
           {
             "name": "MacOS-UZDoom-Preview-ARM64.dmg",
@@ -30358,22 +30551,22 @@
           {
             "name": "source.tar.lz",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/source.tar.lz",
-            "size": 54530184
+            "size": 54536920
           },
           {
             "name": "Windows-UZDoom-Preview-x86_64.pdb.zip",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Windows-UZDoom-Preview-x86_64.pdb.zip",
-            "size": 40046179
+            "size": 40123912
           },
           {
             "name": "Windows-UZDoom-Preview-x86_64.zip",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Windows-UZDoom-Preview-x86_64.zip",
-            "size": 35411829
+            "size": 39114736
           },
           {
             "name": "_release.json",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/_release.json",
-            "size": 1491
+            "size": 1496
           },
           {
             "name": "_release.json.asc",
@@ -30535,20 +30728,6 @@
             "name": "_release.json.asc",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.0/_release.json.asc",
             "size": 228
-          }
-        ]
-      },
-      {
-        "tag": "x-testing",
-        "name": "UZDoom Experimental",
-        "date": "2026-04-23T19:47:51Z",
-        "page": "https://github.com/UZDoom/UZDoom/releases/tag/x-testing",
-        "notes": "These builds are automatically generated based on the latest commit to `experimental`.\r\n\r\n⚠️ They are experimental development builds, specifically to test upcoming features. **Use at your own risk**.\r\n\r\n**Version:** `5.0.0-pre-253-gbbf80757fc`\r\n**Message:** Update ttf to commit 46cbbb405c592307e403d1ac47b4362bab9178b0\r\n**Base:** `5.0.0-pre-237-g9f8c07c05e`\r\n**Base message:** Fix zwidget copypasta for sdl\r\n**Workflow:** [Logs](https://github.com/UZDoom/UZDoom/actions/runs/24853223961) - [Artifacts](https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/24853223961)\r\n**Pull requests being tested**: [Feature: use fonts generated from TTF Files](https://github.com/UZDoom/UZDoom/pull/879) - [Trace fix and minor refactor](https://github.com/UZDoom/UZDoom/pull/283)",
-        "assets": [
-          {
-            "name": "_release.json",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-testing/_release.json",
-            "size": 902
           }
         ]
       }
@@ -32236,6 +32415,45 @@
     ],
     "yuutatsubasa/chaotixrecompiled": [
       {
+        "tag": "v0.18.3",
+        "name": "0.18.3",
+        "date": "2026-12-18T01:08:46Z",
+        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.18.3",
+        "notes": "- Widescreen (issue #5): at TECHNO TOWER 5's boss, the boss and the HUD's\n  SCORE/TIME/RINGS no longer vanish past the 4:3 area.\n- Widescreen (issue #194): the bonus stage started from LEVEL SELECT now\n  fills the wide screen too.\n- More rumble (issue #194): the partner bouncing on the ring tether, TECHNO\n  TOWER's elevators, MARINA MADNESS's ship switch, the bonus stage's springs\n  and monitors, AMAZING ARENA's weighted spring and its launch, switches,\n  AMAZING ARENA's flying saucer, and the small bridge that gives way in\n  ISOLATED ISLAND.\n\n\nDownloads: Windows (zip), Android (APK; armeabi-v7a for older 32-bit phones), Linux (tar.gz), macOS (Apple Silicon zip), iOS (ipa, sideload). You need your own Knuckles' Chaotix (32X) ROM.",
+        "assets": [
+          {
+            "name": "ChaotixRecompiled-0.18.3-android-armeabi-v7a.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.3/ChaotixRecompiled-0.18.3-android-armeabi-v7a.apk",
+            "size": 12708929
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.3-android.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.3/ChaotixRecompiled-0.18.3-android.apk",
+            "size": 34736028
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.3-ios-arm64.ipa",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.3/ChaotixRecompiled-0.18.3-ios-arm64.ipa",
+            "size": 6418613
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.3-linux-x64.tar.gz",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.3/ChaotixRecompiled-0.18.3-linux-x64.tar.gz",
+            "size": 5671021
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.3-macos-arm64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.3/ChaotixRecompiled-0.18.3-macos-arm64.zip",
+            "size": 5524999
+          },
+          {
+            "name": "ChaotixRecompiled-0.18.3-windows-x64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.3/ChaotixRecompiled-0.18.3-windows-x64.zip",
+            "size": 10272803
+          }
+        ]
+      },
+      {
         "tag": "v0.18.2",
         "name": "0.18.2",
         "date": "2026-12-17T19:44:57Z",
@@ -32429,48 +32647,68 @@
             "size": 10190878
           }
         ]
-      },
-      {
-        "tag": "v0.17.1",
-        "name": "0.17.1",
-        "date": "2026-12-16T15:47:04Z",
-        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.17.1",
-        "notes": "## What's new in 0.17.1\n\n- **Rumble** ([#194](https://github.com/YuutaTsubasa/ChaotixRecompiled/issues/194)): OPTIONS > INPUT > RUMBLE (OFF / LIGHT / STRONG, **off by default**) makes the controller rumble when you defeat an enemy (more for a boss), get hurt or lose rings, and when the ring tether is pulled hard. With two players, each player feels their own character's hits. On Android with no controller the phone vibrates (this version asks for the vibrate permission); on iPhone and iPad only controllers rumble. Nothing rumbles in the demo, menus or while paused, and the game itself plays exactly the same.\n\nSave states and ghosts from 0.17.0 still load. Read READ-ME-FIRST.txt in the Windows download first.",
-        "assets": [
-          {
-            "name": "ChaotixRecompiled-0.17.1-android-armeabi-v7a.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.1/ChaotixRecompiled-0.17.1-android-armeabi-v7a.apk",
-            "size": 12585985
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.1-android.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.1/ChaotixRecompiled-0.17.1-android.apk",
-            "size": 34362748
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.1-ios-arm64.ipa",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.1/ChaotixRecompiled-0.17.1-ios-arm64.ipa",
-            "size": 6358711
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.1-linux-x64.tar.gz",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.1/ChaotixRecompiled-0.17.1-linux-x64.tar.gz",
-            "size": 5608653
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.1-macos-arm64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.1/ChaotixRecompiled-0.17.1-macos-arm64.zip",
-            "size": 5466040
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.1-windows-x64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.1/ChaotixRecompiled-0.17.1-windows-x64.zip",
-            "size": 10188865
-          }
-        ]
       }
     ],
     "yuutatsubasa/free-riders-recompiled": [
+      {
+        "tag": "v0.10.81",
+        "name": "v0.10.81 — Grand Prix fixes",
+        "date": "2026-12-17T23:21:13Z",
+        "page": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.81",
+        "notes": "## Changes\n\n- **World Grand Prix: the \"(RB) World Grand Prix\" tag no longer appears during races (#485).** The tag belongs to Free Race's course page only. It now goes away the moment you leave the menus for a race, so it no longer shows on the loading screen or in the race.\n- **World Grand Prix: a cup can no longer be restarted by accident between races (#485).** Between a cup's races, the course page used to still offer RB, and pressing it started a new cup from the first course, so the cup you were playing seemed to end early. While a cup is under way, the course page now shows no tag and RB does nothing there. Leaving the cup through the main menu brings both back.\n\n## Validation\n\n- **World Grand Prix, from the Windows package:**\n  - A Free Race from an empty save: the tag shows on the course page and is gone on the next pages, the loading screen and the race.\n  - A two-course Standard Cup: no tag on the course page between the races, the standings after the first race and the final standings after the second, with no errors and the race at full speed.\n- **The rest, as in 0.10.80:**\n  - **Windows x64 package:** a whole Dolphin Resort race on Vulkan with the validation layer (no errors, full speed) and on Direct3D 12; the title movie, Sharp scaling and an Avatar award; Direct3D 11 (experimental) at feature levels 11.1 and 11.0; the copy without AVX; resizing the window on Vulkan, Direct3D 12 and Direct3D 11; ultrawide (21:9) World Grand Prix mission races; the Plain race loading screen, touch buttons, choosing AVATAR with no model set, and the update check.\n  - **Linux archive** (Ubuntu 22.04 build, software rendering): it raced on a 1920x1080 and a 1024x768 display, the copy without AVX raced too, it opened a native Wayland window, and the window was resized during a race. The launcher still adds itself to the application menu.\n  - **macOS (M1) package:** a whole race at full speed with no MoltenVK errors, plus a race with sound, one with CPU difficulty Hard and one with the Plain race loading screen.\n  - **AYN Thor** (120 Hz screen): a whole race (0.999); touch and tilt (1.000); camera motion (0.999); Race step rate 120 (0.988); CPU difficulty Hard offline (0.999); all game threads on one CPU core, with sound (0.999).\n- **Android APKs:** same signing key as before, so they install over 0.10.80.\n- **Unit tests:** Windows 206 passed; Linux 198 passed; macOS 194 of 196 passed (the 2 that failed are the same tests that earlier releases failed). GitHub Actions builds and tests passed on Windows, Linux, macOS and Android.\n- **Not tested:** pressing RB between a cup's races from the package (it was tested in the fix's own build); a whole eight-course cup and the Expert Cup from the package (also tested in the fix's own build); the cups on Android, macOS and Linux (the same code on every platform); an online race with several players; a phone with a Mali GPU; an iPhone (the iOS app was built only).\n\n## Downloads\n\n- **Windows x64:** download and extract the Windows ZIP; run `FreeRidersRecompiled.exe`.\n- **Linux x64:** download and extract the Linux archive; run `FreeRidersRecompiled` (after that, it is in your application menu).\n- **Android 10 or later:** prefer `android10-arm64.apk`.\n- **Android 9:** use `android-arm64.apk`.\n- **Android version code:** 129. The companion licence archive applies to both APKs.\n- **macOS 14 or later (Apple Silicon):** download and extract the macOS ZIP; open `FreeRidersRecompiled.app` (right-click › Open the first time).\n- **iOS:** `ios-arm64.ipa`, to install with your own sideloading tool.\n- **Online server:** `docker pull ghcr.io/yuutatsubasa/free-riders-server:0.10.31` (unchanged).\n- **Checksums:** `SHA256SUMS.txt`.\n\nUse your own game disc image. No game data, private saves or test overrides are included.\n\n## Known limitations\n\nThe same as [v0.10.6](https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.6#known-limitations).",
+        "assets": [
+          {
+            "name": "FreeRidersRecompiled-0.10.81-android-arm64-licenses.zip",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.81/FreeRidersRecompiled-0.10.81-android-arm64-licenses.zip",
+            "size": 78185
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.81-android-arm64.apk",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.81/FreeRidersRecompiled-0.10.81-android-arm64.apk",
+            "size": 104572324
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.81-android-arm64.apk.idsig",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.81/FreeRidersRecompiled-0.10.81-android-arm64.apk.idsig",
+            "size": 832899
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.81-android10-arm64.apk",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.81/FreeRidersRecompiled-0.10.81-android10-arm64.apk",
+            "size": 104605092
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.81-android10-arm64.apk.idsig",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.81/FreeRidersRecompiled-0.10.81-android10-arm64.apk.idsig",
+            "size": 832899
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.81-ios-arm64.ipa",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.81/FreeRidersRecompiled-0.10.81-ios-arm64.ipa",
+            "size": 44382256
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.81-linux-x64.tar.gz",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.81/FreeRidersRecompiled-0.10.81-linux-x64.tar.gz",
+            "size": 61925541
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.81-macos-arm64.zip",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.81/FreeRidersRecompiled-0.10.81-macos-arm64.zip",
+            "size": 47589935
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.81-windows-x64.zip",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.81/FreeRidersRecompiled-0.10.81-windows-x64.zip",
+            "size": 69206733
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.81/SHA256SUMS.txt",
+            "size": 1033
+          }
+        ]
+      },
       {
         "tag": "v0.10.80",
         "name": "v0.10.80 — World Grand Prix cups",
@@ -32765,65 +33003,6 @@
             "size": 1033
           }
         ]
-      },
-      {
-        "tag": "v0.10.75",
-        "name": "v0.10.75 — Hourly update check, and AVATAR without a model",
-        "date": "2026-11-22T20:49:31Z",
-        "page": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.75",
-        "notes": "## Changes\n\n- **The update check now runs at most once an hour,** instead of once a day, so a new version shows up in the launcher sooner. It still sends no personal data, and you can turn it off under **General › Updates**. For #365\n- **Picking AVATAR without a VRM model no longer hangs.** Before, choosing AVATAR in the character ring when no model was set in the launcher stayed on Now Loading for ever. Now you race as an empty rider (the Avatar's gear and board), and for the first seconds of the loading screen a note says **NO AVATAR MODEL. CHOOSE ONE IN THE LAUNCHER**. If you already have a model, nothing changes.\n\n## Validation\n\n- **AVATAR without a model (Windows x64 package):** AVATAR was picked in Free Race with no model set. The race started with all 12 racers, the board raced with no rider drawn, and the note showed on the loading screen and was gone by the start. Picking Sonic the same way raced exactly as in 0.10.74.\n- **Update check:** on Windows and Linux, the launcher found the latest release when told it was an old version, and a second start within the hour sent no request (`skipped=checked_recently`).\n- **The rest, as in 0.10.74:**\n  - **Windows x64 package:**\n    - A whole Dolphin Resort race on Vulkan with the validation layer: no errors, full speed (1.000).\n    - The title movie, Sharp scaling and an Avatar award in the middle of a race.\n    - Direct3D 11 (experimental) at feature levels 11.1 and 11.0.\n    - The copy without AVX: full speed, and no AVX instructions outside Microsoft's C runtime.\n    - Wild Canyon at Race step rate 144 and 60, and CPU difficulty Hard.\n    - The picture redrawn after resizing the window on Vulkan, Direct3D 12 and Direct3D 11.\n    - The Plain race loading screen at 16:9 and 20:9, with pad input and its silence.\n    - Touch buttons: round in a 19.5:9 window, hidden or unnamed buttons, and a moved and resized layout.\n  - **Linux archive** (Ubuntu 22.04 build, software rendering): it raced on a 1920x1080 and a 1024x768 display, the copy without AVX raced too, it opened a native Wayland window, and the window was resized during a race. The launcher still adds itself to the application menu.\n  - **macOS (M1) package:** a whole race at full speed with no MoltenVK errors, plus a race with sound, one with CPU difficulty Hard and one with the Plain race loading screen.\n  - **AYN Thor, on its 60 Hz screen:**\n    - a whole race (0.999);\n    - touch and tilt (1.000);\n    - camera motion (0.999);\n    - Race step rate 120 (0.975);\n    - CPU difficulty Hard offline (0.999);\n    - all game threads on one CPU core, with sound: 0.972 (0.990 in 0.10.74). This case is very sensitive to the Thor's temperature, and the Thor stayed above 33 °C; the game did the same amount of work per second as in 0.10.74.\n- **Android APKs:** same signing key as before, so they install over 0.10.74.\n- **Unit tests:**\n  - Windows: 201 passed.\n  - Linux: 193 passed.\n  - macOS: 189 of 191 passed. The 2 that failed are the same tests that earlier releases failed.\n  - GitHub Actions builds and tests passed on Windows, Linux, macOS and Android.\n- **Not tested:** AVATAR without a model on Android, macOS, iOS and Linux (the same code, run on Windows only), Story and World Grand Prix with AVATAR, a VRM model that fails to load, and an iPhone. The iOS app was built only.\n\n## Downloads\n\n- **Windows x64:** download and extract the Windows ZIP; run `FreeRidersRecompiled.exe`.\n- **Linux x64:** download and extract the Linux archive; run `FreeRidersRecompiled` (after that, it is in your application menu).\n- **Android 10 or later:** prefer `android10-arm64.apk`.\n- **Android 9:** use `android-arm64.apk`.\n- **Android version code:** 123. The companion licence archive applies to both APKs.\n- **macOS 14 or later (Apple Silicon):** download and extract the macOS ZIP; open `FreeRidersRecompiled.app` (right-click › Open the first time).\n- **iOS:** `ios-arm64.ipa`, to install with your own sideloading tool.\n- **Online server:** `docker ...",
-        "assets": [
-          {
-            "name": "FreeRidersRecompiled-0.10.75-android-arm64-licenses.zip",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.75/FreeRidersRecompiled-0.10.75-android-arm64-licenses.zip",
-            "size": 78185
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.75-android-arm64.apk",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.75/FreeRidersRecompiled-0.10.75-android-arm64.apk",
-            "size": 106341796
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.75-android-arm64.apk.idsig",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.75/FreeRidersRecompiled-0.10.75-android-arm64.apk.idsig",
-            "size": 845187
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.75-android10-arm64.apk",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.75/FreeRidersRecompiled-0.10.75-android10-arm64.apk",
-            "size": 106358180
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.75-android10-arm64.apk.idsig",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.75/FreeRidersRecompiled-0.10.75-android10-arm64.apk.idsig",
-            "size": 845187
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.75-ios-arm64.ipa",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.75/FreeRidersRecompiled-0.10.75-ios-arm64.ipa",
-            "size": 44607300
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.75-linux-x64.tar.gz",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.75/FreeRidersRecompiled-0.10.75-linux-x64.tar.gz",
-            "size": 62230898
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.75-macos-arm64.zip",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.75/FreeRidersRecompiled-0.10.75-macos-arm64.zip",
-            "size": 47811466
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.75-windows-x64.zip",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.75/FreeRidersRecompiled-0.10.75-windows-x64.zip",
-            "size": 69530303
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.75/SHA256SUMS.txt",
-            "size": 1033
-          }
-        ]
       }
     ],
     "zelda64recomp/zelda64recomp": [
@@ -33010,10 +33189,10 @@
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
         "tag": "devel-build",
-        "name": "Development build (devel @ 9303f34, 2026-12-17)",
-        "date": "2026-12-17T20:52:01Z",
+        "name": "Development build (devel @ 97b05fd, 2026-12-17)",
+        "date": "2026-12-17T23:54:09Z",
         "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ 9303f34: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(9303f34) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Depth of field can be switched off** (#1048). **Graphics › Depth of field**, on both renderers: off removes the game's\n  blur of distant objects (and of near ones where a scene has it), so far islands and scenery are sharp. On by default, as\n  the original game. The Telescope's dark ring stays, and the black-and-white scenes and scenes that blur the edges of the\n  picture are drawn as before. `WWHD_DOF=0` turns it off for one run.\n- **Anti-aliasing: Temporal (experimental)** (#1033). **Graphics › Anti-aliasing** has a fourth choice on both\n  renderers: each frame is drawn shifted by a fraction of a pixel and the frames are blended over time, which also smooths\n  what edge-based anti-aliasing can't (thin lines, shimmering detail at a distance). The Metal renderer uses Apple's\n  MetalFX (macOS 13 or newer; the choice is hidden on older systems), the Vulkan renderer AMD FidelityFX Super\n  Resolution 3, both at the game's own resolution, before the HUD. It is experimental: only the camera's movement is fed\n  in, so quick moving things can leave faint trails, and the picture is a little softer than with SMAA. Costs about\n  0.5 ms a frame (MetalFX) and about 2 ms (FSR 3) at 1280x720 on an M3 Max. With 60 fps and more every presented frame\n  gets its own shift and is blended in.\n- **Anti-aliasing: SMAA** (#1033). **Graphics › Anti-aliasing** is now Off, FXAA or SMAA (the reference SMAA by\n  Jimenez et al., preset High, with colour edge detection), on both renderers. SMAA finds the edges and blends along\n  them: jagged outlines and silhouettes go smooth while the cel-shaded colours and textures stay as sharp as without\n  anti-aliasing (FXAA softens them a little). Like FXAA it works on the 3D picture before the HUD, so the HUD and text are\n  not touched. About 0.3 to 0.5 ms a frame on an M3 Max. **8** goes round Off, FXAA and SMAA; ...",
+        "notes": "**Development build of devel @ 97b05fd: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(97b05fd) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Anti-aliasing: Original, and Off is really off** (#1056). The game has an FXAA pass of its own, and it ran whatever\n  **Graphics › Anti-aliasing** said: Off still showed it, and the port's FXAA, SMAA and Temporal ran on top of it. The\n  setting now has a fifth choice, **Original**: only the game's own FXAA, as on the Wii U, and the default. **Off** is no\n  anti-aliasing at all, the game's pass neither (hard edges), and FXAA, SMAA and Temporal replace the game's pass\n  instead of adding to it. A saved Off from before loads as Original, the picture it showed; a saved FXAA, SMAA or\n  Temporal stays. **8** goes round Original, Off, FXAA, SMAA and Temporal. `WWHD_AA_OFF=1` starts with Off.\n- **Depth of field can be switched off** (#1048). **Graphics › Depth of field**, on both renderers: off removes the game's\n  blur of distant objects (and of near ones where a scene has it), so far islands and scenery are sharp. On by default, as\n  the original game. The Telescope's dark ring stays, and the black-and-white scenes and scenes that blur the edges of the\n  picture are drawn as before. `WWHD_DOF=0` turns it off for one run.\n- **Anti-aliasing: Temporal (experimental)** (#1033). **Graphics › Anti-aliasing** has a fourth choice on both\n  renderers: each frame is drawn shifted by a fraction of a pixel and the frames are blended over time, which also smooths\n  what edge-based anti-aliasing can't (thin lines, shimmering detail at a distance). The Metal renderer uses Apple's\n  MetalFX (macOS 13 or newer; the choice is hidden on older systems), the Vulkan renderer AMD FidelityFX Super\n  Resolution 3, both at the game's own resolution, before the HUD. It is experimental: only the camera's movement is fed\n  in, so quick moving things can leave faint trails, and the picture is a little softer than with SMAA. Costs about\n  0.5 ms a frame (MetalF...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -33021,49 +33200,49 @@
             "size": 1070
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.9303f349-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-android-arm64.apk",
-            "size": 179196316
+            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-android-arm64.apk",
+            "size": 179200928
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.9303f349-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-android-x86_64.apk",
-            "size": 182636353
+            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-android-x86_64.apk",
+            "size": 182638581
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.9303f349-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-linux-aarch64.AppImage",
-            "size": 380070408
+            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-linux-aarch64.AppImage",
+            "size": 380103176
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.9303f349-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-linux-aarch64.zip",
-            "size": 447651747
+            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-linux-aarch64.zip",
+            "size": 447698775
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.9303f349-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-linux-x86_64.AppImage",
-            "size": 375118328
+            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-linux-x86_64.AppImage",
+            "size": 375126520
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.9303f349-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-linux-x86_64.zip",
-            "size": 437344166
+            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-linux-x86_64.zip",
+            "size": 437390216
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.9303f349-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-macos-arm64.zip",
-            "size": 40685434
+            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-macos-arm64.zip",
+            "size": 40692586
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.9303f349-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-windows-arm64.zip",
-            "size": 65975288
+            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-windows-arm64.zip",
+            "size": 65980566
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.9303f349-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.9303f349-windows-x86_64.zip",
-            "size": 90445976
+            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-windows-x86_64.zip",
+            "size": 90453380
           }
         ]
       },
