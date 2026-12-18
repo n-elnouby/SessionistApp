@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:43:14Z",
+  "updatedAt": "2026-12-18T21:58:29Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -10791,6 +10791,30 @@
     ],
     "griches/eternaldarknessrecomp": [
       {
+        "tag": "v0.10.0",
+        "name": "Eternal Darkness Recomp 0.10.0",
+        "date": "2026-12-18T21:41:39Z",
+        "page": "https://github.com/griches/EternalDarknessRecomp/releases/tag/v0.10.0",
+        "notes": "**Eternal Darkness: Sanity's Requiem** as a native game for the Mac, Windows and Steam Deck / Linux. The game's files (its program, graphics, sound and music) come from your own disc.\n\n> **All four discs, on every system**: European (`GEDP01`), USA (`GEDE01`), Japanese (`GEDJ01`) and Korean (`GEDW01`), as an `.iso` or `.gcm`.\n\n## What's new in 0.10.0\n\n### Every disc\n- The **USA, Japanese and Korean discs** now work alongside the European one, with all the port's features: insanity effects, camera options, debug menu, widescreen and the light bar.\n- Each disc has its own game and its own saves. Put more than one disc in the folder: the launcher lists them, and **Play** starts that disc's game.\n  - **Mac** and **Steam Deck / Linux** build each disc's game from it the first time.\n  - **Windows** comes with all four ready-made: `play.bat` starts the one for your disc.\n- The launcher opens on the disc you started with.\n- Japanese disc: the Tome's controls and map pages and the brightness screen show your own buttons, not the GameCube's.\n\n### Insanity effects (new, spoiler-free)\n- The port has its own insanity effects, made for the machine you play on (Mac, PC, Steam Deck, PS5). They only stand in for effects the game had already rolled, only below half sanity, and her \"This isn't happening!\" follows each one.\n- The game's \"controller not found\" banner names the controller you actually use.\n\n### Debug menu (new)\n- **LT+RT+L3+R3**, or the key left of **1**.\n- Invincible, Sanity full or empty, Infinite magick and stamina, Unlimited ammo, One-hit kills, Spawn enemy, Light around you, the stamina meter, the game's own debug views, and any of its insanity effects on demand.\n\n### Display\n- **32:9** super-ultrawide; the HUD and the room-change fade reach the edges at 21:9 and 32:9.\n- **Texture filtering** (Options > Graphics): Off, 2x, 4x, 8x or 16x.\n- Widescreen movies and scenes fill the screen.\n- No HDR highlights or glow where fast-forward is offered.\n- **Fixed:** after loading a save, the Tome photo now lines up with the room as it fades.\n\n### Controls\n- **Mouse:** first-person look (with a sensitivity setting), clicks and the wheel in the game's own menus, and a mouse column in Button mapping.\n- **Invert first-person look** (Options > Controls).\n- The light bar takes the colour of the spell being cast.\n- The fast-forward prompt only appears when you press something, then fades.\n- **Fixed:** the mapping screen now refuses keys the port already uses (W A S D, 1, 2, Tab, the debug key). A saved mapping that used one gets the action's own key back (A both walked left and attacked).\n\n### Fixes\n- **Windows:** folder and user names with accents or other non-English letters work (#24, #25).\n- Clicking **Calibrate HDR** with the mouse hung the game.\n- The `textures` folder is created with a note saying where HD packs go.\n- **Mac app:** all the game code built optimised.\n\nIf you have an earlier version, unpack the new one over it: your saves, settings, disc and textures stay. On the Mac and the Steam Deck the game builds again on its next start.\n\n## Download\n- **Steam Deck / Linux**: `EternalDarkness-linux-x86_64-....tar.gz`. x86-64. Unpack it (Ark in Desktop Mode on a Deck) to get an `EternalDarknessRecomp` folder, put your disc image in it and run `play.sh`. On a Deck, add `play.sh` to Steam as a non-Steam game and play it from Game Mode. The first start translates your disc and builds the game (about 5 minutes on a Deck); after that it starts straight away.\n- **Mac** (Apple silicon, macOS 13 or later): `EternalDarkness-mac-....zip`. Unzip it, move **Eternal Darkness.app** to Applications, right-click it and choose **Open** the first time (it is not notarised), then drop your disc image on its window. The first start builds the game from your disc (a minute or two).\n- **Windows**: `EternalDarkness-windows-x64-....zip`. 64-bit. Unzip it somewhere you can write to (Documents or a Games folder, not Program Files), put your disc image (any na...",
+        "assets": [
+          {
+            "name": "EternalDarkness-linux-x86_64-202612182130-6d66893.tar.gz",
+            "url": "https://github.com/griches/EternalDarknessRecomp/releases/download/v0.10.0/EternalDarkness-linux-x86_64-202612182130-6d66893.tar.gz",
+            "size": 111366782
+          },
+          {
+            "name": "EternalDarkness-mac-202612182130-6d66893.zip",
+            "url": "https://github.com/griches/EternalDarknessRecomp/releases/download/v0.10.0/EternalDarkness-mac-202612182130-6d66893.zip",
+            "size": 81012067
+          },
+          {
+            "name": "EternalDarkness-windows-x64-202612182128-6d66893.zip",
+            "url": "https://github.com/griches/EternalDarknessRecomp/releases/download/v0.10.0/EternalDarkness-windows-x64-202612182128-6d66893.zip",
+            "size": 104868280
+          }
+        ]
+      },
+      {
         "tag": "v0.9.6",
         "name": "Eternal Darkness Recomp 0.9.6",
         "date": "2026-10-24T20:35:29Z",
@@ -10902,30 +10926,6 @@
             "name": "EternalDarkness-windows-x64-202610181951-ee16c03.zip",
             "url": "https://github.com/griches/EternalDarknessRecomp/releases/download/v0.9.3/EternalDarkness-windows-x64-202610181951-ee16c03.zip",
             "size": 46828085
-          }
-        ]
-      },
-      {
-        "tag": "v0.9.0",
-        "name": "Eternal Darkness Recomp 0.9.0",
-        "date": "2026-10-17T22:51:16Z",
-        "page": "https://github.com/griches/EternalDarknessRecomp/releases/tag/v0.9.0",
-        "notes": "**Eternal Darkness: Sanity's Requiem** as a native game for the Mac, Windows and Steam Deck / Linux. The game's files (its program, graphics, sound and music) come from your own disc.\n\n> **European disc only** (`GEDP01`, an `.iso` or `.gcm`). The USA disc is not supported.\n\n### What's new in 0.9.0\n- **Smoother on a fast screen:** on a 90 Hz, 120 Hz or faster screen the game shows frames in between its own 60 (**Options > Frame rate**). In fullscreen on a PC the row offers each rate your display has, and switches to it. The FPS counter counts every frame shown.\n- **Fast-forward the cutscenes:** while a movie plays, or a scene plays in the black bars, an RB sign shows at the bottom right. Hold **RB** (**Tab** on the keyboard) and the scene runs at up to four times speed, without sound. It works only in cutscenes, so RB keeps its usual job in play.\n- **Every button picture matches your controller:** the game's own pictures of GameCube buttons are redrawn with your controller's icons and layout. That covers the \"Press A to Continue\" screens (the European memory-card screen too), the language screen, the quick-spell slots, the Tome map's lines, the organ's notes and sheet music, and the button icons in the game's text.\n- **The Tome:** in the Modern layout its buttons sit where its pages say (A, B, X, Y on the face buttons, LB and RB to turn pages), and its controls page lists your own controls instead of a drawing of a GameCube pad.\n- **Fixed:** at 4K, a one-pixel line of the scene showed at the right edge of the screen during letterboxed cutscenes in 16:9.\n\nIf you have 0.8.x, copy the new folder over your old one (on a Mac, replace the app): your saves, settings, disc and textures stay.\n\n### Download\n- **Mac** (Apple silicon, macOS 13 or later): `EternalDarkness-mac-....zip`. Unzip it, move **Eternal Darkness.app** to Applications, right-click it and choose **Open** the first time (it is not notarised), then drop your disc image on its window. The first start builds the game from your disc (a minute or two).\n- **Windows**: `EternalDarkness-windows-x64-....zip`. 64-bit. A ready-made game: unzip it somewhere you can write to (Documents or a Games folder, not Program Files), put your disc image (any name) in the `dump` folder and double-click `play.bat` (or start `EternalDarkness.exe` itself). If SmartScreen appears, choose **More info**, then **Run anyway**. The first start reads the game's program from your disc (a second or two).\n- **Steam Deck / Linux**: `EternalDarkness-linux-x86_64-....tar.gz`. x86-64. Unpack it (Ark in Desktop Mode on a Deck) to get an `EternalDarknessRecomp` folder, put your disc image in it and run `play.sh`. On a Deck, add `play.sh` to Steam as a non-Steam game and play it from Game Mode. The first start translates your disc and builds the game (about a minute on a Deck); after that it starts straight away.\n- **PlayStation 5**: a ready-made title from [PS5_EternalDarkness](https://github.com/griches/PS5_EternalDarkness/releases); you add your disc.\n\n### HD textures\n- [Eternal Darkness HD Texture Pack](https://drive.google.com/file/d/1KGEr7dF2onTdzUFNp7Lia3p0D0I2-TaZ/view) by Zombie (DDS, 2.9 GB, Google Drive)\n- [PAL supplement](https://drive.google.com/file/d/1BuoE0uL4K3xn5KfH8KYYtC6fk-6QiiiA/view) (DDS, 10.7 MB, Google Drive): the European disc's screens and words the pack misses, and highlights without hard edges\n\nPut both folders side by side in the game's `textures` folder; the README's set-up steps show where that is on each system.\n\nSee the README for setting it up, the controls and how it all works.",
-        "assets": [
-          {
-            "name": "EternalDarkness-linux-x86_64-202610180012-cfb8ab0.tar.gz",
-            "url": "https://github.com/griches/EternalDarknessRecomp/releases/download/v0.9.0/EternalDarkness-linux-x86_64-202610180012-cfb8ab0.tar.gz",
-            "size": 109988710
-          },
-          {
-            "name": "EternalDarkness-mac-202610172347-cfb8ab0.zip",
-            "url": "https://github.com/griches/EternalDarknessRecomp/releases/download/v0.9.0/EternalDarkness-mac-202610172347-cfb8ab0.zip",
-            "size": 80336033
-          },
-          {
-            "name": "EternalDarkness-windows-x64-202610172348-cfb8ab0.zip",
-            "url": "https://github.com/griches/EternalDarknessRecomp/releases/download/v0.9.0/EternalDarkness-windows-x64-202610172348-cfb8ab0.zip",
-            "size": 46769066
           }
         ]
       }
@@ -13314,36 +13314,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-18-8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d",
-        "name": "Pre-release-GR2port-2026-12-18-8dbb9bf00",
-        "date": "2026-12-18T06:10:27Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-18-8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d",
-        "notes": "Commit: [8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d](https://github.com/junminlee2004/GR2port/commit/8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d)",
+        "tag": "Pre-release-GR2port-2026-12-18-997c681f1a8e775c8c168201c895b8fbc5068c5b",
+        "name": "Pre-release-GR2port-2026-12-18-997c681f1",
+        "date": "2026-12-18T21:50:25Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-18-997c681f1a8e775c8c168201c895b8fbc5068c5b",
+        "notes": "Commit: [997c681f1a8e775c8c168201c895b8fbc5068c5b](https://github.com/junminlee2004/GR2port/commit/997c681f1a8e775c8c168201c895b8fbc5068c5b)",
         "assets": [
           {
-            "name": "GR2port.build.8dbb9bf0.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d/GR2port.build.8dbb9bf0.Android.zip",
-            "size": 104574996
+            "name": "GR2port.build.997c681f.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-997c681f1a8e775c8c168201c895b8fbc5068c5b/GR2port.build.997c681f.Android.zip",
+            "size": 104524177
           },
           {
-            "name": "GR2port.build.8dbb9bf0.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d/GR2port.build.8dbb9bf0.Linux.ARM64.zip",
-            "size": 69575012
+            "name": "GR2port.build.997c681f.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-997c681f1a8e775c8c168201c895b8fbc5068c5b/GR2port.build.997c681f.Linux.ARM64.zip",
+            "size": 69516558
           },
           {
-            "name": "GR2port.build.8dbb9bf0.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d/GR2port.build.8dbb9bf0.Linux.zip",
-            "size": 102014125
+            "name": "GR2port.build.997c681f.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-997c681f1a8e775c8c168201c895b8fbc5068c5b/GR2port.build.997c681f.Linux.zip",
+            "size": 102004615
           },
           {
-            "name": "GR2port.build.8dbb9bf0.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d/GR2port.build.8dbb9bf0.macOS.zip",
-            "size": 74962717
+            "name": "GR2port.build.997c681f.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-997c681f1a8e775c8c168201c895b8fbc5068c5b/GR2port.build.997c681f.macOS.zip",
+            "size": 74943058
           },
           {
-            "name": "GR2port.build.8dbb9bf0.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-8dbb9bf007d8a2bfef258812f71a7ef3a6c7bc9d/GR2port.build.8dbb9bf0.Windows.zip",
-            "size": 141042216
+            "name": "GR2port.build.997c681f.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-18-997c681f1a8e775c8c168201c895b8fbc5068c5b/GR2port.build.997c681f.Windows.zip",
+            "size": 141007940
           }
         ]
       },
@@ -15302,22 +15302,22 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **682516157471a34c6ce5bc4c28f7d8f0f874dd77** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares hit a water surface (#7249)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regression from 1.12)\n\n**Level and game data**\n- Added a `remove_item` game flow sequence event, which takes a given item from Lara's inventory as a level starts (TRX2010)\n- Added `door_9` - `door_12` and `trapdoor_4` - `trapdoor_12` for custom levels (TRX2026)\n- Added `train_ground` and `train_death_camera` game flow level properties, which set the height of the ground beside a moving train and the camera that shows Lara die on it. Enemies stay off this ground (TRX2025, TRX2050)\n- Added support for `display_picture` sequence events without a picture, which show a black screen for a script to draw on (#6929 / TRX1810)\n- Added a `respawn` property to pickups, ...",
+        "notes": "**Unreleased** – **674c77e279a752db6a0b04203dd8e8768d890374** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares hit a water surface (#7249)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regression from 1.12)\n\n**Level and game data**\n- Added a `remove_item` game flow sequence event, which takes a given item from Lara's inventory as a level starts (TRX2010)\n- Added `door_9` - `door_12` and `trapdoor_4` - `trapdoor_12` for custom levels (TRX2026)\n- Added `train_ground` and `train_death_camera` game flow level properties, which set the height of the ground beside a moving train and the camera that shows Lara die on it. Enemies stay off this ground (TRX2025, TRX2050)\n- Added support for `display_picture` sequence events without a picture, which show a black screen for a script to draw on (#6929 / TRX1810)\n- Added a `respawn` property to pickups, ...",
         "assets": [
           {
-            "name": "TRX-1.12-265-g6825161-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-265-g6825161-Linux.zip",
-            "size": 67035020
+            "name": "TRX-1.12-267-g674c77e-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-267-g674c77e-Linux.zip",
+            "size": 67065120
           },
           {
-            "name": "TRX-1.12-265-g6825161-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-265-g6825161-TombEditor.zip",
-            "size": 77951772
+            "name": "TRX-1.12-267-g674c77e-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-267-g674c77e-Windows.zip",
+            "size": 82577253
           },
           {
-            "name": "TRX-1.12-265-g6825161-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-265-g6825161-Windows.zip",
-            "size": 82515715
+            "name": "TRX-1.12-267-g674c77e-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-267-g674c77e-TombEditor.zip",
+            "size": 78005055
           }
         ]
       },
@@ -15606,50 +15606,50 @@
     "matt-pulsipher/gt3-revisited": [
       {
         "tag": "nightly",
-        "name": "GT3 Revisited nightly 0.9.7-nightly.20261217",
-        "date": "2026-12-17T16:16:14Z",
+        "name": "GT3 Revisited nightly 0.9.7-nightly.20261218",
+        "date": "2026-12-18T15:13:37Z",
         "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.9.7-nightly.20261217**, made automatically from master as of 2026-12-17 08:00 UTC (8707d75c6dd1d2166c830a3db1a9841e7380ea01) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.9.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.9.6\n- Release notes: 0.9.6 in full detail (4920d74)\n- Merge pull request #720 from matt-pulsipher/t3/notes-0.9.6-detail (cb5c9ae)\n- Faster CI and test runs: ccache, Ninja iOS, docs-only skip, parallel tests (6754651)\n- iOS: allow an unsigned build with another generator (CI's Ninja check) (9500788)\n- iOS: libtool's -no_warning_for_no_symbols only with the Xcode generator (687b7cc)\n- Merge pull request #723 from matt-pulsipher/t3/optimize-build-test-process (b916c7c)\n- The game's own file browser where the system's file window can't be used (f0726a3)\n- Linux arm64 VR package: gt3r-linux-arm64-vr.AppImage (fe4f70d)\n- Merge pull request #725 from matt-pulsipher/t3/steamframe-disc-browser (250c30b)\n- Android picked folders: list a texture pack's folder tree in linear time (ed00fc9)\n- Merge pull request #726 from matt-pulsipher/t3/saf-walk-fast (4bdb554)\n- Mod cars: brand and maker from the disc's cars of the named maker; sold at the brand's dealer, else the maker's (eb3f9ed)\n- Mod cars: an unknown maker name keeps the donor's maker, with a warning; prize cars from another mod (0472ce6)\n- Off-screen particles: the late items drawn at a fraction of the view's size (c44af6a)\n- Smoother lamp and sun occlusion; cars hide the sun; cut-outs let light through (2e3a398)\n- render: optional HDR/ICtCp tone mapping, GTAO/DoF/MBlur, PBR/48 lights/CSM, and 3D GPU fluid spray (6a1370a)\n- Merge pull request #728 from matt-pulsipher/t3/mod-car-brand-dealers (072db74)\n- Mod events: time limits, dirt tires and the shared entry-limit keys (GT4R #569) (9c5a7ec)\n- Mods screen: each mod's events, with what GT3 leaves out of them (GT4R #569) (3e3cea1)\n- Mod car makers: an apostrophe doesn't count when names are matched (6f7edc4)\n- Mod events: tires keeps no key apart from `tires = any` (7bed110)\n- Cinema passes on Metal: MSL for every cinema shader, built by compile_shaders.py (1e44445)\n- Merge pull request #731 from gtpdz/light-visibility (903b8dc)\n- Occluder: the cut-outs' alpha test thresholds from DrawOptions' defaults (ec78e5a)\n- gtm1: keep shell reflection lookup from grazing adjoining seams (579f50d)\n- Off-screen particles: fresh targets each frame; the passes they leave out drawn in the view (50ef680)\n- region_uv: skip border insets and keep unclamped gradients (GT4R #245) (9343446)\n- Tyre smoke: the course's puff blend (Env0 +0x918) from a game that supplies it (65cd0f8)\n- Cinema passes built in the background: no stall when a race starts with them on (07f4e19)\n- Cinema passes: comments in the project's voice (7ad6ff2)\n- Merge pull request #727 from matt-pulsipher/t3/mod-event-limits (da671b7)\n- Merge pull request #734 from matt-pulsipher/t3/mod-maker-apostrophe (42be7fd)\n- Merge pull request #729 from gtpdz/offscreen-particles (f263e3f)\n- Merge pull request #735 from matt-pulsipher/t3/smoke-course-blend (f7e823a)\n- Merge pull request #736 from matt-pulsipher/t3/occluder-alpha-thresholds (532985e)\n- Merge master into feat/cinema-replay (c6606bf)\n- GT3's races drawn with the optional rendering passes (9a7342a)\n- Replays: add keyframe snapshots, timeline scrubbing, and playback speed (809e47a)\n- Base: add signal-safe crash flight-recorder ring buffer (1d72643)\n- Merge pull request #724 from keylimesoda/feat/cinema-replay (273704d)\n- Cinema passes: each model's index buffer bound at its own size (3be76fc)\n- Merge pull request #739 from matt-pulsipher/t3/cinema-gt3 (8483f8a)\n- GpuModel: prepare a model...",
+        "notes": "Nightly build **0.9.7-nightly.20261218**, made automatically from master as of 2026-12-18 08:00 UTC (0fb4614326a51120901d9f6a117e6f240c0388e2) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.9.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.9.6\n- Release notes: 0.9.6 in full detail (4920d74)\n- Merge pull request #720 from matt-pulsipher/t3/notes-0.9.6-detail (cb5c9ae)\n- Faster CI and test runs: ccache, Ninja iOS, docs-only skip, parallel tests (6754651)\n- iOS: allow an unsigned build with another generator (CI's Ninja check) (9500788)\n- iOS: libtool's -no_warning_for_no_symbols only with the Xcode generator (687b7cc)\n- Merge pull request #723 from matt-pulsipher/t3/optimize-build-test-process (b916c7c)\n- The game's own file browser where the system's file window can't be used (f0726a3)\n- Linux arm64 VR package: gt3r-linux-arm64-vr.AppImage (fe4f70d)\n- Merge pull request #725 from matt-pulsipher/t3/steamframe-disc-browser (250c30b)\n- Android picked folders: list a texture pack's folder tree in linear time (ed00fc9)\n- Merge pull request #726 from matt-pulsipher/t3/saf-walk-fast (4bdb554)\n- Mod cars: brand and maker from the disc's cars of the named maker; sold at the brand's dealer, else the maker's (eb3f9ed)\n- Mod cars: an unknown maker name keeps the donor's maker, with a warning; prize cars from another mod (0472ce6)\n- Off-screen particles: the late items drawn at a fraction of the view's size (c44af6a)\n- Smoother lamp and sun occlusion; cars hide the sun; cut-outs let light through (2e3a398)\n- render: optional HDR/ICtCp tone mapping, GTAO/DoF/MBlur, PBR/48 lights/CSM, and 3D GPU fluid spray (6a1370a)\n- Merge pull request #728 from matt-pulsipher/t3/mod-car-brand-dealers (072db74)\n- Mod events: time limits, dirt tires and the shared entry-limit keys (GT4R #569) (9c5a7ec)\n- Mods screen: each mod's events, with what GT3 leaves out of them (GT4R #569) (3e3cea1)\n- Mod car makers: an apostrophe doesn't count when names are matched (6f7edc4)\n- Mod events: tires keeps no key apart from `tires = any` (7bed110)\n- Cinema passes on Metal: MSL for every cinema shader, built by compile_shaders.py (1e44445)\n- Merge pull request #731 from gtpdz/light-visibility (903b8dc)\n- Occluder: the cut-outs' alpha test thresholds from DrawOptions' defaults (ec78e5a)\n- gtm1: keep shell reflection lookup from grazing adjoining seams (579f50d)\n- Off-screen particles: fresh targets each frame; the passes they leave out drawn in the view (50ef680)\n- region_uv: skip border insets and keep unclamped gradients (GT4R #245) (9343446)\n- Tyre smoke: the course's puff blend (Env0 +0x918) from a game that supplies it (65cd0f8)\n- Cinema passes built in the background: no stall when a race starts with them on (07f4e19)\n- Cinema passes: comments in the project's voice (7ad6ff2)\n- Merge pull request #727 from matt-pulsipher/t3/mod-event-limits (da671b7)\n- Merge pull request #734 from matt-pulsipher/t3/mod-maker-apostrophe (42be7fd)\n- Merge pull request #729 from gtpdz/offscreen-particles (f263e3f)\n- Merge pull request #735 from matt-pulsipher/t3/smoke-course-blend (f7e823a)\n- Merge pull request #736 from matt-pulsipher/t3/occluder-alpha-thresholds (532985e)\n- Merge master into feat/cinema-replay (c6606bf)\n- GT3's races drawn with the optional rendering passes (9a7342a)\n- Replays: add keyframe snapshots, timeline scrubbing, and playback speed (809e47a)\n- Base: add signal-safe crash flight-recorder ring buffer (1d72643)\n- Merge pull request #724 from keylimesoda/feat/cinema-replay (273704d)\n- Cinema passes: each model's index buffer bound at its own size (3be76fc)\n- Merge pull request #739 from matt-pulsipher/t3/cinema-gt3 (8483f8a)\n- GpuModel: prepare a model...",
         "assets": [
           {
             "name": "gt3r-android.apk",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-android.apk",
-            "size": 36401077
+            "size": 36885877
           },
           {
             "name": "gt3r-linux-arm64-vr.AppImage",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-arm64-vr.AppImage",
-            "size": 15104520
+            "size": 15264264
           },
           {
             "name": "gt3r-linux-x86_64.tar.gz",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-x86_64.tar.gz",
-            "size": 15964859
+            "size": 16124910
           },
           {
             "name": "gt3r-macos-arm64.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-macos-arm64.zip",
-            "size": 12209702
+            "size": 12323920
           },
           {
             "name": "gt3r-quest.apk",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-quest.apk",
-            "size": 19205325
+            "size": 19434705
           },
           {
             "name": "gt3r-windows-x64-vr.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64-vr.zip",
-            "size": 12451646
+            "size": 12535176
           },
           {
             "name": "gt3r-windows-x64.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64.zip",
-            "size": 11543221
+            "size": 11626732
           },
           {
             "name": "gt3r-x86_64.AppImage",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-x86_64.AppImage",
-            "size": 15600120
+            "size": 15768056
           },
           {
             "name": "SHA256SUMS",
@@ -15882,50 +15882,50 @@
     "matt-pulsipher/gt4-revisited": [
       {
         "tag": "nightly",
-        "name": "GT4 Revisited nightly 0.2.2-nightly.20261217",
+        "name": "GT4 Revisited nightly 0.2.2-nightly.20261218",
         "date": "2026-12-03T10:58:39Z",
         "page": "https://github.com/matt-pulsipher/GT4-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.2.2-nightly.20261217**, made automatically from master (0b6a3bd5debfafba81973155ccc9f227041e35a1) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.2.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.2.1\n- v20261212_1138 Extend GT Mode mod events to regional, Endurance, Rally and one-make lists (4c69df2)\n- v20261212_1138 Fix championship grid initialization and final Next button with fewer than six cars (645f46a)\n- Let a mod car's maker name a tuner so its dealer sells it among its complete cars (513f439)\n- Add clutch pedal and H-pattern controls (134a9f6)\n- Fix H-pattern shifter ownership (6939210)\n- Fix split-screen H-pattern ownership (bb74767)\n- Fix H-pattern test frame type (362d40d)\n- Expose clutch and H-pattern controls (672a791)\n- Match clutch sliders to GT4R menu API (19b3547)\n- Add clutch pedal HUD indicators (0c51685)\n- Add clutch gauge to alternate HUD (a405ef5)\n- Move clutch gauge under HUD speed readout (560d33a)\n- Center clutch gauge in alternate HUD (9dfd6cc)\n- v20261212_2142 Let mod car bodies animate GLB layers with the car's speed part slots (daf8451)\n- Race: the gap's car pictures made once as the race loads (2aa4895)\n- Menus: the held loading page fades out over the race's menus (13476a2)\n- Race: the start's camera dissolves into the race's view at its end (bdd3fea)\n- Race log: dynamic resolution's mean and lowest share beside the frame times; GT4R_DYNAMIC=1 keeps it in a scripted run (c8b79b8)\n- Allow Windows non-VR package-only workflow (2db87bb)\n- Release notes: 0.2.1 in full detail (3a349e6)\n- Merge pull request #588 from matt-pulsipher/t3/notes-0.2.1-detail (a4d9815)\n- Race: the cars' shadows in the original's colors, the lamps' as it chooses them (5c0e177)\n- Faster CI and test runs: ccache, Ninja iOS, docs-only skip, parallel tests (81d0a5a)\n- iOS: allow an unsigned build with another generator (CI's Ninja check) (c8b821a)\n- iOS: libtool's -no_warning_for_no_symbols only with the Xcode generator (4e4ac99)\n- iOS: an empty STATIC_LIBRARY_OPTIONS when the generator is not Xcode (911c367)\n- Merge pull request #594 from matt-pulsipher/t3/optimize-build-test-process (2a6fc4d)\n- The game's own file browser where the system's file window can't be used (a5cb9ea)\n- Linux arm64 VR package: gt4r-linux-arm64-vr.AppImage (805360d)\n- Race display: the rev counter's face by the engine's running rev limit (55bd533)\n- Merge pull request #598 from matt-pulsipher/t3/steamframe-gt3-gt4 (5d34dc7)\n- Merge pull request #586 from matt-pulsipher/t3/perf-dynamic-scale-log (51523da)\n- Race display: the rev counter's numbers from the car's set-up; the red zone and needles as the original draws them (e6f6492)\n- Stretch images to 16:9's check reads at most 400 pictures, through the host file functions (198ed2e)\n- Merge pull request #600 from matt-pulsipher/t3/optimize-mod-pack-loading (73e289b)\n- Clutch bar only with a clutch bound; Prologue's pedal monitor as on the disc (039a1be)\n- Clutch pedal let out: the clutch worked as without one; reverse gate keeps a button a button (5cc1c1c)\n- Merge pull request #589 from gtpdz/car-shadow-colors (c99de56)\n- Race display docs: the rev counter's numbers as the car's run-time state keeps them (f951705)\n- Merge pull request #580 from MrGarapablo/mod-glb-speed-parts (daa4f64)\n- Mod car speed part poses pair with the body's own levels when LODs are generated (#579) (8828613)\n- Mod events: Endurance's default base is the disc's first lap-based Endurance race; one-make events name the maker (#568) (47b25d1)\n- Put mod cars on their brand's dealer lists, as the disc's cars are (#571) (dbf1a03)\n- Race: a rolling start's opening shots dissolve into the player's view (#476) ...",
+        "notes": "Nightly build **0.2.2-nightly.20261218**, made automatically from master (69e10fb3e2cbbc9790077d499c563cca7f94f9c1) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.2.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.2.1\n- v20261212_1138 Extend GT Mode mod events to regional, Endurance, Rally and one-make lists (4c69df2)\n- v20261212_1138 Fix championship grid initialization and final Next button with fewer than six cars (645f46a)\n- Let a mod car's maker name a tuner so its dealer sells it among its complete cars (513f439)\n- Add clutch pedal and H-pattern controls (134a9f6)\n- Fix H-pattern shifter ownership (6939210)\n- Fix split-screen H-pattern ownership (bb74767)\n- Fix H-pattern test frame type (362d40d)\n- Expose clutch and H-pattern controls (672a791)\n- Match clutch sliders to GT4R menu API (19b3547)\n- Add clutch pedal HUD indicators (0c51685)\n- Add clutch gauge to alternate HUD (a405ef5)\n- Move clutch gauge under HUD speed readout (560d33a)\n- Center clutch gauge in alternate HUD (9dfd6cc)\n- v20261212_2142 Let mod car bodies animate GLB layers with the car's speed part slots (daf8451)\n- Race: the gap's car pictures made once as the race loads (2aa4895)\n- Menus: the held loading page fades out over the race's menus (13476a2)\n- Race: the start's camera dissolves into the race's view at its end (bdd3fea)\n- Race log: dynamic resolution's mean and lowest share beside the frame times; GT4R_DYNAMIC=1 keeps it in a scripted run (c8b79b8)\n- Allow Windows non-VR package-only workflow (2db87bb)\n- Release notes: 0.2.1 in full detail (3a349e6)\n- Merge pull request #588 from matt-pulsipher/t3/notes-0.2.1-detail (a4d9815)\n- Race: the cars' shadows in the original's colors, the lamps' as it chooses them (5c0e177)\n- Faster CI and test runs: ccache, Ninja iOS, docs-only skip, parallel tests (81d0a5a)\n- iOS: allow an unsigned build with another generator (CI's Ninja check) (c8b821a)\n- iOS: libtool's -no_warning_for_no_symbols only with the Xcode generator (4e4ac99)\n- iOS: an empty STATIC_LIBRARY_OPTIONS when the generator is not Xcode (911c367)\n- Merge pull request #594 from matt-pulsipher/t3/optimize-build-test-process (2a6fc4d)\n- The game's own file browser where the system's file window can't be used (a5cb9ea)\n- Linux arm64 VR package: gt4r-linux-arm64-vr.AppImage (805360d)\n- Race display: the rev counter's face by the engine's running rev limit (55bd533)\n- Merge pull request #598 from matt-pulsipher/t3/steamframe-gt3-gt4 (5d34dc7)\n- Merge pull request #586 from matt-pulsipher/t3/perf-dynamic-scale-log (51523da)\n- Race display: the rev counter's numbers from the car's set-up; the red zone and needles as the original draws them (e6f6492)\n- Stretch images to 16:9's check reads at most 400 pictures, through the host file functions (198ed2e)\n- Merge pull request #600 from matt-pulsipher/t3/optimize-mod-pack-loading (73e289b)\n- Clutch bar only with a clutch bound; Prologue's pedal monitor as on the disc (039a1be)\n- Clutch pedal let out: the clutch worked as without one; reverse gate keeps a button a button (5cc1c1c)\n- Merge pull request #589 from gtpdz/car-shadow-colors (c99de56)\n- Race display docs: the rev counter's numbers as the car's run-time state keeps them (f951705)\n- Merge pull request #580 from MrGarapablo/mod-glb-speed-parts (daa4f64)\n- Mod car speed part poses pair with the body's own levels when LODs are generated (#579) (8828613)\n- Mod events: Endurance's default base is the disc's first lap-based Endurance race; one-make events name the maker (#568) (47b25d1)\n- Put mod cars on their brand's dealer lists, as the disc's cars are (#571) (dbf1a03)\n- Race: a rolling start's opening shots dissolve into the player's view (#476) ...",
         "assets": [
           {
             "name": "gt4r-android.apk",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-android.apk",
-            "size": 54960717
+            "size": 55337425
           },
           {
             "name": "gt4r-linux-arm64-vr.AppImage",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-arm64-vr.AppImage",
-            "size": 23271944
+            "size": 23378440
           },
           {
             "name": "gt4r-linux-x86_64.AppImage",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.AppImage",
-            "size": 25197048
+            "size": 25303544
           },
           {
             "name": "gt4r-linux-x86_64.tar.gz",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.tar.gz",
-            "size": 26298890
+            "size": 26426720
           },
           {
             "name": "gt4r-macos-arm64.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-macos-arm64.zip",
-            "size": 19369165
+            "size": 19450950
           },
           {
             "name": "gt4r-quest.apk",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-quest.apk",
-            "size": 28035529
+            "size": 28199369
           },
           {
             "name": "gt4r-windows-x64-vr.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64-vr.zip",
-            "size": 16031174
+            "size": 16099497
           },
           {
             "name": "gt4r-windows-x64.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64.zip",
-            "size": 15114740
+            "size": 15182380
           },
           {
             "name": "SHA256SUMS",
@@ -18365,6 +18365,45 @@
     ],
     "nautaro/dbz-bt4-tag-team-decomp": [
       {
+        "tag": "v0.1.40.0-R5.1",
+        "name": "BT4decomp 0.1.40.0 R5 1.0",
+        "date": "2026-12-18T16:23:56Z",
+        "page": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R5.1",
+        "notes": "## Download\r\n\r\n- [Windows x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.1/BT4decomp-windows-x64.zip)\r\n- [Linux x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.1/BT4decomp-linux-x64.zip)\r\n- [macOS Apple Silicon](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.1/BT4decomp-macos-arm64.zip)\r\n\r\n**Required base for this update:** [BT4decomp 0.1.40.0 R4 6.0](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R4.7).\r\n\r\nBack up your installation before updating. R5 1.0 requires R4 6.0 and B14 Rev2.\r\n\r\n## Modern Roster and Modern Renders\r\n\r\n- Enable either mod under **Settings → Mods**. Each section collapses independently. Restart the game after enabling Modern Renders to load the new portraits.\r\n- Rotate fighters, zoom in and review your team in 3D. Choose an outfit and toggle battle damage separately.\r\n- Preview stages in 3D and select music at the end of each row. We improved widescreen framing and fixed crashes when switching stages quickly.\r\n- The classic character selector and the stage menu now show PlayStation or Xbox button icons.\r\n\r\n## Online and Tag Team\r\n\r\n- Both players need R5 1.0 to start a new online match. Both can see exclusive outfits in a duel, but only the authorized account can equip them.\r\n- We improved camera stability during rollback and fixed Player 2’s camera controls. The suspension screen now shows the reason provided by the moderation team.\r\n- We removed the Battle Rules submenu from local and online Tag Team. Your existing settings are preserved.\r\n\r\n## Controls, video and audio\r\n\r\n- Controllers keep their player assignments when reconnected. Adjust stage detail and performance under **Video**.\r\n- Preview music in Online settings. Turn off intro skipping to watch the new opening.\r\n\r\n<details>\r\n<summary><strong>Español · Cambios de R5 1.0</strong></summary>\r\n\r\nHacé una copia de seguridad antes de actualizar. R5 1.0 requiere R4 6.0 y B14 Rev2.\r\n\r\n### Modern Roster y Modern Renders\r\n\r\n- Activá cada mod desde **Configuración → Mods**. Las secciones se pueden plegar por separado. Reiniciá el juego después de activar Modern Renders para cargar los nuevos retratos.\r\n- Girá a los luchadores, acercá la cámara y revisá tu equipo en 3D. Podés elegir el traje y activar la ropa dañada por separado.\r\n- Explorá los escenarios en 3D y elegí la música al final de cada fila. Mejoramos el encuadre panorámico y corregimos cierres al cambiar de mapa rápidamente.\r\n- El selector clásico de personajes y el menú de escenarios ahora muestran los botones de PlayStation o Xbox.\r\n\r\n### Online y Tag Team\r\n\r\n- Ambos jugadores necesitan R5 1.0 para iniciar una partida online. Los dos pueden ver los trajes exclusivos durante el duelo, pero solo la cuenta autorizada puede equiparlos.\r\n- Mejoramos la estabilidad de la cámara durante el rollback y corregimos los controles de cámara del J2. La pantalla de suspensión ahora muestra el motivo indicado por moderación.\r\n- Retiramos el submenú de reglas de Tag Team en local y online. Se conservan tus ajustes anteriores.\r\n\r\n### Mandos, video y audio\r\n\r\n- Cada mando conserva su jugador al reconectarse. En **Video** podés ajustar el detalle de los escenarios y el rendimiento.\r\n- Escuchá una muestra de la música desde los ajustes online. Para ver la nueva apertura, desactivá la opción de omitir la introducción.\r\n\r\n</details>\r\n\r\n<details>\r\n<summary><strong>Português · Novidades da R5 1.0</strong></summary>\r\n\r\nFaça uma cópia de segurança antes de atualizar. A R5 1.0 requer a R4 6.0 e a B14 Rev2.\r\n\r\n### Modern Roster e Modern Renders\r\n\r\n- Ative cada mod em **Configurações → Mods**. Você pode recolher cada seção separadamente. Reinicie o jogo após ativar o Modern Renders para carregar os novos retratos.\r\n- Gire os lutadores, aproxime a câmera e confira sua equipe em 3D. Escolha o traje e ative as roupas danificadas de forma independente.\r\n- Explore os cenários em 3D e ...",
+        "assets": [
+          {
+            "name": "BT4decomp-linux-x64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.1/BT4decomp-linux-x64.zip",
+            "size": 791539286
+          },
+          {
+            "name": "BT4decomp-linux-x64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.1/BT4decomp-linux-x64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "BT4decomp-macos-arm64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.1/BT4decomp-macos-arm64.zip",
+            "size": 777462688
+          },
+          {
+            "name": "BT4decomp-macos-arm64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.1/BT4decomp-macos-arm64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "BT4decomp-windows-x64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.1/BT4decomp-windows-x64.zip",
+            "size": 793288222
+          },
+          {
+            "name": "BT4decomp-windows-x64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.1/BT4decomp-windows-x64.zip.sig",
+            "size": 129
+          }
+        ]
+      },
+      {
         "tag": "v0.1.40.0-R4.7",
         "name": "BT4decomp 0.1.40.0 R4 6.0",
         "date": "2026-12-13T03:09:58Z",
@@ -18555,130 +18594,6 @@
           {
             "name": "BT4decomp-windows-x64.zip.sig",
             "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-windows-x64.zip.sig",
-            "size": 129
-          }
-        ]
-      },
-      {
-        "tag": "v0.1.40.0",
-        "name": "BT4decomp 0.1.40.0 R4 1.0",
-        "date": "2026-12-06T19:19:56Z",
-        "page": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0",
-        "notes": "## Downloads\n\n- [Windows x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-windows-x64.zip)\n- [Linux x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-linux-x64.zip)\n- [macOS Apple Silicon](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-macos-arm64.zip)\n\nCompared with the public [R1 1.5 release](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.39.6-R1.5).\r\n\r\n## Ranked, Duel and Tag Team\r\n\r\n- Ranked uses Elo for matches with two advance picks. Choose a fighter before searching, view a 3D preview, and check character mastery. Alternate forms share their base fighter's mastery.\r\n- Hold up or down for faster scrolling in the Ranked fighter list. L1 and R1 move by five fighters. The model preview waits briefly while scrolling so the list responds immediately.\r\n- The Ranked guide explains Elo, matchmaking filters, fighter mastery and confirmed quits in English, Spanish and Portuguese. All sections fit in one panel.\r\n- Private rooms keep the start request while the connection or shared roster is being prepared. If roster sharing stalls or a spectator leaves during synchronization, both fighters can start with the stock roster.\r\n- The five Ranked cards appear in the Ranked menu, in Match Found and in combat. Gold, Diamond and Kacchin Steel have animated artwork. Combat profile cards sit below the health gauges and display player flags.\r\n- Ranked matches on World Tournament variants continue after a ring-out. Other modes retain their stage rules.\r\n- Adaptive Duel opponents use recent guard, charge and attack patterns to choose counters. Tag Team radial controls and HUD stay in Tag Team.\r\n\r\n## Z Warriors\r\n\r\n- Custom fighters retain the composed Color 1 model across clothing-damage events. Stock fighters still use their own damage variants.\r\n- Custom portraits fit inside the hexagonal fighter-select frame. High-resolution photos retain their size and use a smooth mask. Existing photos are updated when first used in the selector.\r\n- Online sharing rebuilds one playable costume and reuses cached portraits for matching recipes. Transfers recover dropped packets sooner. Quick matches and classic lobbies use the stock roster when the clients advertise different Z Warriors sharing versions.\r\n- The combat chat hotkey opens the input field. Press Enter to submit or Escape to close it. A letter used as the hotkey can be typed into a message once the field is open.\r\n\r\n- Create a warrior in the editor, save it and reopen its colours, glow and transformation settings.\r\n- Import BT3 warriors through the Workshop. BT3 appearances and native BT4 bodies can coexist.\r\n- The appearance picker uses larger portraits drawn from the character selection artwork. The name, costume and preview controls have dedicated space.\r\n- Fixed the editor crash when opening Zaiko and other fighters that need a fallback portrait. The renderer now checks the texture table and uses BT4's portrait bank.\r\n- Fixed borrowed shading rejecting a fighter whose original textures already fit. Changing the shading alone preserves the body's texture layout.\r\n- Borrowed Dragon Fist techniques load the original dragon model and finish their cinematics. Soul Punisher clears any unrelated cinematic actor inherited from the base fighter.\r\n- Imported recipes retain the technique's own effects if a replacement uses an incompatible effect type.\r\n- Configure transformation costs, auras and directional inputs. Custom teams support Fusion Dance and Potara with a living partner.\r\n- Share custom fighters between compatible clients. Local Tag Team and regular Team Battle support custom fighters. Online Tag Team uses the stock roster.\r\n\r\n## Character balance\r\n\r\nThese changes apply in Online and Training.\r\n\r\n- Saibaman uses Kid Trunks' ki-blast firing animation.\r\n- Doore's False Courage lasts 20 seconds.\r\n- Super Saiyan 3 Gotenks regenerates up to three...",
-        "assets": [
-          {
-            "name": "BT4decomp-bt3-bank.b4p",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-bt3-bank.b4p",
-            "size": 258692898
-          },
-          {
-            "name": "BT4decomp-GameData.zip.001",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.001",
-            "size": 1438506541
-          },
-          {
-            "name": "BT4decomp-GameData.zip.002",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.002",
-            "size": 100663296
-          },
-          {
-            "name": "BT4decomp-GameData.zip.003",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.003",
-            "size": 100663296
-          },
-          {
-            "name": "BT4decomp-GameData.zip.004",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.004",
-            "size": 100663296
-          },
-          {
-            "name": "BT4decomp-GameData.zip.005",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.005",
-            "size": 100663296
-          },
-          {
-            "name": "BT4decomp-GameData.zip.006",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.006",
-            "size": 100663296
-          },
-          {
-            "name": "BT4decomp-GameData.zip.007",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.007",
-            "size": 100663296
-          },
-          {
-            "name": "BT4decomp-GameData.zip.008",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.008",
-            "size": 100663296
-          },
-          {
-            "name": "BT4decomp-GameData.zip.009",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.009",
-            "size": 100663296
-          },
-          {
-            "name": "BT4decomp-GameData.zip.010",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.010",
-            "size": 100663296
-          },
-          {
-            "name": "BT4decomp-GameData.zip.011",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.011",
-            "size": 100663296
-          },
-          {
-            "name": "BT4decomp-GameData.zip.012",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.012",
-            "size": 100663296
-          },
-          {
-            "name": "BT4decomp-GameData.zip.013",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.013",
-            "size": 100663296
-          },
-          {
-            "name": "BT4decomp-GameData.zip.014",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.014",
-            "size": 100663296
-          },
-          {
-            "name": "BT4decomp-GameData.zip.015",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.015",
-            "size": 100663296
-          },
-          {
-            "name": "BT4decomp-GameData.zip.016",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-GameData.zip.016",
-            "size": 29220396
-          },
-          {
-            "name": "BT4decomp-linux-x64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-linux-x64.zip",
-            "size": 377265435
-          },
-          {
-            "name": "BT4decomp-linux-x64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-linux-x64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-macos-arm64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-macos-arm64.zip",
-            "size": 363307132
-          },
-          {
-            "name": "BT4decomp-macos-arm64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-macos-arm64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-windows-x64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-windows-x64.zip",
-            "size": 379139227
-          },
-          {
-            "name": "BT4decomp-windows-x64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0/BT4decomp-windows-x64.zip.sig",
             "size": 129
           }
         ]
@@ -21362,7 +21277,7 @@
         "name": "OpenMW 0.52.0 RC3",
         "date": "2026-12-15T14:58:26Z",
         "page": "https://github.com/OpenMW/openmw/releases/tag/openmw-52-rc3",
-        "notes": "This is the third round of release candidate (RC) builds of the upcoming 0.52.0 stable release, available for wider testing. Preliminary changes vs. the 0.51.0 stable release are listed in the description of the [first](https://github.com/OpenMW/openmw/releases/tag/openmw-52-rc1) RC round; further changes may occur in subsequent RC rounds and in the full release.\r\n\r\nFlatpak (Linux): TBA\r\n\r\nRead the announcement blog post [here](https://openmw.org/2026/openmw-0-52-0-is-now-in-rc-phase/).\r\n\r\n**Known Issues**\r\n\r\n* On macOS, launching OpenMW from OpenMW-CS requires `OpenMW.app` and `OpenMW-CS.app` to be siblings.\r\n* \\[[\\#8233](https://gitlab.com/OpenMW/openmw/-/issues/8233)\\] Hardware antialiasing may cause driver timeouts on AMD GPUs of the RX 6000 and 7000 series; this is a driver bug AMD has yet to address\r\n* \\[[\\#8255](https://gitlab.com/OpenMW/openmw/-/issues/8255)\\] On Intel GPUs, the game may freeze visually while still responding to input. This is a driver bug; as a workaround, you may need to install an older version of the driver\r\n* [[QTBUG-150017](https://qt-project.atlassian.net/browse/QTBUG-150017)] **macOS:** Qt tools don't use the native design because of a style change workaround applied to avoid this yet-to-be-patched Qt issue\r\n\r\n\r\n**Changes since RC2**\r\n\r\n-  [[#9518](https://gitlab.com/OpenMW/openmw/-/issues/9518)] **OpenMW-Lua:** It is no longer possible to save the game while no game is running, which would cause a crash\r\n-  [[#9522](https://gitlab.com/OpenMW/openmw/-/issues/9522)] **OpenMW-Lua:** It is no longer possible to open UI modes that aren't the loading screen or the main menu while in the main menu, which could also cause a crash\r\n-  [[#9531](https://gitlab.com/OpenMW/openmw/-/issues/9531)] Stagger is applied after the hit itself to avoid silencing battle cry reactions and hit lines are spoken after stagger so that they are silenced\r\n-  [[#9537](https://gitlab.com/OpenMW/openmw/-/issues/9537)] Fixed broken first-person rendering on Mesa when the number of MSAA samples is set to 1\r\n-  **OpenMW-Lua:** Timer callbacks restarting their timer with non-positive delay have it apply on the next update instead of freezing the game",
+        "notes": "This is the third round of release candidate (RC) builds of the upcoming 0.52.0 stable release, available for wider testing. Preliminary changes vs. the 0.51.0 stable release are listed in the description of the [first](https://github.com/OpenMW/openmw/releases/tag/openmw-52-rc1) RC round; further changes may occur in subsequent RC rounds and in the full release.\r\n\r\n[Flatpak (Linux)](https://flathub.org/beta-repo/appstream/org.openmw.OpenMW.flatpakref)\r\n\r\nRead the announcement blog post [here](https://openmw.org/2026/openmw-0-52-0-is-now-in-rc-phase/).\r\n\r\n**Known Issues**\r\n\r\n* On macOS, launching OpenMW from OpenMW-CS requires `OpenMW.app` and `OpenMW-CS.app` to be siblings.\r\n* \\[[\\#8233](https://gitlab.com/OpenMW/openmw/-/issues/8233)\\] Hardware antialiasing may cause driver timeouts on AMD GPUs of the RX 6000 and 7000 series; this is a driver bug AMD has yet to address\r\n* \\[[\\#8255](https://gitlab.com/OpenMW/openmw/-/issues/8255)\\] On Intel GPUs, the game may freeze visually while still responding to input. This is a driver bug; as a workaround, you may need to install an older version of the driver\r\n* [[QTBUG-150017](https://qt-project.atlassian.net/browse/QTBUG-150017)] **macOS:** Qt tools don't use the native design because of a style change workaround applied to avoid this yet-to-be-patched Qt issue\r\n\r\n\r\n**Changes since RC2**\r\n\r\n-  [[#9518](https://gitlab.com/OpenMW/openmw/-/issues/9518)] **OpenMW-Lua:** It is no longer possible to save the game while no game is running, which would cause a crash\r\n-  [[#9522](https://gitlab.com/OpenMW/openmw/-/issues/9522)] **OpenMW-Lua:** It is no longer possible to open UI modes that aren't the loading screen or the main menu while in the main menu, which could also cause a crash\r\n-  [[#9531](https://gitlab.com/OpenMW/openmw/-/issues/9531)] Stagger is applied after the hit itself to avoid silencing battle cry reactions and hit lines are spoken after stagger so that they are silenced\r\n-  [[#9537](https://gitlab.com/OpenMW/openmw/-/issues/9537)] Fixed broken first-person rendering on Mesa when the number of MSAA samples is set to 1\r\n-  **OpenMW-Lua:** Timer callbacks restarting their timer with non-positive delay have it apply on the next update instead of freezing the game",
         "assets": [
           {
             "name": "OpenMW-0.52.0-RC3-Linux-x86_64.tar.xz",
@@ -28897,6 +28812,40 @@
     ],
     "theokyr/project8native": [
       {
+        "tag": "v1.0.1",
+        "name": "Project8Native 1.0.1",
+        "date": "2026-12-18T16:04:55Z",
+        "page": "https://github.com/theokyr/Project8Native/releases/tag/v1.0.1",
+        "notes": "Project8Native 1.0.1: Linux, Steam Deck, Windows and macOS.\n\nYou need your own copy of **Tony Hawk's Project 8 for Xbox 360** as a disc image (`.iso`) made from your disc. No game files are included.\n\n## Downloads\n\n| Platform | File |\n| --- | --- |\n| SteamOS | `Project8Native-1.0.1-linux-x86_64.AppImage` |\n| Linux | `Project8Native-1.0.1-linux-x86_64.tar.zst` (or the AppImage) |\n| Windows 10/11 | `Project8Native-1.0.1-windows-x86_64.zip` |\n| macOS 14+ (Apple Silicon) | `Project8Native-1.0.1-macos-arm64.zip` |\n\nSetup: [README](https://github.com/theokyr/Project8Native#readme). Known issues: [docs/KNOWN_ISSUES.md](https://github.com/theokyr/Project8Native/blob/main/docs/KNOWN_ISSUES.md).\n\n## Fixed\n\n- **Turf War** segment colouring (#26).\n\n## Updating from 1.0.0\n\n- **AppImage:** replace the file, or keep both side by side. Saves, settings and the disc copy are shared.\n- **`.tar.zst` Linux archive:** unpack and run `./install.sh` again (`./install.sh --rollback` returns to the previous version).\n- **Windows / macOS:** unpack into a new folder or over the old one.\n- The launcher will ask you to **Prepare graphics** once on first launch after updating.\n\nComing from v0.3 or a 1.0.0 beta: see the [1.0.0 release notes](https://github.com/theokyr/Project8Native/releases/tag/v1.0.0).\n\n`SHA256SUMS` lists the files' hashes.\n\nVirusTotal for the Windows .zip (0/54): https://www.virustotal.com/gui/file/da8df3a7880bcffe57a325af02b537df37cfa41b5f99f683b709fb7b3f3fcef4/detection",
+        "assets": [
+          {
+            "name": "Project8Native-1.0.1-linux-x86_64.AppImage",
+            "url": "https://github.com/theokyr/Project8Native/releases/download/v1.0.1/Project8Native-1.0.1-linux-x86_64.AppImage",
+            "size": 27814392
+          },
+          {
+            "name": "Project8Native-1.0.1-linux-x86_64.tar.zst",
+            "url": "https://github.com/theokyr/Project8Native/releases/download/v1.0.1/Project8Native-1.0.1-linux-x86_64.tar.zst",
+            "size": 27452479
+          },
+          {
+            "name": "Project8Native-1.0.1-macos-arm64.zip",
+            "url": "https://github.com/theokyr/Project8Native/releases/download/v1.0.1/Project8Native-1.0.1-macos-arm64.zip",
+            "size": 28505284
+          },
+          {
+            "name": "Project8Native-1.0.1-windows-x86_64.zip",
+            "url": "https://github.com/theokyr/Project8Native/releases/download/v1.0.1/Project8Native-1.0.1-windows-x86_64.zip",
+            "size": 26937010
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/theokyr/Project8Native/releases/download/v1.0.1/SHA256SUMS",
+            "size": 426
+          }
+        ]
+      },
+      {
         "tag": "v1.0.0",
         "name": "Project8Native 1.0.0",
         "date": "2026-12-17T12:54:20Z",
@@ -29038,30 +28987,6 @@
             "name": "SHA256SUMS",
             "url": "https://github.com/theokyr/Project8Native/releases/download/v1.0.0-beta/SHA256SUMS",
             "size": 332
-          }
-        ]
-      },
-      {
-        "tag": "v0.3.0",
-        "name": "Project8Recomp v0.3.0",
-        "date": "2026-08-24T13:53:28Z",
-        "page": "https://github.com/theokyr/Project8Native/releases/tag/v0.3.0",
-        "notes": "Project8Recomp v0.3.0 moves the port to ReXGlue 0.10 and carries the title-specific runtime work onto the new SDK. It substantially improves Steam Deck performance in the heaviest repeatable scene we use, restores correct Apple Silicon presentation with the current runtime, and refreshes the Windows build and portable packaging.\r\n\r\n## Steam Deck performance\r\n\r\nThe exact native Linux build was tested in a deterministic late-game Funpark view averaging about 2,665 draws per frame. Compared with v0.2.1 on the same Steam Deck LCD and fixture:\r\n\r\n| Metric | v0.2.1 | v0.3.0 | Change |\r\n| --- | ---: | ---: | ---: |\r\n| Mean frame time | 25.00 ms | **21.94 ms** | **-12.2%** |\r\n| Effective FPS | 40.01 | **45.58** | **+13.9%** |\r\n| p50 / p95 | 25.00 / 27.00 ms | **22.00 / 23.00 ms** | lower and tighter |\r\n| Process CPU | 257.6% | **223.1%** | **-34.5 points** |\r\n\r\nA separate six-run, cool-start comparison confirmed the complete new stack's improvement. These are uncapped heavy-scene measurements, not a locked-60 claim. The normal player setting still caps the game to preserve correct cutscene timing.\r\n\r\n## Runtime and platform changes\r\n\r\n- The port now targets ReXGlue 0.10. The accepted command-processing, native vertex/index, resource-residency, texture/sampler reuse, and bounded-wait paths remain enabled by the launcher's Performance preset.\r\n- The macOS arm64 archive now bundles MoltenVK 1.4.2, fixing the black host window seen during the first ReXGlue 0.10 test. The full marked Funpark scene rendered correctly on a 2020 Apple M1 MacBook Pro. Busy-area performance is still too slow for comfortable play, so this is a correctness result rather than a performance claim.\r\n- The complete Windows archive was unpacked and tested through Proton 10 in Steam Deck Game Mode. The launcher, Vulkan path, and all nine marked Funpark checkpoints worked. This mitigates issue #1, but real Windows hardware remains unverified, so Windows is still marked experimental.\r\n\r\n## Installing\r\n\r\nDownload the ZIP for your platform, unpack it somewhere writable, and run `Project8Recomp` (`Project8Recomp.exe` on Windows). On a new install it opens setup and asks for a disc image from your own Xbox 360 copy. After setup it starts the game through the launcher. Run it with `--gui` whenever you want the full launcher.\r\n\r\nOn Steam Deck, add `Project8Recomp` from the native Linux ZIP as a Non-Steam Game and do not force Proton. The four original `thps_p8*` executable names are still present, so existing shortcuts and installs remain compatible. The launcher also provides buttons for opening the save and log folders.\r\n\r\n## Upgrading from v0.1.x or v0.2.x\r\n\r\nUse a new folder for v0.3.0. Do not unpack it over the old release: files that were removed or renamed between releases would otherwise remain beside the new runtime and can be loaded by mistake.\r\n\r\n1. Fully exit the game and launcher. Keep the old install as a backup for now.\r\n2. Unpack the v0.3.0 ZIP into a new folder.\r\n3. Copy these items from the old install into the new folder:\r\n   - `game/` so you do not need to extract your disc again.\r\n   - `saves/` to keep your progress.\r\n   - `config/settings.toml`, if present, to keep your display settings.\r\n   - `logs/` only if you want to retain old diagnostic logs.\r\n4. Run `Project8Recomp` from the new folder. The launcher recognises the copied `game/` directory and recreates any install marker it needs.\r\n5. After confirming that the game and saves work, you may delete the old folder.\r\n\r\nCopy only the data listed above. Do not copy old executables, DLLs, dylibs, shared libraries, or `assets/` into v0.3.0.\r\n\r\nFor a Steam or Steam Deck shortcut, either point it at the new `Project8Recomp` entry or move the verified new folder into the old folder's location. The original `thps_p8*` names are still shipped, so a v0.1.x or v0.2.x shortcut keeps working when its folder path stays the same.\r\n\r\nThe Linux, macOS, and Windows archives are self-contained, contain no game files, a...",
-        "assets": [
-          {
-            "name": "Project8Recomp-v0.3.0-linux-x86_64.zip",
-            "url": "https://github.com/theokyr/Project8Native/releases/download/v0.3.0/Project8Recomp-v0.3.0-linux-x86_64.zip",
-            "size": 25840017
-          },
-          {
-            "name": "Project8Recomp-v0.3.0-macos-arm64.zip",
-            "url": "https://github.com/theokyr/Project8Native/releases/download/v0.3.0/Project8Recomp-v0.3.0-macos-arm64.zip",
-            "size": 26218829
-          },
-          {
-            "name": "Project8Recomp-v0.3.0-windows-x86_64.zip",
-            "url": "https://github.com/theokyr/Project8Native/releases/download/v0.3.0/Project8Recomp-v0.3.0-windows-x86_64.zip",
-            "size": 21674894
           }
         ]
       }
@@ -29755,6 +29680,55 @@
     ],
     "tmcleroy/soulcalibur2-recomp": [
       {
+        "tag": "v1.4.1",
+        "name": "v1.4.1",
+        "date": "2026-12-18T21:51:56Z",
+        "page": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/tag/v1.4.1",
+        "notes": "Menu sounds that no longer crackle, menu fades at the Xbox's speed, the movies at full speed on slower processors, and HD textures back in the in-game\nmenu.\n\nAn unofficial native port of Soulcalibur II (Xbox). **No game files are included: you need your own Soulcalibur II\n(USA) Xbox disc image**, and for the guests your own GameCube and/or PlayStation 2 disc.\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 26 or later, Apple silicon | **Soulcalibur2Recomp-macOS.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **Soulcalibur2Recomp-linux-x86_64.tar.gz** |\n| Windows 10 or 11, 64-bit (untested) | **Soulcalibur2Recomp-windows-x64.zip** |\n| Android 10 or later, 64-bit ARM phone or tablet | **Soulcalibur2Recomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **Soulcalibur II Recomp.app**. Move it to your **Applications** folder (it updates\n   itself, so it must be somewhere it can write).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway**.\n3. On the **Game** page, choose your disc image (`.iso`). On the **Guest** page, give it your GameCube and/or\n   PlayStation 2 disc and press **Build** for Link and Heihachi. Press **Play**.\n\n### Linux, Steam Deck and Steam Machine\n1. Unpack it where it can stay: `tar xzf Soulcalibur2Recomp-linux-x86_64.tar.gz -C ~/Applications` (on a Steam\n   device, in Desktop Mode).\n2. Run `~/Applications/Soulcalibur2Recomp/soulcalibur2-launcher`. SDL 3 is inside; the presenter needs Vulkan\n   and shaderc (SteamOS has both).\n3. Choose your disc on the **Game** page, build the guests on the **Guest** page, and press **Play**. On a Steam\n   device, **Add to Steam** puts it in your library for Game Mode.\n\n### Windows\nNot yet tried on a Windows machine. Extract the zip to a folder of your own (not Program Files) and open\n**soulcalibur2-launcher.exe**; Windows may say it protected your PC: **More info**, then **Run anyway**.\n\n### Android\n1. Open **Soulcalibur2Recomp-android.apk** on the phone or tablet and allow installing it (Android asks once for the\n   app you opened it from). Later releases install over it.\n2. In the launcher, choose your disc image on the **Game** page (it is copied into the app's folder, about 4.5 GB),\n   build the guests on the **Guest** page, and press **Play**. The touch controls are player 1's pad; Back opens\n   the in-game menu.\n\nIn the game, Esc, F1 or a gamepad's Back opens the in-game menu. Online, both players need the same version.\n\n## What's new in 1.4.1\n\n- **The movies at full speed on slower processors** (issue #227): the opening fell to under 30 frames a second on an\n  older 4-core PC that holds 60 in a fight, with the sound slow and crackling. The movies' decoding is now done\n  natively, at about a quarter of the work it was, and the picture is the same to the bit.\n- **No more crackle in the menus' sounds**: scrolling the main menu, the character select, the shop and other places\n  where short sounds follow one another popped in 1.4.0, as each new sound began without its cushion and ran dry\n  between frames.\n- **The menus' fades at the Xbox's speed**: a screen fading out took twice as long as on the Xbox, about a second in place\n  of half of one.\n- **HD textures in the in-game menu again**: on its Display tab, so the pack can be switched against the game's own\n  textures while playing. It stays on the launcher's Settings page too.\n- **The launcher's window shows at once**, with a loading screen while the game answers (on Windows it could take half a\n  minute to appear), and a variable refresh rate screen no longer flickers while it is open.",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.1/SHA256SUMS.txt",
+            "size": 398
+          },
+          {
+            "name": "Soulcalibur2Recomp-android.apk",
+            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.1/Soulcalibur2Recomp-android.apk",
+            "size": 24478706
+          },
+          {
+            "name": "Soulcalibur2Recomp-linux-x86_64.tar.gz",
+            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.1/Soulcalibur2Recomp-linux-x86_64.tar.gz",
+            "size": 35435692
+          },
+          {
+            "name": "Soulcalibur2Recomp-macOS.zip",
+            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.1/Soulcalibur2Recomp-macOS.zip",
+            "size": 24944332
+          },
+          {
+            "name": "Soulcalibur2Recomp-windows-x64.zip",
+            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.1/Soulcalibur2Recomp-windows-x64.zip",
+            "size": 28334244
+          },
+          {
+            "name": "update-linux-x86_64.txt",
+            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.1/update-linux-x86_64.txt",
+            "size": 12138
+          },
+          {
+            "name": "update-macos.txt",
+            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.1/update-macos.txt",
+            "size": 14024
+          },
+          {
+            "name": "update-windows-x64.txt",
+            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.4.1/update-windows-x64.txt",
+            "size": 12336
+          }
+        ]
+      },
+      {
         "tag": "v1.4.0",
         "name": "v1.4.0",
         "date": "2026-12-16T20:01:11Z",
@@ -29891,55 +29865,6 @@
             "name": "Soulcalibur2Recomp-android.apk",
             "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/test-2026-12-15-android/Soulcalibur2Recomp-android.apk",
             "size": 15299860
-          }
-        ]
-      },
-      {
-        "tag": "v1.2.0",
-        "name": "v1.2.0",
-        "date": "2026-12-13T06:20:22Z",
-        "page": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/tag/v1.2.0",
-        "notes": "Shadows that no longer flicker on slower computers, a steadier speed on the Steam Deck, anisotropic filtering and\nanti-aliasing, a borderless window, the opening movie and the widescreen effects as they should be, and a launcher that\ncan start with the computer.\n\nAn unofficial native port of Soulcalibur II (Xbox). **No game files are included: you need your own Soulcalibur II\n(USA) Xbox disc image**, and for the guests your own GameCube and/or PlayStation 2 disc.\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 26 or later, Apple silicon | **Soulcalibur2Recomp-macOS.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **Soulcalibur2Recomp-linux-x86_64.tar.gz** |\n| Windows 10 or 11, 64-bit (untested) | **Soulcalibur2Recomp-windows-x64.zip** |\n| Android 10 or later, 64-bit ARM phone or tablet | **Soulcalibur2Recomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **Soulcalibur II Recomp.app**. Move it to your **Applications** folder (it updates\n   itself, so it must be somewhere it can write).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway**.\n3. On the **Game** page, choose your disc image (`.iso`). On the **Guest** page, give it your GameCube and/or\n   PlayStation 2 disc and press **Build** for Link and Heihachi. Press **Play**.\n\n### Linux, Steam Deck and Steam Machine\n1. Unpack it where it can stay: `tar xzf Soulcalibur2Recomp-linux-x86_64.tar.gz -C ~/Applications` (on a Steam\n   device, in Desktop Mode).\n2. Run `~/Applications/Soulcalibur2Recomp/soulcalibur2-launcher`. SDL 3 is inside; the presenter needs Vulkan\n   and shaderc (SteamOS has both).\n3. Choose your disc on the **Game** page, build the guests on the **Guest** page, and press **Play**. On a Steam\n   device, **Add to Steam** puts it in your library for Game Mode.\n\n### Windows\nNot yet tried on a Windows machine. Extract the zip to a folder of your own (not Program Files) and open\n**soulcalibur2-launcher.exe**; Windows may say it protected your PC: **More info**, then **Run anyway**.\n\n### Android\n1. Open **Soulcalibur2Recomp-android.apk** on the phone or tablet and allow installing it (Android asks once for the\n   app you opened it from). Later releases install over it.\n2. In the launcher, choose your disc image on the **Game** page (it is copied into the app's folder, about 4.5 GB),\n   build the guests on the **Guest** page, and press **Play**. The touch controls are player 1's pad; Back opens\n   the in-game menu.\n\nIn the game, Esc, F1 or a gamepad's Back opens the in-game menu. Online, both players need the same version.\n\n## What's new in 1.2.0\n\n- **Fighters' shadows on slower machines** (issue #78): the game fades its shadows out when a frame runs past the Xbox's\n  budget, and it measured the computer's frame times, so on the Steam Deck and older PCs the shadows went faint or\n  flickered. They now stay as dark as on a console at full speed.\n- **Fewer dropped frames on the Steam Deck** (issue #78): between frames the game waited in a sleep, which let the Deck's\n  CPU slow down, and the next frame then ran late. On Linux the wait now keeps the CPU busy: about a third fewer\n  dropped frames in a fight on the Deck. Not all of them: the start of a fight still dips below 60 there.\n- **The launcher rests behind the game** (issue #78): it redrew its window at the screen's rate the whole time, behind\n  a running game too (about a tenth of a CPU core on the Steam Deck). It now draws only when something changes, a few\n  times a second while a game runs (recomp-common #171 and #173).\n- **Full screen as a borderless window** (the launcher's Graphics page, **Full screen as**: Full screen, B...",
-        "assets": [
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.2.0/SHA256SUMS.txt",
-            "size": 398
-          },
-          {
-            "name": "Soulcalibur2Recomp-android.apk",
-            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.2.0/Soulcalibur2Recomp-android.apk",
-            "size": 15272444
-          },
-          {
-            "name": "Soulcalibur2Recomp-linux-x86_64.tar.gz",
-            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.2.0/Soulcalibur2Recomp-linux-x86_64.tar.gz",
-            "size": 35172910
-          },
-          {
-            "name": "Soulcalibur2Recomp-macOS.zip",
-            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.2.0/Soulcalibur2Recomp-macOS.zip",
-            "size": 24745336
-          },
-          {
-            "name": "Soulcalibur2Recomp-windows-x64.zip",
-            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.2.0/Soulcalibur2Recomp-windows-x64.zip",
-            "size": 28031921
-          },
-          {
-            "name": "update-linux-x86_64.txt",
-            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.2.0/update-linux-x86_64.txt",
-            "size": 12138
-          },
-          {
-            "name": "update-macos.txt",
-            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.2.0/update-macos.txt",
-            "size": 14024
-          },
-          {
-            "name": "update-windows-x64.txt",
-            "url": "https://github.com/tmcleroy/soulcalibur2-recomp/releases/download/v1.2.0/update-windows-x64.txt",
-            "size": 12336
           }
         ]
       }
@@ -32686,6 +32611,65 @@
     ],
     "yuutatsubasa/free-riders-recompiled": [
       {
+        "tag": "v0.10.82",
+        "name": "v0.10.82 — Bike tricks on a pad",
+        "date": "2026-12-18T18:42:35Z",
+        "page": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.82",
+        "notes": "## Changes\n\n- **Bike Gear: spinning the left stick on a kicker jump now does a trick and raises the trick rank (#489).** Before, a bike only did a trick when you raised one hand, as with the Kinect, and a gamepad has no way to do that. So the jump stayed at its plain rank, and the bike tutorial lesson \"Kicker Trick Increase\" could not be passed. Now you can spin the left stick as you take off, the same as on a board, which is what the lesson asks for. Boards and skates work as before.\n\n## Validation\n\n- **Bike and board tricks, from the Windows package** (a Free Race on Rocky Ridge as Sonic, with the left stick spun at the first big kicker):\n  - The bike Fortress does the trick: the rank goes from A to X, with AIR +100.\n  - The custom board still does its trick: the rank goes from A to S+, with AIR +060.\n- **The rest, as in 0.10.81:**\n  - **Windows x64 package:** a whole Dolphin Resort race on Vulkan with the validation layer (no errors, full speed) and on Direct3D 12; the title movie, Sharp scaling and an Avatar award; Direct3D 11 (experimental) at feature levels 11.1 and 11.0; the copy without AVX; resizing the window on Vulkan, Direct3D 12 and Direct3D 11; ultrawide (21:9) World Grand Prix mission races; the Plain race loading screen, touch buttons, choosing AVATAR with no model set, and the update check.\n  - **Linux archive** (Ubuntu 22.04 build, software rendering): it raced on a 1920x1080 and a 1024x768 display, the copy without AVX raced too, it opened a native Wayland window, and the window was resized during a race. The launcher still adds itself to the application menu.\n  - **macOS (M1) package:** a whole race at full speed with no MoltenVK errors, plus a race with sound, one with CPU difficulty Hard and one with the Plain race loading screen.\n  - **AYN Thor** (120 Hz screen): a whole race (0.999); touch and tilt (0.999); camera motion (1.000); Race step rate 120 (0.988); CPU difficulty Hard offline (0.999); all game threads on one CPU core, with sound (0.999).\n- **Android APKs:** same signing key as before, so they install over 0.10.81.\n- **Unit tests:** Windows 206 passed; Linux 198 passed; macOS 194 of 196 passed (the 2 that failed are the same tests that earlier releases failed). GitHub Actions builds and tests passed on Windows, Linux, macOS and Android.\n- **Not tested:** the \"Kicker Trick Increase\" lesson itself (a new save only offers the first board lessons, so the trick was tested in a race instead); the bike trick on Android, macOS and Linux (the same code on every platform); skates in a race; an online race with several players; a phone with a Mali GPU; an iPhone (the iOS app was built only).\n\n## Downloads\n\n- **Windows x64:** download and extract the Windows ZIP; run `FreeRidersRecompiled.exe`.\n- **Linux x64:** download and extract the Linux archive; run `FreeRidersRecompiled` (after that, it is in your application menu).\n- **Android 10 or later:** prefer `android10-arm64.apk`.\n- **Android 9:** use `android-arm64.apk`.\n- **Android version code:** 130. The companion licence archive applies to both APKs.\n- **macOS 14 or later (Apple Silicon):** download and extract the macOS ZIP; open `FreeRidersRecompiled.app` (right-click › Open the first time).\n- **iOS:** `ios-arm64.ipa`, to install with your own sideloading tool.\n- **Online server:** `docker pull ghcr.io/yuutatsubasa/free-riders-server:0.10.31` (unchanged).\n- **Checksums:** `SHA256SUMS.txt`.\n\nUse your own game disc image. No game data, private saves or test overrides are included.\n\n## Known limitations\n\nThe same as [v0.10.6](https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.6#known-limitations).",
+        "assets": [
+          {
+            "name": "FreeRidersRecompiled-0.10.82-android-arm64-licenses.zip",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.82/FreeRidersRecompiled-0.10.82-android-arm64-licenses.zip",
+            "size": 78185
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.82-android-arm64.apk",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.82/FreeRidersRecompiled-0.10.82-android-arm64.apk",
+            "size": 104588708
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.82-android-arm64.apk.idsig",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.82/FreeRidersRecompiled-0.10.82-android-arm64.apk.idsig",
+            "size": 832899
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.82-android10-arm64.apk",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.82/FreeRidersRecompiled-0.10.82-android10-arm64.apk",
+            "size": 104605092
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.82-android10-arm64.apk.idsig",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.82/FreeRidersRecompiled-0.10.82-android10-arm64.apk.idsig",
+            "size": 832899
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.82-ios-arm64.ipa",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.82/FreeRidersRecompiled-0.10.82-ios-arm64.ipa",
+            "size": 44383229
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.82-linux-x64.tar.gz",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.82/FreeRidersRecompiled-0.10.82-linux-x64.tar.gz",
+            "size": 61930802
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.82-macos-arm64.zip",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.82/FreeRidersRecompiled-0.10.82-macos-arm64.zip",
+            "size": 47594185
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.82-windows-x64.zip",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.82/FreeRidersRecompiled-0.10.82-windows-x64.zip",
+            "size": 69210050
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.82/SHA256SUMS.txt",
+            "size": 1033
+          }
+        ]
+      },
+      {
         "tag": "v0.10.81",
         "name": "v0.10.81 — Grand Prix fixes",
         "date": "2026-12-17T23:21:13Z",
@@ -32979,65 +32963,6 @@
             "size": 1033
           }
         ]
-      },
-      {
-        "tag": "v0.10.76",
-        "name": "v0.10.76 — Less work per draw on the main thread",
-        "date": "2026-11-24T02:31:46Z",
-        "page": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.76",
-        "notes": "## Changes\n\n- **Less CPU time spent drawing each race frame.** The game's main thread now finds textures and sets them up for drawing with much less work, so busy frames with many objects on screen are less likely to run late, especially on phones that slow down when they get hot. On the AYN Thor, drawing a race frame takes about 0.7 ms less (about a fifth less per object drawn). The picture is unchanged. For #176\n\n## Validation\n\n- **Drawing time on the AYN Thor** (frame timing on, the middle of a Dolphin Resort race): 2.8 ms of drawing a frame and 3.1 µs per object, against 3.4–3.7 ms and 4.0–4.1 µs in 0.10.75; texture work went from about 1.0 ms to 0.3 ms a frame.\n- **The picture is unchanged on Windows:** the same Windows checks as 0.10.75 all passed (see below), and while PR #454 was tested, the new code drew the same 27 pictures bit for bit as 0.10.75 from the title screen up to the race (races themselves never repeat exactly, so they were compared by eye).\n- **The rest, as in 0.10.75:**\n  - **Windows x64 package:**\n    - A whole Dolphin Resort race on Vulkan with the validation layer: no errors, full speed (1.000).\n    - The title movie, Sharp scaling and an Avatar award in the middle of a race.\n    - Direct3D 11 (experimental) at feature levels 11.1 and 11.0.\n    - The copy without AVX: full speed, and no AVX instructions outside Microsoft's C runtime.\n    - Wild Canyon at Race step rate 144 and 60, and CPU difficulty Hard.\n    - The picture redrawn after resizing the window on Vulkan, Direct3D 12 and Direct3D 11.\n    - The Plain race loading screen at 16:9 and 20:9, with pad input and its silence.\n    - Touch buttons: round in a 19.5:9 window, hidden or unnamed buttons, and a moved and resized layout.\n    - AVATAR with no model set, and the update check.\n  - **Linux archive** (Ubuntu 22.04 build, software rendering): it raced on a 1920x1080 and a 1024x768 display, the copy without AVX raced too, it opened a native Wayland window, and the window was resized during a race. The launcher still adds itself to the application menu.\n  - **macOS (M1) package:** a whole race at full speed with no MoltenVK errors, plus a race with sound, one with CPU difficulty Hard and one with the Plain race loading screen.\n  - **AYN Thor** (its screen is now at 120 Hz):\n    - a whole race (0.999);\n    - touch and tilt (0.998);\n    - camera motion (0.999);\n    - Race step rate 120 (0.987);\n    - CPU difficulty Hard offline (0.999);\n    - all game threads on one CPU core, with sound (0.999).\n- **Android APKs:** same signing key as before, so they install over 0.10.75.\n- **Unit tests:**\n  - Windows: 201 passed.\n  - Linux: 193 passed.\n  - macOS: 189 of 191 passed. The 2 that failed are the same tests that earlier releases failed.\n  - GitHub Actions builds and tests passed on Windows, Linux, macOS and Android.\n- **Not tested:** a phone with a Mali GPU (like the Pixel 10a in #176), Final Factory on Expert, and an iPhone. The iOS app was built only.\n\n## Downloads\n\n- **Windows x64:** download and extract the Windows ZIP; run `FreeRidersRecompiled.exe`.\n- **Linux x64:** download and extract the Linux archive; run `FreeRidersRecompiled` (after that, it is in your application menu).\n- **Android 10 or later:** prefer `android10-arm64.apk`.\n- **Android 9:** use `android-arm64.apk`.\n- **Android version code:** 124. The companion licence archive applies to both APKs.\n- **macOS 14 or later (Apple Silicon):** download and extract the macOS ZIP; open `FreeRidersRecompiled.app` (right-click › Open the first time).\n- **iOS:** `ios-arm64.ipa`, to install with your own sideloading tool.\n- **Online server:** `docker pull ghcr.io/yuutatsubasa/free-riders-server:0.10.31` (unchanged).\n- **Checksums:** `SHA256SUMS.txt`.\n\nUse your own game disc image. No game data, private saves or test overrides are included.\n\n## Known limitations\n\nThe same as [v0.10.6](https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.6#known-limitations).",
-        "assets": [
-          {
-            "name": "FreeRidersRecompiled-0.10.76-android-arm64-licenses.zip",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.76/FreeRidersRecompiled-0.10.76-android-arm64-licenses.zip",
-            "size": 78185
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.76-android-arm64.apk",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.76/FreeRidersRecompiled-0.10.76-android-arm64.apk",
-            "size": 106341796
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.76-android-arm64.apk.idsig",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.76/FreeRidersRecompiled-0.10.76-android-arm64.apk.idsig",
-            "size": 845187
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.76-android10-arm64.apk",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.76/FreeRidersRecompiled-0.10.76-android10-arm64.apk",
-            "size": 106358180
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.76-android10-arm64.apk.idsig",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.76/FreeRidersRecompiled-0.10.76-android10-arm64.apk.idsig",
-            "size": 845187
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.76-ios-arm64.ipa",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.76/FreeRidersRecompiled-0.10.76-ios-arm64.ipa",
-            "size": 44608589
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.76-linux-x64.tar.gz",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.76/FreeRidersRecompiled-0.10.76-linux-x64.tar.gz",
-            "size": 62232312
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.76-macos-arm64.zip",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.76/FreeRidersRecompiled-0.10.76-macos-arm64.zip",
-            "size": 47811440
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.76-windows-x64.zip",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.76/FreeRidersRecompiled-0.10.76-windows-x64.zip",
-            "size": 69532452
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.76/SHA256SUMS.txt",
-            "size": 1033
-          }
-        ]
       }
     ],
     "zelda64recomp/zelda64recomp": [
@@ -33224,10 +33149,10 @@
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
         "tag": "devel-build",
-        "name": "Development build (devel @ 97b05fd, 2026-12-17)",
-        "date": "2026-12-17T23:54:09Z",
+        "name": "Development build (devel @ 1c524a4, 2026-12-18)",
+        "date": "2026-12-18T14:23:42Z",
         "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ 97b05fd: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(97b05fd) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Anti-aliasing: Original, and Off is really off** (#1056). The game has an FXAA pass of its own, and it ran whatever\n  **Graphics › Anti-aliasing** said: Off still showed it, and the port's FXAA, SMAA and Temporal ran on top of it. The\n  setting now has a fifth choice, **Original**: only the game's own FXAA, as on the Wii U, and the default. **Off** is no\n  anti-aliasing at all, the game's pass neither (hard edges), and FXAA, SMAA and Temporal replace the game's pass\n  instead of adding to it. A saved Off from before loads as Original, the picture it showed; a saved FXAA, SMAA or\n  Temporal stays. **8** goes round Original, Off, FXAA, SMAA and Temporal. `WWHD_AA_OFF=1` starts with Off.\n- **Depth of field can be switched off** (#1048). **Graphics › Depth of field**, on both renderers: off removes the game's\n  blur of distant objects (and of near ones where a scene has it), so far islands and scenery are sharp. On by default, as\n  the original game. The Telescope's dark ring stays, and the black-and-white scenes and scenes that blur the edges of the\n  picture are drawn as before. `WWHD_DOF=0` turns it off for one run.\n- **Anti-aliasing: Temporal (experimental)** (#1033). **Graphics › Anti-aliasing** has a fourth choice on both\n  renderers: each frame is drawn shifted by a fraction of a pixel and the frames are blended over time, which also smooths\n  what edge-based anti-aliasing can't (thin lines, shimmering detail at a distance). The Metal renderer uses Apple's\n  MetalFX (macOS 13 or newer; the choice is hidden on older systems), the Vulkan renderer AMD FidelityFX Super\n  Resolution 3, both at the game's own resolution, before the HUD. It is experimental: only the camera's movement is fed\n  in, so quick moving things can leave faint trails, and the picture is a little softer than with SMAA. Costs about\n  0.5 ms a frame (MetalF...",
+        "notes": "**Development build of devel @ 1c524a4: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(1c524a4) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Anti-aliasing: Original, and Off is really off** (#1056). The game has an FXAA pass of its own, and it ran whatever\n  **Graphics › Anti-aliasing** said: Off still showed it, and the port's FXAA, SMAA and Temporal ran on top of it. The\n  setting now has a fifth choice, **Original**: only the game's own FXAA, as on the Wii U, and the default. **Off** is no\n  anti-aliasing at all, the game's pass neither (hard edges), and FXAA, SMAA and Temporal replace the game's pass\n  instead of adding to it. A saved Off from before loads as Original, the picture it showed; a saved FXAA, SMAA or\n  Temporal stays. **8** goes round Original, Off, FXAA, SMAA and Temporal. `WWHD_AA_OFF=1` starts with Off.\n- **Depth of field can be switched off** (#1048). **Graphics › Depth of field**, on both renderers: off removes the game's\n  blur of distant objects (and of near ones where a scene has it), so far islands and scenery are sharp. On by default, as\n  the original game. The Telescope's dark ring stays, and the black-and-white scenes and scenes that blur the edges of the\n  picture are drawn as before. `WWHD_DOF=0` turns it off for one run.\n- **Android: Sync folder for your saves** (#1064). **Keep a copy in a sync folder** in the setup app keeps an extra copy of\n  your saves and the randomizer's settings in a folder you choose, for example one Syncthing shares with your\n  other devices (Android 11 and newer hide the game's own folder from such apps). The copy is updated before the\n  game starts and after it closes, never while you play, and the game still plays from the phone's own saves.\n  Nothing is deleted on either side; a phone file about to be replaced is kept in `save-sync-backups` first, and\n  when a save changed on both sides, or the folder already has a different save the first time, you choose which\n  one to keep. Mods' own save profiles a...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -33235,49 +33160,49 @@
             "size": 1070
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-android-arm64.apk",
-            "size": 179200928
+            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-android-arm64.apk",
+            "size": 179251464
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-android-x86_64.apk",
-            "size": 182638581
+            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-android-x86_64.apk",
+            "size": 182690005
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-linux-aarch64.AppImage",
-            "size": 380103176
+            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-linux-aarch64.AppImage",
+            "size": 380254728
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-linux-aarch64.zip",
-            "size": 447698775
+            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-linux-aarch64.zip",
+            "size": 447894446
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-linux-x86_64.AppImage",
-            "size": 375126520
+            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-linux-x86_64.AppImage",
+            "size": 375335416
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-linux-x86_64.zip",
-            "size": 437390216
+            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-linux-x86_64.zip",
+            "size": 437589465
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-macos-arm64.zip",
-            "size": 40692586
+            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-macos-arm64.zip",
+            "size": 40699706
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-windows-arm64.zip",
-            "size": 65980566
+            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-windows-arm64.zip",
+            "size": 66033628
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.97b05fd0-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.97b05fd0-windows-x86_64.zip",
-            "size": 90453380
+            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-windows-x86_64.zip",
+            "size": 90530529
           }
         ]
       },
