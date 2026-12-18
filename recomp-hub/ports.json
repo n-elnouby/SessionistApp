@@ -2141,5 +2141,368 @@
       "placement": "appAsks",
       "note": "Supply your own legally owned copy of the game."
     }
+  },
+  {
+    "id": "ff7recompios",
+    "name": "ff7 recomp ios",
+    "game": "FF7Recomp",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "eepykith/ff7-recomp-ios",
+        "asset": "(?i)^FF7Recomp\\-Builder\\-Mac\\-v?[0-9][0-9.]*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "eepykith/ff7-recomp-ios",
+        "asset": "(?i)^FF7Recomp\\-v?[0-9][0-9.]*\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "FINAL FANTASY VII on iPhone, natively: an iOS port of FF7Recomp. Build it from your own Steam copy with FF7Recomp Builder. No game files included.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "cr2u",
+    "name": "CR2 U",
+    "game": "Chaos Rings II",
+    "console": "Other",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "DuIslingr/CR2-U",
+        "asset": "(?i)^CR2\\-U\\-macos\\-universal\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "DuIslingr/CR2-U",
+        "asset": "(?i)^CR2\\-U\\-ios\\-unsigned\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Chaos Rings II again on modern iPhone and iPad with CR2-U, a from-scratch native engine that plays the whole game. No emulator; bring your own copy.",
+    "input": {
+      "label": "Original Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "notbloodchosen",
+    "name": "Not Blood Chosen",
+    "game": "Blood",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "AdrianPol-projects/NotBlood-Chosen",
+        "asset": "(?i)^NotBlood\\-Chosen\\-v?[0-9][0-9.]*\\-macos\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "AdrianPol-projects/NotBlood-Chosen",
+        "asset": "(?i)^NotBlood\\-Chosen\\-v?[0-9][0-9.]*\\-ios\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Blood natively on iPhone and iPad with NotBlood Chosen, a native port of the PC game. Official IPA, no emulator, bring your own copy.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "infamousrebornapplesilicon",
+    "name": "in FAMOUSreborn Apple Silicon",
+    "game": "inFAMOUS",
+    "console": "PS3",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "username-promised-to-me-3000-years-ago/inFAMOUSreborn-AppleSilicon",
+        "asset": "(?i)^inFamous\\-v?[0-9][0-9.]*\\-mac\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "username-promised-to-me-3000-years-ago/inFAMOUSreborn-AppleSilicon",
+        "asset": "(?i)^inFamous\\-v?[0-9][0-9.]*\\-ios\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play inFAMOUS natively on iPad and iPhone: the PS3 code is recompiled ahead of time, about 50 fps on an M4 iPad Pro. Bring your own European copy.",
+    "input": {
+      "label": "PlayStation 3 Game Dump",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "clannadios",
+    "name": "Clannad iOS",
+    "game": "CLANNAD",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "galhack/Clannad_iOS",
+        "asset": "(?i)^Clannad\\-mac\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "galhack/Clannad_iOS",
+        "asset": "(?i)^Clannad\\-ios\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play CLANNAD natively on iPhone and iPad: an unofficial port on the open-source siglus_rs engine that runs your own Steam copy.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "visr",
+    "name": "visr",
+    "game": "Halo: Combat Evolved",
+    "console": "Xbox",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "VISR-CE/visr",
+        "asset": "(?i)^VISR\\-macOS\\-unsigned\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "VISR-CE/visr",
+        "asset": "(?i)^VISR\\-iOS\\-unsigned\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Halo: Combat Evolved natively on iPhone and iPad. Compare 5 iOS ports of the Xbox game, including Halo CE iOS, VISR, ChupathingyCE and OpenCE for Apple.",
+    "input": {
+      "label": "Original Xbox Disc / ISO",
+      "extensions": [
+        "iso",
+        "xbe"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "opengroove",
+    "name": "Open Groove",
+    "game": "Bust a Groove",
+    "console": "PS1",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "Keyaku/OpenGroove",
+        "asset": "(?i)^OpenGroove\\-v?[0-9][0-9.]*\\-macos\\-arm64\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "Keyaku/OpenGroove",
+        "asset": "(?i)^OpenGroove\\-v?[0-9][0-9.]*\\-ios\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Bust a Groove natively on iPhone and iPad with OpenGroove, a native port of the PlayStation game. Official IPA, no emulator, bring your own copy.",
+    "input": {
+      "label": "PlayStation 1 Disc Image",
+      "extensions": [
+        "bin",
+        "cue",
+        "chd",
+        "iso"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "nfsmwios",
+    "name": "nfsmw ios",
+    "game": "Need for Speed: Most Wanted (PC Edition)",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "E5N97/nfsmw-ios",
+        "asset": "(?i)^NFS\\-Most\\-Wanted\\-Native\\-Setup\\-v?[0-9][0-9.]*\\-ios\\.dmg$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "E5N97/nfsmw-ios",
+        "asset": "(?i)^NFSMWIOS\\-NGF\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Need for Speed: Most Wanted (2005) on iPhone from your own PC copy: the PC game statically recompiled for Apple chips with a Metal renderer.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "psiopsthemindgateconspiracyiosmacosnativeport",
+    "name": "Psi Ops The Mindgate Conspiracy i OS Mac OS Native Port",
+    "game": "Psi-Ops: The Mindgate Conspiracy",
+    "console": "Xbox",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "Wahadinho/Psi-Ops-The-Mindgate-Conspiracy-iOS-MacOS-Native-Port",
+        "asset": "(?i)^Psi\\-Ops\\-macOS\\-arm64\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "Wahadinho/Psi-Ops-The-Mindgate-Conspiracy-iOS-MacOS-Native-Port",
+        "asset": "(?i)^Psi\\-Ops\\-iOS\\-arm64\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Psi-Ops: The Mindgate Conspiracy natively on iPhone and iPad: a static recompilation of the Original Xbox game, with touch controls.",
+    "input": {
+      "label": "Original Xbox Disc / ISO",
+      "extensions": [
+        "iso",
+        "xbe"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "bloodomen2iosport",
+    "name": "blood omen 2 ios port",
+    "game": "Legacy of Kain: Blood Omen 2",
+    "console": "PS2",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "yikalchev/blood-omen-2-ios-port",
+        "asset": "(?i)^BloodOmen2_MacOS\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "yikalchev/blood-omen-2-ios-port",
+        "asset": "(?i)^BloodOmen2\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Legacy of Kain: Blood Omen 2 natively on iPhone and iPad: the PS2 game compiled ahead of time to ARM64 with Metal, PAL and NTSC, touch and controller.",
+    "input": {
+      "label": "PlayStation 2 ISO",
+      "extensions": [
+        "iso",
+        "chd"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "pinyonshift",
+    "name": "pinyon shift",
+    "game": "Forza Horizon",
+    "console": "Xbox 360",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "arcanite24/pinyon-shift",
+        "asset": "(?i)^PinyonShift\\-Launcher\\-macos\\-arm64\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "A playable preview of Forza Horizon static recompilation",
+    "input": {
+      "label": "Xbox 360 Disc / ISO",
+      "extensions": [
+        "iso",
+        "xex"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "ps3recomp",
+    "name": "ps3recomp",
+    "game": "Dark Souls",
+    "console": "PS3",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "sp00nznet/ps3recomp",
+        "asset": "(?i)^ps3recomp\\-v?[0-9][0-9.]*\\-mac\\-arm64\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Play Dark Souls natively on iPhone and iPad: a PortLibrary exclusive that recompiles the PS3 game to ARM64, with Metal graphics at 720p, a 30 FPS target and…",
+    "input": {
+      "label": "PlayStation 3 Game Dump",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
   }
 ]
