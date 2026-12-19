@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:10:35Z",
+  "updatedAt": "2026-12-19T12:03:45Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -1967,6 +1967,55 @@
     ],
     "bytesnrust/spirited-drive": [
       {
+        "tag": "v0.17.0",
+        "name": "Spirited Drive 0.17.0",
+        "date": "2026-12-19T09:51:42Z",
+        "page": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.17.0",
+        "notes": "**Spirited Drive** 0.17.0 adds Spirited Drive Manager, which sets the game up step by step and lets you choose where your data lives.\r\n<p>\r\n<img width=\"320\" height=\"636\" alt=\"manager\" src=\"https://github.com/user-attachments/assets/627cc6be-01e5-4429-9f46-bd4f6f534fab\" />\r\n<img width=\"340\" height=\"900\" alt=\"warrior pack\" src=\"https://github.com/user-attachments/assets/876845fc-3420-47a9-bdee-bbd02424cd42\" />\r\n</p>\r\n\r\n## Install\r\n\r\nDownload the file for your system below:\r\n\r\n| System | File |\r\n|---|---|\r\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.17.0-macos.dmg` |\r\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.17.0-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\r\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.17.0-linux-amd64.deb` |\r\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.17.0-linux-x86_64.AppImage` |\r\n\r\nOn the first start, Spirited Drive Manager asks for your CD (a folder with its files, or an ISO image of your own disc) and where to keep your data. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\r\n\r\n**Updating?** Install the new version over the old one; your profile, settings and records are kept, in the same folder as before. With the Windows zip, delete the old folder first: don't unzip over it.\r\n\r\n## New in 0.17.0\r\n\r\n### Manager\r\n\r\n- **Spirited Drive Manager.** The downloads now include it beside the game: pick a profile and press Drive, with mouse, keys or gamepad. Its Setup page shows where your CD data, the game and your player folder are. This is the foundation for what comes next: installing mods and making the game your own, all from one place.\r\n- **First-start assistant.** With no CD data yet, the Manager welcomes you, says what it is going to do and takes you through it step by step: your CD, where to keep your data, the copy, one question about usage data, then Drive.\r\n- **Choose your data folder.** On a first install you can put the CD copy, saves, replays, settings and mods in another folder, for example on a second drive.\r\n- **Move it later.** CHANGE on the Player data row of Setup moves your data folder: it copies, checks the copy and only then deletes the old one. If the game is started with `--user` (a portable setup, or RecompLauncher), CHANGE is shaded.\r\n- **Where to find the Manager.** On Windows it is in the Start menu, and the installer offers to open it when it finishes. On macOS it is the second app in the DMG. With the .deb and the AppImage it has its own entry in the applications menu (the AppImage's entries can be removed in Setup).\r\n- **RecompLauncher:** its new \"Open at start\" setting chooses what Play opens: \"Game\" or \"Manager\".\r\n\r\n### Game\r\n\r\n- **Wheels and gamepads:** one with a switch or axis that stays pressed no longer locks the menus and the mouse.\r\n- **Clear map** (Restomod): the clear minimap now lines up with the rev counter on 16:9 and 21:9 screens, as it does on 4:3.\r\n- **Closing from outside** (kill, logout, shutdown) on macOS and Linux now also works while the first start's box is open.\r\n- **Wide views:** cars you pass in wide views (21:9, higher field of view) no longer vanish at the side of the screen while still partly visible.\r\n- **Skid marks** are a bit narrower.\r\n- **Hiding the map** with M no longer makes it jump for a frame on wide screens.\r\n- **Warrior as rival:** a single race can now use the Warrior as the rival when the Warrior Rival Car switch is on.\r\n- **Rev counter** (Restomod '26): the T key hides and shows the rev counter in the external views.\r\n- **Replay from the race menu:** the gamepad no longer vibrates in it.\r\n\r\n#...",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.17.0/SHA256SUMS.txt",
+            "size": 737
+          },
+          {
+            "name": "Spirited-Drive-0.17.0-linux-amd64.deb",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.17.0/Spirited-Drive-0.17.0-linux-amd64.deb",
+            "size": 11288844
+          },
+          {
+            "name": "Spirited-Drive-0.17.0-linux-x86_64.AppImage",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.17.0/Spirited-Drive-0.17.0-linux-x86_64.AppImage",
+            "size": 14137848
+          },
+          {
+            "name": "Spirited-Drive-0.17.0-macos-universal.zip",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.17.0/Spirited-Drive-0.17.0-macos-universal.zip",
+            "size": 18807420
+          },
+          {
+            "name": "Spirited-Drive-0.17.0-macos.dmg",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.17.0/Spirited-Drive-0.17.0-macos.dmg",
+            "size": 31909234
+          },
+          {
+            "name": "Spirited-Drive-0.17.0-windows-x64-setup.exe",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.17.0/Spirited-Drive-0.17.0-windows-x64-setup.exe",
+            "size": 14275649
+          },
+          {
+            "name": "Spirited-Drive-0.17.0-windows-x64.zip",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.17.0/Spirited-Drive-0.17.0-windows-x64.zip",
+            "size": 14748733
+          },
+          {
+            "name": "Spirited-Drive-linux-x86_64.AppImage",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.17.0/Spirited-Drive-linux-x86_64.AppImage",
+            "size": 14137848
+          }
+        ]
+      },
+      {
         "tag": "v0.16.6",
         "name": "Spirited Drive 0.16.6",
         "date": "2026-12-17T07:29:29Z",
@@ -2203,50 +2252,6 @@
             "name": "Spirited-Drive-linux-x86_64.AppImage",
             "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.2/Spirited-Drive-linux-x86_64.AppImage",
             "size": 8686072
-          }
-        ]
-      },
-      {
-        "tag": "v0.16.1",
-        "name": "Spirited Drive 0.16.1",
-        "date": "2026-12-09T12:53:50Z",
-        "page": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.16.1",
-        "notes": "**Spirited Drive** 0.16.1 smooths the frames of a race at 60 FPS, gives every car's colour a name, and makes joining a race easier.\r\n\r\n<p>\r\n<img width=\"320\" alt=\"control central badges\" src=\"https://github.com/user-attachments/assets/709d935b-cc41-4f82-adb8-c8c5bc55b682\" />\r\n<img width=\"420\" alt=\"night reflections\" src=\"https://github.com/user-attachments/assets/bc0c84bb-371c-4956-80a8-4b4a89e5ff90\" />\r\n</p>\r\n\r\n## Install\r\n\r\nDownload the file for your system below:\r\n\r\n| System | File |\r\n|---|---|\r\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.16.1-macos.dmg` |\r\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.16.1-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\r\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.16.1-linux-amd64.deb` |\r\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.16.1-linux-x86_64.AppImage` |\r\n\r\nOn the first start, point the game at your CD, a folder with its files, or an ISO image of your own disc. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\r\n\r\n**Updating?** Install the new version over the old one; your profile, settings and records are kept. With the Windows zip, delete the old folder first: don't unzip over it.\r\n\r\n## New in 0.16.1\r\n\r\n- **The car card's badges stand still.** In Restomod, the colour and ABS/TC badges on a car's card now sit on the same rows on every car, and keep their colours while the card fades in instead of flashing black.\r\n- **Every car's own colour has a name.** The player's card and the colour choice in Car Setup now show it: Rosso Corsa, Nero / Deep Black, Phantom Titanium, Competition Yellow, Sebring Silver, Renaissance Red, Aventurine Green, Polo Green or Cobalt Electric. The card always shows the colour you picked, also when it is the car's own. The Skin row still says \"Default\" for mod cars.\r\n- **Smoother frames at 60 FPS**. In a race, the frames between two physics steps were timed from when the loop ran the step, not from when it was due, so with vsync they could come uneven even though the FPS counter stayed at 60. They now count from when the step was due.\r\n- **Restore the controller's buttons.** The buttons page of the controller screen ends with a \"Defaults\" row that brings back the default button bindings. Your tuning, keyboard and device are left as they are.\r\n- **New car masks.** The Probe, the Warrior and the Wagon have their reflective masks, and the SunBird and the Vandura their low-detail ones, so paint and shine sit where they should in Restomod.\r\n- **New track scenery masks.** Some track surfaces and scenery now reflect light as painted in the new masks.\r\n- **A silent guest is dropped from a network race.** When a guest's game stops answering for 40 seconds, the host now always drops it from the race and its car is taken over, as when a guest leaves.\r\n- **The menu music no longer goes quiet.** It was silent on one start in twelve, and it stopped while a Port, IP or name box was open.\r\n- **The host's invitation message leaves no pieces of its frame** on the screen after it disappears.\r\n- **One paste fills the whole address.** Copying the invitation as a host now copies IP:PORT#KEY; pasting it in the guest's IP field fills the IP, the port and the key at once.\r\n- **Clearer red messages** in the Port and IP boxes tell you what is wrong.\r\n- **The join and watch screen** shows the game version in its network check, has a CANCEL of its own in the race box, and no longer cuts long connection messages at the right edge.\r\n\r\n## Always in the workshop\r\n\r\nRestomod's car shine and colours and its track lighting are being tuned track by track ...",
-        "assets": [
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.1/SHA256SUMS.txt",
-            "size": 629
-          },
-          {
-            "name": "Spirited-Drive-0.16.1-linux-amd64.deb",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.1/Spirited-Drive-0.16.1-linux-amd64.deb",
-            "size": 7121728
-          },
-          {
-            "name": "Spirited-Drive-0.16.1-linux-x86_64.AppImage",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.1/Spirited-Drive-0.16.1-linux-x86_64.AppImage",
-            "size": 8665592
-          },
-          {
-            "name": "Spirited-Drive-0.16.1-macos.dmg",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.1/Spirited-Drive-0.16.1-macos.dmg",
-            "size": 12060167
-          },
-          {
-            "name": "Spirited-Drive-0.16.1-windows-x64-setup.exe",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.1/Spirited-Drive-0.16.1-windows-x64-setup.exe",
-            "size": 9886970
-          },
-          {
-            "name": "Spirited-Drive-0.16.1-windows-x64.zip",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.1/Spirited-Drive-0.16.1-windows-x64.zip",
-            "size": 9317187
-          },
-          {
-            "name": "Spirited-Drive-linux-x86_64.AppImage",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.1/Spirited-Drive-linux-x86_64.AppImage",
-            "size": 8665592
           }
         ]
       }
@@ -6465,6 +6470,45 @@
     ],
     "duislingr/cr3-u": [
       {
+        "tag": "v0.8.0",
+        "name": "CR3-U v0.8.0",
+        "date": "2026-12-19T07:45:59Z",
+        "page": "https://github.com/DuIslingr/CR3-U/releases/tag/v0.8.0",
+        "notes": "# CR3-U v0.8.0\n\nA full review of the port's code, with hundreds of fixes, safer setup and save import, an Android\nlauncher icon, and a converter for Vita3K texture packs. Since\n[v0.7.5](https://github.com/DuIslingr/CR3-U/releases/tag/v0.7.5); everything in its notes still applies.\n\n## New\n\n- **Vita3K texture packs:** `tools/vita3k_pack.py` turns a Vita3K texture pack for the Vita release\n  (PCSG00500) into the port's HD textures, matching each picture by its content. docs/HD_ASSETS.md\n  (\"Vita3K texture packs\") has the three steps. It needs Python with NumPy and Pillow\n  ([#14](https://github.com/DuIslingr/CR3-U/issues/14)).\n- **Android launcher icon:** the app shows the port's own icon (two rings) instead of Android's\n  default robot, adaptive and themed on Android 8 and later.\n- **Vita saves on Android:** the save import takes the exported saves as a `.zip`, `.7z` or `.rar`.\n  An import that's cut short (the app closed or killed partway) is finished at the next start; if it\n  can only be partly finished, the game says so and names the folder holding your previous saves.\n- **Sharing a folder with the other Chaos Rings ports:** CR1-U, CRO-U, CR2-U and CR3-U can share one\n  game folder (an AppImage's, `/Applications`) and the Prequel Trilogy's `vita/PCSG00457/`. Each port\n  now stages, sets aside and cleans up only its own files, and setups in the shared Vita folder take\n  turns, so one port's setup never removes another's copy.\n\n## Fixed\n\nThe complete list, including bugs the original game has too: [docs/FIXES_0.8.0.md](https://github.com/DuIslingr/CR3-U/blob/v0.8.0/docs/FIXES_0.8.0.md)\n\n- **Original game bugs fixed:**\n  - World Select: from point 13 on, a dungeon's ticket showed another dungeon's collection count.\n  - The bomb fuse no longer keeps hissing after a script removes the bombs.\n  - Cheer points are spent only when an assist reaches someone.\n- **Hundreds of fixes from a full code review** of the engine, the battle rules, saves, setup and the\n  tools. Among them:\n  - Damaged or crafted game files, saves and archives are refused instead of read past their end.\n  - Saves are written whole or not at all, and a failed save is tried again.\n  - Camp: a member's worn item can't be taken in an exchange the game wouldn't allow.\n  - Battle: unused items are refunded; waves and scripted turns settle in the right order.\n  - Menus: arrows only move the cursor, and Back steps back.\n  - Music: a track played once ends when it's heard, and keeps time while muted.\n  - A failed area load keeps the area you're in, and its fade is undone.\n- **Setup and `--prepare`:** the copy set up before is kept until the new one reads, and is put back\n  whole if a setup fails or is cut short. This includes the other games' parts in the shared Vita\n  folder, and nothing is carried out of a linked folder.\n- **Settings:** a `--set`, `--language` or `--fullscreen`-style flag lasts for that run only. Changing\n  the same setting in Options, or Reset, keeps your choice.\n- **Scripts can't touch files:** the script VM's file functions are disabled.\n- **Upscalers:** a DLSS or FSR 4 size that fails to start no longer shimmers.\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR3-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR3-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR3-U-linux-x86_64.tar.gz` | Linux x86-64: portable, the main download |\n| `CR3-U-x86_64.AppImage` | Linux x86-64: one file (saves in the per-user folder) |\n| `CR3-U-android.apk` | Android 7+ (64-bit) |\n| `CR3-U-ios-unsigned.ipa` | iOS 15+ (sideload; not signed) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `cr3view`. If it can't find your copy of the game, it asks you for one and sets it up.\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `cr3view.app` and choose *Open* (it isn't signed).\n- **Linux:** unpack the `.tar.gz` anywhere you can write and run `c...",
+        "assets": [
+          {
+            "name": "CR3-U-android.apk",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.0/CR3-U-android.apk",
+            "size": 25954957
+          },
+          {
+            "name": "CR3-U-ios-unsigned.ipa",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.0/CR3-U-ios-unsigned.ipa",
+            "size": 6245476
+          },
+          {
+            "name": "CR3-U-linux-x86_64.tar.gz",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.0/CR3-U-linux-x86_64.tar.gz",
+            "size": 9399898
+          },
+          {
+            "name": "CR3-U-macos-universal.zip",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.0/CR3-U-macos-universal.zip",
+            "size": 20739731
+          },
+          {
+            "name": "CR3-U-windows-x64.zip",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.0/CR3-U-windows-x64.zip",
+            "size": 21139664
+          },
+          {
+            "name": "CR3-U-x86_64.AppImage",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.0/CR3-U-x86_64.AppImage",
+            "size": 6711800
+          }
+        ]
+      },
+      {
         "tag": "v0.7.5",
         "name": "CR3-U v0.7.5",
         "date": "2026-12-13T09:38:42Z",
@@ -6656,45 +6700,6 @@
             "name": "CR3-U-x86_64.AppImage",
             "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.1/CR3-U-x86_64.AppImage",
             "size": 6334968
-          }
-        ]
-      },
-      {
-        "tag": "v0.7.0",
-        "name": "CR3-U v0.7.0",
-        "date": "2026-11-15T07:57:28Z",
-        "page": "https://github.com/DuIslingr/CR3-U/releases/tag/v0.7.0",
-        "notes": "# CR3-U v0.7.0\n\nA from-scratch reimplementation of *Chaos Rings III* for Windows, macOS, Linux, Android and now iOS.\n\nThis release carries the parity audit to its end: system by system, the game's own code was read\nagainst the port and the differences fixed (`docs/OPENING_AUDIT.md`, rounds 19 to 32). What's still\nopen needs footage of the original to settle, is online-only, or is code nothing reaches. It also\nbrings an iOS build, a first start that no longer looks frozen, and a Cheats page.\n\n## What's new\n\n### Starting the game\n\n- **No more \"frozen\" first start** (issue #6). A repacked Android `.apks` has about 1.3 GB of sound,\n  voices and movies to unpack the first time; that used to happen before any window opened, so the\n  game looked hung (and closing it started the unpacking over). A progress window shows it now, and\n  for an `.apks` that holds its APKs compressed too. Later starts skip it.\n- **Copy your game in, any way:** an `.ipa` dropped into `ios/` is unpacked, and a Vita dump's\n  `.zip`, `.rar`, `.7z` or `.vpk` dropped into `vita/` is unpacked and decrypted, with a progress bar.\n- **\"Look again\":** if no copy is found, the message has a *Look again* button - copy your files in\n  and carry on, no restart.\n- **A log file**, `cr3view.log` in your profile folder (Documents on iOS), the last start's kept as\n  `cr3view.prev.log`. Attach it to a bug report.\n- **Your own font:** put a `.ttf` / `.otf` / `.ttc` in the game folder's `font/` and the game's text\n  uses it.\n- The Prequel Trilogy's NoNpDrm `.rar` now unpacks on every platform (a newer libarchive).\n\n### Battles\n\n- **Gene skills** fire the way the game does: when their trigger and condition hold, with their uses\n  per battle, turn and command. Critical x2, Critical First Attack, Narrow Escape, Emergency Guard,\n  Afterthought Guard, Counter Ignition and Adam's element skills now work; several never fired before.\n- **Status effects** wait for their moment and get used up - Mental Wall's reflect, Moonlight Shadow's\n  evade, Rally, Concentrate, Lock On, the counters, Regenerate - and their icons show on the party\n  panels and the target list.\n- **The monsters think** as in the original: their own command choices and targets, Call for Help,\n  stealing HP / MP / gold, Reverse Gravity, the Mimic's escape, Avatar summons, Gene Switch, Cover.\n- **Auto Battle and Mass Attack** tabs on the Battle button.\n- **Assists** from your helpers by cheer points (\"Thanks to Patty's help...\").\n- **Analyze** shows a monster's name, HP and description.\n- **Break Reset**, finishers after the turn's last command, counters in their right place in the\n  turn, cooperation names (\" II\", \" III\"), damage totals on the party, fixed-damage hits and blocks.\n- **The result screen:** gene level-ups with their windows and learned skills, drops in the\n  Information bar, the VIP bonus panels, steal gold back from a fallen thief.\n- **Hit effects** land at varied angles, offsets and sizes; fire bullets leave their embers behind.\n\n### Battle Mode (VS)\n\n- **The commentators** say all their lines - each turn, on a joint attack, a gene command, after\n  damage or a miss, on continuing, retiring and a perfect run - and greet you as you enter VS.\n- **The score panel** and **the VS footer** as the game shows them (digits the right way round).\n- **Prizes and rewards:** the season token, the gene prize going to the stock when the box is full.\n- **Retiring** is a loss without the defeat lines.\n\n### Dungeons, towns and menus\n\n- **Gems** to pick up (99 trade for a Continue Gem), **doors** that open, **gold chests** with their\n  collected counts.\n- **The title:** the Square Enix / Media.Vision logos and the CHAOS RINGS emblem, and the Story / VS\n  choice after the story unlocks it.\n- **Camp:** the gene list's Skills view; **Options:** Credits, Copyright, Title Screen and Manual.\n- **Space Port:** its backdrop, the Lucky Box's five panels and slide (swipe too), Quest Clear's\n  stamp, NEW badges, the goods button's dots...",
-        "assets": [
-          {
-            "name": "CR3-U-android.apk",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.0/CR3-U-android.apk",
-            "size": 24142037
-          },
-          {
-            "name": "CR3-U-ios-unsigned.ipa",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.0/CR3-U-ios-unsigned.ipa",
-            "size": 5958562
-          },
-          {
-            "name": "CR3-U-linux-x86_64.tar.gz",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.0/CR3-U-linux-x86_64.tar.gz",
-            "size": 7257768
-          },
-          {
-            "name": "CR3-U-macos-universal.zip",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.0/CR3-U-macos-universal.zip",
-            "size": 17448455
-          },
-          {
-            "name": "CR3-U-windows-x64.zip",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.0/CR3-U-windows-x64.zip",
-            "size": 14815271
-          },
-          {
-            "name": "CR3-U-x86_64.AppImage",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.0/CR3-U-x86_64.AppImage",
-            "size": 6318584
           }
         ]
       }
@@ -12483,79 +12488,79 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-17T23:29:31Z",
+        "date": "2026-12-19T07:13:21Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50180957162",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50457455314",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 13743264
+            "size": 13742342
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12669087
+            "size": 12668174
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23655774
+            "size": 23656694
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24158632
+            "size": 24163938
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2400035
+            "size": 2399797
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1046443
+            "size": 1046284
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3495422
+            "size": 3495129
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2434084
+            "size": 2435466
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4228854
+            "size": 4228546
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2254854
+            "size": 2254705
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20144407
+            "size": 20145059
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21419548
+            "size": 21419276
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1473000
+            "size": 1473051
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2317406
+            "size": 2317228
           },
           {
             "name": "isle-assets.zip",
@@ -12570,12 +12575,12 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3076256
+            "size": 3075852
           },
           {
             "name": "isle.cia",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-            "size": 2210240
+            "size": 2209728
           },
           {
             "name": "isle.nro",
@@ -12585,7 +12590,7 @@
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7212712
+            "size": 7212938
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
@@ -12595,12 +12600,12 @@
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2471752
+            "size": 2472064
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2693752
+            "size": 2696696
           }
         ]
       }
@@ -13314,36 +13319,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-19-75a43c29a19965b48a4be3e2d56f4eb192be9245",
-        "name": "Pre-release-GR2port-2026-12-19-75a43c29a",
-        "date": "2026-12-19T03:57:29Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-19-75a43c29a19965b48a4be3e2d56f4eb192be9245",
-        "notes": "Commit: [75a43c29a19965b48a4be3e2d56f4eb192be9245](https://github.com/junminlee2004/GR2port/commit/75a43c29a19965b48a4be3e2d56f4eb192be9245)",
+        "tag": "Pre-release-GR2port-2026-12-19-cee2e674d352cbc8d640ad77398adffae0a5d5cd",
+        "name": "Pre-release-GR2port-2026-12-19-cee2e674d",
+        "date": "2026-12-19T10:51:25Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-19-cee2e674d352cbc8d640ad77398adffae0a5d5cd",
+        "notes": "Commit: [cee2e674d352cbc8d640ad77398adffae0a5d5cd](https://github.com/junminlee2004/GR2port/commit/cee2e674d352cbc8d640ad77398adffae0a5d5cd)",
         "assets": [
           {
-            "name": "GR2port.build.75a43c29.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-75a43c29a19965b48a4be3e2d56f4eb192be9245/GR2port.build.75a43c29.Android.zip",
-            "size": 104589166
+            "name": "GR2port.build.cee2e674.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-cee2e674d352cbc8d640ad77398adffae0a5d5cd/GR2port.build.cee2e674.Android.zip",
+            "size": 104685200
           },
           {
-            "name": "GR2port.build.75a43c29.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-75a43c29a19965b48a4be3e2d56f4eb192be9245/GR2port.build.75a43c29.Linux.ARM64.zip",
-            "size": 69556164
+            "name": "GR2port.build.cee2e674.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-cee2e674d352cbc8d640ad77398adffae0a5d5cd/GR2port.build.cee2e674.Linux.ARM64.zip",
+            "size": 69633756
           },
           {
-            "name": "GR2port.build.75a43c29.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-75a43c29a19965b48a4be3e2d56f4eb192be9245/GR2port.build.75a43c29.Linux.zip",
-            "size": 102069294
+            "name": "GR2port.build.cee2e674.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-cee2e674d352cbc8d640ad77398adffae0a5d5cd/GR2port.build.cee2e674.Linux.zip",
+            "size": 102223249
           },
           {
-            "name": "GR2port.build.75a43c29.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-75a43c29a19965b48a4be3e2d56f4eb192be9245/GR2port.build.75a43c29.macOS.zip",
-            "size": 75015861
+            "name": "GR2port.build.cee2e674.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-cee2e674d352cbc8d640ad77398adffae0a5d5cd/GR2port.build.cee2e674.macOS.zip",
+            "size": 75094378
           },
           {
-            "name": "GR2port.build.75a43c29.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-75a43c29a19965b48a4be3e2d56f4eb192be9245/GR2port.build.75a43c29.Windows.zip",
-            "size": 141096097
+            "name": "GR2port.build.cee2e674.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-cee2e674d352cbc8d640ad77398adffae0a5d5cd/GR2port.build.cee2e674.Windows.zip",
+            "size": 141178572
           }
         ]
       },
@@ -15891,6 +15896,60 @@
     ],
     "matt-pulsipher/gt4-revisited": [
       {
+        "tag": "v0.2.2",
+        "name": "GT4 Revisited v0.2.2",
+        "date": "2026-12-19T06:06:49Z",
+        "page": "https://github.com/matt-pulsipher/GT4-revisited/releases/tag/v0.2.2",
+        "notes": "Replay scrubbing and video export, a clutch pedal and H-pattern shifter, optional modern lighting with ray tracing, a benchmark that picks the graphics settings for your device, events in every hall, a package for the Steam Frame, faster races and menus, and many fixes, on GT3 Revisited 0.9.7's engine. How to start: [PLAYING.md](https://github.com/matt-pulsipher/GT4-revisited/blob/v0.2.2/docs/PLAYING.md).\n\n0.2.2 races online with 0.2.0 and 0.2.1.\n\n### New\n\n- Replays: pause, step and jump. Select holds a replay still, with a timeline:\n  - L2 / R2 step a frame, L1 jumps 10 s back, R1 5 s on\n  - Circle changes the speed: 1x, 2x, 4x, 1/4x, 1/2x\n  - Click, drag or tap on the timeline; on a touch screen, a tap opens a button for each action\n- Replays: video export to MP4, with motion blur, smooth edges, depth of field and sound (thanks @gtpdz):\n  - Open it from the photo mode over a replay: the Video export button, or Triangle + Right\n  - 480p to 4K, 16:9 or 4:3, 30 or 60 fps; shutter angle, samples, reflections, replay camera (Normal or Dive), sound, music and its song\n  - Saved in `videos/` in the data folder; PNG frames where there is no MP4 encoder\n- Photo modes: R3 switches between Gran Turismo 4's photo pause and the free photo mode, and Select opens the one used last (Settings > Views & replays > GT4 photo pause); best lap replays have both (thanks @gtpdz)\n- Clutch pedal and H-pattern shifter, for the manual gearbox (Settings > Controls, unbound until you bind them) (thanks @sxdot):\n  - Pressed home, the clutch is open; let out, it pulls the car away, and the engine never stalls; two sliders set where it grips\n  - Gear 1 to Gear 7 and Gear R, for a gated shifter or any buttons\n  - The race display shows the clutch while one is bound, and Prologue's pedal monitor has a clutch box\n- Lighting & shading (Settings > Display, Original by default; needs Vulkan or Metal and fast graphics hardware) (thanks @keylimesoda):\n  - HDR & bloom: a wider range of brightness, with bright lights and the sky glowing softly\n  - Full: also shaded paint and road, headlamps and street lamps that light what is around them, soft car shadows, and a shutter's motion blur in replays\n- Ray tracing (Settings > Display, off by default; needs Lighting & shading at Full) (thanks @keylimesoda):\n  - Shadows only: sun and headlight shadows\n  - Standard: also reflections on car paint, glass and wet roads\n  - Full: sharper shadows and reflections, and light bounced from the surroundings\n- Tire spray & dust: Volumetric spray, dust and snow that swirl in the cars' wake (Settings > Display, Original by default) (thanks @keylimesoda)\n- Performance benchmark (Settings > Display): runs part of a wet Tsukuba race and sets the Automatic graphics settings for 60 fps on your device, ray tracing included when it fits; settings you changed yourself are kept\n- More graphics settings (Settings > Display), each Automatic by default, the lighter choice on phones and tablets:\n  - Car reflection method: per pixel, as the game weighs it, or per triangle\n  - Tire smoke quality, on the courses that draw their smoke smaller, such as wet Tsukuba (thanks @gtpdz)\n  - Menu car reflections: Enhanced, or Original as the console draws them\n  - Scenery draw order: grouped for speed, or the game's own order\n- Linux: `gt4r-linux-arm64-vr.AppImage` for the Steam Frame and other arm64 devices, in VR or on a screen, and `gt4r-linux-x86_64.AppImage` beside the x86_64 archive\n- The game's own file browser for discs, saves and mods, in VR and where the system's file window can't open\n- PC VR: the computer's window is centered where your head looks (Settings > Display > Window during a race) (from an idea and code by @NMabel)\n\n### Mods\n\n- Mod events in more places, in the Event creator too (thanks @MrGarapablo; halls and limits also asked for by @IceDrifter4):\n  - Japanese, American and European Events, Endurance, Rally and any maker's one-make events (`league`)\n  - Timed races, up to 24 hours (`time...",
+        "assets": [
+          {
+            "name": "gt4r-android.apk",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.2/gt4r-android.apk",
+            "size": 55416129
+          },
+          {
+            "name": "gt4r-linux-arm64-vr.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.2/gt4r-linux-arm64-vr.AppImage",
+            "size": 23448072
+          },
+          {
+            "name": "gt4r-linux-x86_64.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.2/gt4r-linux-x86_64.AppImage",
+            "size": 25348600
+          },
+          {
+            "name": "gt4r-linux-x86_64.tar.gz",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.2/gt4r-linux-x86_64.tar.gz",
+            "size": 26470046
+          },
+          {
+            "name": "gt4r-macos-arm64.zip",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.2/gt4r-macos-arm64.zip",
+            "size": 19479834
+          },
+          {
+            "name": "gt4r-quest.apk",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.2/gt4r-quest.apk",
+            "size": 28248497
+          },
+          {
+            "name": "gt4r-windows-x64-vr.zip",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.2/gt4r-windows-x64-vr.zip",
+            "size": 16130678
+          },
+          {
+            "name": "gt4r-windows-x64.zip",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.2/gt4r-windows-x64.zip",
+            "size": 15211999
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.2.2/SHA256SUMS",
+            "size": 707
+          }
+        ]
+      },
+      {
         "tag": "nightly",
         "name": "GT4 Revisited nightly 0.2.2-nightly.20261218",
         "date": "2026-12-03T10:58:39Z",
@@ -16116,50 +16175,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.1.4/SHA256SUMS",
-            "size": 519
-          }
-        ]
-      },
-      {
-        "tag": "v0.1.3",
-        "name": "GT4 Revisited v0.1.3",
-        "date": "2026-12-02T07:46:54Z",
-        "page": "https://github.com/matt-pulsipher/GT4-revisited/releases/tag/v0.1.3",
-        "notes": "Fixes from testers' reports, on GT3 Revisited's engine (0.9.2 and the changes after it). How to start: [PLAYING.md](https://github.com/matt-pulsipher/GT4-revisited/blob/master/docs/PLAYING.md).\r\n\r\n- Gran Turismo 4 Korea (SCKA-30001) runs as its own release: its region, memory card folder, units and music, in place of an unverified US disc\r\n- Pit stops: the PIT STOP menu's tire and fuel choices reach the stop (the stop fitted the tires already on the car and took the default fuel)\r\n- Races start in the view the last race was left in, and the saved game keeps it\r\n- Endurance events run their full laps past 99 (the Suzuka 1000km's 172, the Fuji 1000km's 228)\r\n- Arcade: a single race runs the laps set in Options\r\n- Online: tuned garage cars race (the body's stiffness work, ASM or TCS off, a set final drive), and so does a car whose nitrous kit was taken off\r\n- Cars: a fitted wing's stays show from both sides (the wing no longer looks like it floats); the suspension links' parts draw on the six open-wheel cars that have them (the Tank Car's front axle)\r\n- Race: flames from the exhaust on a full-throttle upshift, with a glow on the road under them\r\n- Race: a car's shadow stays whole on rough ground beside the road\r\n- Race: the cars' reflections are drawn whole every frame (at speed they lagged and broke into patches, most on phones)\r\n- Courses play their textures' color animations: blinking signs and lights, and the start signal\r\n- Grand Canyon (license tests A-11 and B-11, its events) runs at full speed\r\n- Replays: Display mode shows the race display, not only the meters\r\n- Chase view: turning the right stick through straight down no longer swings the camera round past the car's side\r\n- License tests: the information box's text scrolls with up and down\r\n- Photo Travel shows the cars' showroom models and wheels\r\n- Menus: the Nike One 2022 can be obtained, and script stand-ins that long menu flows reached are filled in\r\n- Controls: a binding waits for every input to be let go, and Delete clears one\r\n\r\n### From GT3 Revisited's engine (the changes after 0.9.2)\r\n\r\nThe engine changes that reach GT4 Revisited:\r\n\r\n- Car models: an option that draws parts made with culling off from both sides, which the wing stays use. By Matthew Pulsipher ([GT3 Revisited #582](https://github.com/matt-pulsipher/GT3-revisited/pull/582))\r\n- With anisotropic filtering on, long thin textures such as guard rails no longer go dark in a band when seen nearly end-on. By @gtpdz ([GT3 Revisited #594](https://github.com/matt-pulsipher/GT3-revisited/pull/594))\r\n- With MSAA on, the cars' reflections no longer flicker on some phones and tablets (Adreno 650). By @gtpdz ([GT3 Revisited #590](https://github.com/matt-pulsipher/GT3-revisited/pull/590))\r\n- Cars on some phones and tablets (Adreno 650, Vulkan) no longer show wrong shading across whole triangles and patchy reflections. By @gtpdz ([GT3 Revisited #596](https://github.com/matt-pulsipher/GT3-revisited/pull/596))\r\n\r\n\r\n**Full Changelog**: https://github.com/matt-pulsipher/GT4-revisited/compare/v0.1.2...v0.1.3",
-        "assets": [
-          {
-            "name": "gt4r-android.apk",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.1.3/gt4r-android.apk",
-            "size": 45643321
-          },
-          {
-            "name": "gt4r-linux-x86_64.tar.gz",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.1.3/gt4r-linux-x86_64.tar.gz",
-            "size": 22572175
-          },
-          {
-            "name": "gt4r-macos-arm64.zip",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.1.3/gt4r-macos-arm64.zip",
-            "size": 16384044
-          },
-          {
-            "name": "gt4r-quest.apk",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.1.3/gt4r-quest.apk",
-            "size": 23628213
-          },
-          {
-            "name": "gt4r-windows-x64-vr.zip",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.1.3/gt4r-windows-x64-vr.zip",
-            "size": 14396125
-          },
-          {
-            "name": "gt4r-windows-x64.zip",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.1.3/gt4r-windows-x64.zip",
-            "size": 13483115
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.1.3/SHA256SUMS",
             "size": 519
           }
         ]
@@ -17839,6 +17854,95 @@
     ],
     "nathanialf/ico-pc": [
       {
+        "tag": "v0.12.6",
+        "name": "v0.12.6",
+        "date": "2026-12-19T07:49:18Z",
+        "page": "https://github.com/nathanialf/ico-pc/releases/tag/v0.12.6",
+        "notes": "## New\n\n- The two Russian translations and the Brazilian Portuguese one work with every disc, not only the European one. Options > Language shows on every disc: the disc's own language, then the three translations. One choice counts for all your discs.\n- With a translation, the subtitles and the game's own menus (the title, the memory card screens, the pause menu) are translated on every disc. A few words stay as the disc shows them, such as SLOT 1 and SLOT 2 and the names of some places in a save's preview.\n- Yorda's translated words show on a second playthrough. The North American disc, the August 2001 preview and the June 2001 demo never note that you finished the game, so there they show in a journey started with New Game+ turned On.\n- Button pictures for the Nintendo 64 controller, by MesaBlack, in Options > Controls > Button pictures, with its L button on Select. Pick it by hand.\n- Button pictures for the Xbox One and Series controllers, by MesaBlack: the Xbox pictures with the View button. Pick it by hand; Auto shows the Xbox pictures for every Xbox controller.\n- Select now has its own picture with the Xbox (Back), Nintendo, Wii Classic Controller, Wii Classic Controller Pro and Wii Remote + Nunchuk (Minus) button pictures, by MesaBlack, on the touch screen's Select button and in photo mode.\n\n## Fixed\n\n- On the North American disc, the August 2001 preview and the June 2001 demo, a New Game+ journey stays New Game+ when you save it and continue later, and New Game+ starts Off again after one.\n- On the North American disc, the August 2001 preview and the June 2001 demo, Yorda was standing beside the couch after loading a save. She now wakes on the couch with Ico, as on the other discs. On the same discs, loading a save or continuing after a game over now also keeps Yorda's hand in Ico's and a burning stick, if you had them when the game was saved.\n- Android save states made with v0.12.5 resume where they were saved, as those of earlier versions do; until version 1.0 a state from another version may still go back to its last checkpoint.\n- In Options, the hint under a row of a long page (such as Language on the European disc) no longer covers the Back row.\n- In Options, long values (such as Auto (PlayStation) in Russian) fit between their arrows.\n- With a translation on the European disc, the tails and accents of some menu words (such as НЕМЕЦКИЙ, Старый мост and Caixa D'Água) are no longer cut off.\n- On Windows, some crashes closed the game with no message and nothing in the log about where they happened. They now show the error box and write the crash report to the log, so they can be found and fixed.\n- A memory error while some rooms load, which could damage the game's memory and lead to a crash later, is fixed. It was in the original game and had no known visible effect.",
+        "assets": [
+          {
+            "name": "ico-pc-v0.12.6-android.apk",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-android.apk",
+            "size": 20937326
+          },
+          {
+            "name": "ico-pc-v0.12.6-ios-unsigned.ipa",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-ios-unsigned.ipa",
+            "size": 11654356
+          },
+          {
+            "name": "ico-pc-v0.12.6-linux-aarch64.AppImage",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-linux-aarch64.AppImage",
+            "size": 31689224
+          },
+          {
+            "name": "ico-pc-v0.12.6-linux-aarch64.AppImage.sha256",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-linux-aarch64.AppImage.sha256",
+            "size": 104
+          },
+          {
+            "name": "ico-pc-v0.12.6-linux-arm64-portable.tar.gz",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-linux-arm64-portable.tar.gz",
+            "size": 34771953
+          },
+          {
+            "name": "ico-pc-v0.12.6-linux-arm64-portable.tar.gz.sha256",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-linux-arm64-portable.tar.gz.sha256",
+            "size": 109
+          },
+          {
+            "name": "ico-pc-v0.12.6-linux-arm64.tar.gz",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-linux-arm64.tar.gz",
+            "size": 34774236
+          },
+          {
+            "name": "ico-pc-v0.12.6-linux-arm64.tar.gz.sha256",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-linux-arm64.tar.gz.sha256",
+            "size": 100
+          },
+          {
+            "name": "ico-pc-v0.12.6-linux-portable.tar.gz",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-linux-portable.tar.gz",
+            "size": 38814951
+          },
+          {
+            "name": "ico-pc-v0.12.6-linux-x86_64.AppImage",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-linux-x86_64.AppImage",
+            "size": 35400184
+          },
+          {
+            "name": "ico-pc-v0.12.6-linux-x86_64.AppImage.sha256",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-linux-x86_64.AppImage.sha256",
+            "size": 103
+          },
+          {
+            "name": "ico-pc-v0.12.6-linux.tar.gz",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-linux.tar.gz",
+            "size": 38816893
+          },
+          {
+            "name": "ico-pc-v0.12.6-macos-arm64.dmg",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-macos-arm64.dmg",
+            "size": 13378489
+          },
+          {
+            "name": "ico-pc-v0.12.6-macos-arm64.zip",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-macos-arm64.zip",
+            "size": 12102993
+          },
+          {
+            "name": "ico-pc-v0.12.6-win-portable.zip",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-win-portable.zip",
+            "size": 45354860
+          },
+          {
+            "name": "ico-pc-v0.12.6-win.zip",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-win.zip",
+            "size": 45356003
+          }
+        ]
+      },
+      {
         "tag": "v0.12.5",
         "name": "v0.12.5",
         "date": "2026-12-15T12:28:59Z",
@@ -18280,95 +18384,6 @@
             "name": "ico-pc-v0.12.1-win.zip",
             "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.1/ico-pc-v0.12.1-win.zip",
             "size": 41109658
-          }
-        ]
-      },
-      {
-        "tag": "v0.12.0",
-        "name": "v0.12.0",
-        "date": "2026-12-03T19:34:31Z",
-        "page": "https://github.com/nathanialf/ico-pc/releases/tag/v0.12.0",
-        "notes": "## New\n\n- Two players on one keyboard: with Players set to 2, turn on Options > Controls > Keyboard for player 2 and give Yorda her own keys under Remap controls (switch its new Player row to Yorda). A key you give Yorda stops moving Ico, and a key of hers that you give Ico becomes his alone and is taken off her keys, whether Keyboard for player 2 is on or off. Keyboard for player 2 starts off, and Yorda has no keys until you give her some.\n- L3 and R3 on the touch screen: an L3 button beside the stick while Look at Yorda is on Hold or Toggle, and an R3 button above Square while Camera reset is on. With both options off the touch screen looks as before.\n- With the Xbox and Nintendo button pictures, L3 and R3 now show as LS and RS on the touch screen's buttons and in photo mode. The pictures are by MesaBlack.\n- Problem reports and the log now keep a diary of the game: each room entered, each time a Shadow carried Yorda off and how it ended, each fight, fall and save, and the game settings in force. How the game plays does not change.\n- Problem reports now hold the buttons pressed, by both players, since you entered the room or last saved at a save point.\n- On a computer, saving a picture for a bug report (or F12) also saves a copy of the game from about when you entered the room, so a problem can be tried again from there. Until then the game keeps it in memory only; phones and tablets keep none.\n- When the graphics stop or the game closes by itself, its files for a problem report now say more about what was being drawn, also during the checks the game makes as it starts.\n- On Android those files also hold the phone's log lines of the game itself from those moments, and the game's message says how to add the phone's own bug report.\n- Voice volume in Options > Audio, beside Music volume and Effects volume: it sets how loud Ico's calls to Yorda are, the breathing, cries and effort sounds of Ico and Yorda, and Yorda's voice when she points the way (the North American disc and the 2001 previews have no such voice). These sounds followed Effects volume until now, so if you played an earlier version Voice volume follows your Effects volume until you change it; otherwise it starts at 100 %. The speech in cutscenes is part of the scene's music on the disc and changes with Music volume, and the pre-made movies change only with the main Volume.\n- The game now starts with OpenGL on graphics drivers that offer OpenGL 4.2, when the driver has the few additions the game needs (the log names any that are missing). This has not been tried on such a driver yet. When the graphics cannot start at all, the message now says for each way of drawing the game tried why it did not start and which OpenGL version your driver offers, instead of always asking for Vulkan 1.1.\n\n## Fixed\n\n- Faster on Android phones and tablets, most of all at the Enhanced preset. The steps that make each picture (the scenery, shadows, fog, glow, motion blur, screen softening, the haze around the Shadows, the pause menu and the final copy to the screen) are each drawn by a shorter program made for that step alone, and much of the scenery is drawn straight from the shapes the graphics chip already holds. Each is used only once the game has checked at start-up, on the device itself, that the picture stays the same; a few single dots may be a shade or two off. Measured on one phone, a Pixel 4 XL at the Enhanced preset with Motion blur and Screen softening off: 30 pictures a second in the first room and the halls (26.5 to 28.8 ms a picture), 29.8 in the deja vu scene, 29.4 in the cage's room, 25.9 on the boat and 24.9 at the title screen's lamps. At the Original preset with both effects on, the same phone held 59 to 60 pictures a second in seven of eight scenes and 38 in one hall. The start-up checks take about 7 seconds on that phone.\n- An attempted speed-up for phones and tablets with an Arm Mali graphics chip (the Mali-G52 phones among them) and other chips that draw see-thr...",
-        "assets": [
-          {
-            "name": "ico-pc-v0.12.0-android.apk",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-android.apk",
-            "size": 16081660
-          },
-          {
-            "name": "ico-pc-v0.12.0-ios-unsigned.ipa",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-ios-unsigned.ipa",
-            "size": 11131948
-          },
-          {
-            "name": "ico-pc-v0.12.0-linux-aarch64.AppImage",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-linux-aarch64.AppImage",
-            "size": 26999304
-          },
-          {
-            "name": "ico-pc-v0.12.0-linux-aarch64.AppImage.sha256",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-linux-aarch64.AppImage.sha256",
-            "size": 104
-          },
-          {
-            "name": "ico-pc-v0.12.0-linux-arm64-portable.tar.gz",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-linux-arm64-portable.tar.gz",
-            "size": 29603057
-          },
-          {
-            "name": "ico-pc-v0.12.0-linux-arm64-portable.tar.gz.sha256",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-linux-arm64-portable.tar.gz.sha256",
-            "size": 109
-          },
-          {
-            "name": "ico-pc-v0.12.0-linux-arm64.tar.gz",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-linux-arm64.tar.gz",
-            "size": 29603625
-          },
-          {
-            "name": "ico-pc-v0.12.0-linux-arm64.tar.gz.sha256",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-linux-arm64.tar.gz.sha256",
-            "size": 100
-          },
-          {
-            "name": "ico-pc-v0.12.0-linux-portable.tar.gz",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-linux-portable.tar.gz",
-            "size": 33661462
-          },
-          {
-            "name": "ico-pc-v0.12.0-linux-x86_64.AppImage",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-linux-x86_64.AppImage",
-            "size": 30599672
-          },
-          {
-            "name": "ico-pc-v0.12.0-linux-x86_64.AppImage.sha256",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-linux-x86_64.AppImage.sha256",
-            "size": 103
-          },
-          {
-            "name": "ico-pc-v0.12.0-linux.tar.gz",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-linux.tar.gz",
-            "size": 33663008
-          },
-          {
-            "name": "ico-pc-v0.12.0-macos-arm64.dmg",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-macos-arm64.dmg",
-            "size": 12787483
-          },
-          {
-            "name": "ico-pc-v0.12.0-macos-arm64.zip",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-macos-arm64.zip",
-            "size": 11566830
-          },
-          {
-            "name": "ico-pc-v0.12.0-win-portable.zip",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-win-portable.zip",
-            "size": 39861388
-          },
-          {
-            "name": "ico-pc-v0.12.0-win.zip",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-win.zip",
-            "size": 39862529
           }
         ]
       }
@@ -19242,6 +19257,85 @@
     ],
     "open-annihilation/open-annihilation": [
       {
+        "tag": "v0.9.8",
+        "name": "Open Annihilation v0.9.8",
+        "date": "2026-12-19T07:48:41Z",
+        "page": "https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.8",
+        "notes": "Open Annihilation v0.9.8, an open-source engine for playing Total Annihilation on macOS, Windows, Linux, iPhone and iPad, and, experimentally, the Steam Deck, with the game data from your own copy of the game.\n\n**You need an installed copy of Total Annihilation with the 3.1 update** (for example the GOG edition), **or the free 1997 Total Annihilation demo** (see [Playing the demo](https://github.com/open-annihilation/open-annihilation#playing-the-demo)). No game data is included.\n\n## What's new in 0.9.8\n\n### Warden, a computer player that learned from veteran players\n\n- **Warden is a new computer player, trained on thousands of recorded games between strong players.** Neural networks trained on those games choose what it builds, how it splits its spending, what the enemy has built out of sight, where its squads go, when its strike groups attack and where they head, and where it places its defences, and it adds rules of its own for the fight: it focuses fire on damaged units, keeps its range against slower enemies, hunts the enemy commander, keeps its own commander safe once the battle is underway, and late in a game builds nuclear launchers and anti-nukes and aims each launcher where its blast costs the enemy the most metal.\n- **Three levels.** Hard plays everything. Medium leaves out the nukes, the hunt for the commander and the kiting. Easy also leaves out focus fire, massed waves, radar tracking, the safe commander and upgrades, and thinks about its army half as often.\n- **Install it from the Library's Brains tab** and choose it for a computer seat in the skirmish setup or the battle room. It needs 0.9.8. Its source is in the [ai-brains](https://github.com/open-annihilation/ai-brains/tree/main/warden) repository.\n\n### Brains\n\n- **Brains can stock missiles:** `unit:stockpile([count [, weapon]])` gives the order a silo's build-missile button gives, so a brain can fill a nuclear launcher or an anti-nuke. The base game's silos have no build list, so a brain could aim one but never load it.\n- **Brains read what a player reads, live and in playback:** the players' build menus, through the page reader the interface uses, and a map's gravity, lava, water damage and movement-class limits. A replay seat reads the finished commanders, start positions and income a live seat reads.\n- **Brains can ask what a unit would see and reach from any place,** through new read-only terrain calls on `game.map`, without placing a unit.\n- **A brain level's easy, medium or hard follows the mod's own names for its difficulties,** so a Hard level plays the mod's Hard and earns that difficulty's income, also in a mod that numbers its difficulties the other way round.\n- **A seat set to Classic plays this build's Classic** wherever an installed copy lives, and when a shadow names a stale copy, and says in one sentence why it could not use one.\n\n### Fixed\n\n- **Water ripples, Underwater shimmer and Coastal waves keep to the map's water art.** On maps whose river banks are painted as rock or sand below the sea, the banks waved like water and the foam lay on them. Coastal waves' foam also takes its colour from the right palette entries.\n- **\"Click to continue.\" sits on a won mission's victory picture as in 3.1c,** where half of it fell off the bottom.\n- **Enhanced Mode no longer counts as a mod,** so map packs, language packs, the map browser and the mutator picker treat a game without a mod as the base game, and Enhanced Mode no longer keeps you out of the Boneyards.\n- **The renderer's floating-point check passes again on 64-bit Intel and AMD processors,** where a rounding mode a graphics driver changed was only half put back.\n- **A loaded saved game no longer pauses on 32-bit Windows** while the match reads build pages that are not there.\n\n### For developers\n\n- **New command-line options:** `--match-export` writes a live headless match's units and events as it plays, in the lines `--demo-export` writes; `--world-shots`, `--world-shot-ticks` and `--world-s...",
+        "assets": [
+          {
+            "name": "open-annihilation-v0.9.8-linux-arm64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-linux-arm64.zip",
+            "size": 31294630
+          },
+          {
+            "name": "open-annihilation-v0.9.8-linux-armhf.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-linux-armhf.zip",
+            "size": 27689562
+          },
+          {
+            "name": "open-annihilation-v0.9.8-linux-x86_64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-linux-x86_64.zip",
+            "size": 32536128
+          },
+          {
+            "name": "open-annihilation-v0.9.8-macos-universal.pkg",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-macos-universal.pkg",
+            "size": 47461474
+          },
+          {
+            "name": "open-annihilation-v0.9.8-macos-universal.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-macos-universal.zip",
+            "size": 47613362
+          },
+          {
+            "name": "open-annihilation-v0.9.8-steam-deck.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-steam-deck.zip",
+            "size": 33689776
+          },
+          {
+            "name": "open-annihilation-v0.9.8-windows-95-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-95-setup.exe",
+            "size": 34609096
+          },
+          {
+            "name": "open-annihilation-v0.9.8-windows-95.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-95.zip",
+            "size": 46763428
+          },
+          {
+            "name": "open-annihilation-v0.9.8-windows-arm64-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-arm64-setup.exe",
+            "size": 20707349
+          },
+          {
+            "name": "open-annihilation-v0.9.8-windows-arm64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-arm64.zip",
+            "size": 30080155
+          },
+          {
+            "name": "open-annihilation-v0.9.8-windows-x64-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-x64-setup.exe",
+            "size": 23191636
+          },
+          {
+            "name": "open-annihilation-v0.9.8-windows-x64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-x64.zip",
+            "size": 32127179
+          },
+          {
+            "name": "open-annihilation-v0.9.8-windows-x86-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-x86-setup.exe",
+            "size": 25128838
+          },
+          {
+            "name": "open-annihilation-v0.9.8-windows-x86.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-x86.zip",
+            "size": 34232407
+          }
+        ]
+      },
+      {
         "tag": "v0.9.7",
         "name": "Open Annihilation v0.9.7",
         "date": "2026-12-11T15:22:53Z",
@@ -19633,85 +19727,6 @@
             "name": "open-annihilation-v0.9.3-windows-x86.zip",
             "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-windows-x86.zip",
             "size": 33040363
-          }
-        ]
-      },
-      {
-        "tag": "v0.9.2",
-        "name": "Open Annihilation v0.9.2",
-        "date": "2026-11-19T00:52:46Z",
-        "page": "https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.2",
-        "notes": "Open Annihilation v0.9.2, an open-source engine for playing Total Annihilation on macOS, Windows, Linux, iPhone and iPad, and, experimentally, the Steam Deck, with the game data from your own copy of the game.\n\n**You need an installed copy of Total Annihilation with the 3.1 update** (for example the GOG edition), **or the free 1997 Total Annihilation demo** (see [Playing the demo](https://github.com/open-annihilation/open-annihilation#playing-the-demo)). No game data is included.\n\n## What's new in 0.9.2\n\n### Fixed\n\n- **Big mods no longer stutter on every click.** In TA: Escalation, selecting or deselecting units and pressing any button in the in-game menu froze the game for about a third of a second while every key binding was worked out again. A change of build page now takes under a millisecond, and a mod's keys are read while the match loads.\n- **Damaged aircraft spread over your repair pads,** where they all waited over the first pad they chose, and pads built later take their share. This differs from 3.1c, which keeps each aircraft on the one pad it picks.\n- **A builder guarding a factory no longer freezes on a unit that is already finished.** In 3.1c it could stay \"Nanolathing\" a unit that had walked away, until given a new order, when its build stance never came. After ten seconds without it, the builder now goes on to the factory's next build. This differs from 3.1c.\n- **Sound effects play at 3.1c's level,** 5.85 dB quieter than in 0.9.1, so a big battle no longer clips into crackle, and a very loud mix is clipped rather than wrapped into noise. The log names the sound device and notes any gap without sound.\n- **TA: Twilight's builders reach their second build page again,** with the factories and the advanced labs. A GUI file's stray text, and a letter O written for zero, now read as 3.1c reads them.\n- **A build page that cannot be loaded no longer puts up an alert** over the match. It is logged once, and the page keys pass it over.\n- **The Pack: clicking the Razorback's picture no longer stops the game,** and no missing picture frame does.\n- **A unit script's faulty piece instruction runs on as in 3.1c,** so TAUIP's Hellfire no longer slows the match to one tick a frame.\n- **Arm computer players no longer stand idle on maps that name the Krogoth profile.** Its \"Limit ARM DECOM 4\" line read as limiting every Arm unit to none; such a line, whose name has a space in it, is now skipped. This differs from 3.1c.\n- **The main menu is set up again after the credits,** where its buttons showed black boxes beside them.\n- **Over Open Annihilation's own screens in a match the pointer is the arrow,** not the order cursor of the battlefield under them; a held button there opens no order wheel, and the key-latch chips take the click.\n- **New textures are cleared before they are first drawn,** so menus no longer show stray pixels at some window sizes.\n- **Resuming a copy from a macOS installer, and file times, work under Wine.**\n\n### Faster\n\n- **Open Annihilation's screens in a match are drawn again only where they changed.** Moving the pointer over Settings costs about a third of what it did, pointer moves are merged while a menu is open, and the UI Gallery draws faster.\n\n### Settings and keys\n\n- **Settings › Developer › Performance graph** sets how many seconds the +stats graph shows: 2, 5, 10 or 30. Each column keeps the longest frame in its slice, so no spike is lost.\n- **Alt, Ctrl and Shift with the mouse wheel can be bound** to any action in the key editor, and they work in play. The zoom answers only the wheel turns its own binding names.\n\n### The Boneyards\n\n- **The German login screen no longer offers sign-in twice:** REGISTER reads REGISTRIEREN, LOGIN reads ANMELDEN, and the registration screen says to create an account on the website first. French, Italian, Spanish and Chinese say the same.\n- **A login refused because your email address is not confirmed says so.**\n\n### For developers\n\n- **Visual Studio builds compile a t...",
-        "assets": [
-          {
-            "name": "open-annihilation-v0.9.2-linux-arm64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.2/open-annihilation-v0.9.2-linux-arm64.zip",
-            "size": 29426767
-          },
-          {
-            "name": "open-annihilation-v0.9.2-linux-armhf.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.2/open-annihilation-v0.9.2-linux-armhf.zip",
-            "size": 26055297
-          },
-          {
-            "name": "open-annihilation-v0.9.2-linux-x86_64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.2/open-annihilation-v0.9.2-linux-x86_64.zip",
-            "size": 30581589
-          },
-          {
-            "name": "open-annihilation-v0.9.2-macos-universal.pkg",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.2/open-annihilation-v0.9.2-macos-universal.pkg",
-            "size": 44335179
-          },
-          {
-            "name": "open-annihilation-v0.9.2-macos-universal.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.2/open-annihilation-v0.9.2-macos-universal.zip",
-            "size": 44489109
-          },
-          {
-            "name": "open-annihilation-v0.9.2-steam-deck.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.2/open-annihilation-v0.9.2-steam-deck.zip",
-            "size": 31735237
-          },
-          {
-            "name": "open-annihilation-v0.9.2-windows-95-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.2/open-annihilation-v0.9.2-windows-95-setup.exe",
-            "size": 32663034
-          },
-          {
-            "name": "open-annihilation-v0.9.2-windows-95.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.2/open-annihilation-v0.9.2-windows-95.zip",
-            "size": 44044466
-          },
-          {
-            "name": "open-annihilation-v0.9.2-windows-arm64-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.2/open-annihilation-v0.9.2-windows-arm64-setup.exe",
-            "size": 19610564
-          },
-          {
-            "name": "open-annihilation-v0.9.2-windows-arm64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.2/open-annihilation-v0.9.2-windows-arm64.zip",
-            "size": 28421726
-          },
-          {
-            "name": "open-annihilation-v0.9.2-windows-x64-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.2/open-annihilation-v0.9.2-windows-x64-setup.exe",
-            "size": 21991126
-          },
-          {
-            "name": "open-annihilation-v0.9.2-windows-x64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.2/open-annihilation-v0.9.2-windows-x64.zip",
-            "size": 30354024
-          },
-          {
-            "name": "open-annihilation-v0.9.2-windows-x86-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.2/open-annihilation-v0.9.2-windows-x86-setup.exe",
-            "size": 23786901
-          },
-          {
-            "name": "open-annihilation-v0.9.2-windows-x86.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.2/open-annihilation-v0.9.2-windows-x86.zip",
-            "size": 32294897
           }
         ]
       }
@@ -21348,6 +21363,35 @@
     ],
     "openmw/openmw": [
       {
+        "tag": "openmw-52-rc4",
+        "name": "OpenMW 0.52.0 RC4",
+        "date": "2026-12-19T09:18:03Z",
+        "page": "https://github.com/OpenMW/openmw/releases/tag/openmw-52-rc4",
+        "notes": "This is the fourth round of release candidate (RC) builds of the upcoming 0.52.0 stable release, available for wider testing. Preliminary changes vs. the 0.51.0 stable release are listed in the description of the [first](https://github.com/OpenMW/openmw/releases/tag/openmw-52-rc1) RC round; further changes may occur in subsequent RC rounds and in the full release.\r\n\r\nFlatpak (Linux): TBA\r\n\r\nRead the announcement blog post [here](https://openmw.org/2026/openmw-0-52-0-is-now-in-rc-phase/).\r\n\r\n**Known Issues**\r\n\r\n* On macOS, launching OpenMW from OpenMW-CS requires `OpenMW.app` and `OpenMW-CS.app` to be siblings.\r\n* \\[[\\#8233](https://gitlab.com/OpenMW/openmw/-/issues/8233)\\] Hardware antialiasing may cause driver timeouts on AMD GPUs of the RX 6000 and 7000 series; this is a driver bug AMD has yet to address\r\n* \\[[\\#8255](https://gitlab.com/OpenMW/openmw/-/issues/8255)\\] On Intel GPUs, the game may freeze visually while still responding to input. This is a driver bug; as a workaround, you may need to install an older version of the driver\r\n* [[QTBUG-150017](https://qt-project.atlassian.net/browse/QTBUG-150017)] **macOS:** Qt tools don't use the native design because of a style change workaround applied to avoid this yet-to-be-patched Qt issue\r\n\r\n\r\n**Changes since RC3**\r\n\r\n-  [[#9468](https://gitlab.com/OpenMW/openmw/-/issues/9468)] Addressed various incompatibilities on platforms that use an unsigned representation of the `char` type\r\n-  [[#9523](https://gitlab.com/OpenMW/openmw/-/issues/9523)] **OpenMW-Lua:** Dynamic records created by menu scripts are expired when a new game starts to avoid crashes\r\n-  [[#9538](https://gitlab.com/OpenMW/openmw/-/issues/9538)] Magic glow application no longer unnecessarily fills up texture slots which would lead to rendering issues when the limit is reached\r\n-  [[#9544](https://gitlab.com/OpenMW/openmw/-/issues/9544)] **OpenMW-Lua:** Weather record pointers are preserved when a new game starts to avoid crashes\r\n-  [[#9545](https://gitlab.com/OpenMW/openmw/-/issues/9545)] **OpenMW-Lua:** `ui.setCursor` no longer accepts non-cursor arguments to avoid crashes",
+        "assets": [
+          {
+            "name": "OpenMW-0.52.0-RC4-Linux-x86_64.tar.xz",
+            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-52-rc4/OpenMW-0.52.0-RC4-Linux-x86_64.tar.xz",
+            "size": 74466056
+          },
+          {
+            "name": "OpenMW-0.52.0-RC4-macOS-arm64.dmg",
+            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-52-rc4/OpenMW-0.52.0-RC4-macOS-arm64.dmg",
+            "size": 124804811
+          },
+          {
+            "name": "OpenMW-0.52.0-RC4-macOS-x86_64.dmg",
+            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-52-rc4/OpenMW-0.52.0-RC4-macOS-x86_64.dmg",
+            "size": 131560810
+          },
+          {
+            "name": "OpenMW-0.52.0-RC4-Windows-x64.exe",
+            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-52-rc4/OpenMW-0.52.0-RC4-Windows-x64.exe",
+            "size": 70483616
+          }
+        ]
+      },
+      {
         "tag": "openmw-52-rc3",
         "name": "OpenMW 0.52.0 RC3",
         "date": "2026-12-15T14:58:26Z",
@@ -21499,40 +21543,6 @@
             "name": "OpenMW-0.51.0-RC2-Windows-x64.exe",
             "url": "https://github.com/OpenMW/openmw/releases/download/openmw-51-rc2/OpenMW-0.51.0-RC2-Windows-x64.exe",
             "size": 73332338
-          }
-        ]
-      },
-      {
-        "tag": "openmw-51-rc1",
-        "name": "OpenMW 0.51.0 RC1",
-        "date": "2026-04-14T01:25:06Z",
-        "page": "https://github.com/OpenMW/openmw/releases/tag/openmw-51-rc1",
-        "notes": "This is the first round of release candidate (RC) builds of the upcoming 0.51.0 stable release, available for wider testing. Preliminary changes vs. the 0.50.0 stable release are listed below; further changes may occur in subsequent RC rounds and in the full release.\r\n\r\n[Flatpak (Linux)](https://flathub.org/beta-repo/appstream/org.openmw.OpenMW.flatpakref)\r\n\r\nRead the announcement blog post [here](https://openmw.org/2026/openmw-0-51-0-is-now-in-rc-phase/).\r\n\r\nNote that the saved game format has changed. Existing saves will be compatible with 0.51.0, but you cannot go back to an earlier release to load a save created in 0.51.0.\r\n\r\n**Known Issues**\r\n\r\n* On macOS, launching OpenMW from OpenMW-CS requires `OpenMW.app` and `OpenMW-CS.app` to be siblings.\r\n* \\[[\\#7511](https://gitlab.com/OpenMW/openmw/-/issues/7511)\\] On Windows, a freeze may be reported if engine startup takes too long; ignoring the message is usually harmless, as it should eventually disappear, but if it doesn't, please share the freeze dump with us\r\n* \\[[\\#8233](https://gitlab.com/OpenMW/openmw/-/issues/8233)\\] Hardware antialiasing may cause driver timeouts on AMD GPUs of the RX 6000 and 7000 series; this is a driver bug AMD has yet to address\r\n* \\[[\\#8255](https://gitlab.com/OpenMW/openmw/-/issues/8255)\\] On Intel GPUs, the game may freeze visually while still responding to input. This is a driver bug; as a workaround, you may need to install an older version of the driver\r\n* \\[[\\#8464](https://gitlab.com/OpenMW/openmw/-/issues/8464)\\] Shader rendering is tinted red on Apple Silicon; enable per-pixel lighting to prevent that\r\n* [[#9069](https://gitlab.com/OpenMW/openmw/-/issues/9069)] Invalid effects of spells and enchantments are not handled gracefully; avoid using Better Enchantments for now\r\n* [[#9077](https://gitlab.com/OpenMW/openmw/-/issues/9070)] Dialogue window history incorrectly wraps to bottom when scrolling up\r\n\r\n### **Dialogue**\r\n\r\n**New Features**\r\n\r\n* [[#7297](https://gitlab.com/OpenMW/openmw/-/issues/7297)] Support for topic marking (MRK) files from Russian Morrowind; they override the keywords used for implicit topic highlighting\r\n* [[#8956](https://gitlab.com/OpenMW/openmw/-/issues/8956)] The `iGreetDuration` and `fGreetDistanceReset` game settings are now used in voiced greeting logic\r\n\r\n**Fixes**\r\n\r\n* [[#7340](https://gitlab.com/OpenMW/openmw/-/issues/7340)] The Should Attack filter now passes for actors that are already in combat; this concerns actors that are not normally hostile, like guards\r\n* [[#8760](https://gitlab.com/OpenMW/openmw/-/issues/8760)] Implicit topic highlighting supports single-character topics\r\n* [[#8978](https://gitlab.com/OpenMW/openmw/-/issues/8978)] Added support for custom word separators required for Polish Morrowind topic highlighting (brackets and parentheses)\r\n* Mixed implicit/explicit topic highlighting is properly supported\r\n\r\n\r\n### **Gameplay**\r\n\r\n**New Features**\r\n\r\n* [[#8731](https://gitlab.com/OpenMW/openmw/-/issues/8731)] `Hand to Hand Hit 2` sound is now used\r\n* [[#8801](https://gitlab.com/OpenMW/openmw/-/issues/8801)] More controller buttons can be used for actions\r\n\r\n**Fixes**\r\n\r\n* [[#7605](https://gitlab.com/OpenMW/openmw/-/issues/7605)] Creatures that cannot equip items can use enchanted items\r\n* [[#8123](https://gitlab.com/OpenMW/openmw/-/issues/8123)] Various restrictions on equipping weapons during an attack were lifted (e.g., equipping ammunition)\r\n* [[#8692](https://gitlab.com/OpenMW/openmw/-/issues/8692)] The above extends to switching between enchanted items while casting a spell\r\n* [[#8765](https://gitlab.com/OpenMW/openmw/-/issues/8765)] Diseased actors may infect actors other than the player\r\n* [[#8847](https://gitlab.com/OpenMW/openmw/-/issues/8847)] Stretched collision box detection is more accurate\r\n* [[#8926](https://gitlab.com/OpenMW/openmw/-/issues/8926)] Weapon swish sound has been restored for thrown projectiles\r\n* [[#8929](https://gitlab.com/OpenMW/openmw/-/issues/8929)] Old eff...",
-        "assets": [
-          {
-            "name": "openmw-0.51.0-Linux-64BitRC1-debug.tar.gz",
-            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-51-rc1/openmw-0.51.0-Linux-64BitRC1-debug.tar.gz",
-            "size": 628438028
-          },
-          {
-            "name": "openmw-0.51.0-Linux-64BitRC1.tar.gz",
-            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-51-rc1/openmw-0.51.0-Linux-64BitRC1.tar.gz",
-            "size": 93889712
-          },
-          {
-            "name": "OpenMW-0.51.0-RC1-macOS-arm64.dmg",
-            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-51-rc1/OpenMW-0.51.0-RC1-macOS-arm64.dmg",
-            "size": 137381011
-          },
-          {
-            "name": "OpenMW-0.51.0-RC1-macOS-x86_64.dmg",
-            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-51-rc1/OpenMW-0.51.0-RC1-macOS-x86_64.dmg",
-            "size": 145734211
-          },
-          {
-            "name": "OpenMW-0.51.0-RC1-Windows-x64.exe",
-            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-51-rc1/OpenMW-0.51.0-RC1-Windows-x64.exe",
-            "size": 73333806
           }
         ]
       }
@@ -24591,16 +24601,16 @@
         "name": "UWP Alpha 3 (Xbox Dev Mode / Windows)",
         "date": "2026-12-15T02:06:40Z",
         "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/uwp-alpha-3",
-        "notes": "The PC port packaged as a UWP app, for Xbox One / Series consoles in Developer Mode and for Windows 10+.\n\n**Status: test build.** Played on Windows and on an Xbox One in Developer Mode. Reports are welcome.\n\n## New since Alpha 2\n\n- Brought up to the current PC port, 235 commits since 0.1.18.0.\n- **Volumetric fog** now runs on the Xbox (Direct3D 11) renderer. Outdoors it lies on top of the game's own fog, so distant buildings still fade out cleanly.\n- **New post-processing looks** (CRT, scanlines, VHS, film grain and more). Game text such as dialogue, subtitles and menus stays readable on top of them.\n- **Surround sound.** 5.1 and 7.1 output on Xbox, chosen in Options > Sound. Auto picks surround when the console is set to it. Part of a larger audio overhaul.\n- **Normal is the default preset** on Xbox One, which now runs it comfortably. Culling is off above Low Spec, which fixes distant geometry disappearing in classic fog.\n- **F10 opens the quick menu** on Windows.\n- **Analog stick** in classic tank controls reads the way DuckStation does by default, so turning works across the whole stick instead of only at the edge (`stick_sensitivity`, default 1.33).\n- **Cutscene H. Shift** in the quick menu's View page, next to Cutscene Shift.\n- **Closer to the original:** distant objects keep the PS1 dither pattern through fog, and the Brightness levels match the console.\n- No saving during the opening (it could soft-lock the game).\n\n## Install\n\n**Xbox (Developer Mode):** Device Portal, My games & apps, Add, pick `SilentHill_UWP_0.1.40.0_x64.appx`. Set the app's type to **Game**.\n\n**Windows:** install `SilentHill_UWP_0.1.40.0_x64.cer` into Local Machine > Trusted People, then open the `.appx`.\n\nInstalling over an earlier version keeps your saves and settings.\n\n## Disc image\n\nYou supply your own Silent Hill (PSX) `.bin`. Put it in either:\n\n- the app's `LocalState\\gamedata` folder (Device Portal file explorer on a console; `%LOCALAPPDATA%\\Packages\\SilentHillDecomp.SilentHill_...\\LocalState\\gamedata` on Windows), or\n- `SilentHill\\gamedata\\` on an NTFS USB drive whose folder grants **ALL APPLICATION PACKAGES** read access (untested on a console).\n\nSaves, `config.cfg` and logs live in `LocalState`. Logging is the Logging box on the start screen.\n\n## Not in this build\n\nRetroAchievements, online play, the ffmpeg FMV fallback, Discord presence, and the launcher's advanced view and Mod Manager.\n\nThis is a separate pre-release for the UWP build. The PC port's launcher does not update from it.\n\nSource: branch [`uwp-port`](https://github.com/SlickAmogus/sh1pc/tree/uwp-port); build notes in `pc_port/uwp/README.md`.",
+        "notes": "The PC port packaged as a UWP app, for Xbox One / Series consoles in Developer Mode and for Windows 10+.\r\n\r\n**Status: test build.** Played on Windows and on an Xbox One in Developer Mode. Reports are welcome.\r\n\r\n## New since Alpha 2\r\n\r\n- Brought up to the current PC port, 235 commits since 0.1.18.0.\r\n- **Volumetric fog** now runs on the Xbox (Direct3D 11) renderer. Outdoors it lies on top of the game's own fog, so distant buildings still fade out cleanly.\r\n- **New post-processing looks** (CRT, scanlines, VHS, film grain and more). Game text such as dialogue, subtitles and menus stays readable on top of them.\r\n- **Surround sound.** 5.1 and 7.1 output on Xbox, chosen in Options > Sound. Auto picks surround when the console is set to it. Part of a larger audio overhaul.\r\n- **Normal is the default preset** on Xbox One, which now runs it comfortably. Culling is off above Low Spec, which fixes distant geometry disappearing in classic fog.\r\n- **F10 opens the quick menu** on Windows.\r\n- **Analog stick** in classic tank controls reads the way DuckStation does by default, so turning works across the whole stick instead of only at the edge (`stick_sensitivity`, default 1.33).\r\n- **Cutscene H. Shift** in the quick menu's View page, next to Cutscene Shift.\r\n- **Closer to the original:** distant objects keep the PS1 dither pattern through fog, and the Brightness levels match the console.\r\n- No saving during the opening (it could soft-lock the game).\r\n- **Updated to 0.1.51.0:** new Arabic language pack, the newer options translated in every language, button based sprinting on by default, the intro alley's volumetric fog follows the night setting, the alley wheelchair squeak no longer carries through walls, and fixes for far-away distance checks and the save screen highlight.\r\n\r\n## Install\r\n\r\n**Xbox (Developer Mode):** Device Portal, My games & apps, Add, pick `SilentHill_UWP_0.1.51.0_x64.appx`. Set the app's type to **Game**.\r\n\r\n**Windows:** install `SilentHill_UWP_0.1.51.0_x64.cer` into Local Machine > Trusted People, then open the `.appx`.\r\n\r\nInstalling over an earlier version keeps your saves and settings.\r\n\r\n## Disc image\r\n\r\nYou supply your own Silent Hill (PSX) `.bin`. Put it in either:\r\n\r\n- the app's `LocalState\\gamedata` folder (Device Portal file explorer on a console; `%LOCALAPPDATA%\\Packages\\SilentHillDecomp.SilentHill_...\\LocalState\\gamedata` on Windows), or\r\n- `SilentHill\\gamedata\\` on an NTFS USB drive whose folder grants **ALL APPLICATION PACKAGES** read access (untested on a console).\r\n\r\nSaves, `config.cfg` and logs live in `LocalState`. Logging is the Logging box on the start screen.\r\n\r\n## Not in this build\r\n\r\nRetroAchievements, online play, the ffmpeg FMV fallback, Discord presence, and the launcher's advanced view and Mod Manager.\r\n\r\nThis is a separate pre-release for the UWP build. The PC port's launcher does not update from it.\r\n\r\nSource: branch [`uwp-port`](https://github.com/SlickAmogus/sh1pc/tree/uwp-port); build notes in `pc_port/uwp/README.md`.",
         "assets": [
           {
-            "name": "SilentHill_UWP_0.1.40.0_x64.appx",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/uwp-alpha-3/SilentHill_UWP_0.1.40.0_x64.appx",
-            "size": 12428134
+            "name": "SilentHill_UWP_0.1.51.0_x64.appx",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/uwp-alpha-3/SilentHill_UWP_0.1.51.0_x64.appx",
+            "size": 12913091
           },
           {
-            "name": "SilentHill_UWP_0.1.40.0_x64.cer",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/uwp-alpha-3/SilentHill_UWP_0.1.40.0_x64.cer",
+            "name": "SilentHill_UWP_0.1.51.0_x64.cer",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/uwp-alpha-3/SilentHill_UWP_0.1.51.0_x64.cer",
             "size": 792
           }
         ]
@@ -24715,16 +24725,6 @@
             "size": 28846742
           },
           {
-            "name": "SHPC-linux-x64_2026.12.15-aeadf4c7c.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.15-aeadf4c7c.tar.gz",
-            "size": 28846455
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.15-dd557a28f.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.15-dd557a28f.tar.gz",
-            "size": 28848193
-          },
-          {
             "name": "SHPC-linux-x64_2026.12.16-25c7024fb.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.16-25c7024fb.tar.gz",
             "size": 28848062
@@ -24755,6 +24755,11 @@
             "size": 28837887
           },
           {
+            "name": "SHPC-linux-x64_2026.12.19-3db51e1bd.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-3db51e1bd.tar.gz",
+            "size": 29348152
+          },
+          {
             "name": "SHPC-linux-x64_2026.12.19-45fe7622f.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-45fe7622f.tar.gz",
             "size": 28854983
@@ -24780,6 +24785,11 @@
             "size": 28845954
           },
           {
+            "name": "SHPC-linux-x64_2026.12.19-d05dc763b.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-d05dc763b.tar.gz",
+            "size": 29347902
+          },
+          {
             "name": "SHPC-macos-arm64_2026.12.15-65dbe035b.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.15-65dbe035b.zip",
             "size": 15088606
@@ -24788,16 +24798,6 @@
             "name": "SHPC-macos-arm64_2026.12.15-adac360f7.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.15-adac360f7.zip",
             "size": 15088649
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.15-aeadf4c7c.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.15-aeadf4c7c.zip",
-            "size": 15088672
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.15-dd557a28f.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.15-dd557a28f.zip",
-            "size": 15088757
           },
           {
             "name": "SHPC-macos-arm64_2026.12.16-25c7024fb.zip",
@@ -24830,6 +24830,11 @@
             "size": 15066851
           },
           {
+            "name": "SHPC-macos-arm64_2026.12.19-3db51e1bd.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-3db51e1bd.zip",
+            "size": 15565347
+          },
+          {
             "name": "SHPC-macos-arm64_2026.12.19-45fe7622f.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-45fe7622f.zip",
             "size": 15071243
@@ -24855,14 +24860,9 @@
             "size": 15070153
           },
           {
-            "name": "SHPC_rt-2026.12.10.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.10.1.zip",
-            "size": 46144249
-          },
-          {
-            "name": "SHPC_rt-2026.12.10.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.10.2.zip",
-            "size": 46144258
+            "name": "SHPC-macos-arm64_2026.12.19-d05dc763b.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-d05dc763b.zip",
+            "size": 15565197
           },
           {
             "name": "SHPC_rt-2026.12.12.1.zip",
@@ -25005,14 +25005,14 @@
             "size": 46309885
           },
           {
-            "name": "SilentHill-android_2026.12.14-28382621a.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.14-28382621a.apk",
-            "size": 15484251
+            "name": "SHPC_rt-2026.12.19.6.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.6.zip",
+            "size": 46806461
           },
           {
-            "name": "SilentHill-android_2026.12.15-0efa1ee92.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.15-0efa1ee92.apk",
-            "size": 15468884
+            "name": "SHPC_rt-2026.12.19.7.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.7.zip",
+            "size": 46806468
           },
           {
             "name": "SilentHill-android_2026.12.15-32d3b5e53.apk",
@@ -25060,6 +25060,11 @@
             "size": 15494156
           },
           {
+            "name": "SilentHill-android_2026.12.19-4fada3e76.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-4fada3e76.apk",
+            "size": 16027799
+          },
+          {
             "name": "SilentHill-android_2026.12.19-a82dbc992.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-a82dbc992.apk",
             "size": 15491684
@@ -25075,24 +25080,19 @@
             "size": 15494193
           },
           {
+            "name": "SilentHill-android_2026.12.19-ee5f2bb71.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-ee5f2bb71.apk",
+            "size": 16027811
+          },
+          {
             "name": "SilentHill-android_2026.12.19-f1e3c7678.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-f1e3c7678.apk",
             "size": 15494203
           },
           {
-            "name": "SilentHill-ios-unsigned_2026.12.14-643f8455c.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.14-643f8455c.ipa",
-            "size": 9035460
-          },
-          {
             "name": "SilentHill-ios-unsigned_2026.12.15-369341211.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.15-369341211.ipa",
             "size": 9035343
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.15-3ad515f5d.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.15-3ad515f5d.ipa",
-            "size": 9035502
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.15-9735a89e1.ipa",
@@ -25140,9 +25140,19 @@
             "size": 9016676
           },
           {
+            "name": "SilentHill-ios-unsigned_2026.12.19-9dee49a4b.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-9dee49a4b.ipa",
+            "size": 9510277
+          },
+          {
             "name": "SilentHill-ios-unsigned_2026.12.19-c15ac3c3c.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-c15ac3c3c.ipa",
             "size": 9014357
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2026.12.19-e452cfc0a.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-e452cfc0a.ipa",
+            "size": 9510260
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.19-efca63dd3.ipa",
@@ -25161,7 +25171,7 @@
         "name": "Realtime builds (every push)",
         "date": "2026-10-25T07:20:45Z",
         "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/realtime",
-        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.19.5** (`4c8b20dab`, 2026-12-19 05:06:49 UTC)\n- Windows: [SHPC_rt-2026.12.19.5.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.5.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
+        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.19.7** (`d05dc763b`, 2026-12-19 08:20:45 UTC)\n- Windows: [SHPC_rt-2026.12.19.7.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.7.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
         "assets": [
           {
             "name": "altstore-source.json",
@@ -25171,37 +25181,37 @@
           {
             "name": "CHANGELOG_REALTIME.md",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/CHANGELOG_REALTIME.md",
-            "size": 33105
+            "size": 33594
           },
           {
             "name": "realtime.json",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/realtime.json",
-            "size": 980864
+            "size": 981025
           },
           {
             "name": "SHPC-linux-x64.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-linux-x64.tar.gz",
-            "size": 28855544
+            "size": 29347902
           },
           {
             "name": "SHPC-macos-arm64.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-macos-arm64.zip",
-            "size": 15071198
+            "size": 15565197
           },
           {
-            "name": "SHPC_rt-2026.12.19.5.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.19.5.zip",
-            "size": 46309885
+            "name": "SHPC_rt-2026.12.19.7.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.19.7.zip",
+            "size": 46806468
           },
           {
             "name": "SilentHill-android.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-android.apk",
-            "size": 15494156
+            "size": 16027811
           },
           {
             "name": "SilentHill-ios-unsigned.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-ios-unsigned.ipa",
-            "size": 9016854
+            "size": 9510260
           }
         ]
       }
@@ -25212,16 +25222,16 @@
         "name": "UWP Alpha 3 (Xbox Dev Mode / Windows)",
         "date": "2026-12-15T02:06:40Z",
         "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/uwp-alpha-3",
-        "notes": "The PC port packaged as a UWP app, for Xbox One / Series consoles in Developer Mode and for Windows 10+.\n\n**Status: test build.** Played on Windows and on an Xbox One in Developer Mode. Reports are welcome.\n\n## New since Alpha 2\n\n- Brought up to the current PC port, 235 commits since 0.1.18.0.\n- **Volumetric fog** now runs on the Xbox (Direct3D 11) renderer. Outdoors it lies on top of the game's own fog, so distant buildings still fade out cleanly.\n- **New post-processing looks** (CRT, scanlines, VHS, film grain and more). Game text such as dialogue, subtitles and menus stays readable on top of them.\n- **Surround sound.** 5.1 and 7.1 output on Xbox, chosen in Options > Sound. Auto picks surround when the console is set to it. Part of a larger audio overhaul.\n- **Normal is the default preset** on Xbox One, which now runs it comfortably. Culling is off above Low Spec, which fixes distant geometry disappearing in classic fog.\n- **F10 opens the quick menu** on Windows.\n- **Analog stick** in classic tank controls reads the way DuckStation does by default, so turning works across the whole stick instead of only at the edge (`stick_sensitivity`, default 1.33).\n- **Cutscene H. Shift** in the quick menu's View page, next to Cutscene Shift.\n- **Closer to the original:** distant objects keep the PS1 dither pattern through fog, and the Brightness levels match the console.\n- No saving during the opening (it could soft-lock the game).\n\n## Install\n\n**Xbox (Developer Mode):** Device Portal, My games & apps, Add, pick `SilentHill_UWP_0.1.40.0_x64.appx`. Set the app's type to **Game**.\n\n**Windows:** install `SilentHill_UWP_0.1.40.0_x64.cer` into Local Machine > Trusted People, then open the `.appx`.\n\nInstalling over an earlier version keeps your saves and settings.\n\n## Disc image\n\nYou supply your own Silent Hill (PSX) `.bin`. Put it in either:\n\n- the app's `LocalState\\gamedata` folder (Device Portal file explorer on a console; `%LOCALAPPDATA%\\Packages\\SilentHillDecomp.SilentHill_...\\LocalState\\gamedata` on Windows), or\n- `SilentHill\\gamedata\\` on an NTFS USB drive whose folder grants **ALL APPLICATION PACKAGES** read access (untested on a console).\n\nSaves, `config.cfg` and logs live in `LocalState`. Logging is the Logging box on the start screen.\n\n## Not in this build\n\nRetroAchievements, online play, the ffmpeg FMV fallback, Discord presence, and the launcher's advanced view and Mod Manager.\n\nThis is a separate pre-release for the UWP build. The PC port's launcher does not update from it.\n\nSource: branch [`uwp-port`](https://github.com/SlickAmogus/sh1pc/tree/uwp-port); build notes in `pc_port/uwp/README.md`.",
+        "notes": "The PC port packaged as a UWP app, for Xbox One / Series consoles in Developer Mode and for Windows 10+.\r\n\r\n**Status: test build.** Played on Windows and on an Xbox One in Developer Mode. Reports are welcome.\r\n\r\n## New since Alpha 2\r\n\r\n- Brought up to the current PC port, 235 commits since 0.1.18.0.\r\n- **Volumetric fog** now runs on the Xbox (Direct3D 11) renderer. Outdoors it lies on top of the game's own fog, so distant buildings still fade out cleanly.\r\n- **New post-processing looks** (CRT, scanlines, VHS, film grain and more). Game text such as dialogue, subtitles and menus stays readable on top of them.\r\n- **Surround sound.** 5.1 and 7.1 output on Xbox, chosen in Options > Sound. Auto picks surround when the console is set to it. Part of a larger audio overhaul.\r\n- **Normal is the default preset** on Xbox One, which now runs it comfortably. Culling is off above Low Spec, which fixes distant geometry disappearing in classic fog.\r\n- **F10 opens the quick menu** on Windows.\r\n- **Analog stick** in classic tank controls reads the way DuckStation does by default, so turning works across the whole stick instead of only at the edge (`stick_sensitivity`, default 1.33).\r\n- **Cutscene H. Shift** in the quick menu's View page, next to Cutscene Shift.\r\n- **Closer to the original:** distant objects keep the PS1 dither pattern through fog, and the Brightness levels match the console.\r\n- No saving during the opening (it could soft-lock the game).\r\n- **Updated to 0.1.51.0:** new Arabic language pack, the newer options translated in every language, button based sprinting on by default, the intro alley's volumetric fog follows the night setting, the alley wheelchair squeak no longer carries through walls, and fixes for far-away distance checks and the save screen highlight.\r\n\r\n## Install\r\n\r\n**Xbox (Developer Mode):** Device Portal, My games & apps, Add, pick `SilentHill_UWP_0.1.51.0_x64.appx`. Set the app's type to **Game**.\r\n\r\n**Windows:** install `SilentHill_UWP_0.1.51.0_x64.cer` into Local Machine > Trusted People, then open the `.appx`.\r\n\r\nInstalling over an earlier version keeps your saves and settings.\r\n\r\n## Disc image\r\n\r\nYou supply your own Silent Hill (PSX) `.bin`. Put it in either:\r\n\r\n- the app's `LocalState\\gamedata` folder (Device Portal file explorer on a console; `%LOCALAPPDATA%\\Packages\\SilentHillDecomp.SilentHill_...\\LocalState\\gamedata` on Windows), or\r\n- `SilentHill\\gamedata\\` on an NTFS USB drive whose folder grants **ALL APPLICATION PACKAGES** read access (untested on a console).\r\n\r\nSaves, `config.cfg` and logs live in `LocalState`. Logging is the Logging box on the start screen.\r\n\r\n## Not in this build\r\n\r\nRetroAchievements, online play, the ffmpeg FMV fallback, Discord presence, and the launcher's advanced view and Mod Manager.\r\n\r\nThis is a separate pre-release for the UWP build. The PC port's launcher does not update from it.\r\n\r\nSource: branch [`uwp-port`](https://github.com/SlickAmogus/sh1pc/tree/uwp-port); build notes in `pc_port/uwp/README.md`.",
         "assets": [
           {
-            "name": "SilentHill_UWP_0.1.40.0_x64.appx",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/uwp-alpha-3/SilentHill_UWP_0.1.40.0_x64.appx",
-            "size": 12428134
+            "name": "SilentHill_UWP_0.1.51.0_x64.appx",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/uwp-alpha-3/SilentHill_UWP_0.1.51.0_x64.appx",
+            "size": 12913091
           },
           {
-            "name": "SilentHill_UWP_0.1.40.0_x64.cer",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/uwp-alpha-3/SilentHill_UWP_0.1.40.0_x64.cer",
+            "name": "SilentHill_UWP_0.1.51.0_x64.cer",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/uwp-alpha-3/SilentHill_UWP_0.1.51.0_x64.cer",
             "size": 792
           }
         ]
@@ -25336,16 +25346,6 @@
             "size": 28846742
           },
           {
-            "name": "SHPC-linux-x64_2026.12.15-aeadf4c7c.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.15-aeadf4c7c.tar.gz",
-            "size": 28846455
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.15-dd557a28f.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.15-dd557a28f.tar.gz",
-            "size": 28848193
-          },
-          {
             "name": "SHPC-linux-x64_2026.12.16-25c7024fb.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.16-25c7024fb.tar.gz",
             "size": 28848062
@@ -25376,6 +25376,11 @@
             "size": 28837887
           },
           {
+            "name": "SHPC-linux-x64_2026.12.19-3db51e1bd.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-3db51e1bd.tar.gz",
+            "size": 29348152
+          },
+          {
             "name": "SHPC-linux-x64_2026.12.19-45fe7622f.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-45fe7622f.tar.gz",
             "size": 28854983
@@ -25401,6 +25406,11 @@
             "size": 28845954
           },
           {
+            "name": "SHPC-linux-x64_2026.12.19-d05dc763b.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-d05dc763b.tar.gz",
+            "size": 29347902
+          },
+          {
             "name": "SHPC-macos-arm64_2026.12.15-65dbe035b.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.15-65dbe035b.zip",
             "size": 15088606
@@ -25409,16 +25419,6 @@
             "name": "SHPC-macos-arm64_2026.12.15-adac360f7.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.15-adac360f7.zip",
             "size": 15088649
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.15-aeadf4c7c.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.15-aeadf4c7c.zip",
-            "size": 15088672
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.15-dd557a28f.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.15-dd557a28f.zip",
-            "size": 15088757
           },
           {
             "name": "SHPC-macos-arm64_2026.12.16-25c7024fb.zip",
@@ -25451,6 +25451,11 @@
             "size": 15066851
           },
           {
+            "name": "SHPC-macos-arm64_2026.12.19-3db51e1bd.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-3db51e1bd.zip",
+            "size": 15565347
+          },
+          {
             "name": "SHPC-macos-arm64_2026.12.19-45fe7622f.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-45fe7622f.zip",
             "size": 15071243
@@ -25476,14 +25481,9 @@
             "size": 15070153
           },
           {
-            "name": "SHPC_rt-2026.12.10.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.10.1.zip",
-            "size": 46144249
-          },
-          {
-            "name": "SHPC_rt-2026.12.10.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.10.2.zip",
-            "size": 46144258
+            "name": "SHPC-macos-arm64_2026.12.19-d05dc763b.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-d05dc763b.zip",
+            "size": 15565197
           },
           {
             "name": "SHPC_rt-2026.12.12.1.zip",
@@ -25626,14 +25626,14 @@
             "size": 46309885
           },
           {
-            "name": "SilentHill-android_2026.12.14-28382621a.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.14-28382621a.apk",
-            "size": 15484251
+            "name": "SHPC_rt-2026.12.19.6.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.6.zip",
+            "size": 46806461
           },
           {
-            "name": "SilentHill-android_2026.12.15-0efa1ee92.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.15-0efa1ee92.apk",
-            "size": 15468884
+            "name": "SHPC_rt-2026.12.19.7.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.7.zip",
+            "size": 46806468
           },
           {
             "name": "SilentHill-android_2026.12.15-32d3b5e53.apk",
@@ -25681,6 +25681,11 @@
             "size": 15494156
           },
           {
+            "name": "SilentHill-android_2026.12.19-4fada3e76.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-4fada3e76.apk",
+            "size": 16027799
+          },
+          {
             "name": "SilentHill-android_2026.12.19-a82dbc992.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-a82dbc992.apk",
             "size": 15491684
@@ -25696,24 +25701,19 @@
             "size": 15494193
           },
           {
+            "name": "SilentHill-android_2026.12.19-ee5f2bb71.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-ee5f2bb71.apk",
+            "size": 16027811
+          },
+          {
             "name": "SilentHill-android_2026.12.19-f1e3c7678.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-f1e3c7678.apk",
             "size": 15494203
           },
           {
-            "name": "SilentHill-ios-unsigned_2026.12.14-643f8455c.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.14-643f8455c.ipa",
-            "size": 9035460
-          },
-          {
             "name": "SilentHill-ios-unsigned_2026.12.15-369341211.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.15-369341211.ipa",
             "size": 9035343
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.15-3ad515f5d.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.15-3ad515f5d.ipa",
-            "size": 9035502
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.15-9735a89e1.ipa",
@@ -25761,9 +25761,19 @@
             "size": 9016676
           },
           {
+            "name": "SilentHill-ios-unsigned_2026.12.19-9dee49a4b.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-9dee49a4b.ipa",
+            "size": 9510277
+          },
+          {
             "name": "SilentHill-ios-unsigned_2026.12.19-c15ac3c3c.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-c15ac3c3c.ipa",
             "size": 9014357
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2026.12.19-e452cfc0a.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-e452cfc0a.ipa",
+            "size": 9510260
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.19-efca63dd3.ipa",
@@ -25782,7 +25792,7 @@
         "name": "Realtime builds (every push)",
         "date": "2026-10-25T07:20:45Z",
         "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/realtime",
-        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.19.5** (`4c8b20dab`, 2026-12-19 05:06:49 UTC)\n- Windows: [SHPC_rt-2026.12.19.5.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.5.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
+        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.19.7** (`d05dc763b`, 2026-12-19 08:20:45 UTC)\n- Windows: [SHPC_rt-2026.12.19.7.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.7.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
         "assets": [
           {
             "name": "altstore-source.json",
@@ -25792,37 +25802,37 @@
           {
             "name": "CHANGELOG_REALTIME.md",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/CHANGELOG_REALTIME.md",
-            "size": 33105
+            "size": 33594
           },
           {
             "name": "realtime.json",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/realtime.json",
-            "size": 980864
+            "size": 981025
           },
           {
             "name": "SHPC-linux-x64.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-linux-x64.tar.gz",
-            "size": 28855544
+            "size": 29347902
           },
           {
             "name": "SHPC-macos-arm64.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-macos-arm64.zip",
-            "size": 15071198
+            "size": 15565197
           },
           {
-            "name": "SHPC_rt-2026.12.19.5.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.19.5.zip",
-            "size": 46309885
+            "name": "SHPC_rt-2026.12.19.7.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.19.7.zip",
+            "size": 46806468
           },
           {
             "name": "SilentHill-android.apk",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-android.apk",
-            "size": 15494156
+            "size": 16027811
           },
           {
             "name": "SilentHill-ios-unsigned.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-ios-unsigned.ipa",
-            "size": 9016854
+            "size": 9510260
           }
         ]
       }
