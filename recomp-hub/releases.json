@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:03:45Z",
+  "updatedAt": "2026-12-19T17:03:27Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -808,6 +808,55 @@
     ],
     "artemnikonov/hpengine": [
       {
+        "tag": "v1.4.0",
+        "name": "HPEngine 1.4.0",
+        "date": "2026-12-19T15:02:05Z",
+        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.4.0",
+        "notes": "# HPEngine 1.4.0\n\n**A new launcher, and all three games run noticeably faster.**\n\n- New launcher on macOS, Windows and Linux: a tab per game with framed pictures from the game, a Settings page, an interface in eight languages (English, Russian, German, Spanish, French, Italian, Polish, Portuguese), and the Language row on every game's tab (multi-language discs of Chamber of Secrets and Prisoner of Azkaban keep all their languages).\n- Faster: measured on the Steam Deck against 1.3.2, the game logic per tick is 18 to 20 % cheaper in Chamber of Secrets, 11 % in Philosopher's Stone and 14 to 25 % in Prisoner of Azkaban. The games play exactly as before.\n- Smoother: Philosopher's Stone and Chamber of Secrets hold exactly 60 ticks per second; Prisoner of Azkaban paces its frames more evenly with smooth motion; memory clean-up stutters are rarer.\n- Chamber of Secrets: the HUD follows Interface Size and fits wide screens.\n- Fixed: zone fog no longer disappears after dying or returning to a level; moving objects in fog are fogged as in the original; Chamber of Secrets keeps each level's secrets, beans and cards across save moves and reinstalls.\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
+        "assets": [
+          {
+            "name": "HPEngine-Launcher-macOS.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-Launcher-macOS.zip",
+            "size": 119652668
+          },
+          {
+            "name": "HPEngine-Launcher-macOS.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-Launcher-macOS.zip.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-linux-x64.tar.gz",
+            "size": 109512535
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-linux-x64.tar.gz.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-osx-arm64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-osx-arm64.tar.gz",
+            "size": 49580956
+          },
+          {
+            "name": "HPEngine-osx-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-osx-x64.tar.gz",
+            "size": 53658787
+          },
+          {
+            "name": "HPEngine-win-x64.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-win-x64.zip",
+            "size": 112682042
+          },
+          {
+            "name": "HPEngine-win-x64.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-win-x64.zip.sig",
+            "size": 88
+          }
+        ]
+      },
+      {
         "tag": "v1.3.2",
         "name": "HPEngine 1.3.2",
         "date": "2026-12-17T18:44:00Z",
@@ -1048,55 +1097,6 @@
           {
             "name": "HPEngine-win-x64.zip.sig",
             "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.2/HPEngine-win-x64.zip.sig",
-            "size": 88
-          }
-        ]
-      },
-      {
-        "tag": "v1.2.1",
-        "name": "HPEngine 1.2.1",
-        "date": "2026-12-13T11:39:36Z",
-        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.2.1",
-        "notes": "New:\n\n- Chamber of Secrets with a gamepad: the left stick moves Harry sideways (strafe) and the right stick turns, and the\n  d-pad traces the spell lessons. Bindings you changed are kept; earlier defaults are updated. Not original.\n- Game logic runs at 60 Hz, or at 30 Hz when a machine cannot keep up (measured while playing; `[HPEngine] LogicHz`\n  30 or 60 in the ini fixes it). Not original.\n- Launcher: choose where each game is installed (issue #17): **Install location…** under the drop zone on both tabs.\n\nFixed:\n\n- Steam Deck: smooth motion with Steam's 60 fps limit or a 90 Hz panel (the frame rate follows what gamescope\n  actually shows), and the Launcher answers the gamepad in Game Mode.\n- Chamber of Secrets: no hitch when a card chest opens.\n- Launcher: Remove Game on the Chamber of Secrets tab also works for a game folder chosen earlier: the Launcher forgets\n  the folder (its files are not touched), so a removed game no longer shows as playable.\n- Chamber of Secrets on 1280x800 (Steam Deck): the menu's black borders cover the last row and the right edge.\n\nFaster: the Chamber of Secrets game tick takes less time on the Steam Deck (collision), with the same results as before.",
-        "assets": [
-          {
-            "name": "HPEngine-Launcher-macOS.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.1/HPEngine-Launcher-macOS.zip",
-            "size": 101602779
-          },
-          {
-            "name": "HPEngine-Launcher-macOS.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.1/HPEngine-Launcher-macOS.zip.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.1/HPEngine-linux-x64.tar.gz",
-            "size": 96351416
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.1/HPEngine-linux-x64.tar.gz.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-osx-arm64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.1/HPEngine-osx-arm64.tar.gz",
-            "size": 41899481
-          },
-          {
-            "name": "HPEngine-osx-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.1/HPEngine-osx-x64.tar.gz",
-            "size": 44913617
-          },
-          {
-            "name": "HPEngine-win-x64.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.1/HPEngine-win-x64.zip",
-            "size": 97257765
-          },
-          {
-            "name": "HPEngine-win-x64.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.1/HPEngine-win-x64.zip.sig",
             "size": 88
           }
         ]
@@ -15665,30 +15665,30 @@
       },
       {
         "tag": "nightly",
-        "name": "GT3 Revisited nightly 0.9.7-nightly.20261218",
-        "date": "2026-12-18T15:13:37Z",
+        "name": "GT3 Revisited nightly 0.9.8-nightly.20261219",
+        "date": "2026-12-19T14:26:15Z",
         "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.9.7-nightly.20261218**, made automatically from master as of 2026-12-18 08:00 UTC (0fb4614326a51120901d9f6a117e6f240c0388e2) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.9.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.9.6\n- Release notes: 0.9.6 in full detail (4920d74)\n- Merge pull request #720 from matt-pulsipher/t3/notes-0.9.6-detail (cb5c9ae)\n- Faster CI and test runs: ccache, Ninja iOS, docs-only skip, parallel tests (6754651)\n- iOS: allow an unsigned build with another generator (CI's Ninja check) (9500788)\n- iOS: libtool's -no_warning_for_no_symbols only with the Xcode generator (687b7cc)\n- Merge pull request #723 from matt-pulsipher/t3/optimize-build-test-process (b916c7c)\n- The game's own file browser where the system's file window can't be used (f0726a3)\n- Linux arm64 VR package: gt3r-linux-arm64-vr.AppImage (fe4f70d)\n- Merge pull request #725 from matt-pulsipher/t3/steamframe-disc-browser (250c30b)\n- Android picked folders: list a texture pack's folder tree in linear time (ed00fc9)\n- Merge pull request #726 from matt-pulsipher/t3/saf-walk-fast (4bdb554)\n- Mod cars: brand and maker from the disc's cars of the named maker; sold at the brand's dealer, else the maker's (eb3f9ed)\n- Mod cars: an unknown maker name keeps the donor's maker, with a warning; prize cars from another mod (0472ce6)\n- Off-screen particles: the late items drawn at a fraction of the view's size (c44af6a)\n- Smoother lamp and sun occlusion; cars hide the sun; cut-outs let light through (2e3a398)\n- render: optional HDR/ICtCp tone mapping, GTAO/DoF/MBlur, PBR/48 lights/CSM, and 3D GPU fluid spray (6a1370a)\n- Merge pull request #728 from matt-pulsipher/t3/mod-car-brand-dealers (072db74)\n- Mod events: time limits, dirt tires and the shared entry-limit keys (GT4R #569) (9c5a7ec)\n- Mods screen: each mod's events, with what GT3 leaves out of them (GT4R #569) (3e3cea1)\n- Mod car makers: an apostrophe doesn't count when names are matched (6f7edc4)\n- Mod events: tires keeps no key apart from `tires = any` (7bed110)\n- Cinema passes on Metal: MSL for every cinema shader, built by compile_shaders.py (1e44445)\n- Merge pull request #731 from gtpdz/light-visibility (903b8dc)\n- Occluder: the cut-outs' alpha test thresholds from DrawOptions' defaults (ec78e5a)\n- gtm1: keep shell reflection lookup from grazing adjoining seams (579f50d)\n- Off-screen particles: fresh targets each frame; the passes they leave out drawn in the view (50ef680)\n- region_uv: skip border insets and keep unclamped gradients (GT4R #245) (9343446)\n- Tyre smoke: the course's puff blend (Env0 +0x918) from a game that supplies it (65cd0f8)\n- Cinema passes built in the background: no stall when a race starts with them on (07f4e19)\n- Cinema passes: comments in the project's voice (7ad6ff2)\n- Merge pull request #727 from matt-pulsipher/t3/mod-event-limits (da671b7)\n- Merge pull request #734 from matt-pulsipher/t3/mod-maker-apostrophe (42be7fd)\n- Merge pull request #729 from gtpdz/offscreen-particles (f263e3f)\n- Merge pull request #735 from matt-pulsipher/t3/smoke-course-blend (f7e823a)\n- Merge pull request #736 from matt-pulsipher/t3/occluder-alpha-thresholds (532985e)\n- Merge master into feat/cinema-replay (c6606bf)\n- GT3's races drawn with the optional rendering passes (9a7342a)\n- Replays: add keyframe snapshots, timeline scrubbing, and playback speed (809e47a)\n- Base: add signal-safe crash flight-recorder ring buffer (1d72643)\n- Merge pull request #724 from keylimesoda/feat/cinema-replay (273704d)\n- Cinema passes: each model's index buffer bound at its own size (3be76fc)\n- Merge pull request #739 from matt-pulsipher/t3/cinema-gt3 (8483f8a)\n- GpuModel: prepare a model...",
+        "notes": "Nightly build **0.9.8-nightly.20261219**, made automatically from master (47e53f28feecf2dd21af0964e530e436a69565cc) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.9.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.9.7\n- Tests: the Asian Tokyo-Geneva discs' ending combs at its own frame (c6d0398)\n- Merge pull request #772 from matt-pulsipher/fix/asian-ending-comb-test (47e53f2)",
         "assets": [
           {
             "name": "gt3r-android.apk",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-android.apk",
-            "size": 36885877
+            "size": 36888629
           },
           {
             "name": "gt3r-linux-arm64-vr.AppImage",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-arm64-vr.AppImage",
-            "size": 15264264
+            "size": 15268360
           },
           {
             "name": "gt3r-linux-x86_64.tar.gz",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-x86_64.tar.gz",
-            "size": 16124910
+            "size": 16125690
           },
           {
             "name": "gt3r-macos-arm64.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-macos-arm64.zip",
-            "size": 12323920
+            "size": 12326490
           },
           {
             "name": "gt3r-quest.apk",
@@ -15698,12 +15698,12 @@
           {
             "name": "gt3r-windows-x64-vr.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64-vr.zip",
-            "size": 12535176
+            "size": 12536133
           },
           {
             "name": "gt3r-windows-x64.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64.zip",
-            "size": 11626732
+            "size": 11627892
           },
           {
             "name": "gt3r-x86_64.AppImage",
@@ -15951,50 +15951,50 @@
       },
       {
         "tag": "nightly",
-        "name": "GT4 Revisited nightly 0.2.2-nightly.20261218",
-        "date": "2026-12-03T10:58:39Z",
+        "name": "GT4 Revisited nightly 0.2.3-nightly.20261219",
+        "date": "2026-12-19T14:35:05Z",
         "page": "https://github.com/matt-pulsipher/GT4-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.2.2-nightly.20261218**, made automatically from master (69e10fb3e2cbbc9790077d499c563cca7f94f9c1) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.2.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.2.1\n- v20261212_1138 Extend GT Mode mod events to regional, Endurance, Rally and one-make lists (4c69df2)\n- v20261212_1138 Fix championship grid initialization and final Next button with fewer than six cars (645f46a)\n- Let a mod car's maker name a tuner so its dealer sells it among its complete cars (513f439)\n- Add clutch pedal and H-pattern controls (134a9f6)\n- Fix H-pattern shifter ownership (6939210)\n- Fix split-screen H-pattern ownership (bb74767)\n- Fix H-pattern test frame type (362d40d)\n- Expose clutch and H-pattern controls (672a791)\n- Match clutch sliders to GT4R menu API (19b3547)\n- Add clutch pedal HUD indicators (0c51685)\n- Add clutch gauge to alternate HUD (a405ef5)\n- Move clutch gauge under HUD speed readout (560d33a)\n- Center clutch gauge in alternate HUD (9dfd6cc)\n- v20261212_2142 Let mod car bodies animate GLB layers with the car's speed part slots (daf8451)\n- Race: the gap's car pictures made once as the race loads (2aa4895)\n- Menus: the held loading page fades out over the race's menus (13476a2)\n- Race: the start's camera dissolves into the race's view at its end (bdd3fea)\n- Race log: dynamic resolution's mean and lowest share beside the frame times; GT4R_DYNAMIC=1 keeps it in a scripted run (c8b79b8)\n- Allow Windows non-VR package-only workflow (2db87bb)\n- Release notes: 0.2.1 in full detail (3a349e6)\n- Merge pull request #588 from matt-pulsipher/t3/notes-0.2.1-detail (a4d9815)\n- Race: the cars' shadows in the original's colors, the lamps' as it chooses them (5c0e177)\n- Faster CI and test runs: ccache, Ninja iOS, docs-only skip, parallel tests (81d0a5a)\n- iOS: allow an unsigned build with another generator (CI's Ninja check) (c8b821a)\n- iOS: libtool's -no_warning_for_no_symbols only with the Xcode generator (4e4ac99)\n- iOS: an empty STATIC_LIBRARY_OPTIONS when the generator is not Xcode (911c367)\n- Merge pull request #594 from matt-pulsipher/t3/optimize-build-test-process (2a6fc4d)\n- The game's own file browser where the system's file window can't be used (a5cb9ea)\n- Linux arm64 VR package: gt4r-linux-arm64-vr.AppImage (805360d)\n- Race display: the rev counter's face by the engine's running rev limit (55bd533)\n- Merge pull request #598 from matt-pulsipher/t3/steamframe-gt3-gt4 (5d34dc7)\n- Merge pull request #586 from matt-pulsipher/t3/perf-dynamic-scale-log (51523da)\n- Race display: the rev counter's numbers from the car's set-up; the red zone and needles as the original draws them (e6f6492)\n- Stretch images to 16:9's check reads at most 400 pictures, through the host file functions (198ed2e)\n- Merge pull request #600 from matt-pulsipher/t3/optimize-mod-pack-loading (73e289b)\n- Clutch bar only with a clutch bound; Prologue's pedal monitor as on the disc (039a1be)\n- Clutch pedal let out: the clutch worked as without one; reverse gate keeps a button a button (5cc1c1c)\n- Merge pull request #589 from gtpdz/car-shadow-colors (c99de56)\n- Race display docs: the rev counter's numbers as the car's run-time state keeps them (f951705)\n- Merge pull request #580 from MrGarapablo/mod-glb-speed-parts (daa4f64)\n- Mod car speed part poses pair with the body's own levels when LODs are generated (#579) (8828613)\n- Mod events: Endurance's default base is the disc's first lap-based Endurance race; one-make events name the maker (#568) (47b25d1)\n- Put mod cars on their brand's dealer lists, as the disc's cars are (#571) (dbf1a03)\n- Race: a rolling start's opening shots dissolve into the player's view (#476) ...",
+        "notes": "Nightly build **0.2.3-nightly.20261219**, made automatically from master (d87eca3f098a79262c74ec95c830300eba79acd5) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.2.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.2.2",
         "assets": [
           {
             "name": "gt4r-android.apk",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-android.apk",
-            "size": 55337425
+            "size": 55416213
           },
           {
             "name": "gt4r-linux-arm64-vr.AppImage",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-arm64-vr.AppImage",
-            "size": 23378440
+            "size": 23443976
           },
           {
             "name": "gt4r-linux-x86_64.AppImage",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.AppImage",
-            "size": 25303544
+            "size": 25344504
           },
           {
             "name": "gt4r-linux-x86_64.tar.gz",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.tar.gz",
-            "size": 26426720
+            "size": 26469366
           },
           {
             "name": "gt4r-macos-arm64.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-macos-arm64.zip",
-            "size": 19450950
+            "size": 19480414
           },
           {
             "name": "gt4r-quest.apk",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-quest.apk",
-            "size": 28199369
+            "size": 28248521
           },
           {
             "name": "gt4r-windows-x64-vr.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64-vr.zip",
-            "size": 16099497
+            "size": 16130626
           },
           {
             "name": "gt4r-windows-x64.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64.zip",
-            "size": 15182380
+            "size": 15212692
           },
           {
             "name": "SHA256SUMS",
@@ -16803,6 +16803,135 @@
       }
     ],
     "mikesemicolond/roguesquadron64recomp": [
+      {
+        "tag": "v1.0.5",
+        "name": "v1.0.5",
+        "date": "2026-12-19T13:25:42Z",
+        "page": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/tag/v1.0.5",
+        "notes": "> [!NOTE] \r\n> **FOR RECOMP LAUNCHER USERS**\r\n>\r\n> There was an issue with RecompLauncher Achievement's Leaderboards where time was off by a tenth. Meaning that 45 second runs would be logged as 4.5 second runs. This is a recomp issue and it's because RetroAchievements counts time for leaderboards differently than RecompLauncher does.\r\n>\r\n> **The Leaderboards for that WILL BE RESET _shortly after_ this release goes out.** (So in the next day or so from the time of release 12-19-2026)\r\n\r\n## What's Changed\r\n\r\n### Surround Sound + Sound Test:\r\n* OPTIONS > GAME SETTINGS > SOUND SETTINGS: the STEREO row now steps MONO, STEREO and SURROUND (also in the pause menu's SOUND SETTINGS)\r\n* SURROUND sends the game's rear channel to your rear speakers, split into rear left and rear right. Android and the browser build keep stereo.\r\n* Fixed every sound playing with left and right swapped compared to the N64\r\n* New SOUND TEST in SOUND SETTINGS: a TIE fighter circles the camera for 5 minutes so you can hear where your speakers place it. START or B leaves.\r\n\r\n### Original Control Glyphs on the Bindings List:\r\n* Each BINDINGS row shows the N64 controller button for a gamepad or VR controller, and the 1999 PC version's keys and mouse for a keyboard or joystick\r\n* Stick and mouse axis bindings read UP, DOWN, LEFT, RIGHT (or X and Y) instead of arrows\r\n\r\n### Choose Your Input Device:\r\n* New DEVICE row on the CONTROLS page: AUTO, keyboard and mouse, any connected gamepad, or FLIGHT STICKS. Only the chosen device flies, while menus still take every device.\r\n* Unplugging the chosen device mid-flight pauses the game and asks you to reconnect it\r\n* Clicking into the game window no longer fires your lasers\r\n* The mouse cursor hides while you use a controller and comes back when you move the mouse\r\n* `--input-device` picks the device for one run without saving it\r\n\r\n### New Flight and Control Settings:\r\n* AUTO BANK in FLIGHT SETTINGS (on by default). Turn it off and turning no longer banks your craft, and left and right turns turn at the same rate.\r\n* VIEW IN and VIEW OUT bindings step the camera one view closer or farther, and snap straight to it. On the mouse wheel by default.\r\n* TRIGGER RESISTANCE slider in CONTROLS > ADVANCED, from OFF to HEAVY\r\n* Fixed rumble and trigger resistance turning on during attract demos\r\n\r\n### More Display and Menu Options:\r\n* TERRAIN TESSELLATION (LOW, MEDIUM, HIGH, ULTRA) in DISPLAY SETTINGS > ADVANCED while LEGACY TERRAIN is off\r\n* Android phones with 4 GB of RAM or less start on LEGACY TERRAIN on first run\r\n* Right-click on a setting steps it back to the previous choice\r\n* Pause menu pages fit more rows, so the pause CONTROLS page shows RUMBLE and ADVANCED again\r\n* SAVE LOG in GAME SETTINGS > EXTRA saves this run's and the last run's log to `Downloads/RS64` for bug reports.\r\n* `--no-mods` starts with every mod off without changing your saved mod list\r\n\r\n### More included mods (**OFF** by default):\r\n* Laser Power (sets your laser damage from 10 to 500)\r\n* Free Abort (aborting a mission no longer costs a life)\r\n* Naboo Starfighter Unlocked (no passcodes needed). Its settings can switch the exhaust to the blue of later releases and stop busy fights from cutting the laser sound short.\r\n\r\n---\r\n\r\n### Other Fixes:\r\n\r\n* Fixed a black screen after pressing START during an attract demo (reported + fix verified by @JoHElB)\r\n\r\n* Fixed ships, effects and text drawing white on Mali GPUs on Android (reported + fix verified by @jimmkind)\r\n\r\n* Fixed Any Craft, Any Mission failing to load (reported + fix verified by @Vladabdf)\r\n\r\n* A mod that fails to load is now turned off and the game starts without it, instead of stopping and effectively soft locking the user.\r\n\r\n* Fixed a crash when recovering from a GPU hang (D3D12)\r\n\r\n* Fixed the CHICKEN shield dome showing blocks where its panels overlap\r\n\r\n* Water reflections no longer show through the fade transition during cutscenes (when using ray tracing)\r\n\r\n* The main menu keeps its last e...",
+        "assets": [
+          {
+            "name": "recomplauncher.json",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/recomplauncher.json",
+            "size": 17121
+          },
+          {
+            "name": "RecompModTool-linux-x64-v1.0.5.tar.xz",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RecompModTool-linux-x64-v1.0.5.tar.xz",
+            "size": 289588
+          },
+          {
+            "name": "RecompModTool-windows-x64-v1.0.5.zip",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RecompModTool-windows-x64-v1.0.5.zip",
+            "size": 312091
+          },
+          {
+            "name": "RogueSquadron64Recomp-android-arm64-v1.0.5.apk",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-android-arm64-v1.0.5.apk",
+            "size": 18740315
+          },
+          {
+            "name": "RogueSquadron64Recomp-linux-arm64-v1.0.5.tar.xz",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-linux-arm64-v1.0.5.tar.xz",
+            "size": 8139276
+          },
+          {
+            "name": "RogueSquadron64Recomp-linux-armhf-v1.0.5.tar.xz",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-linux-armhf-v1.0.5.tar.xz",
+            "size": 7985200
+          },
+          {
+            "name": "RogueSquadron64Recomp-linux-i386-v1.0.5.tar.xz",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-linux-i386-v1.0.5.tar.xz",
+            "size": 9505512
+          },
+          {
+            "name": "RogueSquadron64Recomp-linux-x64-v1.0.5.tar.xz",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-linux-x64-v1.0.5.tar.xz",
+            "size": 8946720
+          },
+          {
+            "name": "RogueSquadron64Recomp-macos-v1.0.5.zip",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-macos-v1.0.5.zip",
+            "size": 21338249
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.5-aarch64.AppImage",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-v1.0.5-aarch64.AppImage",
+            "size": 12732936
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.5-aarch64.AppImage.zsync",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-v1.0.5-aarch64.AppImage.zsync",
+            "size": 43787
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.5-aarch64.flatpak",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-v1.0.5-aarch64.flatpak",
+            "size": 6969280
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.5-armhf.AppImage",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-v1.0.5-armhf.AppImage",
+            "size": 12483972
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.5-armhf.AppImage.zsync",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-v1.0.5-armhf.AppImage.zsync",
+            "size": 42929
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.5-i686.AppImage",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-v1.0.5-i686.AppImage",
+            "size": 13983096
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.5-i686.AppImage.zsync",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-v1.0.5-i686.AppImage.zsync",
+            "size": 48051
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.5-x86_64.AppImage",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-v1.0.5-x86_64.AppImage",
+            "size": 13249016
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.5-x86_64.AppImage.zsync",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-v1.0.5-x86_64.AppImage.zsync",
+            "size": 45549
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.5-x86_64.flatpak",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-v1.0.5-x86_64.flatpak",
+            "size": 7745408
+          },
+          {
+            "name": "RogueSquadron64Recomp-windows-x64-v1.0.5.zip",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-windows-x64-v1.0.5.zip",
+            "size": 26813519
+          },
+          {
+            "name": "RogueSquadron64Recomp-windows-x86-v1.0.5.zip",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/RogueSquadron64Recomp-windows-x86-v1.0.5.zip",
+            "size": 24340419
+          },
+          {
+            "name": "rs64_relay-linux-x64-v1.0.5.tar.gz",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/rs64_relay-linux-x64-v1.0.5.tar.gz",
+            "size": 615803
+          },
+          {
+            "name": "rs64_relay-windows-x64-v1.0.5.zip",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/rs64_relay-windows-x64-v1.0.5.zip",
+            "size": 224676
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.5/SHA256SUMS.txt",
+            "size": 2127
+          }
+        ]
+      },
       {
         "tag": "v1.0.4",
         "name": "v1.0.4",
@@ -24597,6 +24726,50 @@
     ],
     "slickamogus/sh1pc": [
       {
+        "tag": "final-beta",
+        "name": "0.95 Final Beta Release - PC, Mac, Linux, UWP (Xbox One/S/X + Windows), Android, iOS, and Original Xbox",
+        "date": "2026-12-19T14:04:54Z",
+        "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/final-beta",
+        "notes": "## FINAL Beta v0.95 - Last major release before 1.0!\r\n\r\nHi all! This is a big one and the final github release before 1.0! Not long from now this project will finally be out of beta, so I hope you enjoy. If you've been waiting for an update to play it, this is probably the one to play. As far as PSX accuracy, it's already very close, and enhancements are almost as good as they can get without replacing the models and textures. Even then, a few have already been replaced by default at high settings for ray tracing, and now PBR materials are also supported for mods and texture packs. For details, check out [this guide](https://github.com/SlickAmogus/sh1pc/blob/pc-port/pc_port/docs/Texture_Materials_Guide.md). \r\n\r\nThis project also has an [online component](https://github.com/SlickAmogus/silenthill-online) that [stays in sync](https://github.com/SlickAmogus/silenthill-online/releases/tag/realtime) with the main release, so you can play with a friend or three as well. \r\n\r\nThe changelog here is the one from the latest \"nightly\" release, which I still do periodically just to keep track of updates better. Recently updates have been pushed in [realtime](https://github.com/SlickAmogus/silent-hill-decomp/releases/tag/realtime) every time I push changes to the repo, but I used to mainly release them on the [nightly repo](https://github.com/SlickAmogus/silent-hill-pc-nightly). If you want a history of all the major changes in the past few months since the latest github release, you can see the full changelog since the end of June [here.](https://sh1pc.com/discord/channels/changelog-1521245742054899743/001.html)\r\n\r\nIn case you haven't seen it, the launcher has a new look:\r\n</n>\r\n<img width=\"760\" height=\"804\" alt=\"2026-12-19 05-20-25\" src=\"https://github.com/user-attachments/assets/ac3f536e-5cbf-4a32-9c0e-a45afc2de53b\" />\r\n</n>\\\r\n</n>\r\nRay Tracing: \r\n<img width=\"960\" height=\"540\" alt=\"reception_540\" src=\"https://github.com/user-attachments/assets/516486e2-b2b7-459b-9787-a1e778a2103e\" />\r\n<img width=\"960\" height=\"540\" alt=\"waterreflection_540\" src=\"https://github.com/user-attachments/assets/7eabf8f2-b5d0-4459-a8de-7ffc247371bf\" />\r\n</n>\\\r\n</n>\r\n Volumetric Fog:\r\n<img width=\"960\" height=\"540\" alt=\"stairfog_540\" src=\"https://github.com/user-attachments/assets/301ce626-c73a-44ff-9019-3328367069df\" />\r\n<img width=\"960\" height=\"540\" alt=\"romper_540\" src=\"https://github.com/user-attachments/assets/edd12697-bee6-4a2d-bf69-4d150422bcad\" />\r\n\r\nIntensity raised to around 130%:\r\n<img width=\"960\" height=\"540\" alt=\"fog_540\" src=\"https://github.com/user-attachments/assets/72184e35-8c7a-4149-a6d6-cf54101f8c49\" />\r\n\r\n </n>\r\n</n>\r\n\r\n### Update notes:\r\n## beta-2026.12.19.1 -- 2026-12-19 - v0.95\r\n- Ray tracing has been added, including flashlight shadows, reflections, ambient occlusion and bounce lighting. The launcher's simple mode has new RT Normal, RT High and RT Ultra presets, with RT Ultra recommended for the best quality. RT settings can also be adjusted in game \r\n- Some of the game's surfaces now have built in materials and reflections, like the sewer water and the hospital floors, with more coming in future updates\r\n- Volumetric fog: a moving mist that Harry and the monsters disturb as they walk through it, with light shafts from the flashlight. It's on by default for the \"Enhanced: Normal\" preset and up, however at normal it is just a layer on top of the original fog. Higher presets have World Visibility on, so in those it replaces the original fog. Dark areas where you use the flashlight have their own Volumetric Fog at Night setting, which is off by default. There's also a setting to prevent Harry from cutting through the fog if you prefer that look\r\n- World Visibility can now be set to a distance (80 to 320 m) as well as Off or Full. High presets and up use 160 m by default, which can see just as far and run slightly better than using full\r\n- The launcher's advanced options were updated with ray tracing, volumetric fog and world visibility (the ...",
+        "assets": [
+          {
+            "name": "SHPC-linux-x64.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SHPC-linux-x64.tar.gz",
+            "size": 29347902
+          },
+          {
+            "name": "SHPC-macos-arm64.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SHPC-macos-arm64.zip",
+            "size": 15565197
+          },
+          {
+            "name": "SHPC_rt-2026.12.19.7.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SHPC_rt-2026.12.19.7.zip",
+            "size": 46806468
+          },
+          {
+            "name": "SilentHill-android.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHill-android.apk",
+            "size": 16027811
+          },
+          {
+            "name": "SilentHill-ios-unsigned.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHill-ios-unsigned.ipa",
+            "size": 9510260
+          },
+          {
+            "name": "SilentHillUWP_0.1.51.0.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHillUWP_0.1.51.0.zip",
+            "size": 12785256
+          },
+          {
+            "name": "SilentHill_OGXbox.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHill_OGXbox.zip",
+            "size": 2527353
+          }
+        ]
+      },
+      {
         "tag": "uwp-alpha-3",
         "name": "UWP Alpha 3 (Xbox Dev Mode / Windows)",
         "date": "2026-12-15T02:06:40Z",
@@ -25163,61 +25336,56 @@
             "name": "SilentHill-ios-unsigned_2026.12.19-f96409f22.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-f96409f22.ipa",
             "size": 9016854
-          }
-        ]
-      },
-      {
-        "tag": "realtime",
-        "name": "Realtime builds (every push)",
-        "date": "2026-10-25T07:20:45Z",
-        "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/realtime",
-        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.19.7** (`d05dc763b`, 2026-12-19 08:20:45 UTC)\n- Windows: [SHPC_rt-2026.12.19.7.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.7.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
-        "assets": [
-          {
-            "name": "altstore-source.json",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json",
-            "size": 1465
-          },
-          {
-            "name": "CHANGELOG_REALTIME.md",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/CHANGELOG_REALTIME.md",
-            "size": 33594
-          },
-          {
-            "name": "realtime.json",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/realtime.json",
-            "size": 981025
-          },
-          {
-            "name": "SHPC-linux-x64.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-linux-x64.tar.gz",
-            "size": 29347902
-          },
-          {
-            "name": "SHPC-macos-arm64.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-macos-arm64.zip",
-            "size": 15565197
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.7.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.19.7.zip",
-            "size": 46806468
-          },
-          {
-            "name": "SilentHill-android.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-android.apk",
-            "size": 16027811
-          },
-          {
-            "name": "SilentHill-ios-unsigned.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-ios-unsigned.ipa",
-            "size": 9510260
           }
         ]
       }
     ],
     "slickamogus/silent-hill-decomp": [
       {
+        "tag": "final-beta",
+        "name": "0.95 Final Beta Release - PC, Mac, Linux, UWP (Xbox One/S/X + Windows), Android, iOS, and Original Xbox",
+        "date": "2026-12-19T14:04:54Z",
+        "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/final-beta",
+        "notes": "## FINAL Beta v0.95 - Last major release before 1.0!\r\n\r\nHi all! This is a big one and the final github release before 1.0! Not long from now this project will finally be out of beta, so I hope you enjoy. If you've been waiting for an update to play it, this is probably the one to play. As far as PSX accuracy, it's already very close, and enhancements are almost as good as they can get without replacing the models and textures. Even then, a few have already been replaced by default at high settings for ray tracing, and now PBR materials are also supported for mods and texture packs. For details, check out [this guide](https://github.com/SlickAmogus/sh1pc/blob/pc-port/pc_port/docs/Texture_Materials_Guide.md). \r\n\r\nThis project also has an [online component](https://github.com/SlickAmogus/silenthill-online) that [stays in sync](https://github.com/SlickAmogus/silenthill-online/releases/tag/realtime) with the main release, so you can play with a friend or three as well. \r\n\r\nThe changelog here is the one from the latest \"nightly\" release, which I still do periodically just to keep track of updates better. Recently updates have been pushed in [realtime](https://github.com/SlickAmogus/silent-hill-decomp/releases/tag/realtime) every time I push changes to the repo, but I used to mainly release them on the [nightly repo](https://github.com/SlickAmogus/silent-hill-pc-nightly). If you want a history of all the major changes in the past few months since the latest github release, you can see the full changelog since the end of June [here.](https://sh1pc.com/discord/channels/changelog-1521245742054899743/001.html)\r\n\r\nIn case you haven't seen it, the launcher has a new look:\r\n</n>\r\n<img width=\"760\" height=\"804\" alt=\"2026-12-19 05-20-25\" src=\"https://github.com/user-attachments/assets/ac3f536e-5cbf-4a32-9c0e-a45afc2de53b\" />\r\n</n>\\\r\n</n>\r\nRay Tracing: \r\n<img width=\"960\" height=\"540\" alt=\"reception_540\" src=\"https://github.com/user-attachments/assets/516486e2-b2b7-459b-9787-a1e778a2103e\" />\r\n<img width=\"960\" height=\"540\" alt=\"waterreflection_540\" src=\"https://github.com/user-attachments/assets/7eabf8f2-b5d0-4459-a8de-7ffc247371bf\" />\r\n</n>\\\r\n</n>\r\n Volumetric Fog:\r\n<img width=\"960\" height=\"540\" alt=\"stairfog_540\" src=\"https://github.com/user-attachments/assets/301ce626-c73a-44ff-9019-3328367069df\" />\r\n<img width=\"960\" height=\"540\" alt=\"romper_540\" src=\"https://github.com/user-attachments/assets/edd12697-bee6-4a2d-bf69-4d150422bcad\" />\r\n\r\nIntensity raised to around 130%:\r\n<img width=\"960\" height=\"540\" alt=\"fog_540\" src=\"https://github.com/user-attachments/assets/72184e35-8c7a-4149-a6d6-cf54101f8c49\" />\r\n\r\n </n>\r\n</n>\r\n\r\n### Update notes:\r\n## beta-2026.12.19.1 -- 2026-12-19 - v0.95\r\n- Ray tracing has been added, including flashlight shadows, reflections, ambient occlusion and bounce lighting. The launcher's simple mode has new RT Normal, RT High and RT Ultra presets, with RT Ultra recommended for the best quality. RT settings can also be adjusted in game \r\n- Some of the game's surfaces now have built in materials and reflections, like the sewer water and the hospital floors, with more coming in future updates\r\n- Volumetric fog: a moving mist that Harry and the monsters disturb as they walk through it, with light shafts from the flashlight. It's on by default for the \"Enhanced: Normal\" preset and up, however at normal it is just a layer on top of the original fog. Higher presets have World Visibility on, so in those it replaces the original fog. Dark areas where you use the flashlight have their own Volumetric Fog at Night setting, which is off by default. There's also a setting to prevent Harry from cutting through the fog if you prefer that look\r\n- World Visibility can now be set to a distance (80 to 320 m) as well as Off or Full. High presets and up use 160 m by default, which can see just as far and run slightly better than using full\r\n- The launcher's advanced options were updated with ray tracing, volumetric fog and world visibility (the ...",
+        "assets": [
+          {
+            "name": "SHPC-linux-x64.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SHPC-linux-x64.tar.gz",
+            "size": 29347902
+          },
+          {
+            "name": "SHPC-macos-arm64.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SHPC-macos-arm64.zip",
+            "size": 15565197
+          },
+          {
+            "name": "SHPC_rt-2026.12.19.7.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SHPC_rt-2026.12.19.7.zip",
+            "size": 46806468
+          },
+          {
+            "name": "SilentHill-android.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHill-android.apk",
+            "size": 16027811
+          },
+          {
+            "name": "SilentHill-ios-unsigned.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHill-ios-unsigned.ipa",
+            "size": 9510260
+          },
+          {
+            "name": "SilentHillUWP_0.1.51.0.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHillUWP_0.1.51.0.zip",
+            "size": 12785256
+          },
+          {
+            "name": "SilentHill_OGXbox.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/final-beta/SilentHill_OGXbox.zip",
+            "size": 2527353
+          }
+        ]
+      },
+      {
         "tag": "uwp-alpha-3",
         "name": "UWP Alpha 3 (Xbox Dev Mode / Windows)",
         "date": "2026-12-15T02:06:40Z",
@@ -25784,55 +25952,6 @@
             "name": "SilentHill-ios-unsigned_2026.12.19-f96409f22.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-f96409f22.ipa",
             "size": 9016854
-          }
-        ]
-      },
-      {
-        "tag": "realtime",
-        "name": "Realtime builds (every push)",
-        "date": "2026-10-25T07:20:45Z",
-        "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/realtime",
-        "notes": "Automatic builds of every push, for players who want changes as soon as they land instead of waiting for a release. This page always has just the newest build of each platform; older ones are under [Realtime history](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history).\n\nThese builds are not always tested before being pushed, but any issues will be fixed quickly! If you run into a problem, please use an older build linked above.\n\n**Newest Windows build: 2026.12.19.7** (`d05dc763b`, 2026-12-19 08:20:45 UTC)\n- Windows: [SHPC_rt-2026.12.19.7.zip](https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.7.zip): unzip into a folder and run `SilentHillPC_Launcher.exe` or `SilentHillPC.exe`. Put your `Silent Hill (USA).bin` in `gamedata/`.\n- Linux: `SHPC-linux-x64.tar.gz` · macOS: `SHPC-macos-arm64.zip` (newest `pc-port` builds)\n- iOS: `SilentHill-ios-unsigned.ipa` (newest `ios-port` build; sideload with Sideloadly or AltStore, which sign it for your device). To get every new build as an update, add this source in AltStore or SideStore: `https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json`\n- Android: `SilentHill-android.apk` (newest `android-port` build; installs over the released APK)\n- Web: https://sh1pc.com/play/\n\nTo follow these builds from the launcher instead: **Build Settings → Realtime updates**. It installs only the files that changed, and you can roll back to any of the last 30 Windows builds from the same menu. `CHANGELOG_REALTIME.md` lists what changed.\n\n## For online, please use the builds here: \nhttps://github.com/SlickAmogus/silenthill-online/releases/tag/realtime",
-        "assets": [
-          {
-            "name": "altstore-source.json",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/altstore-source.json",
-            "size": 1465
-          },
-          {
-            "name": "CHANGELOG_REALTIME.md",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/CHANGELOG_REALTIME.md",
-            "size": 33594
-          },
-          {
-            "name": "realtime.json",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/realtime.json",
-            "size": 981025
-          },
-          {
-            "name": "SHPC-linux-x64.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-linux-x64.tar.gz",
-            "size": 29347902
-          },
-          {
-            "name": "SHPC-macos-arm64.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC-macos-arm64.zip",
-            "size": 15565197
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.7.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SHPC_rt-2026.12.19.7.zip",
-            "size": 46806468
-          },
-          {
-            "name": "SilentHill-android.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-android.apk",
-            "size": 16027811
-          },
-          {
-            "name": "SilentHill-ios-unsigned.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime/SilentHill-ios-unsigned.ipa",
-            "size": 9510260
           }
         ]
       }
