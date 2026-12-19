@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:03:27Z",
+  "updatedAt": "2026-12-19T21:17:00Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -4060,105 +4060,105 @@
     "chupathingyce/chupathingyce": [
       {
         "tag": "nightly",
-        "name": "Chupathingy 0.9.3-nightly.202612180619",
-        "date": "2026-12-18T06:56:15Z",
+        "name": "Chupathingy 0.9.3-nightly.202612191821",
+        "date": "2026-12-19T19:01:11Z",
         "page": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/nightly",
-        "notes": "ChupathingyCE 0.9.3-nightly.202612180619: a nightly build of main (b6175e247b16a7bfc41e6856c411a0ac49db57cc), for testing. It updates itself from the nightly channel (Settings, Updates); releases are the stable builds.\n\nupdates.json lists every file with its SHA-256, and updates.json.sig signs it; SHA256SUMS lists the same, unsigned.\n\nChupathingy is free software under the GNU GPL, version 3 or later, and comes with no warranty. The source of this build: https://github.com/ChupathingyCE/chupathingyce/tree/b6175e247b16a7bfc41e6856c411a0ac49db57cc",
+        "notes": "ChupathingyCE 0.9.3-nightly.202612191821: a nightly build of main (7f159867952862017b227aea2581a8fb7e9f8f3a), for testing. It updates itself from the nightly channel (Settings, Updates); releases are the stable builds.\n\nupdates.json lists every file with its SHA-256, and updates.json.sig signs it; SHA256SUMS lists the same, unsigned.\n\nChupathingy is free software under the GNU GPL, version 3 or later, and comes with no warranty. The source of this build: https://github.com/ChupathingyCE/chupathingyce/tree/7f159867952862017b227aea2581a8fb7e9f8f3a",
         "assets": [
           {
             "name": "chupathingyce-android64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-android64-debug.zip",
-            "size": 48301568
+            "size": 48557241
           },
           {
             "name": "chupathingyce-android64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-android64-release.zip",
-            "size": 46744719
+            "size": 47008584
           },
           {
             "name": "chupathingyce-freebsd64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-freebsd64-debug.zip",
-            "size": 106413688
+            "size": 107087191
           },
           {
             "name": "chupathingyce-freebsd64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-freebsd64-release.zip",
-            "size": 109035400
+            "size": 109757887
           },
           {
             "name": "chupathingyce-linux-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux-debug.zip",
-            "size": 80966292
+            "size": 81554075
           },
           {
             "name": "chupathingyce-linux-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux-release.zip",
-            "size": 86144368
+            "size": 86801315
           },
           {
             "name": "chupathingyce-linux64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-debug.zip",
-            "size": 95795929
+            "size": 96417024
           },
           {
             "name": "chupathingyce-linux64-release.AppImage",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-release.AppImage",
-            "size": 43788792
+            "size": 43977208
           },
           {
             "name": "chupathingyce-linux64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-release.zip",
-            "size": 94477089
+            "size": 95073416
           },
           {
             "name": "chupathingyce-macos-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-macos-debug.zip",
-            "size": 49151497
+            "size": 49393582
           },
           {
             "name": "chupathingyce-macos-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-macos-release.zip",
-            "size": 49082241
+            "size": 49320467
           },
           {
             "name": "chupathingyce-server-linux-arm64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-arm64.zip",
-            "size": 24588891
+            "size": 24814341
           },
           {
             "name": "chupathingyce-server-linux-x64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-x64.zip",
-            "size": 24844331
+            "size": 25074485
           },
           {
             "name": "chupathingyce-server-linux-x86.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-x86.zip",
-            "size": 24630083
+            "size": 24864065
           },
           {
             "name": "chupathingyce-server-windows-x64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-windows-x64.zip",
-            "size": 24250211
+            "size": 24470631
           },
           {
             "name": "chupathingyce-windows-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows-debug.zip",
-            "size": 35666001
+            "size": 36030043
           },
           {
             "name": "chupathingyce-windows-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows-release.zip",
-            "size": 37405265
+            "size": 37787227
           },
           {
             "name": "chupathingyce-windows64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows64-debug.zip",
-            "size": 44796856
+            "size": 45167554
           },
           {
             "name": "chupathingyce-windows64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows64-release.zip",
-            "size": 44764600
+            "size": 45126594
           },
           {
             "name": "SHA256SUMS",
@@ -12488,79 +12488,79 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-19T07:13:21Z",
+        "date": "2026-12-19T17:22:25Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50457455314",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50515236871",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 13742342
+            "size": 13742826
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12668174
+            "size": 12668181
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23656694
+            "size": 23656652
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24163938
+            "size": 24164008
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2399797
+            "size": 2400225
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1046284
+            "size": 1046352
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3495129
+            "size": 3495183
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2435466
+            "size": 2435460
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4228546
+            "size": 4228904
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2254705
+            "size": 2254697
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20145059
+            "size": 20145270
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21419276
+            "size": 21419392
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1473051
+            "size": 1473088
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2317228
+            "size": 2317260
           },
           {
             "name": "isle-assets.zip",
@@ -12575,7 +12575,7 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3075852
+            "size": 3075988
           },
           {
             "name": "isle.cia",
@@ -12590,7 +12590,7 @@
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7212938
+            "size": 7213218
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
@@ -12600,12 +12600,12 @@
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2472064
+            "size": 2476968
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2696696
+            "size": 2698888
           }
         ]
       }
@@ -13319,36 +13319,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-19-cee2e674d352cbc8d640ad77398adffae0a5d5cd",
-        "name": "Pre-release-GR2port-2026-12-19-cee2e674d",
-        "date": "2026-12-19T10:51:25Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-19-cee2e674d352cbc8d640ad77398adffae0a5d5cd",
-        "notes": "Commit: [cee2e674d352cbc8d640ad77398adffae0a5d5cd](https://github.com/junminlee2004/GR2port/commit/cee2e674d352cbc8d640ad77398adffae0a5d5cd)",
+        "tag": "Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487",
+        "name": "Pre-release-GR2port-2026-12-19-06b9de96c",
+        "date": "2026-12-19T20:06:00Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487",
+        "notes": "Commit: [06b9de96c34d2fe34c5657bbbd73c95c4fcd5487](https://github.com/junminlee2004/GR2port/commit/06b9de96c34d2fe34c5657bbbd73c95c4fcd5487)",
         "assets": [
           {
-            "name": "GR2port.build.cee2e674.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-cee2e674d352cbc8d640ad77398adffae0a5d5cd/GR2port.build.cee2e674.Android.zip",
-            "size": 104685200
+            "name": "GR2port.build.06b9de96.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487/GR2port.build.06b9de96.Android.zip",
+            "size": 99908301
           },
           {
-            "name": "GR2port.build.cee2e674.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-cee2e674d352cbc8d640ad77398adffae0a5d5cd/GR2port.build.cee2e674.Linux.ARM64.zip",
-            "size": 69633756
+            "name": "GR2port.build.06b9de96.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487/GR2port.build.06b9de96.Linux.ARM64.zip",
+            "size": 69630917
           },
           {
-            "name": "GR2port.build.cee2e674.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-cee2e674d352cbc8d640ad77398adffae0a5d5cd/GR2port.build.cee2e674.Linux.zip",
-            "size": 102223249
+            "name": "GR2port.build.06b9de96.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487/GR2port.build.06b9de96.Linux.zip",
+            "size": 102199509
           },
           {
-            "name": "GR2port.build.cee2e674.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-cee2e674d352cbc8d640ad77398adffae0a5d5cd/GR2port.build.cee2e674.macOS.zip",
-            "size": 75094378
+            "name": "GR2port.build.06b9de96.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487/GR2port.build.06b9de96.macOS.zip",
+            "size": 75093693
           },
           {
-            "name": "GR2port.build.cee2e674.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-cee2e674d352cbc8d640ad77398adffae0a5d5cd/GR2port.build.cee2e674.Windows.zip",
-            "size": 141178572
+            "name": "GR2port.build.06b9de96.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487/GR2port.build.06b9de96.Windows.zip",
+            "size": 141179072
           }
         ]
       },
@@ -19080,6 +19080,65 @@
     ],
     "nsmbu-recomp/nsmbu-recomp": [
       {
+        "tag": "v0.16.1",
+        "name": "v0.16.1",
+        "date": "2026-12-19T20:48:18Z",
+        "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.16.1",
+        "notes": "## Changelog\n\nThe GamePad world map keeps its HUD and course pane in 1 Player, the GamePad window starts shown, Boost Mode A opens the course on the TV, the game asks which controller to use, Boost Mode touch works when the GamePad is not player 1, Windows setup can get the compiler when the secure connection check fails (#142), and setup can unpack the compiler when a leftover compiler folder is locked (#143).\nSprites, backgrounds, and menus stay correct after a pipe exit, a level finish, death, or a return to the world map on phones with low memory (#137).\n\n### Changed\n\n- **Controller choice.**\n  **Settings → Controls** no longer asks each player for a controller type.\n  The boot cards **Which controller will you play with?** choose **1 Player** with the Wii U GamePad, or **1-5 Players** with a Wii Remote or a Wii U Pro Controller.\n  The disc picks Remote or Pro.\n  In multiplayer the GamePad is Boost Mode and does not control Mario.\n  Pause **Change Controller** follows that same choice.\n  When the game asks you to pick up the Wii Remote or Wii U Pro Controller, the switch finishes once that controller is connected.\n\n- **GamePad window.**\n  The GamePad window starts shown for **1 Player** and for **1-5 Players**.\n  In **1-5 Players** the GamePad is Boost Mode, so that picture stays on.\n\n### Fixed\n\n- **Garbage or missing graphics after a scene change (#137).**\n  On a phone with low memory, sprites could turn black or show noise.\n  Backgrounds and menu panels could go blank.\n  This could happen after a pipe exit, a level finish, or a return to the world map.\n  The game now reloads each picture when it needs it again.\n\n- **Boost Mode touch.**\n  A click or touch on the GamePad picture now reaches the game when the GamePad is not player 1.\n  Pause **Continue** can close from that picture.\n  After **Change Controller**, the GamePad picture still takes that touch.\n\n- **GamePad map HUD and course pane.**\n  In **1 Player**, the world map hid Menu, Map View, and Items until Minus.\n  **A** on a course node then skipped the parchment pane and started the course.\n  In **1-5 Players**, **A** opened Map View on the GamePad while the TV stayed on the map.\n  The **1 Player** GamePad map now keeps that HUD, and **A** opens the course pane.\n  In **1-5 Players**, **A** opens the course pane on the TV.\n  Pause **Change Controller** still finishes when the pickup prompt sees the Wii Remote or Pro Controller.\n\n- **Windows setup compiler download (#142).**\n  Setup stopped when it could not check the certificate for the compiler download.\n  On Windows, setup now downloads with Windows curl when that check fails.\n  If the download is interrupted, setup retries and continues from where it stopped.\n  If setup still cannot download the compiler, put the file in the NSMBU folder and run setup again.\n  Setup checks the file and uses it.\n\n- **Windows setup compiler unpack (#143).**\n  Setup could stop with a permission error while it unpacked the compiler.\n  A leftover compiler folder from an earlier try could stay locked, and setup then failed.\n  Setup now retries that unpack.\n  If the folder stays locked, setup names the folder and asks you to close programs that use it, then run setup again.\n  The downloaded compiler zip stays in place, so the next run does not download it again.",
+        "assets": [
+          {
+            "name": "NSMBU-v0.16.1-android-arm64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.1/NSMBU-v0.16.1-android-arm64.apk",
+            "size": 138504066
+          },
+          {
+            "name": "NSMBU-v0.16.1-android-x86_64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.1/NSMBU-v0.16.1-android-x86_64.apk",
+            "size": 141487891
+          },
+          {
+            "name": "NSMBU-v0.16.1-linux-aarch64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.1/NSMBU-v0.16.1-linux-aarch64.AppImage",
+            "size": 35699208
+          },
+          {
+            "name": "NSMBU-v0.16.1-linux-aarch64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.1/NSMBU-v0.16.1-linux-aarch64.zip",
+            "size": 47346813
+          },
+          {
+            "name": "NSMBU-v0.16.1-linux-x86_64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.1/NSMBU-v0.16.1-linux-x86_64.AppImage",
+            "size": 35744248
+          },
+          {
+            "name": "NSMBU-v0.16.1-linux-x86_64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.1/NSMBU-v0.16.1-linux-x86_64.zip",
+            "size": 47112671
+          },
+          {
+            "name": "NSMBU-v0.16.1-macos-arm64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.1/NSMBU-v0.16.1-macos-arm64.zip",
+            "size": 5832155
+          },
+          {
+            "name": "NSMBU-v0.16.1-windows-arm64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.1/NSMBU-v0.16.1-windows-arm64.zip",
+            "size": 21737500
+          },
+          {
+            "name": "NSMBU-v0.16.1-windows-x86_64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.1/NSMBU-v0.16.1-windows-x86_64.zip",
+            "size": 23098961
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.16.1/SHA256SUMS.txt",
+            "size": 890
+          }
+        ]
+      },
+      {
         "tag": "issue-137-2",
         "name": "Test build issue-137-2 (3634bdd, 2026-12-18)",
         "date": "2026-12-18T02:54:18Z",
@@ -19326,60 +19385,6 @@
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.15.1/SHA256SUMS.txt",
             "size": 890
-          }
-        ]
-      },
-      {
-        "tag": "v0.15.0",
-        "name": "v0.15.0",
-        "date": "2026-12-15T18:17:32Z",
-        "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.15.0",
-        "notes": "## Changelog\n\nOn Windows and Linux, Settings can send the TV window as HDR.\nCheats can put a rideable Yoshi next to player 1, Settings lets the game show through, and the Lives buttons change the number in a level.\nNoclip leaves the characters on the title screen, and Map View closes again from L or B.\nOn Android, Play starts the game after setup (#134, #135).\n\n### New\n\n- **HDR output.**\n  On Windows and Linux, **Settings → Graphics → HDR output** can send the TV window as HDR.\n  The control stays off until you turn it on.\n\n- **Spawn a Yoshi next to player 1.**\n  **Settings → Cheats** has a Spawn section with a **Yoshi by player 1** button.\n  It puts a rideable Yoshi beside player 1 in the course you are in.\n\n### Changed\n\n- **`--save` picks the Mario save file for `--open`.**\n  Use `--save 2` or `--save 3` instead of `1-1:2` on `--open`.\n  `--save` alone is save file 1.\n  Save data still comes from `nsmbu/save` or `NSMBU_SAVE_DIR`.\n\n- **Settings lets the game show through.**\n  The settings window is a little transparent.\n  Labels stay solid.\n  A confirm window or a drop-down list stays darker so you can read it.\n\n### Fixed\n\n- **Noclip leaves the title characters on screen.**\n  With Noclip on, the title screen showed the hill and the tree.\n  Mario, Luigi, and the Toads never ran in.\n  Noclip now waits until a course, so that intro plays.\n\n- **Map View closes again from L or B.**\n  On the world map, the Map View line asks for L.\n  After opening it, that button could stop working on keyboard or a Pro-style pad.\n  The zoom could drift on its own, keep the scroll sound going, and leave you stuck even with Posts on screen.\n  Press L or B again to leave the zoom, or A when the game shows **Hide Posts**.\n\n- **Play starts the game on Android (#134, #135).**\n  After setup, **Play** closed the app.\n  The app icon did the same.\n  The game screen asked for the app before Android had finished opening it.\n  **Play** and the icon now open the game.\n\n- **Lives buttons change the number in a level.**\n  The number on screen reads the course's own life count.\n  The buttons changed a different copy, so the number stayed put.\n  They now change the number you see.",
-        "assets": [
-          {
-            "name": "NSMBU-v0.15.0-android-arm64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.15.0/NSMBU-v0.15.0-android-arm64.apk",
-            "size": 138370174
-          },
-          {
-            "name": "NSMBU-v0.15.0-android-x86_64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.15.0/NSMBU-v0.15.0-android-x86_64.apk",
-            "size": 141361055
-          },
-          {
-            "name": "NSMBU-v0.15.0-linux-aarch64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.15.0/NSMBU-v0.15.0-linux-aarch64.AppImage",
-            "size": 35170824
-          },
-          {
-            "name": "NSMBU-v0.15.0-linux-aarch64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.15.0/NSMBU-v0.15.0-linux-aarch64.zip",
-            "size": 46647785
-          },
-          {
-            "name": "NSMBU-v0.15.0-linux-x86_64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.15.0/NSMBU-v0.15.0-linux-x86_64.AppImage",
-            "size": 35215864
-          },
-          {
-            "name": "NSMBU-v0.15.0-linux-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.15.0/NSMBU-v0.15.0-linux-x86_64.zip",
-            "size": 46428849
-          },
-          {
-            "name": "NSMBU-v0.15.0-windows-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.15.0/NSMBU-v0.15.0-windows-arm64.zip",
-            "size": 21616732
-          },
-          {
-            "name": "NSMBU-v0.15.0-windows-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.15.0/NSMBU-v0.15.0-windows-x86_64.zip",
-            "size": 22979413
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.15.0/SHA256SUMS.txt",
-            "size": 794
           }
         ]
       }
@@ -20244,6 +20249,235 @@
     ],
     "opend2k/opend2k": [
       {
+        "tag": "v0.0.7",
+        "name": "OpenD2K 0.0.7",
+        "date": "2026-12-19T20:13:57Z",
+        "page": "https://github.com/OpenD2K/opend2k/releases/tag/v0.0.7",
+        "notes": "**OpenD2K 0.0.7** brings a **map editor**: open the original maps, paint, use symmetry, write mission events, Test\nand Share. Your own **AI assistant** can build maps and missions with you through MCP. There is also a **map\ngenerator**, **huge maps** up to 255 x 255 (Experimental up to 1024 x 1024), optional **fog of war**, **new Atreides,\nOrdos and Harkonnen barracks**, the **OpenD2K Launcher** with one-click updates, and **macOS builds signed and\nnotarised by Apple**. Many of these came from your requests: thank you!\n\nAlready running 0.0.6? Download the new build or the new OpenD2K Launcher (see Downloads). Your settings, saves and\nart packs stay, and from now on art pack updates download only the files that changed. Everybody in a network game\nneeds 0.0.7.\n\n**You need your own copy of Dune 2000** (the original CD, an installed game, or an installer you already have).\nOpenD2K contains no original game files and sets the data up for you.\n\nChat with us on **[Discord](https://discord.opend2k.com)**.\n\n**iPhone, iPad and Apple TV through TestFlight.** Install Apple's free TestFlight app, then open\n**https://testflight.apple.com/join/tsKcZGvK** on your device. No sideloading and no re-signing every 7 days.\n\n## What's new in 0.0.7\n\n### Map editor\n- **Map editor** (Map editor on the Enhanced main menu; Load mission → Community in Original menus). Open any map,\n  the originals too (they open as your own copy and are never changed). Paint sand, rock and dunes with the borders\n  put in for you, spice, cliffs and single tiles; place start positions, worm spots, spice blooms and, in missions,\n  units and buildings for each side. Undo and redo, copy and paste (also between maps, with a Copies tab and named\n  stamps), and **symmetric painting** (left-right, top-bottom, both, half turn) for fair maps.\n- **New map** from 32 to 1024 per side, **Resize**, and **Open** for every map the game knows, with search and preview.\n- **Check map** lists errors and warnings and jumps to them; **Test** plays the map at once and brings you back where\n  you were. **Share** tells you whether a map can be shared and exports it; in a multiplayer lobby shareable user maps\n  are sent automatically. Maps up to 128 x 128 also open in Dune 2000 and D2kEditor.\n- **Mission events**: a Mission tab shows a mission's events as readable rules (\"When the game time reaches 5:00:\n  show the message ...\") and lets you add, change, reorder and delete them: reinforcements, starport deliveries,\n  messages in all 8 languages, win and lose, timers, allegiance changes and more. Missions made with the community\n  patch keep all their events. Thanks to D2kEditor (jkoncick) and the community patch (FunkyFr3sh and contributors)\n  for the facts about each event.\n- **Decorations** tool: place, move, turn and remove wrecks, bones and ruins as one object.\n- **Start kits** (Skirmish, lobby and the editor): MCV + army, Outpost, Base or Full base, with a separate army size.\n\n### Build maps and missions with your AI assistant\n- **AI assistant for the editor** (the owner's idea): your own AI assistant (Claude, ChatGPT or any app that speaks\n  MCP) can build maps, generated terrain and missions for you. Ask in plain words, for example \"a mission where\n  Harkonnen fight the Emperor, who gets waves of Sardaukar\", and it paints the terrain and spice, places starts, bases\n  and units, writes the mission rules (reinforcements, repeating waves, messages in all 8 languages, win and lose),\n  checks the map and saves it as your user map. You watch every step appear in the editor, Ctrl+Z undoes any of\n  them, and it can start a Test game.\n- Off by default; only this computer can connect (Editor → AI assistant, switch it on and give the assistant the\n  code). The original game's maps and missions are never sent to the assistant, and it only gets plain colour\n  previews, not the game's graphics.\n\n### Map generator and huge maps\n- **Map generator** (Generate in the editor): new maps from a size, a seed a...",
+        "assets": [
+          {
+            "name": "artpack-manifest.json",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/artpack-manifest.json",
+            "size": 7111
+          },
+          {
+            "name": "OpenD2K-0.0.7-android.apk",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-android.apk",
+            "size": 136671293
+          },
+          {
+            "name": "OpenD2K-0.0.7-android.apk.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-android.apk.sha256",
+            "size": 92
+          },
+          {
+            "name": "OpenD2K-0.0.7-ios-unsigned.ipa",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-ios-unsigned.ipa",
+            "size": 95911580
+          },
+          {
+            "name": "OpenD2K-0.0.7-ios-unsigned.ipa.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-ios-unsigned.ipa.sha256",
+            "size": 97
+          },
+          {
+            "name": "OpenD2K-0.0.7-linux-x86_64.tar.gz",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-linux-x86_64.tar.gz",
+            "size": 98255442
+          },
+          {
+            "name": "OpenD2K-0.0.7-linux-x86_64.tar.gz.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-linux-x86_64.tar.gz.files",
+            "size": 90683
+          },
+          {
+            "name": "OpenD2K-0.0.7-linux-x86_64.tar.gz.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-linux-x86_64.tar.gz.sha256",
+            "size": 100
+          },
+          {
+            "name": "OpenD2K-0.0.7-macos-universal.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-macos-universal.zip",
+            "size": 105631994
+          },
+          {
+            "name": "OpenD2K-0.0.7-macos-universal.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-macos-universal.zip.files",
+            "size": 122009
+          },
+          {
+            "name": "OpenD2K-0.0.7-macos-universal.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-macos-universal.zip.sha256",
+            "size": 100
+          },
+          {
+            "name": "OpenD2K-0.0.7-windows-x64.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-windows-x64.zip",
+            "size": 94176841
+          },
+          {
+            "name": "OpenD2K-0.0.7-windows-x64.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-windows-x64.zip.files",
+            "size": 94451
+          },
+          {
+            "name": "OpenD2K-0.0.7-windows-x64.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-0.0.7-windows-x64.zip.sha256",
+            "size": 96
+          },
+          {
+            "name": "OpenD2K-ground-clutter-pack-0.0.7.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-ground-clutter-pack-0.0.7.zip",
+            "size": 5476476
+          },
+          {
+            "name": "OpenD2K-ground-clutter-pack-0.0.7.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-ground-clutter-pack-0.0.7.zip.files",
+            "size": 8531
+          },
+          {
+            "name": "OpenD2K-ground-clutter-pack-0.0.7.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-ground-clutter-pack-0.0.7.zip.sha256",
+            "size": 104
+          },
+          {
+            "name": "OpenD2K-photo-terrain-pack-0.0.7.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-photo-terrain-pack-0.0.7.zip",
+            "size": 78300685
+          },
+          {
+            "name": "OpenD2K-photo-terrain-pack-0.0.7.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-photo-terrain-pack-0.0.7.zip.files",
+            "size": 2959
+          },
+          {
+            "name": "OpenD2K-photo-terrain-pack-0.0.7.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-photo-terrain-pack-0.0.7.zip.sha256",
+            "size": 103
+          },
+          {
+            "name": "OpenD2K-previous-models-pack-0.0.7.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-previous-models-pack-0.0.7.zip",
+            "size": 116818773
+          },
+          {
+            "name": "OpenD2K-previous-models-pack-0.0.7.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-previous-models-pack-0.0.7.zip.files",
+            "size": 5837
+          },
+          {
+            "name": "OpenD2K-previous-models-pack-0.0.7.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-previous-models-pack-0.0.7.zip.sha256",
+            "size": 105
+          },
+          {
+            "name": "OpenD2K-redesign-pack-0.0.7.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-redesign-pack-0.0.7.zip",
+            "size": 628899827
+          },
+          {
+            "name": "OpenD2K-redesign-pack-0.0.7.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-redesign-pack-0.0.7.zip.files",
+            "size": 1057486
+          },
+          {
+            "name": "OpenD2K-redesign-pack-0.0.7.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-redesign-pack-0.0.7.zip.sha256",
+            "size": 98
+          },
+          {
+            "name": "OpenD2K-reimagined-models-pack-0.0.7.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-reimagined-models-pack-0.0.7.zip",
+            "size": 604155972
+          },
+          {
+            "name": "OpenD2K-reimagined-models-pack-0.0.7.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-reimagined-models-pack-0.0.7.zip.files",
+            "size": 25286
+          },
+          {
+            "name": "OpenD2K-reimagined-models-pack-0.0.7.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-reimagined-models-pack-0.0.7.zip.sha256",
+            "size": 107
+          },
+          {
+            "name": "OpenD2K-ru-ai-voices-pack-0.0.7.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-ru-ai-voices-pack-0.0.7.zip",
+            "size": 4373662
+          },
+          {
+            "name": "OpenD2K-ru-ai-voices-pack-0.0.7.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-ru-ai-voices-pack-0.0.7.zip.files",
+            "size": 27945
+          },
+          {
+            "name": "OpenD2K-ru-ai-voices-pack-0.0.7.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-ru-ai-voices-pack-0.0.7.zip.sha256",
+            "size": 102
+          },
+          {
+            "name": "OpenD2K-uk-ai-voices-pack-0.0.7.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-uk-ai-voices-pack-0.0.7.zip",
+            "size": 3875603
+          },
+          {
+            "name": "OpenD2K-uk-ai-voices-pack-0.0.7.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-uk-ai-voices-pack-0.0.7.zip.files",
+            "size": 27731
+          },
+          {
+            "name": "OpenD2K-uk-ai-voices-pack-0.0.7.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-uk-ai-voices-pack-0.0.7.zip.sha256",
+            "size": 102
+          },
+          {
+            "name": "OpenD2K-zh-ai-voices-pack-0.0.7.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-zh-ai-voices-pack-0.0.7.zip",
+            "size": 3538403
+          },
+          {
+            "name": "OpenD2K-zh-ai-voices-pack-0.0.7.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-zh-ai-voices-pack-0.0.7.zip.files",
+            "size": 27702
+          },
+          {
+            "name": "OpenD2K-zh-ai-voices-pack-0.0.7.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2K-zh-ai-voices-pack-0.0.7.zip.sha256",
+            "size": 102
+          },
+          {
+            "name": "OpenD2KLauncher-0.0.7-linux-x86_64.tar.gz",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2KLauncher-0.0.7-linux-x86_64.tar.gz",
+            "size": 2766973
+          },
+          {
+            "name": "OpenD2KLauncher-0.0.7-linux-x86_64.tar.gz.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2KLauncher-0.0.7-linux-x86_64.tar.gz.sha256",
+            "size": 108
+          },
+          {
+            "name": "OpenD2KLauncher-0.0.7-macos-universal.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2KLauncher-0.0.7-macos-universal.zip",
+            "size": 5341782
+          },
+          {
+            "name": "OpenD2KLauncher-0.0.7-macos-universal.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2KLauncher-0.0.7-macos-universal.zip.sha256",
+            "size": 108
+          },
+          {
+            "name": "OpenD2KLauncher-0.0.7-windows-x64.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2KLauncher-0.0.7-windows-x64.zip",
+            "size": 2284214
+          },
+          {
+            "name": "OpenD2KLauncher-0.0.7-windows-x64.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.7/OpenD2KLauncher-0.0.7-windows-x64.zip.sha256",
+            "size": 104
+          }
+        ]
+      },
+      {
         "tag": "v0.0.6",
         "name": "OpenD2K 0.0.6",
         "date": "2026-12-13T14:44:46Z",
@@ -20529,120 +20763,6 @@
           {
             "name": "OpenD2K-0.0.6-test1-windows-x64.zip.sha256",
             "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test1/OpenD2K-0.0.6-test1-windows-x64.zip.sha256",
-            "size": 102
-          }
-        ]
-      },
-      {
-        "tag": "v0.0.5",
-        "name": "OpenD2K 0.0.5",
-        "date": "2026-12-05T19:54:15Z",
-        "page": "https://github.com/OpenD2K/opend2k/releases/tag/v0.0.5",
-        "notes": "**Updated on 2026-12-05:** the Windows, Linux and Android packages were rebuilt to include the Emperor campaign\n(its maps were missing on Windows / Linux, and Android had no Emperor campaign at all; #65, thanks erenard and\nakiamuradev). Downloaded one of those before? Please download it again.\n\n**OpenD2K 0.0.5** brings a smarter optional **Modern AI** that attacks with its whole army at once, **new barracks**\nfor the Atreides, Harkonnen and Ordos in 3D and Enhanced 2D, a **tilting 3D camera**, **options in tabs** with a\ndescription and a short clip for every option, **auto save**, **cursor size**, new selection shortcuts, and many\nfixes, including **AMD graphics on Windows**. Several changes are code contributions from the community: thank you!\n\nAlready running 0.0.4? Download the new build for your platform. Your settings, saves and art pack stay; the game\noffers the new art packs in Options → Art pack.\n\n**You need your own game data**: the free *Dune 2000 Gruntmods Edition* installer from\n[gruntmods.com](https://gruntmods.com). OpenD2K contains no original game files.\n\nChat with us on **[Discord](https://discord.opend2k.com)**.\n\n## What's new in 0.0.5\n\n### AI: Modern (optional)\n- The original computer player sends its army in a trickle of one to three units. With **AI: Modern** each wave\n  gathers in rows at its base (infantry in front, then light and heavy tanks, rocket and siege tanks at the back),\n  marches together to a spot near your base just outside your turrets, waits until every unit has arrived, and then\n  attacks all at once. Waves are 15 / 30 / 50 units on Easy / Normal / Hard (fewer if the AI cannot field that many).\n- Every move is an attack-move: the army fights whatever it meets on the way. Each wave decides at random whether it\n  hunts your harvesters or walks past them.\n- It plays smart: if you park a stronger army at its gathering spot, it picks another spot (or waits at home), and a\n  wave that runs into a much stronger army falls back and regroups, sending its damaged vehicles to the repair\n  pad first. Once the wave reaches your base, every unit joins the attack.\n- Base building and economy stay the original AI. Skirmish and multiplayer lobby row **AI**, Options → Game rules →\n  **AI (new games)** for campaigns. **Off by default**: the original AI is unchanged.\n\n### New barracks\n- **Atreides, Harkonnen and Ordos barracks rebuilt from scratch** as sculptures of the house animal, in 3D\n  (Reimagined) and Enhanced 2D: the Atreides white eagle with spread wings, the Harkonnen ram's skull with glowing\n  horns that snorts steam when a soldier is ready, and the Ordos golden serpent on a teal enamel hall.\n- They come alive: glowing eyes, waving flags in your house colour, braziers and lamps at night, and their own\n  **damaged** look below half health. Soldiers are seen walking out of the door in Enhanced 2D. Barracks are no\n  longer welded together with sparks when built, just dust.\n- The Atreides barracks is new and still open to fine-tuning: tell us on Discord what you'd change. The Emperor's own\n  lion barracks is in the works; until then the Sardaukar use the Harkonnen barracks, as before.\n\n### 3D and graphics\n- **Tilt with zoom** (3D, on in the 3D presets): zoomed out, the camera looks down steeply; zooming in lowers it\n  towards the horizon. Your own tilt still works on top, and Home resets it.\n- **Health bars: Damaged** now shows the bar on every damaged unit *and* building; the old buildings-only choice is\n  called **Buildings**.\n- **PS1 disc 3D models as on the PlayStation** (we reverse engineered the PS1 game): the house colour is the PS1's\n  glow on the shaded sides (with the PS1's own colours for every house), buildings stand where the PS1 puts them, the\n  PS1 walls are in and join the turrets, and the art pack's lamps and glow no longer appear on them.\n- **3D: anti-air rockets and their blasts reach the aircraft** instead of hitting the ground under them.\n\n### Options and controls\n- **Options in...",
-        "assets": [
-          {
-            "name": "artpack-manifest.json",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/artpack-manifest.json",
-            "size": 3021
-          },
-          {
-            "name": "OpenD2K-0.0.5-android.apk",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-0.0.5-android.apk",
-            "size": 105245332
-          },
-          {
-            "name": "OpenD2K-0.0.5-android.apk.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-0.0.5-android.apk.sha256",
-            "size": 92
-          },
-          {
-            "name": "OpenD2K-0.0.5-ios-unsigned.ipa",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-0.0.5-ios-unsigned.ipa",
-            "size": 82916565
-          },
-          {
-            "name": "OpenD2K-0.0.5-ios-unsigned.ipa.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-0.0.5-ios-unsigned.ipa.sha256",
-            "size": 97
-          },
-          {
-            "name": "OpenD2K-0.0.5-linux-x86_64.tar.gz",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-0.0.5-linux-x86_64.tar.gz",
-            "size": 79212538
-          },
-          {
-            "name": "OpenD2K-0.0.5-linux-x86_64.tar.gz.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-0.0.5-linux-x86_64.tar.gz.sha256",
-            "size": 100
-          },
-          {
-            "name": "OpenD2K-0.0.5-macos-universal.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-0.0.5-macos-universal.zip",
-            "size": 90017710
-          },
-          {
-            "name": "OpenD2K-0.0.5-macos-universal.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-0.0.5-macos-universal.zip.sha256",
-            "size": 100
-          },
-          {
-            "name": "OpenD2K-0.0.5-windows-x64.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-0.0.5-windows-x64.zip",
-            "size": 84422699
-          },
-          {
-            "name": "OpenD2K-0.0.5-windows-x64.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-0.0.5-windows-x64.zip.sha256",
-            "size": 96
-          },
-          {
-            "name": "OpenD2K-ground-clutter-pack-0.0.5.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-ground-clutter-pack-0.0.5.zip",
-            "size": 5476474
-          },
-          {
-            "name": "OpenD2K-ground-clutter-pack-0.0.5.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-ground-clutter-pack-0.0.5.zip.sha256",
-            "size": 104
-          },
-          {
-            "name": "OpenD2K-photo-terrain-pack-0.0.5.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-photo-terrain-pack-0.0.5.zip",
-            "size": 78300685
-          },
-          {
-            "name": "OpenD2K-photo-terrain-pack-0.0.5.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-photo-terrain-pack-0.0.5.zip.sha256",
-            "size": 103
-          },
-          {
-            "name": "OpenD2K-redesign-pack-0.0.5.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-redesign-pack-0.0.5.zip",
-            "size": 607279252
-          },
-          {
-            "name": "OpenD2K-redesign-pack-0.0.5.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-redesign-pack-0.0.5.zip.sha256",
-            "size": 98
-          },
-          {
-            "name": "OpenD2K-reimagined-models-pack-0.0.5.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-reimagined-models-pack-0.0.5.zip",
-            "size": 414210048
-          },
-          {
-            "name": "OpenD2K-reimagined-models-pack-0.0.5.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-reimagined-models-pack-0.0.5.zip.sha256",
-            "size": 107
-          },
-          {
-            "name": "OpenD2K-ru-ai-voices-pack-0.0.5.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-ru-ai-voices-pack-0.0.5.zip",
-            "size": 4373633
-          },
-          {
-            "name": "OpenD2K-ru-ai-voices-pack-0.0.5.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.5/OpenD2K-ru-ai-voices-pack-0.0.5.zip.sha256",
             "size": 102
           }
         ]
@@ -21496,7 +21616,7 @@
         "name": "OpenMW 0.52.0 RC4",
         "date": "2026-12-19T09:18:03Z",
         "page": "https://github.com/OpenMW/openmw/releases/tag/openmw-52-rc4",
-        "notes": "This is the fourth round of release candidate (RC) builds of the upcoming 0.52.0 stable release, available for wider testing. Preliminary changes vs. the 0.51.0 stable release are listed in the description of the [first](https://github.com/OpenMW/openmw/releases/tag/openmw-52-rc1) RC round; further changes may occur in subsequent RC rounds and in the full release.\r\n\r\nFlatpak (Linux): TBA\r\n\r\nRead the announcement blog post [here](https://openmw.org/2026/openmw-0-52-0-is-now-in-rc-phase/).\r\n\r\n**Known Issues**\r\n\r\n* On macOS, launching OpenMW from OpenMW-CS requires `OpenMW.app` and `OpenMW-CS.app` to be siblings.\r\n* \\[[\\#8233](https://gitlab.com/OpenMW/openmw/-/issues/8233)\\] Hardware antialiasing may cause driver timeouts on AMD GPUs of the RX 6000 and 7000 series; this is a driver bug AMD has yet to address\r\n* \\[[\\#8255](https://gitlab.com/OpenMW/openmw/-/issues/8255)\\] On Intel GPUs, the game may freeze visually while still responding to input. This is a driver bug; as a workaround, you may need to install an older version of the driver\r\n* [[QTBUG-150017](https://qt-project.atlassian.net/browse/QTBUG-150017)] **macOS:** Qt tools don't use the native design because of a style change workaround applied to avoid this yet-to-be-patched Qt issue\r\n\r\n\r\n**Changes since RC3**\r\n\r\n-  [[#9468](https://gitlab.com/OpenMW/openmw/-/issues/9468)] Addressed various incompatibilities on platforms that use an unsigned representation of the `char` type\r\n-  [[#9523](https://gitlab.com/OpenMW/openmw/-/issues/9523)] **OpenMW-Lua:** Dynamic records created by menu scripts are expired when a new game starts to avoid crashes\r\n-  [[#9538](https://gitlab.com/OpenMW/openmw/-/issues/9538)] Magic glow application no longer unnecessarily fills up texture slots which would lead to rendering issues when the limit is reached\r\n-  [[#9544](https://gitlab.com/OpenMW/openmw/-/issues/9544)] **OpenMW-Lua:** Weather record pointers are preserved when a new game starts to avoid crashes\r\n-  [[#9545](https://gitlab.com/OpenMW/openmw/-/issues/9545)] **OpenMW-Lua:** `ui.setCursor` no longer accepts non-cursor arguments to avoid crashes",
+        "notes": "This is the fourth round of release candidate (RC) builds of the upcoming 0.52.0 stable release, available for wider testing. Preliminary changes vs. the 0.51.0 stable release are listed in the description of the [first](https://github.com/OpenMW/openmw/releases/tag/openmw-52-rc1) RC round; further changes may occur in subsequent RC rounds and in the full release.\r\n\r\n[Flatpak (Linux)](https://flathub.org/beta-repo/appstream/org.openmw.OpenMW.flatpakref)\r\n\r\nRead the announcement blog post [here](https://openmw.org/2026/openmw-0-52-0-is-now-in-rc-phase/).\r\n\r\n**Known Issues**\r\n\r\n* On macOS, launching OpenMW from OpenMW-CS requires `OpenMW.app` and `OpenMW-CS.app` to be siblings.\r\n* \\[[\\#8233](https://gitlab.com/OpenMW/openmw/-/issues/8233)\\] Hardware antialiasing may cause driver timeouts on AMD GPUs of the RX 6000 and 7000 series; this is a driver bug AMD has yet to address\r\n* \\[[\\#8255](https://gitlab.com/OpenMW/openmw/-/issues/8255)\\] On Intel GPUs, the game may freeze visually while still responding to input. This is a driver bug; as a workaround, you may need to install an older version of the driver\r\n* [[QTBUG-150017](https://qt-project.atlassian.net/browse/QTBUG-150017)] **macOS:** Qt tools don't use the native design because of a style change workaround applied to avoid this yet-to-be-patched Qt issue\r\n\r\n\r\n**Changes since RC3**\r\n\r\n-  [[#9468](https://gitlab.com/OpenMW/openmw/-/issues/9468)] Addressed various incompatibilities on platforms that use an unsigned representation of the `char` type\r\n-  [[#9523](https://gitlab.com/OpenMW/openmw/-/issues/9523)] **OpenMW-Lua:** Dynamic records created by menu scripts are expired when a new game starts to avoid crashes\r\n-  [[#9538](https://gitlab.com/OpenMW/openmw/-/issues/9538)] Magic glow application no longer unnecessarily fills up texture slots which would lead to rendering issues when the limit is reached\r\n-  [[#9544](https://gitlab.com/OpenMW/openmw/-/issues/9544)] **OpenMW-Lua:** Weather record pointers are preserved when a new game starts to avoid crashes\r\n-  [[#9545](https://gitlab.com/OpenMW/openmw/-/issues/9545)] **OpenMW-Lua:** `ui.setCursor` no longer accepts non-cursor arguments to avoid crashes",
         "assets": [
           {
             "name": "OpenMW-0.52.0-RC4-Linux-x86_64.tar.xz",
@@ -29197,6 +29317,20 @@
     ],
     "tmcleroy/cps2recomp": [
       {
+        "tag": "test-2026-12-19-windows",
+        "name": "Test build 2026-12-19 (Windows): online joins that drop",
+        "date": "2026-12-19T18:48:36Z",
+        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/test-2026-12-19-windows",
+        "notes": "A test build for Windows: version 2.7.0 plus one fix for online play ([#820](https://github.com/tmcleroy/cps2recomp/pull/820)), and nothing else new. It plays online with the normal 2.7.0, and no launcher offers it as an update.\n\n**What to try:** inviting each other, several times, with each player hosting. The fix is for joins that drop just after the two find each other (\"Lost the connection to the host\", or the host back to waiting). Both players need this build for the fix to count.\n\n**To install:** close the launcher and the games, then unpack the zip over your copy (or into a new folder).\n\n**If a join still fails:** please send the log from **both** players. It now says which way each side was heard.",
+        "assets": [
+          {
+            "name": "CPS2Recomp-windows-x64.zip",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/test-2026-12-19-windows/CPS2Recomp-windows-x64.zip",
+            "size": 375662811
+          }
+        ]
+      },
+      {
         "tag": "v2.7.0",
         "name": "v2.7.0",
         "date": "2026-12-18T00:22:22Z",
@@ -29463,70 +29597,6 @@
             "name": "update-windows-x64.txt",
             "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.4.0/update-windows-x64.txt",
             "size": 18257
-          }
-        ]
-      },
-      {
-        "tag": "v2.3.1",
-        "name": "v2.3.1",
-        "date": "2026-12-06T19:40:08Z",
-        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.3.1",
-        "notes": "**Fixes for Android and Windows.** On Android, 2.3.0's launcher closed as soon as it opened, on every phone and\nhandheld. On Windows the game could not find the player's folder, so the Replays tab said \"No folder to keep matches\nin\" and kept no matches, and save states, screenshots and videos went to the wrong folder. Hyper Fighting and\nChampion Edition also get the board's one-frame background glitch, with an option that fixes it. **Online, both players need this version.**\n\nUnofficial native ports of Capcom's CPS-2 (and CPS-1) arcade games, in one download with one launcher. **No game\nis included: you need your own ROM sets** ([which ones](https://github.com/tmcleroy/cps2recomp#what-you-need)).\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 13 or later, Apple silicon or Intel | **CPS2Recomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **CPS2Recomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **CPS2Recomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64: ARM handhelds, single-board computers) | **CPS2Recomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM phones and tablets | **CPS2Recomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **CPS-2 Recomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"CPS-2 Recomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `CPS2Recomp` folder, open **cps2recomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**. If Windows Security takes a game\n   away as `Program:Win32/Wacapew.A!ml` (its guess about new programs, not something it found in it), restore it\n   from **Protection history**; the programs are built in public from this repository.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf CPS2Recomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `CPS2Recomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/CPS2Recomp/cps2recomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Android\n1. Download the APK on your phone or tablet and open it to install it (allow installs from your browser or file\n   manager when asked).\n2. Copy your ROM sets to the phone (USB, or any file manager). In the app, on the **Games** page, press **Add ROM\n   sets…** and choose them. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux file. In the file manager (Dolphin), right-click it, choose **Extract → Extract archive\n   here**, and move the `CPS2Recomp` folder where it can stay (for example a new `Applications` folder in your\n   home folder).\n3. Put your ROM sets in one folder on the device (from a USB stick or the SD card, say).\n4. In the `CPS2Recomp` folder, open **cps2recomp-launcher**. On the **Games** page, press **Choose fold...",
-        "assets": [
-          {
-            "name": "CPS2Recomp-android.apk",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.1/CPS2Recomp-android.apk",
-            "size": 297072454
-          },
-          {
-            "name": "CPS2Recomp-linux-arm64.tar.gz",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.1/CPS2Recomp-linux-arm64.tar.gz",
-            "size": 401597633
-          },
-          {
-            "name": "CPS2Recomp-linux-x86_64.tar.gz",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.1/CPS2Recomp-linux-x86_64.tar.gz",
-            "size": 401946178
-          },
-          {
-            "name": "CPS2Recomp-macOS.zip",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.1/CPS2Recomp-macOS.zip",
-            "size": 630165023
-          },
-          {
-            "name": "CPS2Recomp-windows-x64.zip",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.1/CPS2Recomp-windows-x64.zip",
-            "size": 306341610
-          },
-          {
-            "name": "csl-patcher.html",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.1/csl-patcher.html",
-            "size": 153926
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.1/SHA256SUMS.txt",
-            "size": 462
-          },
-          {
-            "name": "update-linux-arm64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.1/update-linux-arm64.txt",
-            "size": 17358
-          },
-          {
-            "name": "update-linux-x86_64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.1/update-linux-x86_64.txt",
-            "size": 17360
-          },
-          {
-            "name": "update-macos.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.1/update-macos.txt",
-            "size": 20232
-          },
-          {
-            "name": "update-windows-x64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.3.1/update-windows-x64.txt",
-            "size": 17986
           }
         ]
       }
@@ -30695,7 +30765,7 @@
         "name": "UZDoom 5.0.4",
         "date": "2026-12-18T04:34:08Z",
         "page": "https://github.com/UZDoom/UZDoom/releases/tag/5.0.4",
-        "notes": "This is the official release build for UZDoom 5.0.4\r\n\r\n[Forum thread]\r\n\r\n**Security fixes**: \r\n- Fix potential buffer overflow in DECORATE user variables\r\n- Fix potential buffer overflow in multiplayer lobby\r\n- Fix potential buffer overflow in voxel renderer\r\n\r\n**Bugfixes**:\r\n- Fix DORMANT flag being turned into fire damage when set by dehacked\r\n- Fix MBF21 Dropped item = 0\r\n- Fix ThingCountSector and ThingCountNameSector ACS functions always returning zero if the tag argument is zero\r\n- Fix VM Abort with Strife Crusader\r\n- Fix a codegen assertion\r\n- Fix binds being cleared by writeini\r\n- Fix launch ui responsiveness on macOS\r\n- Fix missing PathList check for IWAD search\r\n- Fix missing Tyrant pain and active sounds\r\n- Fix various desktop-related issues with updated SDL\r\n- Fix various minor textual issues\r\n- Fix xinput haptics save\r\n\r\n**Minor additions**:\r\n- Add hack to make loading feel as fast as 4.14\r\n- Add offsets to PHFIRE dynamic lights\r\n- Release builds are more debuggable\r\n- Save SSAO settings\r\n\r\n[Source Code] - [Manifest] - [Logs] - [Artifacts]\r\n\r\n<table>\r\n<tr><td></td><td><strong>Download</strong></td><td><strong>Notes</strong></td></tr>\r\n<tr><td><strong>Windows</strong></td><td>\r\n\r\n[Release (x86_64)]\r\n\r\n<td><sub></sub></td>\r\n</td></tr>\r\n<tr><td><strong>Linux</strong></td><td>\r\n\r\n[AppImage (x86)]\r\n[Flatpak (via FlatHub)]\r\n\r\n</td><td>\r\n\r\n\\- Flatpak typically takes an extra day to receive an update\r\n\r\n</td></tr>\r\n<tr><td><strong>Mac OS</strong></td><td>\r\n\r\n[DMG installer (ARM)]\r\n[Universal (via MSP)]\r\n\r\n</td><td>\r\n\r\n\\- Release is not notarized, so it must be allowed through security settings.\r\n\\- Mac Source Ports build is provided by a third-party and therefore may be out-of-date.\r\n\r\n</td></tr>\r\n</table>\r\n\r\n[Forum thread]: https://forum.zdoom.org/viewtopic.php?t=81662\r\n[Flatpak (via FlatHub)]: https://flathub.org/en/apps/org.zdoom.UZDoom\r\n[Universal (via MSP)]: https://www.macsourceports.com/sourceport/uzdoom\r\n[logs]: https://github.com/UZDoom/UZDoom/actions/runs/50214943927\r\n[artifacts]: https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/50214943927\r\n\r\n[source code]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/source.tar.lz\r\n[manifest]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/_release.json\r\n[Release (x86_64)]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/Windows-UZDoom-Release-x86_64.zip\r\n[AppImage (x86)]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/Linux-UZDoom-Release-x86_64.AppImage\r\n[DMG installer (ARM)]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/MacOS-UZDoom-Release-ARM64.dmg",
+        "notes": "This is the official release build for UZDoom 5.0.4\r\n\r\n[Forum thread]\r\n\r\n**Security fixes**: \r\n- Fix potential buffer overflow in DECORATE user variables\r\n- Fix potential buffer overflow in multiplayer lobby\r\n- Fix potential buffer overflow in voxel renderer\r\n\r\n**Bugfixes**:\r\n- Fix DORMANT flag being turned into fire damage when set by dehacked\r\n- Fix MBF21 Dropped item = 0\r\n- Fix ThingCountSector and ThingCountNameSector ACS functions always returning zero if the tag argument is zero\r\n- Fix VM Abort with Strife Crusader\r\n- Fix a codegen assertion\r\n- Fix binds being cleared by writeini\r\n- Fix launch ui responsiveness on macOS\r\n- Fix missing PathList check for IWAD search\r\n- Fix missing Tyrant pain and active sounds\r\n- Fix various desktop-related issues with updated SDL\r\n- Fix various minor textual issues\r\n- Fix xinput haptics save\r\n\r\n**Minor additions**:\r\n- Add hack to make loading feel as fast as 4.14\r\n- Add offsets to PHFIRE dynamic lights\r\n- Release builds are more debuggable\r\n- Save SSAO settings\r\n\r\n[Source Code] - [Manifest] - [Logs] - [Artifacts]\r\n\r\n<table>\r\n<tr><td></td><td><strong>Download</strong></td><td><strong>Notes</strong></td></tr>\r\n<tr><td><strong>Windows</strong></td><td>\r\n\r\n[Release (x86_64)]\r\n\r\n<td><sub></sub></td>\r\n</td></tr>\r\n<tr><td><strong>Linux</strong></td><td>\r\n\r\n[AppImage (x86)]\r\n[Flatpak (via FlatHub)]\r\n\r\n</td><td>\r\n\r\n</td></tr>\r\n<tr><td><strong>Mac OS</strong></td><td>\r\n\r\n[DMG installer (ARM)]\r\n[Universal (via MSP)]\r\n\r\n</td><td>\r\n\r\n\\- Release is not notarized, so it must be allowed through security settings\r\n\\- Mac Source Ports build is provided by a third-party\r\n\r\n</td></tr>\r\n</table>\r\n\r\n[Forum thread]: https://forum.zdoom.org/viewtopic.php?t=81662\r\n[Flatpak (via FlatHub)]: https://flathub.org/en/apps/org.zdoom.UZDoom\r\n[Universal (via MSP)]: https://www.macsourceports.com/sourceport/uzdoom\r\n[logs]: https://github.com/UZDoom/UZDoom/actions/runs/50214943927\r\n[artifacts]: https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/50214943927\r\n\r\n[source code]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/source.tar.lz\r\n[manifest]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/_release.json\r\n[Release (x86_64)]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/Windows-UZDoom-Release-x86_64.zip\r\n[AppImage (x86)]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/Linux-UZDoom-Release-x86_64.AppImage\r\n[DMG installer (ARM)]: https://github.com/UZDoom/UZDoom/releases/download/5.0.4/MacOS-UZDoom-Release-ARM64.dmg",
         "assets": [
           {
             "name": "Linux-UZDoom-Release-x86_64.AppImage",
