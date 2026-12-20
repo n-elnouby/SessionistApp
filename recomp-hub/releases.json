@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:17:00Z",
+  "updatedAt": "2026-12-20T04:58:00Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -2757,6 +2757,60 @@
     ],
     "cheviman/outrunners-port": [
       {
+        "tag": "v2.0.0",
+        "name": "OutRunners v2.0.0",
+        "date": "2026-12-20T02:42:29Z",
+        "page": "https://github.com/cheviman/outrunners-port/releases/tag/v2.0.0",
+        "notes": "OutRunners 2.0.0: the picture drawn on the GPU, room codes for NETWORK, VSYNC paced by the screen, and the game\nbuilt on the whole arcade program decompiled. As before, nothing of the game comes in these packages: keep your\nown `orunners.zip` (MAME's ROM set, World) beside the game, and it takes its assets out of it the first time it\nstarts. The packages, each platform and device in its own: `outrunners-v2.0.0-windows-x64.zip`,\n`outrunners-v2.0.0-linux-x64.tar.gz`, `outrunners-v2.0.0-macos-universal.zip`,\n`outrunners-v2.0.0-raspberrypi-arm64.tar.gz`, `outrunners-v2.0.0-switch.zip`, `outrunners-v2.0.0-android.zip`,\n`outrunners-v2.0.0-ios.zip`, `outrunners-v2.0.0-anbernic.zip`, `outrunners-v2.0.0-r36s.zip`.\n\n**Added**\n\n- **The picture drawn on the GPU**: where the system gives the game OpenGL 3 or OpenGL ES 3 (Windows, Linux,\n  the Raspberry Pi 4 and 5, Android, the Switch, Anbernic's handhelds and the R36S), the graphics chip draws the\n  board's layers and sprites and mixes them, and the processor only runs the game and its sound. The picture is\n  the same, pixel for pixel. On a Ryzen 9 the processor's time a frame went from 3.5 ms to 1.7 ms; on a handheld\n  that is what keeps it at 60 frames a second. Where there is no such GL (macOS and iOS, which draw with Metal,\n  or a Raspberry Pi 3), the processor draws it as before. On a computer, `--cpu-mixer` keeps it all on the\n  processor, as 1.4 did.\n- **Room codes** (#33): NETWORK > ROOM CODE ON makes the rooms you host ask for a code of 4 letters, which the\n  host's ROOM page shows. JOIN marks such a room CODE, and its CODE page takes the letters; a wrong code goes back\n  to NETWORK with THE ROOM'S CODE IS WRONG. Everything the room's devices send is signed with the code, so a device\n  without it cannot join nor get into the race. With ROOM CODE OFF (as it starts), rooms are open as before.\n- **VSYNC paced by the screen**: on a 60 Hz screen (59.94 too) or one of 120 Hz, the screen's refresh now paces\n  the game, each frame shown for the same number of refreshes, so the scrolling is smooth; the sound plays a hair\n  faster or slower to keep with it. On other screens (75 Hz, 144 Hz) the game keeps its own clock as before.\n\n**Changed**\n\n- **SMOOTH and CRT on the GPU**: both are now a shader, worked out for each pixel at the size of your window or\n  screen (CRT's scanlines, phosphors and vignette as before). On Windows the game now draws with OpenGL (Direct3D\n  11 before). macOS, iOS and the handhelds keep the filters as they were.\n- **The R36S draws every frame**: 1.4 drew the picture on its processor and left out a frame already late to keep\n  60 a second (a quarter of them in a race). 2.0 draws it on the R36S's GPU, every frame.\n- **The game on the whole arcade program decompiled**: the game's code is now the finished decompilation of the\n  arcade program, its video and sound boards included. What you see is the same as 1.4.5's, frame for frame.\n- **NETWORK speaks a new version**: a 2.0 game does not see the rooms of 1.x games, nor they its rooms. Every\n  device of a race needs 2.0.\n\n**Fixed**\n\n- **The Switch's log**: `outrunners.log` on the Switch was left empty when the game ended badly. It is written as\n  it goes now, so it says what happened.\n\nYour saves and settings stay as they are; ROOM CODE is a new setting, OFF. The assets are made again: on\ncomputers and iOS the game makes its new pack from `orunners.zip` the first time 2.0 starts, so put the ROM set\nback beside it if you deleted it, and the `assets` folder of the versions before can be deleted (2.0 no longer\nreads it). On the Switch, Android, Anbernic's handhelds and the R36S, a pack made by 1.x's tools is not taken:\nmake yours again with this release's tool, from the same `orunners.zip`.\n\nNot checked: the picture on the GPU on the devices themselves (a Switch, an Android phone, a handheld, a\nRaspberry Pi) and on a GPU other than NVIDIA's (it was checked on a computer, pixel for pixel against the\nprocessor's, in the ga...",
+        "assets": [
+          {
+            "name": "outrunners-v2.0.0-anbernic.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-anbernic.zip",
+            "size": 8576058
+          },
+          {
+            "name": "outrunners-v2.0.0-android.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-android.zip",
+            "size": 8412439
+          },
+          {
+            "name": "outrunners-v2.0.0-ios.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-ios.zip",
+            "size": 1313243
+          },
+          {
+            "name": "outrunners-v2.0.0-linux-x64.tar.gz",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-linux-x64.tar.gz",
+            "size": 4619224
+          },
+          {
+            "name": "outrunners-v2.0.0-macos-universal.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-macos-universal.zip",
+            "size": 7180899
+          },
+          {
+            "name": "outrunners-v2.0.0-r36s.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-r36s.zip",
+            "size": 8627444
+          },
+          {
+            "name": "outrunners-v2.0.0-raspberrypi-arm64.tar.gz",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-raspberrypi-arm64.tar.gz",
+            "size": 4063925
+          },
+          {
+            "name": "outrunners-v2.0.0-switch.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-switch.zip",
+            "size": 10216543
+          },
+          {
+            "name": "outrunners-v2.0.0-windows-x64.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-windows-x64.zip",
+            "size": 3302235
+          }
+        ]
+      },
+      {
         "tag": "v1.4.5",
         "name": "OutRunners v1.4.5",
         "date": "2026-12-16T14:37:03Z",
@@ -3023,60 +3077,6 @@
             "name": "outrunners-v1.4.1-windows-x64.zip",
             "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.1/outrunners-v1.4.1-windows-x64.zip",
             "size": 3210224
-          }
-        ]
-      },
-      {
-        "tag": "v1.4.0",
-        "name": "OutRunners v1.4.0",
-        "date": "2026-11-26T00:27:02Z",
-        "page": "https://github.com/cheviman/outrunners-port/releases/tag/v1.4.0",
-        "notes": "OutRunners 1.4.0: new platforms (Raspberry Pi, iPhone and iPad, R36S) and SDL 3 on every platform that has it.\nAs before, nothing of the game comes in these packages: keep your own `orunners.zip` (MAME's ROM set, World)\nbeside the game, and it takes its assets out of it the first time it starts. The packages, each platform and\ndevice in its own: `outrunners-v1.4.0-windows-x64.zip`, `outrunners-v1.4.0-linux-x64.tar.gz`,\n`outrunners-v1.4.0-macos-universal.zip`, `outrunners-v1.4.0-raspberrypi-arm64.tar.gz`,\n`outrunners-v1.4.0-switch.zip`, `outrunners-v1.4.0-android.zip`, `outrunners-v1.4.0-ios.zip`,\n`outrunners-v1.4.0-anbernic.zip`, `outrunners-v1.4.0-r36s.zip`.\n\n**Fixed**\n\n- **Northern lights** (#32): the northern lights of stage 26 (and a picture of the route map) no longer blink: the\n  arcade draws them every other frame; the console version draws them see-through instead, as it already did with\n  Niagara's spray.\n- **REVERSE from AUSTRALIA** (#58): the start line's stands and people no longer stand on the harbour's water.\n- **A racing wheel's centring** (#46): its spring no longer goes a couple of bends into a race (a Logitech G920's):\n  the game runs it again where the device says it stopped.\n\n**New**\n\n- **New platforms**: Raspberry Pi 3 and later (64-bit Raspberry Pi OS), iPhone and iPad (an unsigned .ipa to\n  sideload, e.g. with AltStore or Sideloadly), and R36S handheld (ArkOS with PortMaster), each with its own\n  package (#47, PR #41).\n- **SDL 3** (#47): on every platform that has it (Windows, Linux, macOS, Switch, Android, Raspberry Pi, iPhone\n  and iPad); the Anbernic and R36S keep their firmware's SDL 2 through a small layer.\n- **WIDE 21:9** (#44): for ultrawide monitors (with 16:10, 16:9 and 20:9). WIDE now moves the game's\n  own screen edges: the game no longer removes or pops in scenery in plain sight at the sides (Niagara's spray,\n  the landmarks, the title's palm trees, the cars crossing the road).\n- **OPTIONS > SOUND** (#57): VOLUME, plus MUSIC, EFFECTS and VOICE apart, 0 to 10 each; e.g. the radio's songs\n  over the DJ, or the voices off.\n- **The radio**: the MUSIC button (space bar by default) now goes round everything: each song, then the DJ's\n  station, then the first song again. << and >> still step through the songs (and the hidden Jingle Bell).\n- **OPTIONS > CONTROLS** (#56, #42): the key or button you press takes the control's place, and the sticks'\n  directions can be pedals (e.g. the right stick as gas and brake on the Switch).\n- **2 PLAYERS with WIDE**: each screen's place in the window as wide as WIDE's, not the board's 320 between\n  black bars.\n- **OPTIONS > STEERING > SPEED's INSTANT** (#45): the keys' and pads' wheel all the way at once, and back to the\n  centre at once.\n\nYour saves and settings stay as they are; the new SOUND settings start at 5, the game's own sound. On computers\nthe assets of 1.3.2 are of another version: the game takes them out of orunners.zip again by itself the first\ntime 1.4.0 starts. The devices' games made with 1.3.2's tools must be made again with 1.4.0's (an older one says\n\"the assets pack is of another version of the game\").\n\nNot checked on the devices themselves: a Raspberry Pi (checked in an emulator, QEMU, the same frame by frame as\nWindows), an iPhone or iPad (built, and run on the iOS simulator in the CI), a Switch, a phone, the R36S and the\nAnbernic (their builds checked, and the Anbernic's game run natively on Linux over SDL 2), a Mac, a racing wheel\n(#46: checked against a stand-in) and an ultrawide monitor. Played by hand on Windows.\n\nKnown, still open: some changes of scenery in FULL and REVERSE still cut at once (#30).\n\n`README.txt` in each package says what its tools need. What a tool makes is yours alone: never share it.\nOutRunners is a trademark of SEGA; this project is not affiliated with or endorsed by SEGA, Nintendo, Google,\nApple, Raspberry Pi or Anbernic.",
-        "assets": [
-          {
-            "name": "outrunners-v1.4.0-anbernic.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.0/outrunners-v1.4.0-anbernic.zip",
-            "size": 8282313
-          },
-          {
-            "name": "outrunners-v1.4.0-android.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.0/outrunners-v1.4.0-android.zip",
-            "size": 8314208
-          },
-          {
-            "name": "outrunners-v1.4.0-ios.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.0/outrunners-v1.4.0-ios.zip",
-            "size": 1238616
-          },
-          {
-            "name": "outrunners-v1.4.0-linux-x64.tar.gz",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.0/outrunners-v1.4.0-linux-x64.tar.gz",
-            "size": 4570303
-          },
-          {
-            "name": "outrunners-v1.4.0-macos-universal.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.0/outrunners-v1.4.0-macos-universal.zip",
-            "size": 7021155
-          },
-          {
-            "name": "outrunners-v1.4.0-r36s.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.0/outrunners-v1.4.0-r36s.zip",
-            "size": 8293287
-          },
-          {
-            "name": "outrunners-v1.4.0-raspberrypi-arm64.tar.gz",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.0/outrunners-v1.4.0-raspberrypi-arm64.tar.gz",
-            "size": 3994287
-          },
-          {
-            "name": "outrunners-v1.4.0-switch.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.0/outrunners-v1.4.0-switch.zip",
-            "size": 10142979
-          },
-          {
-            "name": "outrunners-v1.4.0-windows-x64.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.0/outrunners-v1.4.0-windows-x64.zip",
-            "size": 3208667
           }
         ]
       }
@@ -11459,6 +11459,30 @@
     ],
     "harbourmasters/shipwright": [
       {
+        "tag": "9.3.3",
+        "name": "Dewey Delta 9.3.3",
+        "date": "2026-12-19T22:06:39Z",
+        "page": "https://github.com/HarbourMasters/Shipwright/releases/tag/9.3.3",
+        "notes": "# Download\r\n<a href=\"https://github.com/HarbourMasters/Shipwright/releases/download/9.3.3/SoH-Dewey-Delta-Win64.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/8e99955a-03a6-4663-97f2-39704f50a57f\">\r\n    <img alt=\"Windows\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/57cdd3c0-ac25-4909-ac40-edaa68c2c698\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/HarbourMasters/Shipwright/releases/download/9.3.3/SoH-Dewey-Delta.appimage\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/32dad2f8-2669-406f-afb4-7264d7257f79\">\r\n    <img alt=\"Linux / Steam Deck\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/74c2ec80-f769-4f54-a1b8-c9bc27e2473a\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/HarbourMasters/Shipwright/releases/download/9.3.3/SoH-Dewey-Delta-Mac.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/adacf7bf-19fd-4bdc-b7eb-59a69c52d8b5\">\r\n    <img alt=\"macOS\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/73759976-597b-46c8-8d71-9dc9a2b0e1e3\">\r\n  </picture>\r\n</a>\r\n\r\n## Setup Guide\r\nhttps://www.shipofharkinian.com/setup-guide\r\n\r\n## What's Changed\r\nSmall release just patching up some rando jank changes 9.3 brought, couple tiny logic fixes, & a crash fix with 1.0 King Zora restoration\r\n\r\n<details>\r\n\r\n* [Bugfix] Treasure chest game won't sell item by @f1ana in https://github.com/HarbourMasters/Shipwright/pull/7595\r\n* Fix early granny shop text and merchant hint by @f1ana in https://github.com/HarbourMasters/Shipwright/pull/7596\r\n* [Bugfix] Speak the correct title card names for Ganon's Castle by @SammyV999 in https://github.com/HarbourMasters/Shipwright/pull/7592\r\n* [Bugfix] Add \"Grotto\" to Storms, Near Market and Southeast grotto gossip stone names by @SammyV999 in https://github.com/HarbourMasters/Shipwright/pull/7589\r\n* [Bugfix] Hide shop price options on boot when shop shuffle is off by @SammyV999 in https://github.com/HarbourMasters/Shipwright/pull/7590\r\n* [Bugfix] Apply rando item flags for non-check grants by @f1ana in https://github.com/HarbourMasters/Shipwright/pull/7597\r\n* Fix King Zora 1.0 related crash by @samsite in https://github.com/HarbourMasters/Shipwright/pull/7606\r\n* Fix shadow trial front chest requirement by @f1ana in https://github.com/HarbourMasters/Shipwright/pull/7610\r\n* Require showing Mido sword&shield even after Gohma by @serprex in https://github.com/HarbourMasters/Shipwright/pull/7608\r\n* 9.3.3 by @serprex in https://github.com/HarbourMasters/Shipwright/pull/7612\r\n* Make the bunny DMC jump unintuitive. by @Pepper0ni in https://github.com/HarbourMasters/Shipwright/pull/7614\r\n\r\n</details>\r\n\r\n## New Contributors\r\n* @SammyV999 made their first contribution in https://github.com/HarbourMasters/Shipwright/pull/7592\r\n* @samsite made their first contribution in https://github.com/HarbourMasters/Shipwright/pull/7606\r\n\r\n**Full Changelog**: https://github.com/HarbourMasters/Shipwright/compare/9.3.2...9.3.3",
+        "assets": [
+          {
+            "name": "SoH-Dewey-Delta-Mac.zip",
+            "url": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.3/SoH-Dewey-Delta-Mac.zip",
+            "size": 48031799
+          },
+          {
+            "name": "SoH-Dewey-Delta-Win64.zip",
+            "url": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.3/SoH-Dewey-Delta-Win64.zip",
+            "size": 73312487
+          },
+          {
+            "name": "SoH-Dewey-Delta.appimage",
+            "url": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.3/SoH-Dewey-Delta.appimage",
+            "size": 28068344
+          }
+        ]
+      },
+      {
         "tag": "9.3.2",
         "name": "Dewey Charlie 9.3.2",
         "date": "2026-12-07T04:34:05Z",
@@ -11575,30 +11599,6 @@
             "name": "SoH-Ackbar-Charlie-Win64.zip",
             "url": "https://github.com/HarbourMasters/Shipwright/releases/download/9.2.2/SoH-Ackbar-Charlie-Win64.zip",
             "size": 71749718
-          }
-        ]
-      },
-      {
-        "tag": "9.2.1",
-        "name": "Ackbar Bravo 9.2.1",
-        "date": "2026-03-28T05:31:37Z",
-        "page": "https://github.com/HarbourMasters/Shipwright/releases/tag/9.2.1",
-        "notes": "# Download\r\n<a href=\"https://github.com/HarbourMasters/Shipwright/releases/download/9.2.1/SoH-Ackbar-Bravo-Win64.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/8e99955a-03a6-4663-97f2-39704f50a57f\">\r\n    <img alt=\"Windows\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/57cdd3c0-ac25-4909-ac40-edaa68c2c698\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/HarbourMasters/Shipwright/releases/download/9.2.1/SoH-Ackbar-Bravo-Linux.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/32dad2f8-2669-406f-afb4-7264d7257f79\">\r\n    <img alt=\"Linux / Steam Deck\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/74c2ec80-f769-4f54-a1b8-c9bc27e2473a\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/HarbourMasters/Shipwright/releases/download/9.2.1/SoH-Ackbar-Bravo-Mac.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/adacf7bf-19fd-4bdc-b7eb-59a69c52d8b5\">\r\n    <img alt=\"macOS\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/73759976-597b-46c8-8d71-9dc9a2b0e1e3\">\r\n  </picture>\r\n</a>\r\n\r\n## Setup Guide\r\nhttps://www.shipofharkinian.com/setup-guide\r\n\r\n## What's Changed\r\n* Fix oversight in well logic by @Pepper0ni in https://github.com/HarbourMasters/Shipwright/pull/6397\r\n* Change Non-CMC Pot Model to Major by @A-Green-Spoon in https://github.com/HarbourMasters/Shipwright/pull/6398\r\n* Enemy rando: don't mutate ActorEntry by @serprex in https://github.com/HarbourMasters/Shipwright/pull/6400\r\n* Adds a more compact Clear button to Check Tracker search by @leggettc18 in https://github.com/HarbourMasters/Shipwright/pull/6401\r\n* Fix leak of shuffled fairy bottle-swipe behavior to other actors by @leggettc18 in https://github.com/HarbourMasters/Shipwright/pull/6405\r\n* Fix Volvagia FTR logic by @Pepper0ni in https://github.com/HarbourMasters/Shipwright/pull/6403\r\n* Fix several logic errors, create Hooskshot Bridge trick. by @Pepper0ni in https://github.com/HarbourMasters/Shipwright/pull/6414\r\n* Move retrieval of dbEntry after Actor_Destroy by @leggettc18 in https://github.com/HarbourMasters/Shipwright/pull/6410\r\n* LUS bump to fix texture pack performance by @leggettc18 in https://github.com/HarbourMasters/Shipwright/pull/6416\r\n* fix: Fix macOS crashing on first install use by @homeisfar in https://github.com/HarbourMasters/Shipwright/pull/6412\r\n* Hookshot ladder fixes by @Pepper0ni in https://github.com/HarbourMasters/Shipwright/pull/6417\r\n* Fix DMC oversight by @Pepper0ni in https://github.com/HarbourMasters/Shipwright/pull/6419\r\n* add tts for Roc's Feather by @serprex in https://github.com/HarbourMasters/Shipwright/pull/6418\r\n* LACS-Dungeons Check Availability by @xxAtrain223 in https://github.com/HarbourMasters/Shipwright/pull/6202\r\n* Make Infinite Ammo Cheat respect Progressive Bombchu Bag Capacities by @leggettc18 in https://github.com/HarbourMasters/Shipwright/pull/6421\r\n* Clarify Scarecrow Skip by @Malkierian in https://github.com/HarbourMasters/Shipwright/pull/6423\r\n* 9.2.1 Ackbar Bravo by @serprex in https://github.com/HarbourMasters/Shipwright/pull/6424\r\n\r\n## New Contributors\r\n* @homeisfar made their first contribution in https://github.com/HarbourMasters/Shipwright/pull/6412\r\n\r\n**Full Changelog**: https://github.com/HarbourMasters/Shipwright/compare/9.2.0...9.2.1",
-        "assets": [
-          {
-            "name": "SoH-Ackbar-Bravo-Linux.zip",
-            "url": "https://github.com/HarbourMasters/Shipwright/releases/download/9.2.1/SoH-Ackbar-Bravo-Linux.zip",
-            "size": 28315614
-          },
-          {
-            "name": "SoH-Ackbar-Bravo-Mac.zip",
-            "url": "https://github.com/HarbourMasters/Shipwright/releases/download/9.2.1/SoH-Ackbar-Bravo-Mac.zip",
-            "size": 46340900
-          },
-          {
-            "name": "SoH-Ackbar-Bravo-Win64.zip",
-            "url": "https://github.com/HarbourMasters/Shipwright/releases/download/9.2.1/SoH-Ackbar-Bravo-Win64.zip",
-            "size": 71612991
           }
         ]
       }
@@ -13319,36 +13319,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487",
-        "name": "Pre-release-GR2port-2026-12-19-06b9de96c",
-        "date": "2026-12-19T20:06:00Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487",
-        "notes": "Commit: [06b9de96c34d2fe34c5657bbbd73c95c4fcd5487](https://github.com/junminlee2004/GR2port/commit/06b9de96c34d2fe34c5657bbbd73c95c4fcd5487)",
+        "tag": "Pre-release-GR2port-2026-12-20-82b086339fd5e598ad1011198b21c46f9d3f9efb",
+        "name": "Pre-release-GR2port-2026-12-20-82b086339",
+        "date": "2026-12-20T02:56:04Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-20-82b086339fd5e598ad1011198b21c46f9d3f9efb",
+        "notes": "Commit: [82b086339fd5e598ad1011198b21c46f9d3f9efb](https://github.com/junminlee2004/GR2port/commit/82b086339fd5e598ad1011198b21c46f9d3f9efb)",
         "assets": [
           {
-            "name": "GR2port.build.06b9de96.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487/GR2port.build.06b9de96.Android.zip",
-            "size": 99908301
+            "name": "GR2port.build.82b08633.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-82b086339fd5e598ad1011198b21c46f9d3f9efb/GR2port.build.82b08633.Android.zip",
+            "size": 103034310
           },
           {
-            "name": "GR2port.build.06b9de96.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487/GR2port.build.06b9de96.Linux.ARM64.zip",
-            "size": 69630917
+            "name": "GR2port.build.82b08633.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-82b086339fd5e598ad1011198b21c46f9d3f9efb/GR2port.build.82b08633.Linux.ARM64.zip",
+            "size": 69711396
           },
           {
-            "name": "GR2port.build.06b9de96.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487/GR2port.build.06b9de96.Linux.zip",
-            "size": 102199509
+            "name": "GR2port.build.82b08633.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-82b086339fd5e598ad1011198b21c46f9d3f9efb/GR2port.build.82b08633.Linux.zip",
+            "size": 102208176
           },
           {
-            "name": "GR2port.build.06b9de96.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487/GR2port.build.06b9de96.macOS.zip",
-            "size": 75093693
+            "name": "GR2port.build.82b08633.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-82b086339fd5e598ad1011198b21c46f9d3f9efb/GR2port.build.82b08633.macOS.zip",
+            "size": 75147110
           },
           {
-            "name": "GR2port.build.06b9de96.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-19-06b9de96c34d2fe34c5657bbbd73c95c4fcd5487/GR2port.build.06b9de96.Windows.zip",
-            "size": 141179072
+            "name": "GR2port.build.82b08633.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-82b086339fd5e598ad1011198b21c46f9d3f9efb/GR2port.build.82b08633.Windows.zip",
+            "size": 141246415
           }
         ]
       },
@@ -17815,6 +17815,40 @@
       }
     ],
     "mr-finster/akmw40": [
+      {
+        "tag": "v1.3.0",
+        "name": "Alex Kidd in Miracle World: 40 Year Edition v1.3.0",
+        "date": "2026-12-20T03:34:17Z",
+        "page": "https://github.com/mr-finster/akmw40/releases/tag/v1.3.0",
+        "notes": "**Much faster on every device.**\n\n- **The picture takes a fraction of the graphics work it did.** The scene used to be shaded at your screen's full size. Now it's drawn at the size the art needs and scaled up sharp, with the same crisp pixels. Measured on our test machine, which draws everything on the CPU (the hardest case):\n\n  | Screen | Art | Before | Now | |\n  | --- | --- | --- | --- | --- |\n  | 1280 x 720 | 40 Year | 37 ms a frame | 17 ms | 2.2 times faster |\n  | 1920 x 1080 | 40 Year | 59 ms | 19.5 ms | 3 times |\n  | 1920 x 1080 | 1986 | 48 ms | 5.3 ms | 9 times |\n  | 2560 x 1600 | 40 Year | 69 ms | 25 ms | 2.8 times |\n  | 2560 x 1600 | 1986 | 98 ms | 13 ms | 7 times |\n\n  The 1986 art as it comes (no shadows, no smooth motion) gains the most: everything in it sits on whole pixels, so its scene is drawn at the game's own size. Phones, tablets, older laptops and the browser version are where you'll notice it. A machine that already ran at full speed stays there, with less work for its graphics chip. Your numbers will differ with your hardware.\n- **The browser and OpenGL ES: one full-screen copy less every frame.** The picture is drawn straight onto the screen.\n- **The log records how long your graphics chip takes per frame** (where the device can tell the game), so a slow device is easier to help with. Attach `alexkidd.log` to an issue if the game is slow for you.\n\nAlso in this version, from the updates since 1.2.1:\n\n- **Miracle Run:** you always come back somewhere safe after a life lost, the Telepathy Ball lies in the run's castle, there are fewer dead ends, and no flame waits right beside a castle room's doorway.\n- **Touch controls you can adjust:** Controls has **Touch size** and **Touch opacity** (Android and the browser).\n- **Android:** Screen has a **Graphics** setting (Vulkan or OpenGL ES), the touch buttons stay clear of the screen's edges, and the ROM can be copied into the game's own folder if the file picker doesn't work on your phone.\n- **Very old graphics cards** switch to a smaller picture sooner and remember it for the next start.\n\n**You'll need your own ROM**, *Alex Kidd in Miracle World (USA, Europe) (Rev 1)*, a `.sms` file, or a `.zip` with it inside (SHA-1 `6d052e0cca3f2712434efd856f733c03011be41c`). No game files are included.\n\n| Download | For |\n| --- | --- |\n| `AlexKidd-mac.zip` | macOS 10.13 or later, Apple silicon and Intel. Unzip it and move the AlexKidd folder out of Downloads (to Applications, say) with Finder before you open the app the first time. It isn't notarized, so the first time, right-click the app and choose Open. On macOS 15 or later, open it once, then go to System Settings > Privacy & Security > Open Anyway. |\n| `AlexKidd-windows.zip` | Windows 10 (1903) or 11, 64-bit. It isn't signed, so if SmartScreen stops it, hit More info, then Run anyway. |\n| `AlexKidd-linux-x86_64.tar.gz` | Linux x86-64 and the Steam Deck (glibc 2.35+, so Ubuntu 22.04, Debian 12, SteamOS 3 or newer) |\n| `AlexKidd-linux-arm64.tar.gz` | Linux on ARM64, like a Raspberry Pi 5 or ARM laptops and boards (glibc 2.35+) |\n| `AlexKidd-android.apk` | Android 8.0 or later, 64-bit and 32-bit phones. Open it on your phone or tablet and allow installs from your browser when asked. |\n\nAlready playing? Unzip the new version over your AlexKidd folder: your settings and saves are kept. This is an unofficial fan project, not affiliated with or endorsed by Sega.",
+        "assets": [
+          {
+            "name": "AlexKidd-android.apk",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-android.apk",
+            "size": 7390700
+          },
+          {
+            "name": "AlexKidd-linux-arm64.tar.gz",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-linux-arm64.tar.gz",
+            "size": 4393266
+          },
+          {
+            "name": "AlexKidd-linux-x86_64.tar.gz",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-linux-x86_64.tar.gz",
+            "size": 4669943
+          },
+          {
+            "name": "AlexKidd-mac.zip",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-mac.zip",
+            "size": 6958373
+          },
+          {
+            "name": "AlexKidd-windows.zip",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-windows.zip",
+            "size": 5051782
+          }
+        ]
+      },
       {
         "tag": "v1.2.1",
         "name": "Alex Kidd in Miracle World: 40 Year Edition v1.2.1",
@@ -32649,6 +32683,84 @@
     ],
     "yuutatsubasa/chaotixrecompiled": [
       {
+        "tag": "v0.20.0",
+        "name": "0.20.0",
+        "date": "2026-12-20T03:46:42Z",
+        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.20.0",
+        "notes": "VS RACE for up to 4 players (issue #203):\n- 2 to 4 players on one screen, online, or both together: for example a PC\n  with two players, a handheld with one and a Mac with one.\n- Three or four players on one screen each get a quarter of it. With three,\n  the fourth quarter shows how the race stands.\n- Online, one device hosts and the others join its address. Set PLAYERS HERE\n  on each device. A lobby shows who is there, and the race starts when\n  everyone is ready.\n- The result ranks everyone with their times. A player who gives up, loses or\n  leaves is out, and the race goes on for the others. If the host leaves, the\n  race ends.\n- Controls for players 3 and 4: CONTROLS > PLAYERS 3 AND UP.\nEveryone needs 0.20.0 or later to race online.\n\nFixed: in eight levels the time came out as 0'00\"00, and TIME ATTACK kept no\nrecord there: BOTANIC BASE 5, AMAZING ARENA 3 and 4, TECHNO TOWER 5,\nMARINA MADNESS 2, 4 and 5, and TRAINING 3.\n\nDownloads: Windows (zip), Android (APK; armeabi-v7a for older 32-bit phones), Linux (tar.gz), macOS (Apple Silicon zip), iOS (ipa, sideload). You need your own Knuckles' Chaotix (32X) ROM.",
+        "assets": [
+          {
+            "name": "ChaotixRecompiled-0.20.0-android-armeabi-v7a.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.20.0/ChaotixRecompiled-0.20.0-android-armeabi-v7a.apk",
+            "size": 12880537
+          },
+          {
+            "name": "ChaotixRecompiled-0.20.0-android.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.20.0/ChaotixRecompiled-0.20.0-android.apk",
+            "size": 35333820
+          },
+          {
+            "name": "ChaotixRecompiled-0.20.0-ios-arm64.ipa",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.20.0/ChaotixRecompiled-0.20.0-ios-arm64.ipa",
+            "size": 6521681
+          },
+          {
+            "name": "ChaotixRecompiled-0.20.0-linux-x64.tar.gz",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.20.0/ChaotixRecompiled-0.20.0-linux-x64.tar.gz",
+            "size": 5774405
+          },
+          {
+            "name": "ChaotixRecompiled-0.20.0-macos-arm64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.20.0/ChaotixRecompiled-0.20.0-macos-arm64.zip",
+            "size": 5633081
+          },
+          {
+            "name": "ChaotixRecompiled-0.20.0-windows-x64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.20.0/ChaotixRecompiled-0.20.0-windows-x64.zip",
+            "size": 10374957
+          }
+        ]
+      },
+      {
+        "tag": "v0.19.0",
+        "name": "0.19.0",
+        "date": "2026-12-19T21:24:28Z",
+        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.19.0",
+        "notes": "VS RACE (issue #203). The new settings are in VS RACE > RULES AND NAMES:\n- Race again without connecting again: online you stay connected after a race,\n  and the next one starts when both players are ready. LOCAL has REMATCH.\n- Pausing stops both players and says who paused. It can be switched off.\n- SURRENDER on the pause page (press twice), also when pausing is off.\n- Choose when the race ends: 10 seconds after the first player finishes (as\n  before), when the first finishes, or when both have finished.\n- Bosses can be switched off: act 5 then ends where its boss would begin.\n- Optional: a hit with no rings loses the race.\n- Player names over the characters' heads, which can be hidden.\n- Fixed: when both players ran out of level without reaching the goal, each\n  could be shown the other as the winner.\nBoth players need 0.19.0 or later to race online.\n\n\nDownloads: Windows (zip), Android (APK; armeabi-v7a for older 32-bit phones), Linux (tar.gz), macOS (Apple Silicon zip), iOS (ipa, sideload). You need your own Knuckles' Chaotix (32X) ROM.",
+        "assets": [
+          {
+            "name": "ChaotixRecompiled-0.19.0-android-armeabi-v7a.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.19.0/ChaotixRecompiled-0.19.0-android-armeabi-v7a.apk",
+            "size": 12777481
+          },
+          {
+            "name": "ChaotixRecompiled-0.19.0-android.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.19.0/ChaotixRecompiled-0.19.0-android.apk",
+            "size": 34951036
+          },
+          {
+            "name": "ChaotixRecompiled-0.19.0-ios-arm64.ipa",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.19.0/ChaotixRecompiled-0.19.0-ios-arm64.ipa",
+            "size": 6453013
+          },
+          {
+            "name": "ChaotixRecompiled-0.19.0-linux-x64.tar.gz",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.19.0/ChaotixRecompiled-0.19.0-linux-x64.tar.gz",
+            "size": 5703141
+          },
+          {
+            "name": "ChaotixRecompiled-0.19.0-macos-arm64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.19.0/ChaotixRecompiled-0.19.0-macos-arm64.zip",
+            "size": 5561889
+          },
+          {
+            "name": "ChaotixRecompiled-0.19.0-windows-x64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.19.0/ChaotixRecompiled-0.19.0-windows-x64.zip",
+            "size": 10311187
+          }
+        ]
+      },
+      {
         "tag": "v0.18.3",
         "name": "0.18.3",
         "date": "2026-12-18T01:08:46Z",
@@ -32801,84 +32913,6 @@
             "name": "ChaotixRecompiled-0.18.0-windows-x64.zip",
             "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.0/ChaotixRecompiled-0.18.0-windows-x64.zip",
             "size": 10256583
-          }
-        ]
-      },
-      {
-        "tag": "v0.17.3",
-        "name": "0.17.3",
-        "date": "2026-12-17T02:31:58Z",
-        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.17.3",
-        "notes": "## What's new in 0.17.3\n\n- **More rumble** ([#194](https://github.com/YuutaTsubasa/ChaotixRecompiled/issues/194)): with OPTIONS > INPUT > RUMBLE on, you now also feel springs, breaking monitors, warp rings, throwing your partner, spin dashes, a character flying toward the screen, boss explosions and the Combi Catcher capsule's explosions (in the opening and in World Entrance). The Special and bonus stages rumble too: bumpers, mines and spikes, and leaving the stage. In World Entrance the level bumper rumbles, and the dash panel rumbles the whole time it carries you, ending with the launch. The game itself still plays exactly the same.\n- **Widescreen SEGA logo** ([#180](https://github.com/YuutaTsubasa/ChaotixRecompiled/issues/180)): the logo flying in and its big zoom now carry on into the sides with the game's own art. The starry background behind it has nothing past 4:3, so its sides stay black.\n\nSave states and ghosts from 0.17.x still load. Read READ-ME-FIRST.txt in the Windows download first.",
-        "assets": [
-          {
-            "name": "ChaotixRecompiled-0.17.3-android-armeabi-v7a.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.3/ChaotixRecompiled-0.17.3-android-armeabi-v7a.apk",
-            "size": 12593577
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.3-android.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.3/ChaotixRecompiled-0.17.3-android.apk",
-            "size": 34390092
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.3-ios-arm64.ipa",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.3/ChaotixRecompiled-0.17.3-ios-arm64.ipa",
-            "size": 6361203
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.3-linux-x64.tar.gz",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.3/ChaotixRecompiled-0.17.3-linux-x64.tar.gz",
-            "size": 5615124
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.3-macos-arm64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.3/ChaotixRecompiled-0.17.3-macos-arm64.zip",
-            "size": 5469024
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.3-windows-x64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.3/ChaotixRecompiled-0.17.3-windows-x64.zip",
-            "size": 10195794
-          }
-        ]
-      },
-      {
-        "tag": "v0.17.2",
-        "name": "0.17.2",
-        "date": "2026-12-16T18:41:06Z",
-        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.17.2",
-        "notes": "## What's new in 0.17.2\n\n- **Rumble on handhelds** ([#194](https://github.com/YuutaTsubasa/ChaotixRecompiled/issues/194)): on Android devices whose built-in controls have no motor of their own, such as the AYN Thor, the device itself now vibrates. A controller with its own motors still rumbles as before. Choosing LIGHT or STRONG on OPTIONS > INPUT > RUMBLE plays one sample pulse, so you can feel at once whether it works.\n- **GROW and the holograms** ([#5](https://github.com/YuutaTsubasa/ChaotixRecompiled/issues/5)): with SMOOTH START on, a grown player no longer slides back and forth to the character holograms in ISOLATED ISLAND (at any screen width).\n\nSave states and ghosts from 0.17.x still load. Read READ-ME-FIRST.txt in the Windows download first.",
-        "assets": [
-          {
-            "name": "ChaotixRecompiled-0.17.2-android-armeabi-v7a.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.2/ChaotixRecompiled-0.17.2-android-armeabi-v7a.apk",
-            "size": 12586321
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.2-android.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.2/ChaotixRecompiled-0.17.2-android.apk",
-            "size": 34368188
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.2-ios-arm64.ipa",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.2/ChaotixRecompiled-0.17.2-ios-arm64.ipa",
-            "size": 6359819
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.2-linux-x64.tar.gz",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.2/ChaotixRecompiled-0.17.2-linux-x64.tar.gz",
-            "size": 5610949
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.2-macos-arm64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.2/ChaotixRecompiled-0.17.2-macos-arm64.zip",
-            "size": 5467873
-          },
-          {
-            "name": "ChaotixRecompiled-0.17.2-windows-x64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.17.2/ChaotixRecompiled-0.17.2-windows-x64.zip",
-            "size": 10190878
           }
         ]
       }
