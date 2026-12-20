@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:20:59Z",
+  "updatedAt": "2026-12-20T21:36:14Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -808,6 +808,55 @@
     ],
     "artemnikonov/hpengine": [
       {
+        "tag": "v1.4.1",
+        "name": "HPEngine 1.4.1",
+        "date": "2026-12-20T20:48:05Z",
+        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.4.1",
+        "notes": "# HPEngine 1.4.1\n\n**A Graphics switch in the game's Options, and fixes for Prisoner of Azkaban.**\n\n- New: **Graphics: Improved / Original** in the Options of Philosopher's Stone and Chamber of Secrets. Original draws the 3D world as the 2001 renderer did; the switch takes effect at once. The new menu items are translated into the language of your game edition.\n- Prisoner of Azkaban on Windows: character shadows are drawn again (issue #23).\n- Prisoner of Azkaban: Harry is thrown off the Glacius ice slide at its edge, and challenge stars you have already found show as a blue ghost, as in the original.\n- Philosopher's Stone and Chamber of Secrets: opening the in-game Options no longer drops the game to 30 ticks per second (issue #21).\n- Chamber of Secrets tab of the launcher: New Game and Load Game in the launcher's language. iOS builds get a larger memory limit (thanks to @andygeek, #22).\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
+        "assets": [
+          {
+            "name": "HPEngine-Launcher-macOS.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-Launcher-macOS.zip",
+            "size": 119675160
+          },
+          {
+            "name": "HPEngine-Launcher-macOS.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-Launcher-macOS.zip.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-linux-x64.tar.gz",
+            "size": 109529664
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-linux-x64.tar.gz.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-osx-arm64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-osx-arm64.tar.gz",
+            "size": 49593402
+          },
+          {
+            "name": "HPEngine-osx-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-osx-x64.tar.gz",
+            "size": 53671784
+          },
+          {
+            "name": "HPEngine-win-x64.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-win-x64.zip",
+            "size": 112697220
+          },
+          {
+            "name": "HPEngine-win-x64.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-win-x64.zip.sig",
+            "size": 88
+          }
+        ]
+      },
+      {
         "tag": "v1.4.0",
         "name": "HPEngine 1.4.0",
         "date": "2026-12-19T15:02:05Z",
@@ -1048,55 +1097,6 @@
           {
             "name": "HPEngine-win-x64.zip.sig",
             "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.3/HPEngine-win-x64.zip.sig",
-            "size": 88
-          }
-        ]
-      },
-      {
-        "tag": "v1.2.2",
-        "name": "HPEngine 1.2.2",
-        "date": "2026-12-13T18:40:20Z",
-        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.2.2",
-        "notes": "New:\n\n- Install from a disc image on every system (issue #17): `.iso`, `.bin`+`.cue`, `.mdf`+`.mds` or `.img` can be added\n  as they are on Windows, Linux and the Steam Deck too, no mounting needed.\n- Launcher: a Prisoner of Azkaban tab, coming soon. Each game has its own colour (purple, emerald, gold), and the\n  window has a fixed 16:10 size (no full screen on macOS; the Steam Deck stays full screen).\n\nFixed:\n\n- Launcher (Windows/Linux, issue #17): unpacked into a Chamber of Secrets folder, the Launcher plays that game on its\n  own tab instead of starting it from the Philosopher's Stone tab, where the engine refused it.",
-        "assets": [
-          {
-            "name": "HPEngine-Launcher-macOS.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.2/HPEngine-Launcher-macOS.zip",
-            "size": 101589057
-          },
-          {
-            "name": "HPEngine-Launcher-macOS.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.2/HPEngine-Launcher-macOS.zip.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.2/HPEngine-linux-x64.tar.gz",
-            "size": 96359156
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.2/HPEngine-linux-x64.tar.gz.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-osx-arm64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.2/HPEngine-osx-arm64.tar.gz",
-            "size": 41899272
-          },
-          {
-            "name": "HPEngine-osx-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.2/HPEngine-osx-x64.tar.gz",
-            "size": 44912714
-          },
-          {
-            "name": "HPEngine-win-x64.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.2/HPEngine-win-x64.zip",
-            "size": 97260394
-          },
-          {
-            "name": "HPEngine-win-x64.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.2.2/HPEngine-win-x64.zip.sig",
             "size": 88
           }
         ]
@@ -1967,6 +1967,55 @@
     ],
     "bytesnrust/spirited-drive": [
       {
+        "tag": "v0.18.0",
+        "name": "Spirited Drive 0.18.0",
+        "date": "2026-12-20T20:28:54Z",
+        "page": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.18.0",
+        "notes": "**Spirited Drive** 0.18.0 brings a new feel to steering wheels: finer steering, a choice of steering curve, real force feedback and tyre-slip vibration.\r\n<p>\r\n<img width=\"320\" alt=\"wheel-feedback\" src=\"https://github.com/user-attachments/assets/69073a18-bd7f-41d4-bf2a-dd8b6696c11e\" />\r\n<img width=\"320\"  alt=\"new shine\" src=\"https://github.com/user-attachments/assets/a97089df-4413-4722-a2fb-85b1a6ddb465\" />\r\n</p>\r\n\r\n## Install\r\n\r\nDownload the file for your system below:\r\n\r\n| System | File |\r\n|---|---|\r\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.18.0-macos.dmg` |\r\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.18.0-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\r\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.18.0-linux-amd64.deb` |\r\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.18.0-linux-x86_64.AppImage` |\r\n\r\nOn the first start, Spirited Drive Manager asks for your CD (a folder with its files, or an ISO image of your own disc) and where to keep your data. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\r\n\r\n**Updating?** Install the new version over the old one; your profile, settings and records are kept, in the same folder as before. With the Windows zip, delete the old folder first: don't unzip over it.\r\n\r\n## New in 0.18.0\r\n\r\n### Steering wheels\r\n\r\nEverything in this section is for wheels only. The keyboard and gamepads steer and feel as before.\r\n\r\n- **Fine steering.** A wheel now steers with its full resolution in every profile, not in coarse steps. A race recorded with a wheel keeps those values, so its replay plays back the same.\r\n- **Steering curve.** A new row on the Steering page: Linear, Soft or Very soft. Soft and Very soft make small turns of the wheel count for less around the centre, for easier straights. Original and Auto read as Linear.\r\n- **Wheel rotation.** A new row on the Steering page, from 180 to 900 degrees (360 to start): the full steer is at the rotation you set. On Logitech wheels the range is set for you at start; on other wheels a spring pushes back past the stop.\r\n- **Steering force.** The wheel now feels the front tyres: the force follows the sideways load on the front axle, grows with speed and gets lighter as the tyres let go. A centring spring grows with speed too.\r\n- **Feedback page.** New rows for Steering force, Centring and Tyre slip, and Test feedback now fires each effect on its own, over a road with a light texture.\r\n- **Tyre slip vibration.** The wheel vibrates when you lock the brakes, when ABS pulses, when the wheels spin and when the front or rear tyres slide. The strongest cue wins, and a change of strength no longer restarts the effect.\r\n- **Force feedback up to 200 %.** For a weak wheel the strength can now go above 100 %: the weak effects are lifted and the strong ones are pressed softly, so they are never clipped flat.\r\n- **Walls and fences.** A hit on a wall or a fence is now felt by its size: a push of 80 to 100 percent for a fraction of a second, from the side of the wall, and no longer only the fixed tone of a scrape.\r\n- **Shoulder rumble.** Off the road's surface, the wheel plays a stronger, slower rumble.\r\n- **Menus with a wheel.** In the menus a wheel now uses its hat and two buttons, Menu accept and Menu back (the gear paddles work too), and no longer reacts to its steering or pedals. Controls Setup, Controller buttons page, has the two rows, with their defaults shown.\r\n- **Pedals:** a pedal on an axis the wheel has not reported yet now reads as released. Before, a pedal that rests at one end could brake by itself with the brake light...",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.18.0/SHA256SUMS.txt",
+            "size": 737
+          },
+          {
+            "name": "Spirited-Drive-0.18.0-linux-amd64.deb",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.18.0/Spirited-Drive-0.18.0-linux-amd64.deb",
+            "size": 11304984
+          },
+          {
+            "name": "Spirited-Drive-0.18.0-linux-x86_64.AppImage",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.18.0/Spirited-Drive-0.18.0-linux-x86_64.AppImage",
+            "size": 14154232
+          },
+          {
+            "name": "Spirited-Drive-0.18.0-macos-universal.zip",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.18.0/Spirited-Drive-0.18.0-macos-universal.zip",
+            "size": 18850808
+          },
+          {
+            "name": "Spirited-Drive-0.18.0-macos.dmg",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.18.0/Spirited-Drive-0.18.0-macos.dmg",
+            "size": 31940988
+          },
+          {
+            "name": "Spirited-Drive-0.18.0-windows-x64-setup.exe",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.18.0/Spirited-Drive-0.18.0-windows-x64-setup.exe",
+            "size": 14294762
+          },
+          {
+            "name": "Spirited-Drive-0.18.0-windows-x64.zip",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.18.0/Spirited-Drive-0.18.0-windows-x64.zip",
+            "size": 14777561
+          },
+          {
+            "name": "Spirited-Drive-linux-x86_64.AppImage",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.18.0/Spirited-Drive-linux-x86_64.AppImage",
+            "size": 14154232
+          }
+        ]
+      },
+      {
         "tag": "v0.17.0",
         "name": "Spirited Drive 0.17.0",
         "date": "2026-12-19T09:51:42Z",
@@ -2198,60 +2247,6 @@
             "name": "Spirited-Drive-linux-x86_64.AppImage",
             "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.3/Spirited-Drive-linux-x86_64.AppImage",
             "size": 8710648
-          }
-        ]
-      },
-      {
-        "tag": "v0.16.2",
-        "name": "Spirited Drive 0.16.2",
-        "date": "2026-12-11T17:08:35Z",
-        "page": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.16.2",
-        "notes": "**Spirited Drive** 0.16.2 takes steps to free the game from the PC keyboard, gives every car's colour a name, and keeps working on smoother play on slower computers.\n\n<p>\n<img width=\"405\" alt=\"car colour name\" src=\"https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.2/spirited-drive-0.16.2-car-colour.png\" />\n<img width=\"320\" alt=\"gamepad keyboard\" src=\"https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.2/spirited-drive-0.16.2-gamepad-keyboard.png\" />\n</p>\n\n## Install\n\nDownload the file for your system below:\n\n| System | File |\n|---|---|\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.16.2-macos.dmg` |\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.16.2-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.16.2-linux-amd64.deb` |\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.16.2-linux-x86_64.AppImage` |\n\nOn the first start, point the game at your CD, a folder with its files, or an ISO image of your own disc. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\n\n**Updating?** Install the new version over the old one; your profile, settings and records are kept. With the Windows zip, delete the old folder first: don't unzip over it.\n\n## New in 0.16.2\n\n- **Less keyboard, more sofa.** This release takes steps to free the game from the PC keyboard, towards living-room and handheld platforms. A gamepad alone can open the Race menu (Start) and pause (Back / Select), cancel in every menu (B), use every in-race hotkey and the replay controls, and type names, addresses and keys on an on-screen keyboard (a switch for it is in Customize Game, Miscellaneous, on by default). Control Central's INVITE... button can be reached with the keys and the pad, also in a head to head race.\n- **Controls Setup is tidier.** The Help section is gone, Keyboard hotkeys come right after Keyboard keys, and a row's background no longer cuts the bottom of the row above it.\n- **Every car's own colour has a name.** The player's card and the colour choice in Car Setup show it (Rosso Corsa, Sebring Silver and the rest) instead of «Default»; the Warrior's colour is Phantom Purple. The card's colour and ABS/TC badges stand on the same rows on every car and keep their colours while the card fades in.\n- **Restore the controller's buttons.** The buttons page ends with a Defaults row that brings back the default bindings and leaves your tuning and keyboard alone.\n- **The host's invitation message** stays three times as long on screen and says only that it is copied. A LAN race now copies IP:PORT, and INVITE... shows it.\n- **Tunnels in Restomod.** The road no longer comes out brighter at a tunnel's mouth than the shaded road just outside, and inside the tunnel the light follows the road. The mouths darken toward the tunnel road's texture.\n- **Night in Restomod.** Road signs, road paint and walls that share a colour with a lamp are darkened and haloed like the rest of the scene, and no longer glow as if they were lamps. Lamp halos and lightning flashes cost much less time per frame; the pictures are the same.\n- **A smoother start to a race.** The light tables are made while the race loads, not inside its first frame, so the first moments hitch less.\n- **Slower computers start at 1x.** A computer with two logical cores or fewer now starts at 1x render scale in every mode: a 2010 MacBook went from 13 to 35 frames a second. Computers with more cores keep the mode's scale, and a scale you saved stays as you saved it and can be raised.\n- **Software renderer on a 60 Hz screen...",
-        "assets": [
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.2/SHA256SUMS.txt",
-            "size": 629
-          },
-          {
-            "name": "spirited-drive-0.16.2-car-colour.png",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.2/spirited-drive-0.16.2-car-colour.png",
-            "size": 88538
-          },
-          {
-            "name": "spirited-drive-0.16.2-gamepad-keyboard.png",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.2/spirited-drive-0.16.2-gamepad-keyboard.png",
-            "size": 165204
-          },
-          {
-            "name": "Spirited-Drive-0.16.2-linux-amd64.deb",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.2/Spirited-Drive-0.16.2-linux-amd64.deb",
-            "size": 7135024
-          },
-          {
-            "name": "Spirited-Drive-0.16.2-linux-x86_64.AppImage",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.2/Spirited-Drive-0.16.2-linux-x86_64.AppImage",
-            "size": 8686072
-          },
-          {
-            "name": "Spirited-Drive-0.16.2-macos.dmg",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.2/Spirited-Drive-0.16.2-macos.dmg",
-            "size": 12106468
-          },
-          {
-            "name": "Spirited-Drive-0.16.2-windows-x64-setup.exe",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.2/Spirited-Drive-0.16.2-windows-x64-setup.exe",
-            "size": 9903037
-          },
-          {
-            "name": "Spirited-Drive-0.16.2-windows-x64.zip",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.2/Spirited-Drive-0.16.2-windows-x64.zip",
-            "size": 9337404
-          },
-          {
-            "name": "Spirited-Drive-linux-x86_64.AppImage",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.2/Spirited-Drive-linux-x86_64.AppImage",
-            "size": 8686072
           }
         ]
       }
@@ -12493,79 +12488,79 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-20T05:10:49Z",
+        "date": "2026-12-20T19:42:17Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50581116157",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50669371776",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 13742666
+            "size": 13993972
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12668341
+            "size": 12905696
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23656852
+            "size": 23712999
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24164136
+            "size": 24223418
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2400228
+            "size": 2464699
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1046358
+            "size": 1070529
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3495427
+            "size": 3569401
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2435504
+            "size": 2489025
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4229172
+            "size": 4304190
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2254787
+            "size": 2280199
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20145293
+            "size": 20220317
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21419329
+            "size": 21444814
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1473087
+            "size": 1440924
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2317775
+            "size": 2339930
           },
           {
             "name": "isle-assets.zip",
@@ -12580,37 +12575,37 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3075996
+            "size": 3128728
           },
           {
             "name": "isle.cia",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-            "size": 2209728
+            "size": 2240448
           },
           {
             "name": "isle.nro",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.nro",
-            "size": 8850139
+            "size": 8907483
           },
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7213196
+            "size": 7262071
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/Isle_Portable-x86_64.AppImage",
-            "size": 31197688
+            "size": 31271416
           },
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2478880
+            "size": 2520768
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2692272
+            "size": 2739304
           }
         ]
       }
@@ -15322,22 +15317,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **eaaf4a3047f772f7f6ba5368e4f70d25c7965d69** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
+        "notes": "**Unreleased** – **5e322f43078c269086704bf6d1d20469f5fb8179** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
         "assets": [
           {
-            "name": "TRX-1.12-279-geaaf4a3-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-279-geaaf4a3-Linux.zip",
-            "size": 67075080
+            "name": "TRX-1.12-290-g5e322f4-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-290-g5e322f4-Linux.zip",
+            "size": 67056280
           },
           {
-            "name": "TRX-1.12-279-geaaf4a3-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-279-geaaf4a3-TombEditor.zip",
-            "size": 78007765
+            "name": "TRX-1.12-290-g5e322f4-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-290-g5e322f4-Windows_32-bit.zip",
+            "size": 82653150
           },
           {
-            "name": "TRX-1.12-279-geaaf4a3-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-279-geaaf4a3-Windows.zip",
-            "size": 82580714
+            "name": "TRX-1.12-290-g5e322f4-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-290-g5e322f4-Windows.zip",
+            "size": 87939214
+          },
+          {
+            "name": "TRX-1.12-290-g5e322f4-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-290-g5e322f4-TombEditor.zip",
+            "size": 80832925
           }
         ]
       },
@@ -18568,110 +18568,6 @@
     ],
     "nautaro/dbz-bt4-tag-team-decomp": [
       {
-        "tag": "v0.1.40.0-R5.2",
-        "name": "BT4decomp 0.1.40.0 R5 2.0 (Hotfix)",
-        "date": "2026-12-18T22:06:06Z",
-        "page": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R5.2",
-        "notes": "## Download\r\n\r\n- [Windows x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-windows-x64.zip)\r\n- [Linux x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-linux-x64.zip)\r\n- [macOS Apple Silicon](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-macos-arm64.zip)\r\n\r\n**Required base for this update:** [BT4decomp 0.1.40.0 R4 6.0](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R4.7).\r\n\r\nFixes a severe frame rate drop at the start of online duels. A slow menu or loading frame no longer affects the first frames of combat.\r\n\r\nUse the full platform downloads above for manual installation. The updater in R5 1.0 downloads the full package once. Starting with R5 2.0, compatible installations can download smaller patches automatically.\r\n\r\n<!-- bt4-update:en\r\nFixes the FPS drop at the start of online duels. This update enables smaller automatic patches for future releases.\r\n-->\r\n\r\n<!-- bt4-update:es\r\nSi R4 6.0 en Windows vuelve a descargar el paquete, abrí Página de la versión y seguí las instrucciones del reparador.\r\nCorrige la caída de FPS al empezar los duelos online. Esta actualización permite descargar parches más chicos en las próximas versiones.\r\n-->\r\n\r\n<!-- bt4-update:pt\r\nCorrige a queda de FPS no início dos duelos online. Esta atualização permite baixar patches menores nas próximas versões.\r\n-->\r\n\r\n## ¿R4 6.0 vuelve a descargar la actualización? (Windows x64)\r\n\r\nCerrá el juego y conservá la carpeta `update`. [Descargá el reparador para R4 6.0](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4-Reparar-R4-Windows.zip), extraé `Reparar-R4.exe` junto a `BT4decomp.exe` y ejecutalo. Usa el ZIP completo si coincide con el oficial. Si falta o está dañado, te ofrece descargarlo una vez. Cuando termine, abrí el juego y verificá que diga R5 2.0. Solo para la R4 6.0 oficial de Windows x64.\r\n\r\n## Optional downloads\r\n\r\n- [Texture packs](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/bt4-hd-textures-v1.0-light)\r\n- [Language packs](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/bt4-language-packs-b14rev2-v1)",
-        "assets": [
-          {
-            "name": "BT4-Reparar-R4-Windows.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4-Reparar-R4-Windows.zip",
-            "size": 7805
-          },
-          {
-            "name": "BT4decomp-linux-x64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-linux-x64.zip",
-            "size": 791543468
-          },
-          {
-            "name": "BT4decomp-linux-x64.zip.hotfix.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-linux-x64.zip.hotfix.zip",
-            "size": 33452581
-          },
-          {
-            "name": "BT4decomp-linux-x64.zip.hotfix.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-linux-x64.zip.hotfix.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-linux-x64.zip.plan",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-linux-x64.zip.plan",
-            "size": 40624
-          },
-          {
-            "name": "BT4decomp-linux-x64.zip.plan.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-linux-x64.zip.plan.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-linux-x64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-linux-x64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-macos-arm64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-macos-arm64.zip",
-            "size": 777478399
-          },
-          {
-            "name": "BT4decomp-macos-arm64.zip.hotfix.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-macos-arm64.zip.hotfix.zip",
-            "size": 19387512
-          },
-          {
-            "name": "BT4decomp-macos-arm64.zip.hotfix.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-macos-arm64.zip.hotfix.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-macos-arm64.zip.plan",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-macos-arm64.zip.plan",
-            "size": 40626
-          },
-          {
-            "name": "BT4decomp-macos-arm64.zip.plan.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-macos-arm64.zip.plan.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-macos-arm64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-macos-arm64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-windows-x64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-windows-x64.zip",
-            "size": 793289305
-          },
-          {
-            "name": "BT4decomp-windows-x64.zip.hotfix.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-windows-x64.zip.hotfix.zip",
-            "size": 20259805
-          },
-          {
-            "name": "BT4decomp-windows-x64.zip.hotfix.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-windows-x64.zip.hotfix.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-windows-x64.zip.plan",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-windows-x64.zip.plan",
-            "size": 40805
-          },
-          {
-            "name": "BT4decomp-windows-x64.zip.plan.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-windows-x64.zip.plan.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-windows-x64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.2/BT4decomp-windows-x64.zip.sig",
-            "size": 129
-          }
-        ]
-      },
-      {
         "tag": "v0.1.40.0-R5.1",
         "name": "BT4decomp 0.1.40.0 R5 1.0",
         "date": "2026-12-18T16:23:56Z",
@@ -18862,6 +18758,45 @@
           {
             "name": "BT4decomp-windows-x64.zip.sig",
             "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-windows-x64.zip.sig",
+            "size": 129
+          }
+        ]
+      },
+      {
+        "tag": "v0.1.40.0-R4.2",
+        "name": "BT4decomp 0.1.40.0 R4 2.0",
+        "date": "2026-12-08T20:14:04Z",
+        "page": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R4.2",
+        "notes": "## Download\r\n\r\n- [Windows x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-windows-x64.zip)\r\n- [Linux x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-linux-x64.zip)\r\n- [macOS Apple Silicon](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-macos-arm64.zip)\r\n\r\n**Required base for this update:** [BT4decomp 0.1.40.0 R4 1.0](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0).\r\n\r\n## Combat and Training\r\n\r\n- Fixed the directional Triangle Vanish getting stuck after earlier combos. After a heavy hit, press Triangle and move the stick to choose where the follow-up strike lands.\r\n- Fixed Practice returning to the menu when the fighter selector could not load with Z Warriors.\r\n\r\n## Ranked and Character Mastery\r\n\r\n- Ranked matchmaking starts without a fighter preselection. Choose your fighter after matching, with one minute to lock in.\r\n- Open Character Mastery from the Online menu to browse each fighter’s progress. Transformations share the base fighter’s mastery.\r\n\r\n## Online Tournament\r\n\r\n- Supports up to 32 players. Quarterfinals and semifinals are first to two, the final is first to three, and third place is first to one. A two-player bracket begins in the final.\r\n- Return to character selection between games to change fighters. Tournaments use the stock roster.\r\n- Press Select to export the bracket as JSON.\r\n\r\n<!-- bt4-update:en\r\nTriangle Vanish resets between combos. Practice opens the fighter selector. Ranked restores post-matchmaking fighter selection with a one-minute timer and adds a separate Character Mastery library. Tournaments add series rules, a third-place match, and JSON export.\r\n-->\r\n<!-- bt4-update:es\r\nEl vanish de triángulo vuelve a estar disponible entre combos. Práctica abre el selector. Clasificatorias vuelve a elegir luchador tras el emparejamiento, con un minuto de límite y una biblioteca de maestrías aparte. Torneo añade series, tercer puesto y exportación JSON.\r\n-->\r\n<!-- bt4-update:pt\r\nO teletransporte com Triângulo volta a funcionar entre combos. O Treino abre o seletor. As ranqueadas voltam à seleção após encontrar um rival, com um minuto de limite e uma biblioteca de maestria separada. O Torneio inclui séries, disputa pelo terceiro lugar e exportação JSON.\r\n-->\r\n\r\n## Optional downloads\r\n\r\n- [Texture packs](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/bt4-hd-textures-v1.0-light)\r\n- [Language packs](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/bt4-language-packs-b14rev2-v1)",
+        "assets": [
+          {
+            "name": "BT4decomp-linux-x64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-linux-x64.zip",
+            "size": 118274674
+          },
+          {
+            "name": "BT4decomp-linux-x64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-linux-x64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "BT4decomp-macos-arm64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-macos-arm64.zip",
+            "size": 104409488
+          },
+          {
+            "name": "BT4decomp-macos-arm64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-macos-arm64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "BT4decomp-windows-x64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-windows-x64.zip",
+            "size": 120096575
+          },
+          {
+            "name": "BT4decomp-windows-x64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-windows-x64.zip.sig",
             "size": 129
           }
         ]
