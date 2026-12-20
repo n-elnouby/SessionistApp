@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:58:00Z",
+  "updatedAt": "2026-12-20T12:13:05Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -9336,6 +9336,45 @@
     ],
     "freefrank/lostodysseyrecomp": [
       {
+        "tag": "v1.2.3",
+        "name": "v1.2.3",
+        "date": "2026-12-20T11:40:52Z",
+        "page": "https://github.com/freefrank/LostOdysseyRecomp/releases/tag/v1.2.3",
+        "notes": "### English\n\n- Fixed random freezes where the picture stopped while the sound kept playing (#796).\n- Started from RecompLauncher, the game no longer updates itself; the launcher does that (#805).\n- Linux (RecompLauncher): settings, saves and mods now live in the launcher's data folder, so its backups and cloud saves include your saves. Saves, profile and settings from an earlier version are copied there on first start; move mods over yourself. Setup no longer starts over after each update (#804).\n- The importer finds your discs even when they sit in or next to a folder with many other files (#747).\n- The glow around bright lights is smooth again at internal resolutions above 720p, instead of breaking into a grid of dots (#773).\n- Ambient occlusion no longer shows through spell effects and fog, which turned characters white or left their outline in the glow (#740).\n- Fixed the controls staying locked in High Town after the guard at the gate stops you, with the character walking against the closed gate (#785). Saves already stuck there work again.\n- Settings → DLSS model now also offers K, an older and much lighter model for RTX 20 and 30 cards (#807).\n- The skill list in Cheats now includes the eleven skills that were missing, such as Auto Shield, Counter Up and Angel Heart (#755).\n- Voices no longer fall behind the picture in long in-engine cutscenes (#772).\n\n### 简体中文\n\n- 修复画面随机卡住、声音仍继续播放的问题（#796）。\n- 从 RecompLauncher 启动时，游戏不再自行更新，改由启动器负责（#805）。\n- Linux（RecompLauncher）：设置、存档和模组现在放在启动器的数据文件夹中，启动器的备份和云存档会包含存档。旧版本的存档、档案和设置会在首次启动时复制过去；模组请自行移动。更新后不再需要重新导入（#804）。\n- 光盘文件所在的文件夹里还有大量其他文件时，导入程序也能找到光盘（#747）。\n- 内部分辨率高于 720p 时，强光周围的光晕恢复平滑，不再散成一格一格的光点（#773）。\n- 环境光遮蔽不再透过法术特效和雾气显现，角色不会再发白或在光效中露出轮廓（#740）。\n- 修复在富人区被门卫拦下后操作一直锁住、角色对着关闭的大门原地走的问题（#785）。已经卡在那里的存档也能继续玩。\n- 设置 → DLSS 模型新增 K：较旧但轻得多，适合 RTX 20/30 系显卡（#807）。\n- Cheats 的技能列表补上了缺少的 11 个技能，例如 Auto Shield、Counter Up 和 Angel Heart（#755）。\n- 较长的即时演算过场中，语音不再逐渐落后于画面（#772）。",
+        "assets": [
+          {
+            "name": "LostOdysseyRecomp-android-arm64-v1.2.3.apk",
+            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.3/LostOdysseyRecomp-android-arm64-v1.2.3.apk",
+            "size": 47698043
+          },
+          {
+            "name": "LostOdysseyRecomp-linux-x64-v1.2.3.AppImage",
+            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.3/LostOdysseyRecomp-linux-x64-v1.2.3.AppImage",
+            "size": 89135608
+          },
+          {
+            "name": "LostOdysseyRecomp-linux-x64-v1.2.3.flatpak",
+            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.3/LostOdysseyRecomp-linux-x64-v1.2.3.flatpak",
+            "size": 56980128
+          },
+          {
+            "name": "LostOdysseyRecomp-linux-x64-v1.2.3.tar.gz",
+            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.3/LostOdysseyRecomp-linux-x64-v1.2.3.tar.gz",
+            "size": 88537307
+          },
+          {
+            "name": "LostOdysseyRecomp-macos-arm64-v1.2.3.dmg",
+            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.3/LostOdysseyRecomp-macos-arm64-v1.2.3.dmg",
+            "size": 65711171
+          },
+          {
+            "name": "LostOdysseyRecomp-windows-x64-v1.2.3.zip",
+            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.3/LostOdysseyRecomp-windows-x64-v1.2.3.zip",
+            "size": 154746193
+          }
+        ]
+      },
+      {
         "tag": "v1.2.0",
         "name": "v1.2.0",
         "date": "2026-11-25T11:29:34Z",
@@ -9507,40 +9546,6 @@
             "name": "LostOdysseyRecomp-windows-x64-v1.0.4.zip",
             "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.0.4/LostOdysseyRecomp-windows-x64-v1.0.4.zip",
             "size": 153299126
-          }
-        ]
-      },
-      {
-        "tag": "v1.0.3",
-        "name": "v1.0.3",
-        "date": "2026-10-17T23:46:15Z",
-        "page": "https://github.com/freefrank/LostOdysseyRecomp/releases/tag/v1.0.3",
-        "notes": "### English\n\n- Fixed the save menu sometimes hanging after saving, a problem introduced in v1.0.2.\n\n### 简体中文\n\n- 修复 v1.0.2 引入的存档后存档菜单偶尔卡住的问题。",
-        "assets": [
-          {
-            "name": "LostOdysseyRecomp-android-arm64-v1.0.3.apk",
-            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.0.3/LostOdysseyRecomp-android-arm64-v1.0.3.apk",
-            "size": 47243291
-          },
-          {
-            "name": "LostOdysseyRecomp-linux-x64-v1.0.3.AppImage",
-            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.0.3/LostOdysseyRecomp-linux-x64-v1.0.3.AppImage",
-            "size": 79088120
-          },
-          {
-            "name": "LostOdysseyRecomp-linux-x64-v1.0.3.flatpak",
-            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.0.3/LostOdysseyRecomp-linux-x64-v1.0.3.flatpak",
-            "size": 55532816
-          },
-          {
-            "name": "LostOdysseyRecomp-macos-arm64-v1.0.3.dmg",
-            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.0.3/LostOdysseyRecomp-macos-arm64-v1.0.3.dmg",
-            "size": 63919199
-          },
-          {
-            "name": "LostOdysseyRecomp-windows-x64-v1.0.3.zip",
-            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.0.3/LostOdysseyRecomp-windows-x64-v1.0.3.zip",
-            "size": 153299723
           }
         ]
       }
@@ -12488,79 +12493,79 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-19T17:22:25Z",
+        "date": "2026-12-20T05:10:49Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50515236871",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50581116157",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 13742826
+            "size": 13742666
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12668181
+            "size": 12668341
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23656652
+            "size": 23656852
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24164008
+            "size": 24164136
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2400225
+            "size": 2400228
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1046352
+            "size": 1046358
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3495183
+            "size": 3495427
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2435460
+            "size": 2435504
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4228904
+            "size": 4229172
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2254697
+            "size": 2254787
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20145270
+            "size": 20145293
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21419392
+            "size": 21419329
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1473088
+            "size": 1473087
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2317260
+            "size": 2317775
           },
           {
             "name": "isle-assets.zip",
@@ -12575,7 +12580,7 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3075988
+            "size": 3075996
           },
           {
             "name": "isle.cia",
@@ -12590,7 +12595,7 @@
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7213218
+            "size": 7213196
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
@@ -12600,12 +12605,12 @@
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2476968
+            "size": 2478880
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2698888
+            "size": 2692272
           }
         ]
       }
@@ -13319,36 +13324,70 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-20-82b086339fd5e598ad1011198b21c46f9d3f9efb",
-        "name": "Pre-release-GR2port-2026-12-20-82b086339",
-        "date": "2026-12-20T02:56:04Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-20-82b086339fd5e598ad1011198b21c46f9d3f9efb",
-        "notes": "Commit: [82b086339fd5e598ad1011198b21c46f9d3f9efb](https://github.com/junminlee2004/GR2port/commit/82b086339fd5e598ad1011198b21c46f9d3f9efb)",
+        "tag": "v1.24",
+        "name": "GR2port v1.24: ARM64 optimizations, bug fixes, new features",
+        "date": "2026-12-20T07:57:44Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/v1.24",
+        "notes": "- improved visual quality of motion warp frame generation\r\n- implemented minor CPU optimizations\r\n- implemented recompiled mode optimizations (helps ARM64 devices)\r\n- reduced GPU cost with experimental speedups on\r\n- replaced the old method of skipping occlusion testing of objects smaller than a certain size with a finer occlusion grid that scales with FOV and far LOD values\r\n- bundled JimVulkan's mali-panVK driver for Mali GPUs \r\n- fixed a thread exit race condition, which caused crashing\r\n- misc. savedata fixes\r\n- the map's quick menu now also has an option to back out to the world map view\r\n- fixed the infinite special attack cheat not working as intended\r\n- fixed multiple high FOV issues where full screen camera effects would not scale with increased FOV\r\n- added the granular episode select toggle in cheats and extras, giving the user the ability to play specific parts of each episode instead of starting an episode from the beginning\r\n- fixed squished image on android after in portrait mode by recreating swapchain\r\n- fixed crashing issue that occurs during the episode 20 boss fight\r\n- bundled another custom GPU driver on android (turnip peanuts p1 fix driver) only for Adreno 8XX GPUs\r\n- photo mode filters are now also hidden when the hide UI button is pressed\r\n- pressing photo mode buttons that would open another window now do so as it would normally even when the hide UI button is pressed. Backing out of that window to photomode again restores the hidden UI state\r\n- in game button prompts are now completely coherent with user bindings\r\n- fixed cloth physics, broken blinking and talking caused by in-between frames being shown for animations designed for 30fps at higher framerates\r\n- fixed excessive particle spawn at higher FPS for emitters that spawn at distance\r\n- fixed particles shooting straight up instead of in swirls during Kat's costume transformation cutscene",
         "assets": [
           {
-            "name": "GR2port.build.82b08633.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-82b086339fd5e598ad1011198b21c46f9d3f9efb/GR2port.build.82b08633.Android.zip",
-            "size": 103034310
+            "name": "GR2port.build.ece5e66b.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.24/GR2port.build.ece5e66b.Android.zip",
+            "size": 103061924
           },
           {
-            "name": "GR2port.build.82b08633.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-82b086339fd5e598ad1011198b21c46f9d3f9efb/GR2port.build.82b08633.Linux.ARM64.zip",
-            "size": 69711396
+            "name": "GR2port.build.ece5e66b.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.24/GR2port.build.ece5e66b.Linux.ARM64.zip",
+            "size": 69725016
           },
           {
-            "name": "GR2port.build.82b08633.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-82b086339fd5e598ad1011198b21c46f9d3f9efb/GR2port.build.82b08633.Linux.zip",
-            "size": 102208176
+            "name": "GR2port.build.ece5e66b.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.24/GR2port.build.ece5e66b.Linux.zip",
+            "size": 102235830
           },
           {
-            "name": "GR2port.build.82b08633.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-82b086339fd5e598ad1011198b21c46f9d3f9efb/GR2port.build.82b08633.macOS.zip",
-            "size": 75147110
+            "name": "GR2port.build.ece5e66b.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.24/GR2port.build.ece5e66b.macOS.zip",
+            "size": 75164947
           },
           {
-            "name": "GR2port.build.82b08633.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-82b086339fd5e598ad1011198b21c46f9d3f9efb/GR2port.build.82b08633.Windows.zip",
-            "size": 141246415
+            "name": "GR2port.build.ece5e66b.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.24/GR2port.build.ece5e66b.Windows.zip",
+            "size": 141272351
+          }
+        ]
+      },
+      {
+        "tag": "Pre-release-GR2port-2026-12-20-b0aead8c162cfb8f4cbfce4d16fb10a34b6da888",
+        "name": "Pre-release-GR2port-2026-12-20-b0aead8c1",
+        "date": "2026-12-20T09:44:45Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-20-b0aead8c162cfb8f4cbfce4d16fb10a34b6da888",
+        "notes": "Commit: [b0aead8c162cfb8f4cbfce4d16fb10a34b6da888](https://github.com/junminlee2004/GR2port/commit/b0aead8c162cfb8f4cbfce4d16fb10a34b6da888)",
+        "assets": [
+          {
+            "name": "GR2port.build.b0aead8c.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-b0aead8c162cfb8f4cbfce4d16fb10a34b6da888/GR2port.build.b0aead8c.Android.zip",
+            "size": 103061179
+          },
+          {
+            "name": "GR2port.build.b0aead8c.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-b0aead8c162cfb8f4cbfce4d16fb10a34b6da888/GR2port.build.b0aead8c.Linux.ARM64.zip",
+            "size": 69730900
+          },
+          {
+            "name": "GR2port.build.b0aead8c.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-b0aead8c162cfb8f4cbfce4d16fb10a34b6da888/GR2port.build.b0aead8c.Linux.zip",
+            "size": 102237856
+          },
+          {
+            "name": "GR2port.build.b0aead8c.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-b0aead8c162cfb8f4cbfce4d16fb10a34b6da888/GR2port.build.b0aead8c.macOS.zip",
+            "size": 75164061
+          },
+          {
+            "name": "GR2port.build.b0aead8c.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-b0aead8c162cfb8f4cbfce4d16fb10a34b6da888/GR2port.build.b0aead8c.Windows.zip",
+            "size": 141272248
           }
         ]
       },
@@ -13475,30 +13514,6 @@
             "name": "GR2port.build.c166f82a.Windows.zip",
             "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.20/GR2port.build.c166f82a.Windows.zip",
             "size": 140495158
-          }
-        ]
-      },
-      {
-        "tag": "v1.19",
-        "name": "GR2port v1.19: Bug fixes, New features",
-        "date": "2026-12-03T13:52:55Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/v1.19",
-        "notes": "- added Raven 1.0 -> shifter 1.0 costume swap toggle in cheats and extras\r\n- added Night Gale -> shifter 1.0 costume swap toggle in cheats and extras\r\n- added Tenebria -> shifter 1.0 costume swap toggle in cheats and extras\r\n- added tips to the right of each graphics setting the user focuses on in the in game graphics settings menu. A description of what the setting changes and the impact of CPU, GPU, and VRAM is listed\r\n- GPU performance cost of destruction and lunar style has been optimized\r\n- automatic button prompts mode now automatically switches the prompts to the input scheme of the last device that the game received input from\r\n- fixed some cutscenes crashing at 4K\r\n- fixed macOS build so the game does not crash in episode 7 during the cutscene where Night Gale appears\r\n- fixed some high fps issues causing Xii to move at double speed.\r\n- fixed some high fps issues breaking the cube puzzle in episode 23\r\n- added dialog box to tell user to update Intel integrated graphics driver if the version is out of date\r\n- fixed edge cases of mouse input being inverted\r\n- fixed meshes not loading in for certain users in certain areas\r\n- fixed mesh flickering at higher FOV and higher draw distance by reworking occlusion culling\r\n- added a mouse dpi slider to the launcher\r\n- bound photo mode zoom in and out to a key\r\n- added in game camera sensitivity sliders to the launcher\r\n- added max deadzone for controller triggers in the launcher\r\n- added an episode select (all complete) toggle in the cheats and extras tab (user friendly args.txt modifier)\r\n- reworked epsidoe select menu to be navigable via keyboard and mouse\r\n- reworked save window to be navigable via wasd keys or whatever keys are bound to left stick movement\r\n- fixed texture warping on texture surfaces by clamping parallax shift\r\n- added Dualshock and Dualsense LED features: light yellow = normal style, light blue = lunary style, light orange = jupiter style, blinking red = low health\r\n- added Dualshock and Dualsense wireless (bluetooth) controller speaker support\r\n- added a lowest shadow quality setting above off\r\n- reworked dump verification system so the game patches when param.sfo has no APP_VER",
-        "assets": [
-          {
-            "name": "GR2port.build.7a1c89d0.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.19/GR2port.build.7a1c89d0.Linux.zip",
-            "size": 101348300
-          },
-          {
-            "name": "GR2port.build.7a1c89d0.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.19/GR2port.build.7a1c89d0.macOS.zip",
-            "size": 74063346
-          },
-          {
-            "name": "GR2port.build.7a1c89d0.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.19/GR2port.build.7a1c89d0.Windows.zip",
-            "size": 140173593
           }
         ]
       }
@@ -17820,32 +17835,32 @@
         "name": "Alex Kidd in Miracle World: 40 Year Edition v1.3.0",
         "date": "2026-12-20T03:34:17Z",
         "page": "https://github.com/mr-finster/akmw40/releases/tag/v1.3.0",
-        "notes": "**Much faster on every device.**\n\n- **The picture takes a fraction of the graphics work it did.** The scene used to be shaded at your screen's full size. Now it's drawn at the size the art needs and scaled up sharp, with the same crisp pixels. Measured on our test machine, which draws everything on the CPU (the hardest case):\n\n  | Screen | Art | Before | Now | |\n  | --- | --- | --- | --- | --- |\n  | 1280 x 720 | 40 Year | 37 ms a frame | 17 ms | 2.2 times faster |\n  | 1920 x 1080 | 40 Year | 59 ms | 19.5 ms | 3 times |\n  | 1920 x 1080 | 1986 | 48 ms | 5.3 ms | 9 times |\n  | 2560 x 1600 | 40 Year | 69 ms | 25 ms | 2.8 times |\n  | 2560 x 1600 | 1986 | 98 ms | 13 ms | 7 times |\n\n  The 1986 art as it comes (no shadows, no smooth motion) gains the most: everything in it sits on whole pixels, so its scene is drawn at the game's own size. Phones, tablets, older laptops and the browser version are where you'll notice it. A machine that already ran at full speed stays there, with less work for its graphics chip. Your numbers will differ with your hardware.\n- **The browser and OpenGL ES: one full-screen copy less every frame.** The picture is drawn straight onto the screen.\n- **The log records how long your graphics chip takes per frame** (where the device can tell the game), so a slow device is easier to help with. Attach `alexkidd.log` to an issue if the game is slow for you.\n\nAlso in this version, from the updates since 1.2.1:\n\n- **Miracle Run:** you always come back somewhere safe after a life lost, the Telepathy Ball lies in the run's castle, there are fewer dead ends, and no flame waits right beside a castle room's doorway.\n- **Touch controls you can adjust:** Controls has **Touch size** and **Touch opacity** (Android and the browser).\n- **Android:** Screen has a **Graphics** setting (Vulkan or OpenGL ES), the touch buttons stay clear of the screen's edges, and the ROM can be copied into the game's own folder if the file picker doesn't work on your phone.\n- **Very old graphics cards** switch to a smaller picture sooner and remember it for the next start.\n\n**You'll need your own ROM**, *Alex Kidd in Miracle World (USA, Europe) (Rev 1)*, a `.sms` file, or a `.zip` with it inside (SHA-1 `6d052e0cca3f2712434efd856f733c03011be41c`). No game files are included.\n\n| Download | For |\n| --- | --- |\n| `AlexKidd-mac.zip` | macOS 10.13 or later, Apple silicon and Intel. Unzip it and move the AlexKidd folder out of Downloads (to Applications, say) with Finder before you open the app the first time. It isn't notarized, so the first time, right-click the app and choose Open. On macOS 15 or later, open it once, then go to System Settings > Privacy & Security > Open Anyway. |\n| `AlexKidd-windows.zip` | Windows 10 (1903) or 11, 64-bit. It isn't signed, so if SmartScreen stops it, hit More info, then Run anyway. |\n| `AlexKidd-linux-x86_64.tar.gz` | Linux x86-64 and the Steam Deck (glibc 2.35+, so Ubuntu 22.04, Debian 12, SteamOS 3 or newer) |\n| `AlexKidd-linux-arm64.tar.gz` | Linux on ARM64, like a Raspberry Pi 5 or ARM laptops and boards (glibc 2.35+) |\n| `AlexKidd-android.apk` | Android 8.0 or later, 64-bit and 32-bit phones. Open it on your phone or tablet and allow installs from your browser when asked. |\n\nAlready playing? Unzip the new version over your AlexKidd folder: your settings and saves are kept. This is an unofficial fan project, not affiliated with or endorsed by Sega.",
+        "notes": "**Much faster on every device.**\r\n\r\n- **The picture takes a fraction of the graphics work it did.** The scene used to be shaded at your screen's full size. Now it's drawn at the size the art needs and scaled up sharp, with the same crisp pixels. Measured on our test machine, which draws everything on the CPU (the hardest case):\r\n\r\n  | Screen (CPU only) | Art | Before | Now | Improvement |\r\n  | --- | --- | --- | --- | --- |\r\n  | 1280 x 720 | 40 Year | 37 ms a frame | 17 ms | 2.2x faster |\r\n  | 1920 x 1080 | 40 Year | 59 ms | 19.5 ms | 3x faster |\r\n  | 1920 x 1080 | 1986 | 48 ms | 5.3 ms | 9x faster |\r\n  | 2560 x 1600 | 40 Year | 69 ms | 25 ms | 2.8x faster |\r\n  | 2560 x 1600 | 1986 | 98 ms | 13 ms | 7x faster |\r\n\r\n  The 1986 art as it comes (no shadows, no smooth motion) gains the most: everything in it sits on whole pixels, so its scene is drawn at the game's own size. Phones, tablets, older laptops and the browser version are where you'll notice it. A machine that already ran at full speed stays there, with less work for its graphics chip. Your numbers will differ with your hardware.\r\n- **The browser and OpenGL ES: one full-screen copy less every frame.** The picture is drawn straight onto the screen.\r\n- **The log records how long your graphics chip takes per frame** (where the device can tell the game), so a slow device is easier to help with. Attach `alexkidd.log` to an issue if the game is slow for you.\r\n\r\nAlso in this version, from the updates since 1.2.1:\r\n\r\n- **Miracle Run:** you always come back somewhere safe after a life lost, the Telepathy Ball lies in the run's castle, there are fewer dead ends, and no flame waits right beside a castle room's doorway.\r\n- **Touch controls you can adjust:** Controls has **Touch size** and **Touch opacity** (Android and the browser).\r\n- **Android:** Screen has a **Graphics** setting (Vulkan or OpenGL ES), the touch buttons stay clear of the screen's edges, and the ROM can be copied into the game's own folder if the file picker doesn't work on your phone.\r\n- **Very old graphics cards** switch to a smaller picture sooner and remember it for the next start.\r\n\r\n**You'll need your own ROM**, *Alex Kidd in Miracle World (USA, Europe) (Rev 1)*, a `.sms` file, or a `.zip` with it inside (SHA-1 `6d052e0cca3f2712434efd856f733c03011be41c`). No game files are included.\r\n\r\n| Download | For |\r\n| --- | --- |\r\n| `AlexKidd-mac.zip` | macOS 10.13 or later, Apple silicon and Intel. Unzip it and move the AlexKidd folder out of Downloads (to Applications, say) with Finder before you open the app the first time. It isn't notarized, so the first time, right-click the app and choose Open. On macOS 15 or later, open it once, then go to System Settings > Privacy & Security > Open Anyway. |\r\n| `AlexKidd-windows.zip` | Windows 10 (1903) or 11, 64-bit. It isn't signed, so if SmartScreen stops it, hit More info, then Run anyway. |\r\n| `AlexKidd-linux-x86_64.tar.gz` | Linux x86-64 and the Steam Deck (glibc 2.35+, so Ubuntu 22.04, Debian 12, SteamOS 3 or newer) |\r\n| `AlexKidd-linux-arm64.tar.gz` | Linux on ARM64, like a Raspberry Pi 5 or ARM laptops and boards (glibc 2.35+) |\r\n| `AlexKidd-android.apk` | Android 8.0 or later, 64-bit and 32-bit phones. Open it on your phone or tablet and allow installs from your browser when asked. |\r\n\r\nAlready playing? Unzip the new version over your AlexKidd folder: your settings and saves are kept. This is an unofficial fan project, not affiliated with or endorsed by Sega.\r\n\n\n\n---\n\n**Updated (hotfix 1).** Same version, new downloads:\n\n- **Windows and Linux: no more memory piling up while the game is minimised.** With the window minimised or covered during play, the game kept taking more memory every frame and never gave it back.\n- **Android: the game stays in landscape.** It turned upright with the phone (or started upright with rotation locked) instead of staying landscape.\n- **Browser: a quick save is kept even if you close the tab straight away.** It used to reach the browser'...",
         "assets": [
           {
             "name": "AlexKidd-android.apk",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-android.apk",
-            "size": 7390700
+            "size": 7394468
           },
           {
             "name": "AlexKidd-linux-arm64.tar.gz",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-linux-arm64.tar.gz",
-            "size": 4393266
+            "size": 4394010
           },
           {
             "name": "AlexKidd-linux-x86_64.tar.gz",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-linux-x86_64.tar.gz",
-            "size": 4669943
+            "size": 4668563
           },
           {
             "name": "AlexKidd-mac.zip",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-mac.zip",
-            "size": 6958373
+            "size": 6962520
           },
           {
             "name": "AlexKidd-windows.zip",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-windows.zip",
-            "size": 5051782
+            "size": 5054779
           }
         ]
       },
@@ -19114,6 +19129,65 @@
     ],
     "nsmbu-recomp/nsmbu-recomp": [
       {
+        "tag": "devel-build",
+        "name": "Development build (main @ 441954b, 2026-12-20)",
+        "date": "2026-12-20T08:35:20Z",
+        "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/devel-build",
+        "notes": "**Development build of main @ 441954b: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(441954b) when you report a problem. The latest release is on the Releases page.\n\n## Changelog\n\nSettings → Mods can create an empty mod from a dialog for name, author, version, and description, reopen that dialog from **Edit Mod Metadata**, add stock levels inside it, and show an English name for every stock level.\n**Edit mod** starts off and hides **Edit**, **Open**, **Reload**, and **Hot reload level on change**.\nCheck **Edit mod** to show those controls.\nOn desktop, **Edit** opens that copy in Pyamoto.\n**Open** starts that course the same way `--open` does.\n**Hot reload level on change** starts off.\nWhen it is on, a change waits until the file stops changing, then reloads the live course in place and skips the world-map transition.\nTerrain, background items, tilesets, and actors update in that reload.\nA moved enemy stays on the platform you placed it on.\n**Reload** leaves that course and enters the pack again.\nOn a desktop with display scaling, the window draws at the screen pixel size, so the picture and Settings stay sharp.\nThe TV window starts at the same size each time, including when Internal resolution changes.\n\n### New\n\n- **Invincible cheat.**\n  **Settings → Cheats** has **Invincible**.\n  Mario takes no damage and pits do not kill him.\n  He keeps normal movement and collision.\n  There is no star music and no rainbow.\n  That is still **Super Star**.\n\n- **New mod.**\n  **Settings → Mods** has **New mod**.\n  A dialog asks for **Name**, **Author**, **Version**, and **Description**.\n  **Create** writes an empty content mod with those values and turns it on.\n  **Edit Mod Metadata** on that mod reopens the same dialog with the current values.\n  **Save** updates the name, author, version, and description.\n  The mod folder stays the same.\n  **Add level** inside that mod copies a stock level from your game files.\n  The expanded row lists every level in that mod, with the English name beside the pack token.\n  **Edit mod** starts off.\n  While it is off, **Edit**, **Open**, **Reload**, and **Hot reload level on change** stay hidden.\n  Check **Edit mod** to show those controls.\n  On desktop, **Edit** opens that copied level in Pyamoto.\n  **Open** starts that course the same way `--open` does.\n  **Hot reload level on change** sits under **Edit mod** and starts off.\n  Turn it on to reload the live course when that pack changes.\n  The game waits until the file stops changing.\n  The reload stays in place.\n  The world-map transition does not play.\n  **Reload** leaves the live course, plays the world-map transition, and enters that pack again.\n\n### Changed\n\n- **Mods tab.**\n  The Mods tab lists **Level files**, **Game files**, or **Graphics pack**.\n  A content pack turns on without a restart.\n  A graphics pack still asks you to restart.\n\n### Fixed\n\n- **Level hot reload.**\n  A Mods tab reload of the live course left to the world map and entered the course again.\n  Repeated saves did that until the file settled.\n  The course now stays on screen while the new level bytes load.\n  A Goomba or other ground enemy that you move onto a platform stayed on the ground under that platform.\n  The enemy now stands on the platform after **Open** and after a hot reload.\n  Terrain, background items, and tileset pictures stayed as they were after that in-place reload.\n  Those parts of the course now update with the rest of the level.\n\n- **Soft picture and Settings on a scaled display.**\n  On a desktop with display scaling, the window drew at the smaller logical size and the desktop stretched it.\n  The picture and Settings text looked soft.\n  The window now draws at the display pixel size.\n\n- **Startup window size.**\n  The TV window could start at a different size from one launch to the next.\n  The window could open on another display and shrink to fit that display....",
+        "assets": [
+          {
+            "name": "NSMBU-v0.16.1-devel.441954bf-android-arm64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-android-arm64.apk",
+            "size": 138599730
+          },
+          {
+            "name": "NSMBU-v0.16.1-devel.441954bf-android-x86_64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-android-x86_64.apk",
+            "size": 141581511
+          },
+          {
+            "name": "NSMBU-v0.16.1-devel.441954bf-linux-aarch64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-linux-aarch64.AppImage",
+            "size": 36268552
+          },
+          {
+            "name": "NSMBU-v0.16.1-devel.441954bf-linux-aarch64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-linux-aarch64.zip",
+            "size": 48143106
+          },
+          {
+            "name": "NSMBU-v0.16.1-devel.441954bf-linux-x86_64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-linux-x86_64.AppImage",
+            "size": 36329976
+          },
+          {
+            "name": "NSMBU-v0.16.1-devel.441954bf-linux-x86_64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-linux-x86_64.zip",
+            "size": 47890376
+          },
+          {
+            "name": "NSMBU-v0.16.1-devel.441954bf-macos-arm64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-macos-arm64.zip",
+            "size": 5949127
+          },
+          {
+            "name": "NSMBU-v0.16.1-devel.441954bf-windows-arm64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-windows-arm64.zip",
+            "size": 21878617
+          },
+          {
+            "name": "NSMBU-v0.16.1-devel.441954bf-windows-x86_64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-windows-x86_64.zip",
+            "size": 23238613
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/SHA256SUMS.txt",
+            "size": 1025
+          }
+        ]
+      },
+      {
         "tag": "v0.16.1",
         "name": "v0.16.1",
         "date": "2026-12-19T20:48:18Z",
@@ -19193,65 +19267,6 @@
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/issue-137-2/SHA256SUMS.txt",
             "size": 249
-          }
-        ]
-      },
-      {
-        "tag": "devel-build",
-        "name": "Development build (main @ f927361, 2026-12-18)",
-        "date": "2026-12-18T08:39:08Z",
-        "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/devel-build",
-        "notes": "**Development build of main @ f927361: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(f927361) when you report a problem. The latest release is on the Releases page.\n\n## Changelog\n\nSprites, backgrounds, and menus stay correct after a pipe exit, a level finish, death, or a return to the world map on phones with low memory (#137).\n\n### Fixed\n\n- **Garbage or missing graphics after a scene change (#137).**\n  On a phone with low memory, sprites could turn black or show noise.\n  Backgrounds and menu panels could go blank.\n  This could happen after a pipe exit, a level finish, or a return to the world map.\n  The game now reloads each picture when it needs it again.",
-        "assets": [
-          {
-            "name": "NSMBU-v0.16.0-devel.f9273614-android-arm64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-android-arm64.apk",
-            "size": 138479546
-          },
-          {
-            "name": "NSMBU-v0.16.0-devel.f9273614-android-x86_64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-android-x86_64.apk",
-            "size": 141464711
-          },
-          {
-            "name": "NSMBU-v0.16.0-devel.f9273614-linux-aarch64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-linux-aarch64.AppImage",
-            "size": 35600904
-          },
-          {
-            "name": "NSMBU-v0.16.0-devel.f9273614-linux-aarch64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-linux-aarch64.zip",
-            "size": 47213203
-          },
-          {
-            "name": "NSMBU-v0.16.0-devel.f9273614-linux-x86_64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-linux-x86_64.AppImage",
-            "size": 35650040
-          },
-          {
-            "name": "NSMBU-v0.16.0-devel.f9273614-linux-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-linux-x86_64.zip",
-            "size": 46985577
-          },
-          {
-            "name": "NSMBU-v0.16.0-devel.f9273614-macos-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-macos-arm64.zip",
-            "size": 5815375
-          },
-          {
-            "name": "NSMBU-v0.16.0-devel.f9273614-windows-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-windows-arm64.zip",
-            "size": 21719166
-          },
-          {
-            "name": "NSMBU-v0.16.0-devel.f9273614-windows-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.0-devel.f9273614-windows-x86_64.zip",
-            "size": 23081452
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/SHA256SUMS.txt",
-            "size": 1025
           }
         ]
       },
@@ -30179,6 +30194,65 @@
     ],
     "tmcleroy/spelunkomp": [
       {
+        "tag": "v0.13.0-beta.1",
+        "name": "Spelunkomp 0.13.0-beta.1",
+        "date": "2026-12-20T05:22:17Z",
+        "page": "https://github.com/tmcleroy/spelunkomp/releases/tag/v0.13.0-beta.1",
+        "notes": "Psikyo's SH-2 boards arrive with five games (Strikers 1945 II, Sol Divide, Gunbird 2, Strikers 1945 III and Dragon\nBlaze), alongside five more Toaplan games (Dogyuun, FixEight, Truxton II, V-Five and Batsugun Special Version), all\nwith full training features. New gadgets for Cave's CV1000 games and Battle Garegga (rank, next item, bullet colour\nand hidden ships), 1:1 touch movement and reworked auto-shot controls on Android, lighter CPU use on CV1000 with\nSlowdown off, and fixes for Batrider's sound mix and Batsugun's fade slowdown.\n\nUnofficial native ports of Cave's arcade shooting games (the CV1000, Cave's 68000 boards and IGS's PGM), in one\ndownload with one launcher. **No game is included: you need your own ROM sets**\n([which ones](https://github.com/tmcleroy/spelunkomp#what-you-need)).\nEach download includes `spelunkomp.dat` for this version, for a ROM manager (**clrmamepro**, **ROMVault**) to check\nand rebuild your sets; see [MAME's guide to ROM sets](https://docs.mamedev.org/usingmame/aboutromsets.html) for how\nsplit, merged and non-merged sets work and why files may be missing.\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 13 or later, Apple silicon or Intel | **Spelunkomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **Spelunkomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **Spelunkomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64) | **Spelunkomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM, with Vulkan | **Spelunkomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **Spelunkomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"Spelunkomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `Spelunkomp` folder, open **spelunkomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf Spelunkomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `Spelunkomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/Spelunkomp/spelunkomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux x86_64 file. In the file manager (Dolphin), right-click it, choose **Extract → Extract\n   archive here**, and move the `Spelunkomp` folder where it can stay (for example a new `Applications` folder\n   in your home folder).\n3. Put your ROM sets in one folder on the device.\n4. In the `Spelunkomp` folder, open **spelunkomp-launcher**, press **Choose folder…** on the **Games** page and pick that folder.\n5. On each game's page, press **Add to Steam**. Go back with **Return to Gaming Mode**: the games are in your\n   Library under **Non-Steam**.\n\n### Android\n1. Download **Spelunkomp-android.apk** on the phone or tablet and...",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.13.0-beta.1/SHA256SUMS.txt",
+            "size": 462
+          },
+          {
+            "name": "Spelunkomp-android.apk",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.13.0-beta.1/Spelunkomp-android.apk",
+            "size": 203164794
+          },
+          {
+            "name": "Spelunkomp-linux-arm64.tar.gz",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.13.0-beta.1/Spelunkomp-linux-arm64.tar.gz",
+            "size": 281385827
+          },
+          {
+            "name": "Spelunkomp-linux-x86_64.tar.gz",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.13.0-beta.1/Spelunkomp-linux-x86_64.tar.gz",
+            "size": 285182336
+          },
+          {
+            "name": "Spelunkomp-macOS.zip",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.13.0-beta.1/Spelunkomp-macOS.zip",
+            "size": 432546163
+          },
+          {
+            "name": "Spelunkomp-windows-x64.zip",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.13.0-beta.1/Spelunkomp-windows-x64.zip",
+            "size": 198343017
+          },
+          {
+            "name": "update-linux-arm64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.13.0-beta.1/update-linux-arm64.txt",
+            "size": 17463
+          },
+          {
+            "name": "update-linux-x86_64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.13.0-beta.1/update-linux-x86_64.txt",
+            "size": 17467
+          },
+          {
+            "name": "update-macos.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.13.0-beta.1/update-macos.txt",
+            "size": 20339
+          },
+          {
+            "name": "update-windows-x64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.13.0-beta.1/update-windows-x64.txt",
+            "size": 18067
+          }
+        ]
+      },
+      {
         "tag": "v0.12.0-beta.1",
         "name": "Spelunkomp 0.12.0-beta.1",
         "date": "2026-12-17T06:12:00Z",
@@ -30425,25 +30499,6 @@
             "name": "update-windows-x64.txt",
             "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.3-beta.1/update-windows-x64.txt",
             "size": 16297
-          }
-        ]
-      },
-      {
-        "tag": "v0.10.2-beta.1",
-        "name": "Spelunkomp 0.10.2-beta.1",
-        "date": "2026-12-09T20:54:09Z",
-        "page": "https://github.com/tmcleroy/spelunkomp/releases/tag/v0.10.2-beta.1",
-        "notes": "Android only: the PGM games (Dai-Ou-Jou, its Black Label and Blue versions, Ketsui, Ketsui IKD 2007 Special,\nEspgaluda, DoDonPachi II) have their Slowdown again. The macOS, Linux and Windows downloads are still 0.10.0-beta.1's.\n\n### Fixed\n\nUnofficial native ports of Cave's arcade shooting games (the CV1000, Cave's 68000 boards and IGS's PGM), in one\ndownload with one launcher. **No game is included: you need your own ROM sets**\n([which ones](https://github.com/tmcleroy/spelunkomp#what-you-need)).\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 13 or later, Apple silicon or Intel | **Spelunkomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **Spelunkomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **Spelunkomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64) | **Spelunkomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM, with Vulkan | **Spelunkomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **Spelunkomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"Spelunkomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `Spelunkomp` folder, open **spelunkomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf Spelunkomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `Spelunkomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/Spelunkomp/spelunkomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux x86_64 file. In the file manager (Dolphin), right-click it, choose **Extract → Extract\n   archive here**, and move the `Spelunkomp` folder where it can stay (for example a new `Applications` folder\n   in your home folder).\n3. Put your ROM sets in one folder on the device.\n4. In the `Spelunkomp` folder, open **spelunkomp-launcher**, press **Choose folder…** on the **Games** page and pick that folder.\n5. On each game's page, press **Add to Steam**. Go back with **Return to Gaming Mode**: the games are in your\n   Library under **Non-Steam**.\n\n### Android\n1. Download **Spelunkomp-android.apk** on the phone or tablet and open it. Android asks to allow installs from the\n   browser or file manager the first time: allow it, then press **Install**.\n2. Open **Spelunkomp**, press **Add ROM sets…** and pick your ROM sets' zips: they are copied into the app.\n3. Press **Play** beside a game. The screen's own controls show until a gamepad is used.\n\n## Update\n\nFrom this release on, the launcher updates itself to the next ones. It checks for a new version when it opens (the\n**Check when the launcher opens** switch on its update card turns that off) and offers it on the update card at the\ntop of the **Games** page: **Updat...",
-        "assets": [
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.2-beta.1/SHA256SUMS.txt",
-            "size": 89
-          },
-          {
-            "name": "Spelunkomp-android.apk",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.2-beta.1/Spelunkomp-android.apk",
-            "size": 141897338
           }
         ]
       }
@@ -33457,10 +33512,10 @@
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
         "tag": "devel-build",
-        "name": "Development build (devel @ 1c524a4, 2026-12-18)",
-        "date": "2026-12-18T14:23:42Z",
+        "name": "Development build (devel @ 64836ef, 2026-12-20)",
+        "date": "2026-12-20T10:15:21Z",
         "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ 1c524a4: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(1c524a4) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Anti-aliasing: Original, and Off is really off** (#1056). The game has an FXAA pass of its own, and it ran whatever\n  **Graphics › Anti-aliasing** said: Off still showed it, and the port's FXAA, SMAA and Temporal ran on top of it. The\n  setting now has a fifth choice, **Original**: only the game's own FXAA, as on the Wii U, and the default. **Off** is no\n  anti-aliasing at all, the game's pass neither (hard edges), and FXAA, SMAA and Temporal replace the game's pass\n  instead of adding to it. A saved Off from before loads as Original, the picture it showed; a saved FXAA, SMAA or\n  Temporal stays. **8** goes round Original, Off, FXAA, SMAA and Temporal. `WWHD_AA_OFF=1` starts with Off.\n- **Depth of field can be switched off** (#1048). **Graphics › Depth of field**, on both renderers: off removes the game's\n  blur of distant objects (and of near ones where a scene has it), so far islands and scenery are sharp. On by default, as\n  the original game. The Telescope's dark ring stays, and the black-and-white scenes and scenes that blur the edges of the\n  picture are drawn as before. `WWHD_DOF=0` turns it off for one run.\n- **Android: Sync folder for your saves** (#1064). **Keep a copy in a sync folder** in the setup app keeps an extra copy of\n  your saves and the randomizer's settings in a folder you choose, for example one Syncthing shares with your\n  other devices (Android 11 and newer hide the game's own folder from such apps). The copy is updated before the\n  game starts and after it closes, never while you play, and the game still plays from the phone's own saves.\n  Nothing is deleted on either side; a phone file about to be replaced is kept in `save-sync-backups` first, and\n  when a save changed on both sides, or the folder already has a different save the first time, you choose which\n  one to keep. Mods' own save profiles a...",
+        "notes": "**Development build of devel @ 64836ef: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(64836ef) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Audio: Music, Sound effects, Voices and Ambience volumes** (#1102). **Settings › Audio** has a slider for each, under Master\n  volume, to turn the music down without the sounds or the other way round. They act inside the game's own sound\n  engines, on top of its own fades and ducking, so they work in the original and the HD sound alike: Music is the\n  islands', dungeons' and battles' music and the cutscene and boss streams; Voices are Link's, the characters' and the\n  creatures' voices; Ambience is the sea, wind, rain, rivers, waterfalls and lava; Sound effects are everything else.\n  A sound that is already playing keeps its volume; loops and music change right away. Each is remembered; Master volume still applies\n  on top. `WWHD_AUDIO_MIX_TRACE=1` logs which kind each sound is the first time it plays.\n- **Anti-aliasing: Original, and Off is really off** (#1056). The game has an FXAA pass of its own, and it ran whatever\n  **Graphics › Anti-aliasing** said: Off still showed it, and the port's FXAA, SMAA and Temporal ran on top of it. The\n  setting now has a fifth choice, **Original**: only the game's own FXAA, as on the Wii U, and the default. **Off** is no\n  anti-aliasing at all, the game's pass neither (hard edges), and FXAA, SMAA and Temporal replace the game's pass\n  instead of adding to it. A saved Off from before loads as Original, the picture it showed; a saved FXAA, SMAA or\n  Temporal stays. **8** goes round Original, Off, FXAA, SMAA and Temporal. `WWHD_AA_OFF=1` starts with Off.\n- **Depth of field can be switched off** (#1048). **Graphics › Depth of field**, on both renderers: off removes the game's\n  blur of distant objects (and of near ones where a scene has it), so far islands and scenery are sharp. On by default, as\n  the original game. The Telescope's dark ring stays, and the black-and-white scenes and scenes th...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -33468,49 +33523,49 @@
             "size": 1070
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-android-arm64.apk",
-            "size": 179251464
+            "name": "WindWakerHD-v0.6.2-devel.64836efd-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-android-arm64.apk",
+            "size": 179280036
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-android-x86_64.apk",
-            "size": 182690005
+            "name": "WindWakerHD-v0.6.2-devel.64836efd-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-android-x86_64.apk",
+            "size": 182717933
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-linux-aarch64.AppImage",
-            "size": 380254728
+            "name": "WindWakerHD-v0.6.2-devel.64836efd-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-linux-aarch64.AppImage",
+            "size": 380410376
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-linux-aarch64.zip",
-            "size": 447894446
+            "name": "WindWakerHD-v0.6.2-devel.64836efd-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-linux-aarch64.zip",
+            "size": 448096220
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-linux-x86_64.AppImage",
-            "size": 375335416
+            "name": "WindWakerHD-v0.6.2-devel.64836efd-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-linux-x86_64.AppImage",
+            "size": 375491064
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-linux-x86_64.zip",
-            "size": 437589465
+            "name": "WindWakerHD-v0.6.2-devel.64836efd-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-linux-x86_64.zip",
+            "size": 437794972
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-macos-arm64.zip",
-            "size": 40699706
+            "name": "WindWakerHD-v0.6.2-devel.64836efd-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-macos-arm64.zip",
+            "size": 40721440
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-windows-arm64.zip",
-            "size": 66033628
+            "name": "WindWakerHD-v0.6.2-devel.64836efd-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-windows-arm64.zip",
+            "size": 66057091
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1c524a4a-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1c524a4a-windows-x86_64.zip",
-            "size": 90530529
+            "name": "WindWakerHD-v0.6.2-devel.64836efd-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-windows-x86_64.zip",
+            "size": 90562500
           }
         ]
       },
