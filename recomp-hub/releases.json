@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:36:14Z",
+  "updatedAt": "2026-12-21T05:38:42Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -2752,6 +2752,60 @@
     ],
     "cheviman/outrunners-port": [
       {
+        "tag": "v2.0.2",
+        "name": "OutRunners v2.0.2",
+        "date": "2026-12-21T00:10:31Z",
+        "page": "https://github.com/cheviman/outrunners-port/releases/tag/v2.0.2",
+        "notes": "OutRunners 2.0.2: the Switch at full speed again, and CRT light on the graphics chip again. As before, nothing of\nthe game comes in these packages: keep your own `orunners.zip` (MAME's ROM set, World) beside the game, and it\ntakes its assets out of it the first time it starts. The packages, each platform and device in its own:\n`outrunners-v2.0.2-windows-x64.zip`, `outrunners-v2.0.2-linux-x64.tar.gz`, `outrunners-v2.0.2-macos-universal.zip`,\n`outrunners-v2.0.2-raspberrypi-arm64.tar.gz`, `outrunners-v2.0.2-switch.zip`, `outrunners-v2.0.2-android.zip`,\n`outrunners-v2.0.2-ios.zip`, `outrunners-v2.0.2-anbernic.zip`, `outrunners-v2.0.2-r36s.zip`.\n\n**Fixed**\n\n- **The Switch well under 60 frames a second** (#81): 2.0 drew the picture on the graphics chip, which on a Switch\n  could not keep up (its graphics chip at 99%, the game at a fraction of its speed). The Switch's processor draws it\n  again, as up to 1.4.5, and the graphics chip only shows it. Measured on a computer, the drawing that moved takes a\n  Switch's graphics chip some 28 to 56 ms of a frame's 16.7.\n- **CRT slow on a Raspberry Pi 4** (#81): 2.0 worked CRT's look out again for every pixel of the screen, every\n  frame. Now the look is made once for the picture's size, as in 1.4.5, and the graphics chip only lays it over the\n  picture. The picture looks the same (each colour within 2 of 255 of 2.0.1's).\n\nYour saves and settings stay as they are, and so do the assets: on computers, iOS and the Raspberry Pi the game\nkeeps the pack 2.0.0 made. On the Switch, Android, Anbernic's handhelds and the R36S, make your game with this\nrelease's tool (a 1.x game's assets are not taken by 2.0, as 2.0.0's notes say).\n\nNot checked: a Switch (on Eden, an emulator, the game kept 60 frames a second with the processor's drawing, as a\n1.x game does there); CRT on a Raspberry Pi 4 (on a computer, with OpenGL and with OpenGL ES, a race's frame is\nwithin 2 of 255 of 2.0.1's in each colour).\n\n`README.txt` in each package says what its tools need. What a tool makes is yours alone: never share it.\nOutRunners is a trademark of SEGA; this project is not affiliated with or endorsed by SEGA, Nintendo, Google,\nApple, Raspberry Pi or Anbernic.",
+        "assets": [
+          {
+            "name": "outrunners-v2.0.2-anbernic.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-anbernic.zip",
+            "size": 8548683
+          },
+          {
+            "name": "outrunners-v2.0.2-android.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-android.zip",
+            "size": 8383066
+          },
+          {
+            "name": "outrunners-v2.0.2-ios.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-ios.zip",
+            "size": 1315766
+          },
+          {
+            "name": "outrunners-v2.0.2-linux-x64.tar.gz",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-linux-x64.tar.gz",
+            "size": 4625663
+          },
+          {
+            "name": "outrunners-v2.0.2-macos-universal.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-macos-universal.zip",
+            "size": 7187407
+          },
+          {
+            "name": "outrunners-v2.0.2-r36s.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-r36s.zip",
+            "size": 8601102
+          },
+          {
+            "name": "outrunners-v2.0.2-raspberrypi-arm64.tar.gz",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-raspberrypi-arm64.tar.gz",
+            "size": 4066166
+          },
+          {
+            "name": "outrunners-v2.0.2-switch.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-switch.zip",
+            "size": 10181495
+          },
+          {
+            "name": "outrunners-v2.0.2-windows-x64.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-windows-x64.zip",
+            "size": 3303577
+          }
+        ]
+      },
+      {
         "tag": "v2.0.1",
         "name": "OutRunners v2.0.1",
         "date": "2026-12-20T15:19:56Z",
@@ -3018,60 +3072,6 @@
             "name": "outrunners-v1.4.3-windows-x64.zip",
             "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.3/outrunners-v1.4.3-windows-x64.zip",
             "size": 3230876
-          }
-        ]
-      },
-      {
-        "tag": "v1.4.2",
-        "name": "OutRunners v1.4.2",
-        "date": "2026-11-27T11:53:13Z",
-        "page": "https://github.com/cheviman/outrunners-port/releases/tag/v1.4.2",
-        "notes": "OutRunners 1.4.2: TYRE SLIP, the tyres sliding in a bend felt on a racing wheel or a game controller, and the car\nas the computers' games' icon. As before, nothing of the game comes in these packages: keep your own\n`orunners.zip` (MAME's ROM set, World) beside the game, and it takes its assets out of it the first time it starts.\nThe packages, each platform and device in its own: `outrunners-v1.4.2-windows-x64.zip`,\n`outrunners-v1.4.2-linux-x64.tar.gz`, `outrunners-v1.4.2-macos-universal.zip`,\n`outrunners-v1.4.2-raspberrypi-arm64.tar.gz`, `outrunners-v1.4.2-switch.zip`, `outrunners-v1.4.2-android.zip`,\n`outrunners-v1.4.2-ios.zip`, `outrunners-v1.4.2-anbernic.zip`, `outrunners-v1.4.2-r36s.zip`.\n\n**New**\n\n- **OPTIONS > STEERING > TYRE SLIP** (#48): while your tyres slide past their grip in a bend (the screech and the\n  smoke), a racing wheel with force feedback shakes lightly and its centring spring eases, as a wheel goes light\n  when the tyres let go (as Cannonball-DX does for OutRun), a game controller rumbles, and on Android's touch\n  controls the phone itself vibrates (PHONE VIBRATION). 20% by default, up to 100%; 0% turns it off. A crash's and\n  the road's edge's shake (VIBRATION) still goes first. The cabinet had nothing of the kind: the arcade game is as\n  it was.\n\n**Changed**\n\n- **The computers' games' icon** (Windows, macOS, Linux) is the car alone, without the sunset behind it; the\n  devices' (Switch, Android, iOS) keep the sunset, as their systems want an icon opaque to its edges.\n- **STEERING > WHEEL ROTATION** is a computer's alone now, beside CENTRING and SET UP WHEEL: it is a racing\n  wheel's turn, and on Android, iOS, the Switch and the handhelds it only made the stick turn less when raised.\n  There the stick always turns the game's wheel all the way.\n\nYour saves and settings stay as they are; TYRE SLIP starts at 20%. The assets are 1.4.0's: on computers the game\nkeeps them, and the devices' games made with 1.4.0's and 1.4.1's tools are still taken.\n\nTYRE SLIP was tried on a phone's touch controls. Not checked: a real racing wheel or game controller (checked on\nWindows with a stand-in for SDL's force feedback). How it feels on yours is welcome on #48.\n\n`README.txt` in each package says what its tools need. What a tool makes is yours alone: never share it.\nOutRunners is a trademark of SEGA; this project is not affiliated with or endorsed by SEGA, Nintendo, Google,\nApple, Raspberry Pi or Anbernic.",
-        "assets": [
-          {
-            "name": "outrunners-v1.4.2-anbernic.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.2/outrunners-v1.4.2-anbernic.zip",
-            "size": 8290904
-          },
-          {
-            "name": "outrunners-v1.4.2-android.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.2/outrunners-v1.4.2-android.zip",
-            "size": 8320745
-          },
-          {
-            "name": "outrunners-v1.4.2-ios.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.2/outrunners-v1.4.2-ios.zip",
-            "size": 1239965
-          },
-          {
-            "name": "outrunners-v1.4.2-linux-x64.tar.gz",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.2/outrunners-v1.4.2-linux-x64.tar.gz",
-            "size": 4551256
-          },
-          {
-            "name": "outrunners-v1.4.2-macos-universal.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.2/outrunners-v1.4.2-macos-universal.zip",
-            "size": 7035984
-          },
-          {
-            "name": "outrunners-v1.4.2-r36s.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.2/outrunners-v1.4.2-r36s.zip",
-            "size": 8299906
-          },
-          {
-            "name": "outrunners-v1.4.2-raspberrypi-arm64.tar.gz",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.2/outrunners-v1.4.2-raspberrypi-arm64.tar.gz",
-            "size": 3971847
-          },
-          {
-            "name": "outrunners-v1.4.2-switch.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.2/outrunners-v1.4.2-switch.zip",
-            "size": 10148150
-          },
-          {
-            "name": "outrunners-v1.4.2-windows-x64.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.2/outrunners-v1.4.2-windows-x64.zip",
-            "size": 3230289
           }
         ]
       }
@@ -12488,84 +12488,84 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-20T19:42:17Z",
+        "date": "2026-12-21T00:17:12Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50669371776",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50698385839",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 13993972
+            "size": 13995034
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12905696
+            "size": 12906802
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23712999
+            "size": 23713840
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24223418
+            "size": 24224029
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2464699
+            "size": 2464821
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1070529
+            "size": 1070650
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3569401
+            "size": 3570701
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2489025
+            "size": 2489024
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4304190
+            "size": 4304248
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2280199
+            "size": 2280217
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20220317
+            "size": 20220511
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21444814
+            "size": 21445144
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1440924
+            "size": 1440905
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2339930
+            "size": 2339870
           },
           {
             "name": "isle-assets.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-assets.zip",
-            "size": 618
+            "size": 457383755
           },
           {
             "name": "isle-hdaudio.zip",
@@ -12575,7 +12575,7 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3128728
+            "size": 3129088
           },
           {
             "name": "isle.cia",
@@ -12590,22 +12590,22 @@
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7262071
+            "size": 7262650
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/Isle_Portable-x86_64.AppImage",
-            "size": 31271416
+            "size": 31267320
           },
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2520768
+            "size": 2519392
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2739304
+            "size": 2741848
           }
         ]
       }
@@ -13319,6 +13319,40 @@
     ],
     "junminlee2004/gr2port": [
       {
+        "tag": "Pre-release-GR2port-2026-12-21-4e053fa1671d9838fea87bf8cdbb7513ecf62371",
+        "name": "Pre-release-GR2port-2026-12-21-4e053fa16",
+        "date": "2026-12-21T02:08:40Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-21-4e053fa1671d9838fea87bf8cdbb7513ecf62371",
+        "notes": "Commit: [4e053fa1671d9838fea87bf8cdbb7513ecf62371](https://github.com/junminlee2004/GR2port/commit/4e053fa1671d9838fea87bf8cdbb7513ecf62371)",
+        "assets": [
+          {
+            "name": "GR2port.build.4e053fa1.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-21-4e053fa1671d9838fea87bf8cdbb7513ecf62371/GR2port.build.4e053fa1.Android.zip",
+            "size": 106232455
+          },
+          {
+            "name": "GR2port.build.4e053fa1.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-21-4e053fa1671d9838fea87bf8cdbb7513ecf62371/GR2port.build.4e053fa1.Linux.ARM64.zip",
+            "size": 70195523
+          },
+          {
+            "name": "GR2port.build.4e053fa1.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-21-4e053fa1671d9838fea87bf8cdbb7513ecf62371/GR2port.build.4e053fa1.Linux.zip",
+            "size": 101740180
+          },
+          {
+            "name": "GR2port.build.4e053fa1.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-21-4e053fa1671d9838fea87bf8cdbb7513ecf62371/GR2port.build.4e053fa1.macOS.zip",
+            "size": 74816484
+          },
+          {
+            "name": "GR2port.build.4e053fa1.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-21-4e053fa1671d9838fea87bf8cdbb7513ecf62371/GR2port.build.4e053fa1.Windows.zip",
+            "size": 141272073
+          }
+        ]
+      },
+      {
         "tag": "v1.24",
         "name": "GR2port v1.24: ARM64 optimizations, bug fixes, new features",
         "date": "2026-12-20T07:57:44Z",
@@ -13349,40 +13383,6 @@
             "name": "GR2port.build.ece5e66b.Windows.zip",
             "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.24/GR2port.build.ece5e66b.Windows.zip",
             "size": 141272351
-          }
-        ]
-      },
-      {
-        "tag": "Pre-release-GR2port-2026-12-20-6f3de89e2cd929e2c80e5335d4bc8369f3b62c29",
-        "name": "Pre-release-GR2port-2026-12-20-6f3de89e2",
-        "date": "2026-12-20T13:47:54Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-20-6f3de89e2cd929e2c80e5335d4bc8369f3b62c29",
-        "notes": "Commit: [6f3de89e2cd929e2c80e5335d4bc8369f3b62c29](https://github.com/junminlee2004/GR2port/commit/6f3de89e2cd929e2c80e5335d4bc8369f3b62c29)",
-        "assets": [
-          {
-            "name": "GR2port.build.6f3de89e.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-6f3de89e2cd929e2c80e5335d4bc8369f3b62c29/GR2port.build.6f3de89e.Android.zip",
-            "size": 105289536
-          },
-          {
-            "name": "GR2port.build.6f3de89e.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-6f3de89e2cd929e2c80e5335d4bc8369f3b62c29/GR2port.build.6f3de89e.Linux.ARM64.zip",
-            "size": 69291537
-          },
-          {
-            "name": "GR2port.build.6f3de89e.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-6f3de89e2cd929e2c80e5335d4bc8369f3b62c29/GR2port.build.6f3de89e.Linux.zip",
-            "size": 101739590
-          },
-          {
-            "name": "GR2port.build.6f3de89e.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-6f3de89e2cd929e2c80e5335d4bc8369f3b62c29/GR2port.build.6f3de89e.macOS.zip",
-            "size": 73844350
-          },
-          {
-            "name": "GR2port.build.6f3de89e.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-20-6f3de89e2cd929e2c80e5335d4bc8369f3b62c29/GR2port.build.6f3de89e.Windows.zip",
-            "size": 141272096
           }
         ]
       },
@@ -15317,27 +15317,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **5e322f43078c269086704bf6d1d20469f5fb8179** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
+        "notes": "**Unreleased** – **85310851e100f2f9e85e6940f606c405c849a6fe** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
         "assets": [
           {
-            "name": "TRX-1.12-290-g5e322f4-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-290-g5e322f4-Linux.zip",
-            "size": 67056280
+            "name": "TRX-1.12-293-g8531085-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-293-g8531085-Windows_32-bit.zip",
+            "size": 82653662
           },
           {
-            "name": "TRX-1.12-290-g5e322f4-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-290-g5e322f4-Windows_32-bit.zip",
-            "size": 82653150
+            "name": "TRX-1.12-293-g8531085-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-293-g8531085-TombEditor.zip",
+            "size": 80833180
           },
           {
-            "name": "TRX-1.12-290-g5e322f4-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-290-g5e322f4-Windows.zip",
+            "name": "TRX-1.12-293-g8531085-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-293-g8531085-Linux.zip",
+            "size": 67056392
+          },
+          {
+            "name": "TRX-1.12-293-g8531085-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-293-g8531085-Windows.zip",
             "size": 87939214
-          },
-          {
-            "name": "TRX-1.12-290-g5e322f4-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-290-g5e322f4-TombEditor.zip",
-            "size": 80832925
           }
         ]
       },
@@ -18568,6 +18568,45 @@
     ],
     "nautaro/dbz-bt4-tag-team-decomp": [
       {
+        "tag": "v0.1.40.0-R5.4",
+        "name": "BT4decomp 0.1.40.0 R5 2.1",
+        "date": "2026-12-21T01:47:30Z",
+        "page": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R5.4",
+        "notes": "**R5 2.1 is required for online play.** Update from Settings → Updates and restart the game.\n\n- Fixed online duels getting stuck at 30 FPS when playing at 60 FPS.\n- Improved controller responsiveness and reduced stuttering after brief frame drops.\n- Synchronized music during character selection and fixed stale previews after rollback.\n- Improved sign-in reliability and fixed repeated downloads after failed updates.\n\n## Downloads\n\n[Windows x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.4/BT4decomp-windows-x64.zip) · [Linux x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.4/BT4decomp-linux-x64.zip) · [macOS ARM64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.4/BT4decomp-macos-arm64.zip)\n\nRequires [R4 6.0](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R4.7) or later with B14 Rev2.\n\n[Texture packs](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/bt4-hd-textures-v1.0-light) · [Language packs](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/bt4-language-packs-b14rev2-v1)",
+        "assets": [
+          {
+            "name": "BT4decomp-linux-x64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.4/BT4decomp-linux-x64.zip",
+            "size": 791572292
+          },
+          {
+            "name": "BT4decomp-linux-x64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.4/BT4decomp-linux-x64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "BT4decomp-macos-arm64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.4/BT4decomp-macos-arm64.zip",
+            "size": 777484851
+          },
+          {
+            "name": "BT4decomp-macos-arm64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.4/BT4decomp-macos-arm64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "BT4decomp-windows-x64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.4/BT4decomp-windows-x64.zip",
+            "size": 793294350
+          },
+          {
+            "name": "BT4decomp-windows-x64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R5.4/BT4decomp-windows-x64.zip.sig",
+            "size": 129
+          }
+        ]
+      },
+      {
         "tag": "v0.1.40.0-R5.1",
         "name": "BT4decomp 0.1.40.0 R5 1.0",
         "date": "2026-12-18T16:23:56Z",
@@ -18758,45 +18797,6 @@
           {
             "name": "BT4decomp-windows-x64.zip.sig",
             "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-windows-x64.zip.sig",
-            "size": 129
-          }
-        ]
-      },
-      {
-        "tag": "v0.1.40.0-R4.2",
-        "name": "BT4decomp 0.1.40.0 R4 2.0",
-        "date": "2026-12-08T20:14:04Z",
-        "page": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R4.2",
-        "notes": "## Download\r\n\r\n- [Windows x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-windows-x64.zip)\r\n- [Linux x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-linux-x64.zip)\r\n- [macOS Apple Silicon](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-macos-arm64.zip)\r\n\r\n**Required base for this update:** [BT4decomp 0.1.40.0 R4 1.0](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0).\r\n\r\n## Combat and Training\r\n\r\n- Fixed the directional Triangle Vanish getting stuck after earlier combos. After a heavy hit, press Triangle and move the stick to choose where the follow-up strike lands.\r\n- Fixed Practice returning to the menu when the fighter selector could not load with Z Warriors.\r\n\r\n## Ranked and Character Mastery\r\n\r\n- Ranked matchmaking starts without a fighter preselection. Choose your fighter after matching, with one minute to lock in.\r\n- Open Character Mastery from the Online menu to browse each fighter’s progress. Transformations share the base fighter’s mastery.\r\n\r\n## Online Tournament\r\n\r\n- Supports up to 32 players. Quarterfinals and semifinals are first to two, the final is first to three, and third place is first to one. A two-player bracket begins in the final.\r\n- Return to character selection between games to change fighters. Tournaments use the stock roster.\r\n- Press Select to export the bracket as JSON.\r\n\r\n<!-- bt4-update:en\r\nTriangle Vanish resets between combos. Practice opens the fighter selector. Ranked restores post-matchmaking fighter selection with a one-minute timer and adds a separate Character Mastery library. Tournaments add series rules, a third-place match, and JSON export.\r\n-->\r\n<!-- bt4-update:es\r\nEl vanish de triángulo vuelve a estar disponible entre combos. Práctica abre el selector. Clasificatorias vuelve a elegir luchador tras el emparejamiento, con un minuto de límite y una biblioteca de maestrías aparte. Torneo añade series, tercer puesto y exportación JSON.\r\n-->\r\n<!-- bt4-update:pt\r\nO teletransporte com Triângulo volta a funcionar entre combos. O Treino abre o seletor. As ranqueadas voltam à seleção após encontrar um rival, com um minuto de limite e uma biblioteca de maestria separada. O Torneio inclui séries, disputa pelo terceiro lugar e exportação JSON.\r\n-->\r\n\r\n## Optional downloads\r\n\r\n- [Texture packs](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/bt4-hd-textures-v1.0-light)\r\n- [Language packs](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/bt4-language-packs-b14rev2-v1)",
-        "assets": [
-          {
-            "name": "BT4decomp-linux-x64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-linux-x64.zip",
-            "size": 118274674
-          },
-          {
-            "name": "BT4decomp-linux-x64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-linux-x64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-macos-arm64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-macos-arm64.zip",
-            "size": 104409488
-          },
-          {
-            "name": "BT4decomp-macos-arm64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-macos-arm64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-windows-x64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-windows-x64.zip",
-            "size": 120096575
-          },
-          {
-            "name": "BT4decomp-windows-x64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.2/BT4decomp-windows-x64.zip.sig",
             "size": 129
           }
         ]
@@ -30738,44 +30738,44 @@
       {
         "tag": "x-preview",
         "name": "UZDoom Preview",
-        "date": "2026-12-19T02:32:57Z",
+        "date": "2026-12-21T01:23:31Z",
         "page": "https://github.com/UZDoom/UZDoom/releases/tag/x-preview",
-        "notes": "These builds are automatically generated based on the latest commit to `trunk`.\n\nThey are development builds, so they may be unstable and have issues. Please report any problems you find.\n\n**Version:** `5.1.0-pre.381+d92c0cf`\n**Message:** Explicitly install python\n**Workflow:** [Logs](https://github.com/UZDoom/UZDoom/actions/runs/50429770589) - [Artifacts](https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/50429770589)",
+        "notes": "These builds are automatically generated based on the latest commit to `trunk`.\n\nThey are development builds, so they may be unstable and have issues. Please report any problems you find.\n\n**Version:** `5.1.0-pre.411+986311b`\n**Message:** Fix C4702\n**Workflow:** [Logs](https://github.com/UZDoom/UZDoom/actions/runs/50704122055) - [Artifacts](https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/50704122055)",
         "assets": [
           {
             "name": "Linux-UZDoom-Preview-x86_64.AppImage",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Linux-UZDoom-Preview-x86_64.AppImage",
-            "size": 51218936
+            "size": 51329528
           },
           {
             "name": "Linux-UZDoom-Preview-x86_64.AppImage.zsync",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Linux-UZDoom-Preview-x86_64.AppImage.zsync",
-            "size": 175285
+            "size": 175663
           },
           {
             "name": "MacOS-UZDoom-Preview-ARM64.dmg",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/MacOS-UZDoom-Preview-ARM64.dmg",
-            "size": 43535872
+            "size": 43548160
           },
           {
             "name": "source.tar.lz",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/source.tar.lz",
-            "size": 54531943
+            "size": 54531970
           },
           {
             "name": "Windows-UZDoom-Preview-x86_64.pdb.zip",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Windows-UZDoom-Preview-x86_64.pdb.zip",
-            "size": 40012110
+            "size": 39981191
           },
           {
             "name": "Windows-UZDoom-Preview-x86_64.zip",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Windows-UZDoom-Preview-x86_64.zip",
-            "size": 39114743
+            "size": 39113734
           },
           {
             "name": "_release.json",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/_release.json",
-            "size": 1492
+            "size": 1476
           },
           {
             "name": "_release.json.asc",
@@ -33447,10 +33447,10 @@
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
         "tag": "devel-build",
-        "name": "Development build (devel @ 64836ef, 2026-12-20)",
-        "date": "2026-12-20T13:15:52Z",
+        "name": "Development build (devel @ 2b075b6, 2026-12-20)",
+        "date": "2026-12-20T22:28:40Z",
         "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ 64836ef: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(64836ef) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Audio: Music, Sound effects, Voices and Ambience volumes** (#1102). **Settings › Audio** has a slider for each, under Master\n  volume, to turn the music down without the sounds or the other way round. They act inside the game's own sound\n  engines, on top of its own fades and ducking, so they work in the original and the HD sound alike: Music is the\n  islands', dungeons' and battles' music and the cutscene and boss streams; Voices are Link's, the characters' and the\n  creatures' voices; Ambience is the sea, wind, rain, rivers, waterfalls and lava; Sound effects are everything else.\n  A sound that is already playing keeps its volume; loops and music change right away. Each is remembered; Master volume still applies\n  on top. `WWHD_AUDIO_MIX_TRACE=1` logs which kind each sound is the first time it plays.\n- **Anti-aliasing: Original, and Off is really off** (#1056). The game has an FXAA pass of its own, and it ran whatever\n  **Graphics › Anti-aliasing** said: Off still showed it, and the port's FXAA, SMAA and Temporal ran on top of it. The\n  setting now has a fifth choice, **Original**: only the game's own FXAA, as on the Wii U, and the default. **Off** is no\n  anti-aliasing at all, the game's pass neither (hard edges), and FXAA, SMAA and Temporal replace the game's pass\n  instead of adding to it. A saved Off from before loads as Original, the picture it showed; a saved FXAA, SMAA or\n  Temporal stays. **8** goes round Original, Off, FXAA, SMAA and Temporal. `WWHD_AA_OFF=1` starts with Off.\n- **Depth of field can be switched off** (#1048). **Graphics › Depth of field**, on both renderers: off removes the game's\n  blur of distant objects (and of near ones where a scene has it), so far islands and scenery are sharp. On by default, as\n  the original game. The Telescope's dark ring stays, and the black-and-white scenes and scenes th...",
+        "notes": "**Development build of devel @ 2b075b6: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(2b075b6) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Audio: Music, Sound effects, Voices and Ambience volumes** (#1102). **Settings › Audio** has a slider for each, under Master\n  volume, to turn the music down without the sounds or the other way round. They act inside the game's own sound\n  engines, on top of its own fades and ducking, so they work in the original and the HD sound alike: Music is the\n  islands', dungeons' and battles' music and the cutscene and boss streams; Voices are Link's, the characters' and the\n  creatures' voices; Ambience is the sea, wind, rain, rivers, waterfalls and lava; Sound effects are everything else.\n  A sound that is already playing keeps its volume; loops and music change right away. Each is remembered; Master volume still applies\n  on top. `WWHD_AUDIO_MIX_TRACE=1` logs which kind each sound is the first time it plays.\n- **Anti-aliasing: Original, and Off is really off** (#1056). The game has an FXAA pass of its own, and it ran whatever\n  **Graphics › Anti-aliasing** said: Off still showed it, and the port's FXAA, SMAA and Temporal ran on top of it. The\n  setting now has a fifth choice, **Original**: only the game's own FXAA, as on the Wii U, and the default. **Off** is no\n  anti-aliasing at all, the game's pass neither (hard edges), and FXAA, SMAA and Temporal replace the game's pass\n  instead of adding to it. A saved Off from before loads as Original, the picture it showed; a saved FXAA, SMAA or\n  Temporal stays. **8** goes round Original, Off, FXAA, SMAA and Temporal. `WWHD_AA_OFF=1` starts with Off.\n- **Depth of field can be switched off** (#1048). **Graphics › Depth of field**, on both renderers: off removes the game's\n  blur of distant objects (and of near ones where a scene has it), so far islands and scenery are sharp. On by default, as\n  the original game. The Telescope's dark ring stays, and the black-and-white scenes and scenes th...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -33458,49 +33458,49 @@
             "size": 1070
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.64836efd-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-android-arm64.apk",
-            "size": 179280040
+            "name": "WindWakerHD-v0.6.2-devel.2b075b68-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.2b075b68-android-arm64.apk",
+            "size": 179292860
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.64836efd-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-android-x86_64.apk",
-            "size": 182717937
+            "name": "WindWakerHD-v0.6.2-devel.2b075b68-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.2b075b68-android-x86_64.apk",
+            "size": 182721985
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.64836efd-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-linux-aarch64.AppImage",
-            "size": 380410376
+            "name": "WindWakerHD-v0.6.2-devel.2b075b68-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.2b075b68-linux-aarch64.AppImage",
+            "size": 380520968
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.64836efd-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-linux-aarch64.zip",
-            "size": 448096220
+            "name": "WindWakerHD-v0.6.2-devel.2b075b68-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.2b075b68-linux-aarch64.zip",
+            "size": 448199036
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.64836efd-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-linux-x86_64.AppImage",
-            "size": 375491064
+            "name": "WindWakerHD-v0.6.2-devel.2b075b68-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.2b075b68-linux-x86_64.AppImage",
+            "size": 375540216
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.64836efd-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-linux-x86_64.zip",
-            "size": 437794972
+            "name": "WindWakerHD-v0.6.2-devel.2b075b68-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.2b075b68-linux-x86_64.zip",
+            "size": 437846051
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.64836efd-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-macos-arm64.zip",
-            "size": 40721448
+            "name": "WindWakerHD-v0.6.2-devel.2b075b68-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.2b075b68-macos-arm64.zip",
+            "size": 40739528
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.64836efd-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-windows-arm64.zip",
-            "size": 66057263
+            "name": "WindWakerHD-v0.6.2-devel.2b075b68-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.2b075b68-windows-arm64.zip",
+            "size": 66070179
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.64836efd-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.64836efd-windows-x86_64.zip",
-            "size": 90562357
+            "name": "WindWakerHD-v0.6.2-devel.2b075b68-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.2b075b68-windows-x86_64.zip",
+            "size": 90568888
           }
         ]
       },
