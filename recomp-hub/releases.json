@@ -1,7 +1,75 @@
 {
-  "updatedAt": "2026-12-22T00:34:01Z",
+  "updatedAt": "2026-12-22T13:58:56Z",
   "repos": {
     "abedegno/underworld-exhumed": [
+      {
+        "tag": "uw2-v1.2.6",
+        "name": "Ultima Underworld II port 1.2.6",
+        "date": "2026-12-22T12:19:57Z",
+        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw2-v1.2.6",
+        "notes": "- **Fixed:** casting Reveal or selecting a target for Study Monster could crash the game. The fix applies to scrolls and rune spells. You can keep using your existing saves.",
+        "assets": [
+          {
+            "name": "third-party-sources.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.6/third-party-sources.tar.gz",
+            "size": 681054
+          },
+          {
+            "name": "UW2-v1.2.6-linux-x86_64.AppImage",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.6/UW2-v1.2.6-linux-x86_64.AppImage",
+            "size": 3267064
+          },
+          {
+            "name": "UW2-v1.2.6-linux-x86_64.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.6/UW2-v1.2.6-linux-x86_64.tar.gz",
+            "size": 2564483
+          },
+          {
+            "name": "UW2-v1.2.6-macos.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.6/UW2-v1.2.6-macos.zip",
+            "size": 5086078
+          },
+          {
+            "name": "UW2-v1.2.6-windows-x86_64.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.6/UW2-v1.2.6-windows-x86_64.zip",
+            "size": 3735879
+          }
+        ]
+      },
+      {
+        "tag": "uw1-v1.0.4",
+        "name": "Ultima Underworld port 1.0.4",
+        "date": "2026-12-22T11:15:13Z",
+        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw1-v1.0.4",
+        "notes": "- **Fixed:** casting Reveal from runes or reading a Scroll of Reveal could crash the game as soon as the spell found an object to check. Existing saves work without changes.",
+        "assets": [
+          {
+            "name": "third-party-sources.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.4/third-party-sources.tar.gz",
+            "size": 681055
+          },
+          {
+            "name": "UW1-v1.0.4-linux-x86_64.AppImage",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.4/UW1-v1.0.4-linux-x86_64.AppImage",
+            "size": 3308024
+          },
+          {
+            "name": "UW1-v1.0.4-linux-x86_64.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.4/UW1-v1.0.4-linux-x86_64.tar.gz",
+            "size": 2620001
+          },
+          {
+            "name": "UW1-v1.0.4-macos.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.4/UW1-v1.0.4-macos.zip",
+            "size": 5139143
+          },
+          {
+            "name": "UW1-v1.0.4-windows-x86_64.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.4/UW1-v1.0.4-windows-x86_64.zip",
+            "size": 3797216
+          }
+        ]
+      },
       {
         "tag": "uw2-v1.2.5",
         "name": "Ultima Underworld II port 1.2.5",
@@ -135,74 +203,6 @@
             "name": "UW2-v1.2.3-windows-x86_64.zip",
             "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.3/UW2-v1.2.3-windows-x86_64.zip",
             "size": 3728012
-          }
-        ]
-      },
-      {
-        "tag": "uw1-v1.0.2",
-        "name": "Ultima Underworld port 1.0.2",
-        "date": "2026-10-14T17:03:25Z",
-        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw1-v1.0.2",
-        "notes": "- **Fixed:** creating a female character crashed the game on choosing any portrait but the first (issue 8). DOS draws her; the port now does too.\n- **Fixed:** opening the map could crash the game on a Mac with Apple silicon, and was one byte from doing so on other systems, on a level whose notes were all erased before a new level was first saved: the original game then reads that level's notes from another level's map, and one of those \"notes\" had no end (issue 7). The port now cuts such a note short; what the map shows is unchanged.\n- **Fixed:** the recording of a session the port crashed in could be cut short on Windows, so that it did not replay to the crash: the crash handler did not see a fault on the game's thread, where the game runs (issue 8). The handler is now installed on the game's thread too, so the recording is written out whole.\n- **Changed:** a session's recording folder now holds only what a replay of it needs from the home folder: the saved games and the `DATA` folder (`UW.CFG`, and any file of yours there that the port reads in place of the game's own, such as a translated `STRINGS.PAK`). Before, it copied everything else there too: a game copied out of GOG's CD image (`gog-cd`), MT-32 ROMs, or a game folder you put there, none of which belongs in a bug report. Links to folders or files elsewhere are not followed.\n- **Fixed:** once the game had been running for a few minutes, a cutscene's colour cycling turned on every pass instead of at its own pace. It now keeps DOS's pace however long the game has run.\n- **Fixed:** a strings file with a block larger than 32 KB (only modified or translated files have one; the GOG release's do not) gave garbled text. The port now reads it as DOS does.\n- **Fixed:** restoring a game while running fast or falling could put you down a little further on than DOS does (issue 10). The original works out the first step after a restore in 16 bits, and the result wraps; the port worked it out in 32 bits. It now does as DOS does. Like DOS, a restore still keeps your speed and a fall in progress, so you can still take fall damage on loading.\n- **Fixed:** offering a trader far more than their goods are worth could be refused in DOS, with your own appraisal calling it \"an excellent deal\", where the port accepted it and called it \"a terrible deal\". The original works out the deal in 16 bits, so a large enough gap (or a large stack, of gems say) wraps round; the port worked it out in 32 bits. It now does as DOS does.\n- **Fixed:** killing a powerful creature worth a lot of experience (a headless or a dread spider, say) could take experience away in DOS, where the port gave a few thousand points. The original multiplies the reward in 16 bits; the port did it in 32. It now does as DOS does.\n- **Fixed:** a fall at walking pace, paused partway (by opening and closing the restore prompt, say), could stop for a moment in mid-air in DOS, as if landing, where the port carried on down. The port now does as DOS does.\n- **Fixed:** five more places where the original works in 16 bits and the port worked in 32 now do as DOS does, though none is known to show in an ordinary game: how hard a heavy creature knocks an object it falls on, the distance from a critter to a target 23 tiles or more away, the shading of an object about 23 tiles off, a value that conversations save for an NPC with 128 hit points or more, and the acceleration of a player carrying more than strength 34 allows.\n- **New:** optional enhancement tidy-objects (issue 9; `--enhance tidy-objects`). In the original game, asking for part of a floor stack that turns out too heavy to pick up loses an object, and the game later says \"Problems in object list\" on entering that level. With it on, the port frees that object as UW2 does, and puts back objects lost this way when the message would appear, so saved games that already show it stop doing so.\n- **New:** optional enhancement restore-at-rest (issue 10; `--enhance restore-at-rest`). A rest...",
-        "assets": [
-          {
-            "name": "third-party-sources.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.2/third-party-sources.tar.gz",
-            "size": 681076
-          },
-          {
-            "name": "UW1-v1.0.2-linux-x86_64.AppImage",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.2/UW1-v1.0.2-linux-x86_64.AppImage",
-            "size": 3303928
-          },
-          {
-            "name": "UW1-v1.0.2-linux-x86_64.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.2/UW1-v1.0.2-linux-x86_64.tar.gz",
-            "size": 2619374
-          },
-          {
-            "name": "UW1-v1.0.2-macos.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.2/UW1-v1.0.2-macos.zip",
-            "size": 5135464
-          },
-          {
-            "name": "UW1-v1.0.2-windows-x86_64.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.2/UW1-v1.0.2-windows-x86_64.zip",
-            "size": 3789887
-          }
-        ]
-      },
-      {
-        "tag": "uw2-v1.2.2",
-        "name": "Ultima Underworld II port 1.2.2",
-        "date": "2026-10-10T13:18:11Z",
-        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw2-v1.2.2",
-        "notes": "- **Fixed:** each play session's recording is now kept in its own folder under `recordings/` in the port's home folder, the newest five, as the documentation says. Before, there was one recording a day (in a `RECORDIN` folder), overwritten by each later session that day. An old `RECORDIN` folder there is no longer used and can be large: it is safe to delete.",
-        "assets": [
-          {
-            "name": "third-party-sources.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.2/third-party-sources.tar.gz",
-            "size": 681077
-          },
-          {
-            "name": "UW2-v1.2.2-linux-x86_64.AppImage",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.2/UW2-v1.2.2-linux-x86_64.AppImage",
-            "size": 3262968
-          },
-          {
-            "name": "UW2-v1.2.2-linux-x86_64.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.2/UW2-v1.2.2-linux-x86_64.tar.gz",
-            "size": 2557581
-          },
-          {
-            "name": "UW2-v1.2.2-macos.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.2/UW2-v1.2.2-macos.zip",
-            "size": 5068598
-          },
-          {
-            "name": "UW2-v1.2.2-windows-x86_64.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.2/UW2-v1.2.2-windows-x86_64.zip",
-            "size": 3722985
           }
         ]
       }
@@ -535,26 +535,30 @@
     ],
     "alyx-ml/f.e.a.r-macos": [
       {
-        "tag": "v0.1.0-preview.1",
-        "name": "F.E.A.R. for Apple silicon — 0.1.0 Preview 1",
-        "date": "2026-09-29T00:54:22Z",
-        "page": "https://github.com/Alyx-ML/F.E.A.R-MacOS/releases/tag/v0.1.0-preview.1",
-        "notes": "Native ARM64 macOS port of single-player F.E.A.R. Bring your own copy of the game; nothing from it is included. See the README.",
+        "tag": "v0.1.0-preview.3",
+        "name": "F.E.A.R. for Apple silicon — 0.1.0 Preview 3",
+        "date": "2026-12-22T01:44:07Z",
+        "page": "https://github.com/Alyx-ML/F.E.A.R-MacOS/releases/tag/v0.1.0-preview.3",
+        "notes": "Fixes a crash in Preview 2 and Preview 1. If you have one of them, please update.\n\n## Fixed\n\n- **The game closed when a second game was started in one session**, for example when you left a game, or ran the performance test, and then chose New Game.\n\n## New\n\n- The messages of the last game are kept in `~/Library/Logs/FEAR Native.log`. If the game closes by itself, please attach that file to a [new issue](https://github.com/Alyx-ML/F.E.A.R-MacOS/issues/new).\n\n## Update from Preview 2\n\nDownload **FEAR-Native-macOS-ARM64.dmg** below, open it, and drag **FEAR Native** onto **Applications**, replacing the old app. macOS may ask you to allow the app again (step 2 below). Your saved games are kept, and the setup doesn't have to run again.\n\n## Install\n\n1. Download **FEAR-Native-macOS-ARM64.dmg** below, open it, and drag **FEAR Native** onto **Applications**.\n2. Open the app. The first time, macOS says it can't check it: click **Done**, open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway**.\n3. The launcher finds your game folder and sets the game up by itself, once. This takes about 6 minutes on an M4 Pro. If it can't find the folder, drag it onto the window.\n4. Press **Play**.\n\nYou need your own Windows copy of F.E.A.R.; nothing from the game is included. The GOG version (1.08) is the tested one. Copies whose `FEAR.exe` has SecuROM, SafeDisc or Steam copy protection can't be converted. More help is in the [README](https://github.com/Alyx-ML/F.E.A.R-MacOS#install). Needs an Apple silicon Mac with macOS 26 or later.\n\n## Known problems\n\n- The very first start switches to 1024x768, whatever you chose in the launcher. Quit, pick your resolution in the launcher again, and it stays.\n- Looping stereo sound (mostly ambience and music) is muted by default.\n- HDR and MetalFX have had little checking on real displays.\n- Multiplayer and the expansions are not supported.\n\nSHA-256 of the disk image: `a2fed7006fe174983d4a5e32e45997105925c67b8a8d868d41fb1e7689a97386`",
         "assets": [
           {
-            "name": "FEAR-Native-macOS-ARM64.zip",
-            "url": "https://github.com/Alyx-ML/F.E.A.R-MacOS/releases/download/v0.1.0-preview.1/FEAR-Native-macOS-ARM64.zip",
-            "size": 86007778
-          },
+            "name": "FEAR-Native-macOS-ARM64.dmg",
+            "url": "https://github.com/Alyx-ML/F.E.A.R-MacOS/releases/download/v0.1.0-preview.3/FEAR-Native-macOS-ARM64.dmg",
+            "size": 88828019
+          }
+        ]
+      },
+      {
+        "tag": "v0.1.0-preview.2",
+        "name": "F.E.A.R. for Apple silicon — 0.1.0 Preview 2",
+        "date": "2026-12-22T00:39:11Z",
+        "page": "https://github.com/Alyx-ML/F.E.A.R-MacOS/releases/tag/v0.1.0-preview.2",
+        "notes": "Native ARM64 macOS port of single-player F.E.A.R. Bring your own Windows copy of the game; nothing from it is included.\n\n## Install\n\n1. Download **FEAR-Native-macOS-ARM64.dmg** below, open it, and drag **FEAR Native** onto **Applications**.\n2. Open the app. The first time, macOS says it can't check it: click **Done**, open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway**.\n3. The launcher finds your game folder and sets the game up by itself, once. This takes about 6 minutes on an M4 Pro. If it can't find the folder, drag it onto the window.\n4. Press **Play**.\n\nMore help, including where to get the game folder, is in the [README](https://github.com/Alyx-ML/F.E.A.R-MacOS#install). Needs an Apple silicon Mac with macOS 26 or later.\n\n## New since Preview 1\n\n- **New launcher** with automatic setup, progress and time left. It explains what is wrong when a copy can't be used, and continues an interrupted setup.\n- **More versions of the game are accepted.** The GOG version (1.08) is the tested one. Copies whose `FEAR.exe` has SecuROM, SafeDisc or Steam copy protection can't be converted; the launcher tells you.\n- **Graphics options** in the game's own menu, under Options > Performance > Advanced video card options > Mac: SMAA, ambient occlusion, indirect light, reflections, bloom, soft shadows, GT7 tone mapping, HDR, MetalFX upscaling and less color banding.\n- 16x anisotropic filtering is always on.\n- Fixed a crash when the levels WTF_Entry and WTF_Exfil load.\n\n## Known problems\n\n- Looping stereo sound (mostly ambience and music) is muted by default.\n- HDR and MetalFX have had little checking on real displays.\n- Multiplayer and the expansions are not supported.\n\nIf you used Preview 1, the setup runs once more. Your saved games are kept.\n\nSHA-256 of the disk image: `bd9fd0a2a6e67ee7b4aea85f809180a944cdf7f6816f8f7abf9cde5a13549fe4`",
+        "assets": [
           {
-            "name": "FEAR-Native-Source.tar.gz",
-            "url": "https://github.com/Alyx-ML/F.E.A.R-MacOS/releases/download/v0.1.0-preview.1/FEAR-Native-Source.tar.gz",
-            "size": 2847296
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/Alyx-ML/F.E.A.R-MacOS/releases/download/v0.1.0-preview.1/SHA256SUMS.txt",
-            "size": 186
+            "name": "FEAR-Native-macOS-ARM64.dmg",
+            "url": "https://github.com/Alyx-ML/F.E.A.R-MacOS/releases/download/v0.1.0-preview.2/FEAR-Native-macOS-ARM64.dmg",
+            "size": 88830229
           }
         ]
       }
@@ -2752,6 +2756,60 @@
     ],
     "cheviman/outrunners-port": [
       {
+        "tag": "v2.0.5",
+        "name": "OutRunners v2.0.5",
+        "date": "2026-12-22T03:48:08Z",
+        "page": "https://github.com/cheviman/outrunners-port/releases/tag/v2.0.5",
+        "notes": "OutRunners 2.0.5: OPTIONS > VIDEO on every device, CONTROLS on Android and iOS, and CRT back at 60 on a Raspberry Pi 4.\nAs before, nothing of the game comes in these packages: keep your own `orunners.zip` (MAME's ROM set, World) beside the\ngame, and it takes its assets out of it the first time it starts. The packages, each platform and device in its own:\n`outrunners-v2.0.5-windows-x64.zip`, `outrunners-v2.0.5-linux-x64.tar.gz`, `outrunners-v2.0.5-macos-universal.zip`,\n`outrunners-v2.0.5-raspberrypi-arm64.tar.gz`, `outrunners-v2.0.5-switch.zip`, `outrunners-v2.0.5-android.zip`,\n`outrunners-v2.0.5-ios.zip`, `outrunners-v2.0.5-anbernic.zip`, `outrunners-v2.0.5-r36s.zip`.\n\n**New**\n\n- **VIDEO on the Switch, Android, iOS, Anbernic's handhelds and the R36S** (#85, #87): OPTIONS > VIDEO > PIXELS picks\n  SHARP, SMOOTH, BILINEAR, CRT or CRT SOFT, and the game keeps it. SMOOTH at first, as they were.\n- **CONTROLS on Android and iOS**: OPTIONS > CONTROLS gives each action another of your game controller's buttons, with\n  PlayStation's symbols on its controllers. A touch, or Android's back, leaves the one it waits for as it was. The touch\n  controls stay as they are.\n\n**Fixed**\n\n- **CRT and CRT SOFT under 60 frames a second** (#86, a Raspberry Pi 4 on OPTIONS > VIDEO): on a 60 Hz screen, each frame\n  late for the screen slowed the whole game down. The game keeps its 60 now, the next frame left out for the late one.\n- **Android, Anbernic and the R36S where the GPU is too slow for 2.0's picture**: the game tries drawing it on the\n  processor, once each time it runs, and stays with the quicker of the two. `outrunners.log` says which.\n\nYour saves and settings stay as they are, and so do the assets: on computers, iOS and the Raspberry Pi the game\nkeeps the pack 2.0.0 made. On the Switch, Android, Anbernic's handhelds and the R36S, make your game with this\nrelease's tool (a 1.x game's assets are not taken by 2.0, as 2.0.0's notes say).\n\nNot checked: any of this on the devices or on a Raspberry Pi 4 (on a computer, with the devices' builds in a window, a\nmade-up 60 Hz screen and a GPU made slow, it does what these notes say).\n\n`README.txt` in each package says what its tools need. What a tool makes is yours alone: never share it.\nOutRunners is a trademark of SEGA; this project is not affiliated with or endorsed by SEGA, Nintendo, Google,\nApple, Raspberry Pi or Anbernic.",
+        "assets": [
+          {
+            "name": "outrunners-v2.0.5-anbernic.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.5/outrunners-v2.0.5-anbernic.zip",
+            "size": 8550734
+          },
+          {
+            "name": "outrunners-v2.0.5-android.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.5/outrunners-v2.0.5-android.zip",
+            "size": 8403397
+          },
+          {
+            "name": "outrunners-v2.0.5-ios.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.5/outrunners-v2.0.5-ios.zip",
+            "size": 1340808
+          },
+          {
+            "name": "outrunners-v2.0.5-linux-x64.tar.gz",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.5/outrunners-v2.0.5-linux-x64.tar.gz",
+            "size": 4623193
+          },
+          {
+            "name": "outrunners-v2.0.5-macos-universal.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.5/outrunners-v2.0.5-macos-universal.zip",
+            "size": 7189107
+          },
+          {
+            "name": "outrunners-v2.0.5-r36s.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.5/outrunners-v2.0.5-r36s.zip",
+            "size": 8605561
+          },
+          {
+            "name": "outrunners-v2.0.5-raspberrypi-arm64.tar.gz",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.5/outrunners-v2.0.5-raspberrypi-arm64.tar.gz",
+            "size": 4066257
+          },
+          {
+            "name": "outrunners-v2.0.5-switch.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.5/outrunners-v2.0.5-switch.zip",
+            "size": 10182410
+          },
+          {
+            "name": "outrunners-v2.0.5-windows-x64.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.5/outrunners-v2.0.5-windows-x64.zip",
+            "size": 3304148
+          }
+        ]
+      },
+      {
         "tag": "v2.0.4",
         "name": "OutRunners v2.0.4",
         "date": "2026-12-21T17:54:48Z",
@@ -3018,60 +3076,6 @@
             "name": "outrunners-v2.0.0-windows-x64.zip",
             "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-windows-x64.zip",
             "size": 3302235
-          }
-        ]
-      },
-      {
-        "tag": "v1.4.5",
-        "name": "OutRunners v1.4.5",
-        "date": "2026-12-16T14:37:03Z",
-        "page": "https://github.com/cheviman/outrunners-port/releases/tag/v1.4.5",
-        "notes": "OutRunners 1.4.5: sound on TVs that had none, CONTROLS on the Switch, and the ChevimanPorts splash. As before,\nnothing of the game comes in these packages: keep your own `orunners.zip` (MAME's ROM set, World) beside the game,\nand it takes its assets out of it the first time it starts. The packages, each platform and device in its own:\n`outrunners-v1.4.5-windows-x64.zip`, `outrunners-v1.4.5-linux-x64.tar.gz`,\n`outrunners-v1.4.5-macos-universal.zip`, `outrunners-v1.4.5-raspberrypi-arm64.tar.gz`,\n`outrunners-v1.4.5-switch.zip`, `outrunners-v1.4.5-android.zip`, `outrunners-v1.4.5-ios.zip`,\n`outrunners-v1.4.5-anbernic.zip`, `outrunners-v1.4.5-r36s.zip`.\n\n**Added**\n\n- **The ChevimanPorts splash**: after the SEGA logo, the ChevimanPorts picture fades in and out on black for a\n  couple of seconds, as in the other ports. START or OK skips it, and a press during the SEGA logo skips both.\n  OutRunners Arcade does not show it.\n\n**Fixed**\n\n- **No sound over HDMI on some TVs** (#76): the game asked the system for the sound device at the game's own\n  rate, 55555 Hz, and on a Raspberry Pi 4 with PipeWire that took the HDMI to 88200 Hz, which some TVs do not take:\n  silence there, while a PC monitor played it. The device now opens at its own rate (48000 Hz as a rule) and the\n  game's sound is converted to it, as every other program does. `outrunners.log` says the device's rate.\n- **OPTIONS > CONTROLS on the Switch** (#72): the page was missing, so `controls.ini` was the only way to change\n  the controls. It is there now, with the Switch's letters. With no controller of the shown player plugged in,\n  another controller's button leaves the control as it was (as Escape does on a computer), where it waited for\n  ever.\n- **The little cars over the menus** (#73): the small car that crosses PRESS START went on driving over the\n  title's big cars while a menu was open. It is gone while a menu is open, and comes back from the right once the\n  menus close. BACK has a line's gap above it on every page.\n\nYour saves and settings stay as they are. The assets are 1.4.0's: on computers the game keeps them, and the\ndevices' games made with the tools of 1.4.0 to 1.4.4 are still taken.\n\nNot checked: a Raspberry Pi on a TV (on a computer the device opens at 48000 Hz and the sound plays), a Switch\nitself (CONTROLS was checked in the game's code and its build), and the splash on the devices (checked on a\ncomputer's build).\n\n`README.txt` in each package says what its tools need. What a tool makes is yours alone: never share it.\nOutRunners is a trademark of SEGA; this project is not affiliated with or endorsed by SEGA, Nintendo, Google,\nApple, Raspberry Pi or Anbernic.",
-        "assets": [
-          {
-            "name": "outrunners-v1.4.5-anbernic.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-anbernic.zip",
-            "size": 8363831
-          },
-          {
-            "name": "outrunners-v1.4.5-android.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-android.zip",
-            "size": 8388870
-          },
-          {
-            "name": "outrunners-v1.4.5-ios.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-ios.zip",
-            "size": 1303135
-          },
-          {
-            "name": "outrunners-v1.4.5-linux-x64.tar.gz",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-linux-x64.tar.gz",
-            "size": 4617847
-          },
-          {
-            "name": "outrunners-v1.4.5-macos-universal.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-macos-universal.zip",
-            "size": 7101773
-          },
-          {
-            "name": "outrunners-v1.4.5-r36s.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-r36s.zip",
-            "size": 8374194
-          },
-          {
-            "name": "outrunners-v1.4.5-raspberrypi-arm64.tar.gz",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-raspberrypi-arm64.tar.gz",
-            "size": 4041881
-          },
-          {
-            "name": "outrunners-v1.4.5-switch.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-switch.zip",
-            "size": 10215588
-          },
-          {
-            "name": "outrunners-v1.4.5-windows-x64.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v1.4.5/outrunners-v1.4.5-windows-x64.zip",
-            "size": 3293339
           }
         ]
       }
@@ -6937,6 +6941,45 @@
     ],
     "elforeign/nfs-most-wanted-mac": [
       {
+        "tag": "v4.15.1",
+        "name": "NFS Most Wanted Native 4.15.1",
+        "date": "2026-12-22T06:42:15Z",
+        "page": "https://github.com/elforeign/nfs-most-wanted-mac/releases/tag/v4.15.1",
+        "notes": "# NFS Most Wanted Native 4.15.1\n\nMost Wanted (2005), rebuilt natively for Apple Silicon. Setup translates the game's own code for your Mac and runs it\nwith a Metal renderer, native sound and native controllers. Updating keeps your career and settings.\n\n**Where to find us:** Discord https://discord.gg/d6HfMwdM9v for help and news; GitHub issues\nhttps://github.com/elforeign/nfs-most-wanted-mac/issues for bugs.\n\n## What's new in 4.15.1\n- **Export all-in-one (GitHub #34):** the export no longer stops when the car-catalog folder has no cars and only hidden leftover files.\n- **Play Next Song (GitHub #31):** a pad button bound to Play Next Song now skips the track in races and in free roam.\n\n## Install\n1. Download `NFS-Most-Wanted-Native-Setup-v4.15.1.dmg` below and open it, or use Update now inside the game once 4.15.1\n   is offered. If Update now can't install it, install it once with Setup.\n2. Setup is not notarized by Apple. If macOS says it can't verify Setup, click **Done**, then go to\n   **System Settings > Privacy & Security > Open Anyway** and confirm.\n3. Choose your game folder, then **Build**.",
+        "assets": [
+          {
+            "name": "NFS-Most-Wanted-Native-Setup-v4.15.1.dmg",
+            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.15.1/NFS-Most-Wanted-Native-Setup-v4.15.1.dmg",
+            "size": 116758127
+          },
+          {
+            "name": "NFS-Most-Wanted-Native-Setup-v4.15.1.dmg.manifest",
+            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.15.1/NFS-Most-Wanted-Native-Setup-v4.15.1.dmg.manifest",
+            "size": 332
+          },
+          {
+            "name": "NFS-Most-Wanted-Native-Setup-v4.15.1.dmg.manifest.sig",
+            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.15.1/NFS-Most-Wanted-Native-Setup-v4.15.1.dmg.manifest.sig",
+            "size": 71
+          },
+          {
+            "name": "NFS-Most-Wanted-Native-Setup-v4.15.1.dmg.sha256",
+            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.15.1/NFS-Most-Wanted-Native-Setup-v4.15.1.dmg.sha256",
+            "size": 107
+          },
+          {
+            "name": "NFS-Most-Wanted-Native-Setup-v4.15.1.dmg.smanifest",
+            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.15.1/NFS-Most-Wanted-Native-Setup-v4.15.1.dmg.smanifest",
+            "size": 343
+          },
+          {
+            "name": "NFS-Most-Wanted-Native-Setup-v4.15.1.dmg.smanifest.sig",
+            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.15.1/NFS-Most-Wanted-Native-Setup-v4.15.1.dmg.smanifest.sig",
+            "size": 71
+          }
+        ]
+      },
+      {
         "tag": "v4.15.0",
         "name": "NFS Most Wanted Native 4.15.0",
         "date": "2026-12-12T03:49:19Z",
@@ -7128,35 +7171,6 @@
             "name": "NFS-Most-Wanted-Native-Setup-v4.13.1.dmg.smanifest.sig",
             "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.13.1/NFS-Most-Wanted-Native-Setup-v4.13.1.dmg.smanifest.sig",
             "size": 71
-          }
-        ]
-      },
-      {
-        "tag": "v4.13.0",
-        "name": "NFS Most Wanted Native 4.13.0",
-        "date": "2026-12-05T20:12:21Z",
-        "page": "https://github.com/elforeign/nfs-most-wanted-mac/releases/tag/v4.13.0",
-        "notes": "# NFS Most Wanted Native 4.13.0\n\nMost Wanted (2005), rebuilt natively for Apple Silicon. Setup translates the game's own code for your Mac and runs it\nwith a Metal renderer, native sound and native controllers. Updating keeps your career and settings.\n\n**Where to find us:** Discord https://discord.gg/d6HfMwdM9v for help and news; GitHub issues\nhttps://github.com/elforeign/nfs-most-wanted-mac/issues for bugs.\n\n## New in 4.13.0\n- **1800p on a 4K 120 Hz display:** the first run now starts at 1800p there. A resolution you saved still wins.\n- **Shadows and lights:** sun shadows are ray traced, cars get soft contact shadows, the car's reflection in a wet road\n  sits under the car, and street lamps light cars and trees.\n- **Loading screens:** with Xbox 360 music, the loading screen no longer pauses for about a second.\n\n## Added cars and Setup\n- Cars you add drive with their real drivetrains (all-wheel drive where the real car has it).\n- ProStreet cars play their own extra exhaust sound and gear-shift sounds.\n- Setup accepts the retail ProStreet 1.1 attributes file, and a car import that fails now names the file that did not\n  match (GitHub #24).\n\nCars you added with earlier versions keep working after the update. If you later go back to an older version, run\nSetup again.\n\n## Install\n1. Download `NFS-Most-Wanted-Native-Setup-v4.13.0.dmg` below and open it. Update now inside the game can't install this release: 4.13.0 moves to a\n   new signed update format that 4.12.0 and earlier can't read, so install it once with Setup. Later releases can use\n   Update now again.\n2. Setup is not notarized by Apple. If macOS says it can't verify Setup, click **Done**, then go to\n   **System Settings > Privacy & Security > Open Anyway** and confirm.\n3. Choose your game folder, then **Build**.\n\n## Release identity\nHow to check these: [Release identity and verification](https://github.com/elforeign/nfs-most-wanted-mac/blob/v4.13.0/docs/release_identity.md).\n\n| Field | Value |\n| --- | --- |\n| Product and version | NFS Most Wanted Native 4.13.0 |\n| Public source commit | `46e94198075cc64bec43f0e39adaba0e19b0311e` |\n| Setup disk image | `NFS-Most-Wanted-Native-Setup-v4.13.0.dmg` |\n| Setup disk image SHA-256 | `d15e821c79fc95fbe6e0051d4b9a6965eaf356e5f4d8e59a67b482a27c6549fc` |\n| Manifest sequence | 1 |\n| Manifest signing key fingerprint | `15ee3c1a0a98f24fe914a992146358dfb5b9acf72b4860d41dd703726477e0e6` |\n| Other trusted public key fingerprints | `b38de51377d21f121be5a79efc50d24778f74850043f61124b6db27e09e7390e` |\n| Retired public key fingerprints | none |",
-        "assets": [
-          {
-            "name": "NFS-Most-Wanted-Native-Setup-v4.13.0.dmg",
-            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.13.0/NFS-Most-Wanted-Native-Setup-v4.13.0.dmg",
-            "size": 114532266
-          },
-          {
-            "name": "NFS-Most-Wanted-Native-Setup-v4.13.0.dmg.manifest",
-            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.13.0/NFS-Most-Wanted-Native-Setup-v4.13.0.dmg.manifest",
-            "size": 332
-          },
-          {
-            "name": "NFS-Most-Wanted-Native-Setup-v4.13.0.dmg.manifest.sig",
-            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.13.0/NFS-Most-Wanted-Native-Setup-v4.13.0.dmg.manifest.sig",
-            "size": 70
-          },
-          {
-            "name": "NFS-Most-Wanted-Native-Setup-v4.13.0.dmg.sha256",
-            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.13.0/NFS-Most-Wanted-Native-Setup-v4.13.0.dmg.sha256",
-            "size": 107
           }
         ]
       }
@@ -7961,6 +7975,198 @@
     ],
     "fizl0/openmx": [
       {
+        "tag": "v0.33.0",
+        "name": "openMX 0.33.0",
+        "date": "2026-12-22T04:18:44Z",
+        "page": "https://github.com/FIZL0/openmx/releases/tag/v0.33.0",
+        "notes": "openMX is *MX Unleashed* (PS2, 2004) rewritten from scratch: the original's physics, tricks and timing, proved\ntick for tick, on today's screens at any resolution, with split screen, online play and mods.\n\n## Download\n\n| Platform | File | How to play |\n|---|---|---|\n| **Windows** 10/11 | [`openmx-windows-x86_64.zip`](https://github.com/FIZL0/openmx/releases/download/v0.33.0/openmx-windows-x86_64.zip) | Unzip, then drop your ISO on `openmx.exe` once; start `openmx.exe` after |\n| **Mac** (Apple Silicon: M1 and later, macOS 11+) | [`openmx-macos-arm64.dmg`](https://github.com/FIZL0/openmx/releases/download/v0.33.0/openmx-macos-arm64.dmg) | Open it and drag openMX onto Applications. It isn't notarized, so the first time: right-click it → Open; on macOS 15 and later, open it once, then System Settings → Privacy & Security → Open Anyway. It asks for your ISO on first start; the game's update notice opens the release page |\n| **Linux** / **Steam Deck** | [`openmx-linux-x86_64.tar.gz`](https://github.com/FIZL0/openmx/releases/download/v0.33.0/openmx-linux-x86_64.tar.gz) | Unpack, run `./openmx your.iso` (or drop the ISO on it) once; `./openmx` after. For Steam (with artwork): run `add-to-steam.sh` |\n| **iPhone** / **iPad** (iOS 15+) | [add the source in one tap](https://openmx.dev/ios.html) | Easiest: add the source in one tap (Feather, AltStore, SideStore), or add `https://fizl0.github.io/apps/source.json` under Sources by hand; install openMX from it and updates arrive there. Then put your ISO in Files → On My iPhone → openMX. Touch controls or a controller. Signing it yourself instead: [`openmx-ios.ipa`](https://github.com/FIZL0/openmx/releases/download/v0.33.0/openmx-ios.ipa) (unsigned; Sideloadly, AltStore…) |\n| **Android** 8+ | [`openmx-android.apk`](https://github.com/FIZL0/openmx/releases/download/v0.33.0/openmx-android.apk) | Install it (allow unknown apps), then pick your ISO on first start. Touch controls or a controller; the game offers its updates |\n| **Browser** | [openmx.dev](https://openmx.dev/) | Nothing to install |\n\nEvery download above runs the **native sim**: the original's physics on your machine's plain floats, faster\nthan the PS2's arithmetic and not bit-for-bit with it;\nonline, it meets every other native build of 0.33.0. (The exact, PS2-arithmetic build is `tools/build.sh --exact-sim`.)\n\n## What you need\n\nYour own disc image of *MX Unleashed* (USA, SLUS-20767). **No game data is included**, and the game reads\nyour ISO on your own machine: nothing is uploaded.\n\n## New in 0.33.0\n\n- The software renderer now lays the original's display blend over the picture, as the GPU renderer does, and in split screen across the seams between views too.\n- The software renderer now fades MX vs. ATV plant models out see-through, as the GPU renderer does.\n\n## Verify the download\n\n`SHA256SUMS` is signed with the project's [minisign](https://jedisct1.github.io/minisign/) key:\n\n```\nminisign -Vm SHA256SUMS -x SHA256SUMS.sig -P RWR5k+YX2ExPu+K20wH/sYFDvspA24up2ppnqRox43r5olE12STps2Xe && sha256sum -c --ignore-missing SHA256SUMS\n```",
+        "assets": [
+          {
+            "name": "altstore-source.json",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.33.0/altstore-source.json",
+            "size": 53469
+          },
+          {
+            "name": "openmx-android.apk",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.33.0/openmx-android.apk",
+            "size": 37095916
+          },
+          {
+            "name": "openmx-ios.ipa",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.33.0/openmx-ios.ipa",
+            "size": 14713026
+          },
+          {
+            "name": "openmx-linux-x86_64",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.33.0/openmx-linux-x86_64",
+            "size": 47308920
+          },
+          {
+            "name": "openmx-linux-x86_64.tar.gz",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.33.0/openmx-linux-x86_64.tar.gz",
+            "size": 21298024
+          },
+          {
+            "name": "openmx-macos-arm64.dmg",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.33.0/openmx-macos-arm64.dmg",
+            "size": 15845723
+          },
+          {
+            "name": "openmx-windows-x86_64.exe",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.33.0/openmx-windows-x86_64.exe",
+            "size": 50615808
+          },
+          {
+            "name": "openmx-windows-x86_64.zip",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.33.0/openmx-windows-x86_64.zip",
+            "size": 21207911
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.33.0/SHA256SUMS",
+            "size": 695
+          },
+          {
+            "name": "SHA256SUMS.sig",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.33.0/SHA256SUMS.sig",
+            "size": 276
+          },
+          {
+            "name": "web.tar.gz",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.33.0/web.tar.gz",
+            "size": 8546535
+          }
+        ]
+      },
+      {
+        "tag": "v0.32.0",
+        "name": "openMX 0.32.0",
+        "date": "2026-12-22T02:33:50Z",
+        "page": "https://github.com/FIZL0/openmx/releases/tag/v0.32.0",
+        "notes": "openMX is *MX Unleashed* (PS2, 2004) rewritten from scratch: the original's physics, tricks and timing, proved\ntick for tick, on today's screens at any resolution, with split screen, online play and mods.\n\n## Download\n\n| Platform | File | How to play |\n|---|---|---|\n| **Windows** 10/11 | [`openmx-windows-x86_64.zip`](https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-windows-x86_64.zip) | Unzip, then drop your ISO on `openmx.exe` once; start `openmx.exe` after |\n| **Mac** (Apple Silicon: M1 and later, macOS 11+) | [`openmx-macos-arm64.dmg`](https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-macos-arm64.dmg) | Open it and drag openMX onto Applications. It isn't notarized, so the first time: right-click it → Open; on macOS 15 and later, open it once, then System Settings → Privacy & Security → Open Anyway. It asks for your ISO on first start; the game's update notice opens the release page |\n| **Linux** / **Steam Deck** | [`openmx-linux-x86_64.tar.gz`](https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-linux-x86_64.tar.gz) | Unpack, run `./openmx your.iso` (or drop the ISO on it) once; `./openmx` after. For Steam (with artwork): run `add-to-steam.sh` |\n| **iPhone** / **iPad** (iOS 15+) | [add the source in one tap](https://openmx.dev/ios.html) | Easiest: add the source in one tap (Feather, AltStore, SideStore), or add `https://fizl0.github.io/apps/source.json` under Sources by hand; install openMX from it and updates arrive there. Then put your ISO in Files → On My iPhone → openMX. Touch controls or a controller. Signing it yourself instead: [`openmx-ios.ipa`](https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-ios.ipa) (unsigned; Sideloadly, AltStore…) |\n| **Android** 8+ | [`openmx-android.apk`](https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-android.apk) | Install it (allow unknown apps), then pick your ISO on first start. Touch controls or a controller; the game offers its updates |\n| **Browser** | [openmx.dev](https://openmx.dev/) | Nothing to install |\n\nEvery download above runs the **native sim**: the original's physics on your machine's plain floats, faster\nthan the PS2's arithmetic and not bit-for-bit with it;\nonline, it meets every other native build of 0.32.0. (The exact, PS2-arithmetic build is `tools/build.sh --exact-sim`.)\n\n## What you need\n\nYour own disc image of *MX Unleashed* (USA, SLUS-20767). **No game data is included**, and the game reads\nyour ISO on your own machine: nothing is uploaded.\n\n## New in 0.32.0\n\n- The web version can now ride a streamed world you have installed, on WebGL2.\n- Bright glows such as Austin's moon now shine as strongly on the GPU renderer as in the original.\n- The software renderer now draws MX vs. ATV bushes as smoothly as the GPU does, and fades MX vs. ATV plant models out the same way it fades trees.\n\n## Verify the download\n\n`SHA256SUMS` is signed with the project's [minisign](https://jedisct1.github.io/minisign/) key:\n\n```\nminisign -Vm SHA256SUMS -x SHA256SUMS.sig -P RWR5k+YX2ExPu+K20wH/sYFDvspA24up2ppnqRox43r5olE12STps2Xe && sha256sum -c --ignore-missing SHA256SUMS\n```",
+        "assets": [
+          {
+            "name": "altstore-source.json",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/altstore-source.json",
+            "size": 52922
+          },
+          {
+            "name": "openmx-android.apk",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-android.apk",
+            "size": 37075436
+          },
+          {
+            "name": "openmx-ios.ipa",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-ios.ipa",
+            "size": 14715548
+          },
+          {
+            "name": "openmx-linux-x86_64",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-linux-x86_64",
+            "size": 47295256
+          },
+          {
+            "name": "openmx-linux-x86_64.tar.gz",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-linux-x86_64.tar.gz",
+            "size": 21294755
+          },
+          {
+            "name": "openmx-macos-arm64.dmg",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-macos-arm64.dmg",
+            "size": 15844970
+          },
+          {
+            "name": "openmx-windows-x86_64.exe",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-windows-x86_64.exe",
+            "size": 50600448
+          },
+          {
+            "name": "openmx-windows-x86_64.zip",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-windows-x86_64.zip",
+            "size": 21199155
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/SHA256SUMS",
+            "size": 695
+          },
+          {
+            "name": "SHA256SUMS.sig",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/SHA256SUMS.sig",
+            "size": 276
+          },
+          {
+            "name": "web.tar.gz",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/web.tar.gz",
+            "size": 8553326
+          }
+        ]
+      },
+      {
+        "tag": "v0.31.0",
+        "name": "openMX 0.31.0",
+        "date": "2026-12-22T00:36:09Z",
+        "page": "https://github.com/FIZL0/openmx/releases/tag/v0.31.0",
+        "notes": "openMX is *MX Unleashed* (PS2, 2004) rewritten from scratch: the original's physics, tricks and timing, proved\ntick for tick, on today's screens at any resolution, with split screen, online play and mods.\n\n## Download\n\n| Platform | File | How to play |\n|---|---|---|\n| **Windows** 10/11 | [`openmx-windows-x86_64.zip`](https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-windows-x86_64.zip) | Unzip, then drop your ISO on `openmx.exe` once; start `openmx.exe` after |\n| **Mac** (Apple Silicon: M1 and later, macOS 11+) | [`openmx-macos-arm64.dmg`](https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-macos-arm64.dmg) | Open it and drag openMX onto Applications. It isn't notarized, so the first time: right-click it → Open; on macOS 15 and later, open it once, then System Settings → Privacy & Security → Open Anyway. It asks for your ISO on first start; the game's update notice opens the release page |\n| **Linux** / **Steam Deck** | [`openmx-linux-x86_64.tar.gz`](https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-linux-x86_64.tar.gz) | Unpack, run `./openmx your.iso` (or drop the ISO on it) once; `./openmx` after. For Steam (with artwork): run `add-to-steam.sh` |\n| **iPhone** / **iPad** (iOS 15+) | [add the source in one tap](https://openmx.dev/ios.html) | Easiest: add the source in one tap (Feather, AltStore, SideStore), or add `https://fizl0.github.io/apps/source.json` under Sources by hand; install openMX from it and updates arrive there. Then put your ISO in Files → On My iPhone → openMX. Touch controls or a controller. Signing it yourself instead: [`openmx-ios.ipa`](https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-ios.ipa) (unsigned; Sideloadly, AltStore…) |\n| **Android** 8+ | [`openmx-android.apk`](https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-android.apk) | Install it (allow unknown apps), then pick your ISO on first start. Touch controls or a controller; the game offers its updates |\n| **Browser** | [openmx.dev](https://openmx.dev/) | Nothing to install |\n\nEvery download above runs the **native sim**: the original's physics on your machine's plain floats, faster\nthan the PS2's arithmetic and not bit-for-bit with it;\nonline, it meets every other native build of 0.31.0. (The exact, PS2-arithmetic build is `tools/build.sh --exact-sim`.)\n\n## What you need\n\nYour own disc image of *MX Unleashed* (USA, SLUS-20767). **No game data is included**, and the game reads\nyour ISO on your own machine: nothing is uploaded.\n\n## New in 0.31.0\n\n- MX vs. ATV stadiums light the same share of their camera flashes as the original, so the crowd flashes less often.\n- The software renderer now draws far-off bushes and a disc map's ground paint the same as the GPU does.\n- With the \"original\" plants setting, MX vs. ATV plant models fade out at the distance the original uses.\n\n## Verify the download\n\n`SHA256SUMS` is signed with the project's [minisign](https://jedisct1.github.io/minisign/) key:\n\n```\nminisign -Vm SHA256SUMS -x SHA256SUMS.sig -P RWR5k+YX2ExPu+K20wH/sYFDvspA24up2ppnqRox43r5olE12STps2Xe && sha256sum -c --ignore-missing SHA256SUMS\n```",
+        "assets": [
+          {
+            "name": "altstore-source.json",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/altstore-source.json",
+            "size": 52311
+          },
+          {
+            "name": "openmx-android.apk",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-android.apk",
+            "size": 37083628
+          },
+          {
+            "name": "openmx-ios.ipa",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-ios.ipa",
+            "size": 14711610
+          },
+          {
+            "name": "openmx-linux-x86_64",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-linux-x86_64",
+            "size": 47286136
+          },
+          {
+            "name": "openmx-linux-x86_64.tar.gz",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-linux-x86_64.tar.gz",
+            "size": 21288655
+          },
+          {
+            "name": "openmx-macos-arm64.dmg",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-macos-arm64.dmg",
+            "size": 15852960
+          },
+          {
+            "name": "openmx-windows-x86_64.exe",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-windows-x86_64.exe",
+            "size": 50583552
+          },
+          {
+            "name": "openmx-windows-x86_64.zip",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-windows-x86_64.zip",
+            "size": 21198856
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/SHA256SUMS",
+            "size": 695
+          },
+          {
+            "name": "SHA256SUMS.sig",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/SHA256SUMS.sig",
+            "size": 276
+          },
+          {
+            "name": "web.tar.gz",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/web.tar.gz",
+            "size": 8574460
+          }
+        ]
+      },
+      {
         "tag": "v0.30.0",
         "name": "openMX 0.30.0",
         "date": "2026-12-11T16:32:25Z",
@@ -8149,198 +8355,6 @@
             "name": "web.tar.gz",
             "url": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/web.tar.gz",
             "size": 8553589
-          }
-        ]
-      },
-      {
-        "tag": "v0.27.0",
-        "name": "openMX 0.27.0",
-        "date": "2026-12-08T01:07:05Z",
-        "page": "https://github.com/FIZL0/openmx/releases/tag/v0.27.0",
-        "notes": "openMX is *MX Unleashed* (PS2, 2004) rewritten from scratch: the original's physics, tricks and timing, proved\ntick for tick, on today's screens at any resolution, with split screen, online play and mods.\n\n## Download\n\n| Platform | File | How to play |\n|---|---|---|\n| **Windows** 10/11 | [`openmx-windows-x86_64.zip`](https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-windows-x86_64.zip) | Unzip, then drop your ISO on `openmx.exe` once; start `openmx.exe` after |\n| **Mac** (Apple Silicon: M1 and later, macOS 11+) | [`openmx-macos-arm64.dmg`](https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-macos-arm64.dmg) | Open it and drag openMX onto Applications. It isn't notarized, so the first time: right-click it → Open; on macOS 15 and later, open it once, then System Settings → Privacy & Security → Open Anyway. It asks for your ISO on first start; the game's update notice opens the release page |\n| **Linux** / **Steam Deck** | [`openmx-linux-x86_64.tar.gz`](https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-linux-x86_64.tar.gz) | Unpack, run `./openmx your.iso` (or drop the ISO on it) once; `./openmx` after. For Steam (with artwork): run `add-to-steam.sh` |\n| **iPhone** / **iPad** (iOS 15+) | [add the source in one tap](https://openmx.dev/ios.html) | Easiest: add the source in one tap (Feather, AltStore, SideStore), or add `https://fizl0.github.io/apps/source.json` under Sources by hand; install openMX from it and updates arrive there. Then put your ISO in Files → On My iPhone → openMX. Touch controls or a controller. Signing it yourself instead: [`openmx-ios.ipa`](https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-ios.ipa) (unsigned; Sideloadly, AltStore…) |\n| **Android** 8+ | [`openmx-android.apk`](https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-android.apk) | Install it (allow unknown apps), then pick your ISO on first start. Touch controls or a controller; the game offers its updates |\n| **Browser** | [openmx.dev](https://openmx.dev/) | Nothing to install |\n\nEvery download above runs the **native sim**: the original's physics on your machine's plain floats, faster\nthan the PS2's arithmetic and not bit-for-bit with it;\nonline, it meets every other native build of 0.27.0. (The exact, PS2-arithmetic build is `tools/build.sh --exact-sim`.)\n\n## What you need\n\nYour own disc image of *MX Unleashed* (USA, SLUS-20767). **No game data is included**, and the game reads\nyour ISO on your own machine: nothing is uploaded.\n\n## New in 0.27.0\n\n- Ground textures look as sharp at a distance as on the PS2: models now use the disc's own smaller texture levels, picked by distance as the PS2 does.\n- The ground on the nationals tracks is now as bright as on the PS2, and the software renderer draws stadium and nationals dirt as the GPU does.\n- The supercross seat rows now match the original's brightness.\n- The dirt bike's rear tire spray now comes from behind the tire when riding straight, not off to one side.\n- Parked cars now knock over and wake props they drive into, in a car's or a plane's world and in split screen, as in the original.\n- Sleeping parked cars still settle on their tires when another car or two planes are in the world.\n- In split screen, cars handle as the original's split-screen cars do.\n- After too long off the track in a race you are put back facing along the course, where the original puts you, not at the nearest point on the path.\n- A fallen rider's limbs now come to rest as in the original.\n- The golf cart's driver sits on the seat with hands on the wheel, and holds on from the first moment.\n\n## Verify the download\n\n`SHA256SUMS` is signed with the project's [minisign](https://jedisct1.github.io/minisign/) key:\n\n```\nminisign -Vm SHA256SUMS -x SHA256SUMS.sig -P RWR5k+YX2ExPu+K20wH/sYFDvspA24up2ppnqRox43r5olE12STps2Xe && sha256sum -c --ignore-missing SHA256SUMS\n```",
-        "assets": [
-          {
-            "name": "altstore-source.json",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/altstore-source.json",
-            "size": 48786
-          },
-          {
-            "name": "openmx-android.apk",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-android.apk",
-            "size": 37018092
-          },
-          {
-            "name": "openmx-ios.ipa",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-ios.ipa",
-            "size": 14658344
-          },
-          {
-            "name": "openmx-linux-x86_64",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-linux-x86_64",
-            "size": 47164312
-          },
-          {
-            "name": "openmx-linux-x86_64.tar.gz",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-linux-x86_64.tar.gz",
-            "size": 21234977
-          },
-          {
-            "name": "openmx-macos-arm64.dmg",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-macos-arm64.dmg",
-            "size": 15797594
-          },
-          {
-            "name": "openmx-windows-x86_64.exe",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-windows-x86_64.exe",
-            "size": 50448384
-          },
-          {
-            "name": "openmx-windows-x86_64.zip",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-windows-x86_64.zip",
-            "size": 21128752
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/SHA256SUMS",
-            "size": 695
-          },
-          {
-            "name": "SHA256SUMS.sig",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/SHA256SUMS.sig",
-            "size": 276
-          },
-          {
-            "name": "web.tar.gz",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/web.tar.gz",
-            "size": 8529624
-          }
-        ]
-      },
-      {
-        "tag": "v0.26.0",
-        "name": "openMX 0.26.0",
-        "date": "2026-12-07T02:04:39Z",
-        "page": "https://github.com/FIZL0/openmx/releases/tag/v0.26.0",
-        "notes": "openMX is *MX Unleashed* (PS2, 2004) rewritten from scratch: the original's physics, tricks and timing, proved\ntick for tick, on today's screens at any resolution, with split screen, online play and mods.\n\n## Download\n\n| Platform | File | How to play |\n|---|---|---|\n| **Windows** 10/11 | [`openmx-windows-x86_64.zip`](https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-windows-x86_64.zip) | Unzip, then drop your ISO on `openmx.exe` once; start `openmx.exe` after |\n| **Mac** (Apple Silicon: M1 and later, macOS 11+) | [`openmx-macos-arm64.dmg`](https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-macos-arm64.dmg) | Open it and drag openMX onto Applications. It isn't notarized, so the first time: right-click it → Open; on macOS 15 and later, open it once, then System Settings → Privacy & Security → Open Anyway. It asks for your ISO on first start; the game's update notice opens the release page |\n| **Linux** / **Steam Deck** | [`openmx-linux-x86_64.tar.gz`](https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-linux-x86_64.tar.gz) | Unpack, run `./openmx your.iso` (or drop the ISO on it) once; `./openmx` after. For Steam (with artwork): run `add-to-steam.sh` |\n| **iPhone** / **iPad** (iOS 15+) | [add the source in one tap](https://openmx.dev/ios.html) | Easiest: add the source in one tap (Feather, AltStore, SideStore), or add `https://fizl0.github.io/apps/source.json` under Sources by hand; install openMX from it and updates arrive there. Then put your ISO in Files → On My iPhone → openMX. Touch controls or a controller. Signing it yourself instead: [`openmx-ios.ipa`](https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-ios.ipa) (unsigned; Sideloadly, AltStore…) |\n| **Android** 8+ | [`openmx-android.apk`](https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-android.apk) | Install it (allow unknown apps), then pick your ISO on first start. Touch controls or a controller; the game offers its updates |\n| **Browser** | [openmx.dev](https://openmx.dev/) | Nothing to install |\n\nEvery download above runs the **native sim**: the original's physics on your machine's plain floats, faster\nthan the PS2's arithmetic and not bit-for-bit with it;\nonline, it meets every other native build of 0.26.0. (The exact, PS2-arithmetic build is `tools/build.sh --exact-sim`.)\n\n## What you need\n\nYour own disc image of *MX Unleashed* (USA, SLUS-20767). **No game data is included**, and the game reads\nyour ISO on your own machine: nothing is uploaded.\n\n## New in 0.26.0\n\n- The supercross dirt is now as bright as on the PS2; it was drawn about a quarter too dark.\n- The supercross crowds no longer sparkle: the picture now has the PS2's soft display look, as the original does.\n- Supercross stands fade into the fog as on the PS2, and their see-through cut-outs have soft edges.\n- In a race, ride off the track and a 5-second countdown and an arrow back appear; stay off and you are put back at the last gate you crossed.\n- AI riders in a race are put back on the track too after 5 seconds off it.\n- Session markers now work for the quad, the MX vs. ATV cars and the Kiowa helicopter, each with its own set and ghosts. With markers on, the Kiowa's d-pad works the markers and the stick flies it.\n- Markers for a car in an online game now agree on every player's screen.\n- The golf cart's driver now sits and sways in the cart like a real rider.\n- Parked cars sit on their tires and react to bumps as in the original, even while asleep.\n- Rumble stops on every controller when a ride ends.\n- On the web page, the touch pad buzzes lightly on a press and at the stick's full tilt (off with the Vibration setting).\n- On the touch pad, the marker menu, camera messages and the join cue no longer sit under the face buttons.\n- Holding a diagonal with only R1 now steers as usual; the corner still does flips and 360s.\n\n## Verify the download\n\n`SHA256SUMS` is signed with the project's [minisign](https://jedisct1.github.io/minisign/)...",
-        "assets": [
-          {
-            "name": "altstore-source.json",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/altstore-source.json",
-            "size": 47408
-          },
-          {
-            "name": "openmx-android.apk",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-android.apk",
-            "size": 36973036
-          },
-          {
-            "name": "openmx-ios.ipa",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-ios.ipa",
-            "size": 14645490
-          },
-          {
-            "name": "openmx-linux-x86_64",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-linux-x86_64",
-            "size": 47119416
-          },
-          {
-            "name": "openmx-linux-x86_64.tar.gz",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-linux-x86_64.tar.gz",
-            "size": 21216843
-          },
-          {
-            "name": "openmx-macos-arm64.dmg",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-macos-arm64.dmg",
-            "size": 15792061
-          },
-          {
-            "name": "openmx-windows-x86_64.exe",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-windows-x86_64.exe",
-            "size": 50356736
-          },
-          {
-            "name": "openmx-windows-x86_64.zip",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-windows-x86_64.zip",
-            "size": 21113339
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/SHA256SUMS",
-            "size": 695
-          },
-          {
-            "name": "SHA256SUMS.sig",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/SHA256SUMS.sig",
-            "size": 276
-          },
-          {
-            "name": "web.tar.gz",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/web.tar.gz",
-            "size": 8530597
-          }
-        ]
-      },
-      {
-        "tag": "v0.25.0",
-        "name": "openMX 0.25.0",
-        "date": "2026-12-06T04:15:54Z",
-        "page": "https://github.com/FIZL0/openmx/releases/tag/v0.25.0",
-        "notes": "openMX is *MX Unleashed* (PS2, 2004) rewritten from scratch: the original's physics, tricks and timing, proved\ntick for tick, on today's screens at any resolution, with split screen, online play and mods.\n\n## Download\n\n| Platform | File | How to play |\n|---|---|---|\n| **Windows** 10/11 | [`openmx-windows-x86_64.zip`](https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-windows-x86_64.zip) | Unzip, then drop your ISO on `openmx.exe` once; start `openmx.exe` after |\n| **Mac** (Apple Silicon: M1 and later, macOS 11+) | [`openmx-macos-arm64.dmg`](https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-macos-arm64.dmg) | Open it and drag openMX onto Applications. It isn't notarized, so the first time: right-click it → Open; on macOS 15 and later, open it once, then System Settings → Privacy & Security → Open Anyway. It asks for your ISO on first start; the game's update notice opens the release page |\n| **Linux** / **Steam Deck** | [`openmx-linux-x86_64.tar.gz`](https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-linux-x86_64.tar.gz) | Unpack, run `./openmx your.iso` (or drop the ISO on it) once; `./openmx` after. For Steam (with artwork): run `add-to-steam.sh` |\n| **iPhone** / **iPad** (iOS 15+) | [add the source in one tap](https://openmx.dev/ios.html) | Easiest: add the source in one tap (Feather, AltStore, SideStore), or add `https://fizl0.github.io/apps/source.json` under Sources by hand; install openMX from it and updates arrive there. Then put your ISO in Files → On My iPhone → openMX. Touch controls or a controller. Signing it yourself instead: [`openmx-ios.ipa`](https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-ios.ipa) (unsigned; Sideloadly, AltStore…) |\n| **Android** 8+ | [`openmx-android.apk`](https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-android.apk) | Install it (allow unknown apps), then pick your ISO on first start. Touch controls or a controller; the game offers its updates |\n| **Browser** | [openmx.dev](https://openmx.dev/) | Nothing to install |\n\nEvery download above runs the **native sim**: the original's physics on your machine's plain floats, faster\nthan the PS2's arithmetic and not bit-for-bit with it;\nonline, it meets every other native build of 0.25.0. (The exact, PS2-arithmetic build is `tools/build.sh --exact-sim`.)\n\n## What you need\n\nYour own disc image of *MX Unleashed* (USA, SLUS-20767). **No game data is included**, and the game reads\nyour ISO on your own machine: nothing is uploaded.\n\n## New in 0.25.0\n\n- MX vs. ATV's monster truck and baja now seat their driver where MX vs. ATV does: lower in the seat, hands on the wheel. The buggy's driver sits there too, in MX Unleashed's buggy pose.\n- MX vs. ATV's sandrail driver now sits in the seat with hands on the wheel, as MX vs. ATV does. The buggy, baja and monster truck drivers play MX vs. ATV's own steering poses. This needs the MX vs. ATV car pack built again; an older pack keeps the old poses.\n- MX Unleashed's monster truck driver now sits where the original seats them: about a foot lower in the cab.\n- MX vs. ATV's cars: the driver now turns the wheel and leans as you steer, as in MX vs. ATV. Before, the driver held the wheel straight.\n- Desktop controllers now work through Steam Input, including the Steam Controller. A controller that Steam already manages no longer counts twice (Windows, Mac, Linux).\n- Started from Steam on Linux under Wayland, the game opens in XWayland mode so Steam applies the game's controller layout. To keep native Wayland, set OPENMX_WAYLAND=1.\n- Sound that cut out until a restart now comes back on its own after a device change, a stall or a stream error.\n- Races now show \"Wrong Way!\" and \"Off Track\" warnings on the HUD, as the original does.\n- Supercross crowds use their own textures and animate as in the original, at the original's brightness. A stray see-through green box near the sx24 finish tower is gone.\n- Races show the race map in the radar's place. F...",
-        "assets": [
-          {
-            "name": "altstore-source.json",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/altstore-source.json",
-            "size": 45772
-          },
-          {
-            "name": "openmx-android.apk",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-android.apk",
-            "size": 36669932
-          },
-          {
-            "name": "openmx-ios.ipa",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-ios.ipa",
-            "size": 14544444
-          },
-          {
-            "name": "openmx-linux-x86_64",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-linux-x86_64",
-            "size": 46857208
-          },
-          {
-            "name": "openmx-linux-x86_64.tar.gz",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-linux-x86_64.tar.gz",
-            "size": 21107238
-          },
-          {
-            "name": "openmx-macos-arm64.dmg",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-macos-arm64.dmg",
-            "size": 15686456
-          },
-          {
-            "name": "openmx-windows-x86_64.exe",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-windows-x86_64.exe",
-            "size": 50040320
-          },
-          {
-            "name": "openmx-windows-x86_64.zip",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-windows-x86_64.zip",
-            "size": 20988427
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/SHA256SUMS",
-            "size": 695
-          },
-          {
-            "name": "SHA256SUMS.sig",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/SHA256SUMS.sig",
-            "size": 276
-          },
-          {
-            "name": "web.tar.gz",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/web.tar.gz",
-            "size": 8450543
           }
         ]
       }
@@ -12488,79 +12502,79 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-21T00:17:12Z",
+        "date": "2026-12-22T06:57:02Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50698385839",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50990574906",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 13995034
+            "size": 13995836
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12906802
+            "size": 12907409
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23713840
+            "size": 23713662
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24224029
+            "size": 24224412
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2464821
+            "size": 2464906
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1070650
+            "size": 1070644
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3570701
+            "size": 3570590
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2489024
+            "size": 2489192
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4304248
+            "size": 4304755
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2280217
+            "size": 2280392
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20220511
+            "size": 20219860
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21445144
+            "size": 21445574
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1440905
+            "size": 1441039
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2339870
+            "size": 2339979
           },
           {
             "name": "isle-assets.zip",
@@ -12575,7 +12589,7 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3129088
+            "size": 3129040
           },
           {
             "name": "isle.cia",
@@ -12590,22 +12604,22 @@
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7262650
+            "size": 7262693
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/Isle_Portable-x86_64.AppImage",
-            "size": 31267320
+            "size": 31271416
           },
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2519392
+            "size": 2520992
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2741848
+            "size": 2740336
           }
         ]
       }
@@ -13319,36 +13333,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-21-c65f142dc560740e97a476001b3733b009d83212",
-        "name": "Pre-release-GR2port-2026-12-21-c65f142dc",
-        "date": "2026-12-22T00:19:32Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-21-c65f142dc560740e97a476001b3733b009d83212",
-        "notes": "Commit: [c65f142dc560740e97a476001b3733b009d83212](https://github.com/junminlee2004/GR2port/commit/c65f142dc560740e97a476001b3733b009d83212)",
+        "tag": "Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6",
+        "name": "Pre-release-GR2port-2026-12-22-284bb9aea",
+        "date": "2026-12-22T06:01:18Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6",
+        "notes": "Commit: [284bb9aeafe42931158d73ac6466c38ff174e3c6](https://github.com/junminlee2004/GR2port/commit/284bb9aeafe42931158d73ac6466c38ff174e3c6)",
         "assets": [
           {
-            "name": "GR2port.build.c65f142d.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-21-c65f142dc560740e97a476001b3733b009d83212/GR2port.build.c65f142d.Android.zip",
-            "size": 106259438
+            "name": "GR2port.build.284bb9ae.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6/GR2port.build.284bb9ae.Android.zip",
+            "size": 106241276
           },
           {
-            "name": "GR2port.build.c65f142d.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-21-c65f142dc560740e97a476001b3733b009d83212/GR2port.build.c65f142d.Linux.ARM64.zip",
-            "size": 70206575
+            "name": "GR2port.build.284bb9ae.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6/GR2port.build.284bb9ae.Linux.ARM64.zip",
+            "size": 70225307
           },
           {
-            "name": "GR2port.build.c65f142d.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-21-c65f142dc560740e97a476001b3733b009d83212/GR2port.build.c65f142d.Linux.zip",
-            "size": 101753195
+            "name": "GR2port.build.284bb9ae.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6/GR2port.build.284bb9ae.Linux.zip",
+            "size": 101759086
           },
           {
-            "name": "GR2port.build.c65f142d.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-21-c65f142dc560740e97a476001b3733b009d83212/GR2port.build.c65f142d.macOS.zip",
-            "size": 74816779
+            "name": "GR2port.build.284bb9ae.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6/GR2port.build.284bb9ae.macOS.zip",
+            "size": 74834690
           },
           {
-            "name": "GR2port.build.c65f142d.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-21-c65f142dc560740e97a476001b3733b009d83212/GR2port.build.c65f142d.Windows.zip",
-            "size": 141276408
+            "name": "GR2port.build.284bb9ae.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6/GR2port.build.284bb9ae.Windows.zip",
+            "size": 141292448
           }
         ]
       },
@@ -15317,27 +15331,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **552fdddf5e563aa57c66ba353e9f4c1a9f0bae2d** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
+        "notes": "**Unreleased** – **7a12d2f6532debe6156af5c5b5491dfd8743c77e** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
         "assets": [
           {
-            "name": "TRX-1.12-301-g552fddd-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-301-g552fddd-Windows.zip",
-            "size": 88022262
+            "name": "TRX-1.12-303-g7a12d2f-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-303-g7a12d2f-TombEditor.zip",
+            "size": 80832925
           },
           {
-            "name": "TRX-1.12-301-g552fddd-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-301-g552fddd-TombEditor.zip",
-            "size": 80833183
+            "name": "TRX-1.12-303-g7a12d2f-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-303-g7a12d2f-Windows_32-bit.zip",
+            "size": 82737027
           },
           {
-            "name": "TRX-1.12-301-g552fddd-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-301-g552fddd-Windows_32-bit.zip",
-            "size": 82736199
+            "name": "TRX-1.12-303-g7a12d2f-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-303-g7a12d2f-Linux.zip",
+            "size": 67143352
           },
           {
-            "name": "TRX-1.12-301-g552fddd-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-301-g552fddd-Linux.zip",
-            "size": 67142900
+            "name": "TRX-1.12-303-g7a12d2f-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-303-g7a12d2f-Windows.zip",
+            "size": 88023090
           }
         ]
       },
@@ -17840,27 +17854,27 @@
           {
             "name": "AlexKidd-android.apk",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-android.apk",
-            "size": 7394468
+            "size": 7393524
           },
           {
             "name": "AlexKidd-linux-arm64.tar.gz",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-linux-arm64.tar.gz",
-            "size": 4394010
+            "size": 4395072
           },
           {
             "name": "AlexKidd-linux-x86_64.tar.gz",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-linux-x86_64.tar.gz",
-            "size": 4668563
+            "size": 4672088
           },
           {
             "name": "AlexKidd-mac.zip",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-mac.zip",
-            "size": 6962520
+            "size": 6964725
           },
           {
             "name": "AlexKidd-windows.zip",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.0/AlexKidd-windows.zip",
-            "size": 5054779
+            "size": 5054502
           }
         ]
       },
@@ -19375,6 +19389,85 @@
     ],
     "open-annihilation/open-annihilation": [
       {
+        "tag": "v0.9.9",
+        "name": "Open Annihilation v0.9.9",
+        "date": "2026-12-22T09:10:09Z",
+        "page": "https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.9",
+        "notes": "Open Annihilation v0.9.9, an open-source engine for playing Total Annihilation on macOS, Windows, Linux, iPhone and iPad, and, experimentally, the Steam Deck, with the game data from your own copy of the game.\n\n**You need an installed copy of Total Annihilation with the 3.1 update** (for example the GOG edition), **or the free 1997 Total Annihilation demo** (see [Playing the demo](https://github.com/open-annihilation/open-annihilation#playing-the-demo)). No game data is included.\n\n## What's new in 0.9.9\n\n### Fixed\n\n- **A brain the Library updated plays again.** When the Library updates a brain it keeps the version it replaced in the brain's folder, so you can roll back. 0.9.8 then refused the brain: its computer seat quietly played the built-in computer player, and Brain Lab would not start (\"… .backup/.oa-origin.yaml is not a file a brain may hold\"), until the brain was uninstalled and installed again. Updated brains now load, and so do updated mutators.\n- **A brain sees the build menus of a mod that marks its players' units with a side of its own,** where every construction unit's menu read as empty.\n\n## Downloads\n\n| System | File | Notes |\n|---|---|---|\n| macOS 11 or later (Intel and Apple silicon) | `open-annihilation-v0.9.9-macos-universal.pkg` | Installs **Open Annihilation.app** in Applications. Signed with a Developer ID and notarized by Apple |\n| | `open-annihilation-v0.9.9-macos-universal.zip` | The same app in a zip |\n| Windows 64-bit | `open-annihilation-v0.9.9-windows-x64-setup.exe` | Installer; `open-annihilation-v0.9.9-windows-x64.zip` holds the same files |\n| Windows 32-bit, including XP SP3 | `open-annihilation-v0.9.9-windows-x86-setup.exe` | Installer, or the `.zip`. Needs a Pentium III, Athlon XP or newer |\n| Windows 11 on ARM | `open-annihilation-v0.9.9-windows-arm64-setup.exe` | Installer, or the `.zip` |\n| Windows 95, 98 or Me | `open-annihilation-v0.9.9-windows-95-setup.exe` | Installer, or the `.zip`. Needs a Pentium II or newer |\n| Linux x86-64 | `open-annihilation-v0.9.9-linux-x86_64.zip` | glibc 2.28 or later; an X11 or Wayland desktop |\n| Steam Deck (LCD and OLED) | `open-annihilation-v0.9.9-steam-deck.zip` | Experimental. The Linux x86-64 package with the Steam Input templates and library artwork |\n| Linux ARM64, including Raspberry Pi OS 64-bit | `open-annihilation-v0.9.9-linux-arm64.zip` | glibc 2.28 or later |\n| Linux 32-bit ARM (ARMv7), including Raspberry Pi OS 32-bit Bookworm | `open-annihilation-v0.9.9-linux-armhf.zip` | glibc 2.36 or later (Debian 12) |\n\nStart **Open Annihilation.app** on macOS, `open-annihilation.exe` on Windows or `open-annihilation` on Linux. On first start the setup asks for your language and your Total Annihilation folder or installer, and copies the game once.\n\nLicensed under the GNU GPL v3; bundled third-party libraries and fonts are listed in [ATTRIBUTIONS.md](https://github.com/open-annihilation/open-annihilation/blob/main/ATTRIBUTIONS.md). The Open Annihilation name, logo and icons are not covered by the GPL; see [COPYRIGHT](https://github.com/open-annihilation/open-annihilation/blob/main/COPYRIGHT).\n\n**SHA-256**\n\n```\n31986f112f6d23b5c852615fa47bd59e2936e42c3f65202e1396638e8267838d  open-annihilation-v0.9.9-macos-universal.zip\n09d365125219417049a15f9477f43a95ba82c17e2a0c0c4c810e92dbf8bd2a5b  open-annihilation-v0.9.9-macos-universal.pkg\nd2fe63e23b00506c0ceaa15b9d1ef8406313e71b74e081be5662995552061f4b  open-annihilation-v0.9.9-windows-x64.zip\n3ded3ea744a380cf65bd030c8772a378f26800663bca662446caf93089afcf5b  open-annihilation-v0.9.9-windows-x64-setup.exe\n4557ce164c62a47bcc9df15e3daacdd9c31a06db49cd37556b4db9219e52b434  open-annihilation-v0.9.9-windows-x86.zip\n535d04d1a7d7a37af3e93e0e85322aede5b63813e78ef3d81077e6de5dd6d77b  open-annihilation-v0.9.9-windows-x86-setup.exe\ne34f39325933efffbdb29b96aa824a11facfba6878f52fb602df33c3a49574a1  open-annihilation-v0.9.9-windows-arm64.zip\n1eb05e993311e7d154d73ac4e131f6f8753e1ca4fe1ebac98b16566253800d04  open-annihilation-v0.9...",
+        "assets": [
+          {
+            "name": "open-annihilation-v0.9.9-linux-arm64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-linux-arm64.zip",
+            "size": 31296143
+          },
+          {
+            "name": "open-annihilation-v0.9.9-linux-armhf.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-linux-armhf.zip",
+            "size": 27691527
+          },
+          {
+            "name": "open-annihilation-v0.9.9-linux-x86_64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-linux-x86_64.zip",
+            "size": 32537379
+          },
+          {
+            "name": "open-annihilation-v0.9.9-macos-universal.pkg",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-macos-universal.pkg",
+            "size": 47465259
+          },
+          {
+            "name": "open-annihilation-v0.9.9-macos-universal.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-macos-universal.zip",
+            "size": 47617776
+          },
+          {
+            "name": "open-annihilation-v0.9.9-steam-deck.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-steam-deck.zip",
+            "size": 33691027
+          },
+          {
+            "name": "open-annihilation-v0.9.9-windows-95-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-windows-95-setup.exe",
+            "size": 34610141
+          },
+          {
+            "name": "open-annihilation-v0.9.9-windows-95.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-windows-95.zip",
+            "size": 46764176
+          },
+          {
+            "name": "open-annihilation-v0.9.9-windows-arm64-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-windows-arm64-setup.exe",
+            "size": 20708785
+          },
+          {
+            "name": "open-annihilation-v0.9.9-windows-arm64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-windows-arm64.zip",
+            "size": 30083602
+          },
+          {
+            "name": "open-annihilation-v0.9.9-windows-x64-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-windows-x64-setup.exe",
+            "size": 23195488
+          },
+          {
+            "name": "open-annihilation-v0.9.9-windows-x64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-windows-x64.zip",
+            "size": 32127478
+          },
+          {
+            "name": "open-annihilation-v0.9.9-windows-x86-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-windows-x86-setup.exe",
+            "size": 25131630
+          },
+          {
+            "name": "open-annihilation-v0.9.9-windows-x86.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-windows-x86.zip",
+            "size": 34235819
+          }
+        ]
+      },
+      {
         "tag": "v0.9.8",
         "name": "Open Annihilation v0.9.8",
         "date": "2026-12-19T07:48:41Z",
@@ -19766,85 +19859,6 @@
             "name": "open-annihilation-v0.9.4-windows-x86.zip",
             "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-windows-x86.zip",
             "size": 33621765
-          }
-        ]
-      },
-      {
-        "tag": "v0.9.3",
-        "name": "Open Annihilation v0.9.3",
-        "date": "2026-11-29T04:50:35Z",
-        "page": "https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.3",
-        "notes": "Open Annihilation v0.9.3, an open-source engine for playing Total Annihilation on macOS, Windows, Linux, iPhone and iPad, and, experimentally, the Steam Deck, with the game data from your own copy of the game.\n\n**You need an installed copy of Total Annihilation with the 3.1 update** (for example the GOG edition), **or the free 1997 Total Annihilation demo** (see [Playing the demo](https://github.com/open-annihilation/open-annihilation#playing-the-demo)). No game data is included.\n\n## What's new in 0.9.3\n\n### Enhanced Mode\n\n- **Enhanced Mode, Revision 1: bigger battles.** An optional set of engine rules, chosen in Settings, under Engine Limits, before a game starts. It starts Off, and Off plays as 3.1c: the same profiles, simulation, saves and network traffic. The [Enhanced Mode page](https://github.com/open-annihilation/open-annihilation/blob/main/docs/enhanced-mode.md) describes every feature.\n- **Up to 10,000 units for each player,** and at most 32,767 units and 32,767 shots in a match. A mod's units-per-player limit may reach 10,000.\n- **Armies move better.** Units steer round moving units before asking for a new route, nearby destinations share a route, and routes go through a crowd instead of treating it as a wall. A unit held up by crossing traffic steps into a clear cell, while one behind traffic going its way waits its turn. An army on the move spreads out instead of circling, a unit sent where it cannot walk heads for the nearest ground it can reach, and a moving patrol keeps its route.\n- **The built-in computer player keeps up its attacks.** It replaces a lost target at once, keeps a chase or a march going across a refresh, and splits its attackers into groups that each pick a nearby target.\n- **Revision 1 is frozen.** A later release plays it as 0.9.3 does, and a change to a feature comes as a new feature in a later revision.\n\n### Battle rooms\n\n- **The host chooses Revision 1 or Off** with the switch right of BATTLE ROOM. The room plays the highest revision every machine has. A player on 0.9.2 or older, or on 3.1c, makes the room Off, and the room names them. START waits until every machine's simulation matches the host's.\n- **Boneyards rooms start Off.** The player who created the battle may turn Enhanced Mode on, matchmade and QuickPlay battles included.\n\n### Saves and replays\n\n- **Saves and replays record the rules they were played with.** One this release cannot play says which version it needs, and a file without that record plays Off.\n- **Replays of any length record and play,** the 20,000-unit battles included: a long stream is compressed and read a piece at a time. The Library lists, watches, exports and shares them without holding them whole.\n- **A replay the Library cannot play says why** on its card and in the log, on a `library: cannot watch` line, even after Watch switched the mod or expansions and the game started again. A recording of all ten players says no slot is left to watch it from.\n\n### Faster\n\n- **Full 3D draws large battles faster.** Each frame's unit models are ordered on the drawing threads instead of one: a 10,000-unit battle seen whole draws in 81 ms a frame instead of 114, with the same picture.\n- **Lighter far units,** under Settings › Graphics and off unless turned on, draws far units with simpler animated bodies on the graphics card in an Enhanced match.\n- **An Enhanced match draws tiny far units as markers** in their player's colour. With Enhanced Mode off, every unit is drawn as in 0.9.2, and as fast.\n\n### Single Player\n\n- **The end-of-mission list shows 3.1c's marks** for a mission not played, won or lost, instead of the letters ý, þ and ÿ before each mission's name.\n- **Play Any Game is on Single Player from the start,** to start any mission of a campaign. **Settings › User Interface › Show Play Any Game** turns it off, and then typing DRDEATH shows it, as in 3.1c.\n\n### For developers\n\n- **A computer player's brain** may count its units of one type or tag with `me:unit_count_of...",
-        "assets": [
-          {
-            "name": "open-annihilation-v0.9.3-linux-arm64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-linux-arm64.zip",
-            "size": 30096893
-          },
-          {
-            "name": "open-annihilation-v0.9.3-linux-armhf.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-linux-armhf.zip",
-            "size": 26656407
-          },
-          {
-            "name": "open-annihilation-v0.9.3-linux-x86_64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-linux-x86_64.zip",
-            "size": 31278811
-          },
-          {
-            "name": "open-annihilation-v0.9.3-macos-universal.pkg",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-macos-universal.pkg",
-            "size": 45524186
-          },
-          {
-            "name": "open-annihilation-v0.9.3-macos-universal.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-macos-universal.zip",
-            "size": 45671235
-          },
-          {
-            "name": "open-annihilation-v0.9.3-steam-deck.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-steam-deck.zip",
-            "size": 32432459
-          },
-          {
-            "name": "open-annihilation-v0.9.3-windows-95-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-windows-95-setup.exe",
-            "size": 33494819
-          },
-          {
-            "name": "open-annihilation-v0.9.3-windows-95.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-windows-95.zip",
-            "size": 45145033
-          },
-          {
-            "name": "open-annihilation-v0.9.3-windows-arm64-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-windows-arm64-setup.exe",
-            "size": 20044268
-          },
-          {
-            "name": "open-annihilation-v0.9.3-windows-arm64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-windows-arm64.zip",
-            "size": 29056877
-          },
-          {
-            "name": "open-annihilation-v0.9.3-windows-x64-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-windows-x64-setup.exe",
-            "size": 22478383
-          },
-          {
-            "name": "open-annihilation-v0.9.3-windows-x64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-windows-x64.zip",
-            "size": 31034834
-          },
-          {
-            "name": "open-annihilation-v0.9.3-windows-x86-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-windows-x86-setup.exe",
-            "size": 24342539
-          },
-          {
-            "name": "open-annihilation-v0.9.3-windows-x86.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.3/open-annihilation-v0.9.3-windows-x86.zip",
-            "size": 33040363
           }
         ]
       }
@@ -23251,6 +23265,45 @@
     ],
     "power-pudu/egg-of-time": [
       {
+        "tag": "v1.9.0",
+        "name": "Egg of Time v1.9.0: Discord rich presence, and modernized System Settings",
+        "date": "2026-12-22T04:21:07Z",
+        "page": "https://github.com/power-pudu/egg-of-time/releases/tag/v1.9.0",
+        "notes": "## Features\r\n- Discord rich presence! Your Discord status shows the area, era, party and play time (#133).\r\n<img width=\"400\" height=\"171\" alt=\"Discord presence\" src=\"https://github.com/user-attachments/assets/9547f2e0-781d-462e-a172-b980aa9186f8\" />\r\n\r\n\r\n- System Settings: Modernized layout on every screen, drawn in the game's Window Design color and textures. Fully usable with a gamepad.\r\n<img width=\"700\" height=\"427\" alt=\"New System Settings\" src=\"https://github.com/user-attachments/assets/d2d97078-3b3c-4f24-b6fd-b4cf3b9e5420\" />\r\n\r\n- New Cheats:\r\n  - Turn-based battles, enemies wait while you choose a command (#134).\r\n  - No random encounters. Field's enemies and random encounters no longer start battles. Bosses still do.\r\n\r\n- Updated game icon, and added on platforms were it was missing.\r\n\r\n## Fixes\r\n- Choosing \"Go to the title screen\" at start-up with a gamepad no longer resumes the game (#60).\r\n- One screen menus: Party cards and the Bestiary match every Window Design (#134, #137).\r\n- Fast forward: Every frame is drawn again.\r\n- Widescreen and zoom out:\r\n  - Death Peak: The summit's sky, eclipse and moon are scaled to fill the view, with no black blocks or repeated text beside text boxes; zoom out stops at the Steam edges' rows (#130, #131).\r\n  - Lavos's room: Every layer and the water stay reflected at the sides (#131).\r\n  - Zeal sinking: No strips of the island's underside at the top (#125).\r\n  - Trann Dome: No snap entering, steady fog in fast forward, and no portal circles as the time gate's flash ends (#139).\r\n  - Lucca's house: The Sun Stone's beam rises past the top of the screen; no tear beside the text box in the Sun Shrine's flash (#138).\r\n  - Mayor's manor tech tutorial: No black sides as the yellow line goes (#135).\r\n  - Text boxes in rooms with no layer under them show the room in the margins (#87).\r\n  - World map: Clouds fill the view while arriving through a time gate.\r\n  - Tree shadows are whole from a room's first frame of fade in.\r\n\r\n---\r\n\r\n```\r\nEgg of Time\r\n===========\r\n\r\nA native PC port of Chrono Trigger (Nintendo DS), made by static recompilation.\r\n\r\nThis download contains no part of the game. You need your own dump of Chrono Trigger for the\r\nNintendo DS, one of:\r\n  USA     YQUE  SHA-1 11f9e8204e484eab42181b210c9f214584be75bf\r\n  Europe  YQUP  SHA-1 a6c69d789a6f2e31b27fba950423bea3c2f30a37\r\n  Japan   YQUJ  SHA-1 afc91a3f1f6c1bd02845b76416239e4dabfae19f\r\n\r\nGetting started\r\n---------------\r\n1. Unzip this folder anywhere you can write to (not Program Files).\r\n2. Start \"Egg of Time.exe\" and choose your ROM file (.nds). It is copied to rom\\CT.nds.\r\n3. The first start builds the game from your ROM: a few minutes, with a progress bar. Later starts\r\n   begin at once. A new version of Egg of Time builds it again when it needs to.\r\n\r\nThe build uses the tools in kit\\ (dsd, Python, LLVM/clang); nothing is installed and nothing is\r\ndownloaded. What it makes stays in game\\. If it fails, game\\build.log has the details.\r\nMessages and errors (shaders, mods) go to eggoftime.log.\r\n\r\nYour saves (rom\\CT.sav), save states (rom\\CT.state, F5 / F7) and settings (eggoftime.ini) stay in\r\nthis folder. To update, unzip the new version over this one.\r\n\r\nControls: arrows = D-pad, X = A, Z = B, S = X, A = Y, Q = L, W = R, Enter = Start, Backspace = Select,\r\nF1 System Settings, F2 layout, F3 swap screens, F4 filter, F11 fullscreen, hold Left Shift to fast forward, hold Esc for 3 seconds to quit.\r\nGamepads work too (hold the right trigger to fast forward, Back for 3 seconds to quit). Remap keys and gamepad buttons in\r\nSystem Settings > Controls.\r\nMods: replacement cutscenes, music and sounds go in mods\\cutscenes, mods\\music and mods\\sounds, and translation patches\r\n(.ips, .bps, .xdelta, .delta) in mods\\translation (see the readme files there). A translation\r\npatch is applied to your ROM when the game is built, in memory: rom\\CT.nds stays the unmodified\r\ndump. Patches made for Chrono Trigger (Japan) or (Europe) work too, with your ...",
+        "assets": [
+          {
+            "name": "EggOfTime-v1.9.0-android.apk",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.9.0/EggOfTime-v1.9.0-android.apk",
+            "size": 19113389
+          },
+          {
+            "name": "EggOfTime-v1.9.0-linux-x64.tar.gz",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.9.0/EggOfTime-v1.9.0-linux-x64.tar.gz",
+            "size": 130919203
+          },
+          {
+            "name": "EggOfTime-v1.9.0-macos-arm64.zip",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.9.0/EggOfTime-v1.9.0-macos-arm64.zip",
+            "size": 107895163
+          },
+          {
+            "name": "EggOfTime-v1.9.0-windows-x64.zip",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.9.0/EggOfTime-v1.9.0-windows-x64.zip",
+            "size": 133661719
+          },
+          {
+            "name": "EggOfTime-v1.9.0-x86_64.AppImage",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.9.0/EggOfTime-v1.9.0-x86_64.AppImage",
+            "size": 120289784
+          },
+          {
+            "name": "EggOfTime-v1.9.0-x86_64.AppImage.zsync",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.9.0/EggOfTime-v1.9.0-x86_64.AppImage.zsync",
+            "size": 205812
+          }
+        ]
+      },
+      {
         "tag": "v1.8.1",
         "name": "Egg of Time v1.8.1: Hotfixes rain from the heavens!",
         "date": "2026-12-18T07:05:15Z",
@@ -23442,45 +23495,6 @@
             "name": "EggOfTime-v1.7.4-x86_64.AppImage.zsync",
             "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.4/EggOfTime-v1.7.4-x86_64.AppImage.zsync",
             "size": 205119
-          }
-        ]
-      },
-      {
-        "tag": "v1.7.3",
-        "name": "Egg of Time v1.7.3: Hotfixes and improvements",
-        "date": "2026-12-06T06:18:57Z",
-        "page": "https://github.com/power-pudu/egg-of-time/releases/tag/v1.7.3",
-        "notes": "## Features\r\n- Auto Battle, as in the Steam and Android releases: X in a battle (S key, or the gamepad's north button) has every member attack the game's first target at double speed, until turned off.\r\n- Android: An AUTO button above the party's HP/MP panels in DS-mode battles.\r\n- Android: Frontends (ES-DE style launchers) can start the game with a ROM. It is used instead of the picker when no ROM is kept yet (#57).\r\n- RecompLauncher: The 31 achievements are sent to the launcher as Recomp Achievements, now we wait until they publish them.\r\n- Button glyphs: Added icons for different gamepads (Xbox, PlayStation, Nintendo, Steam Deck). They are automatically recognized.\r\n- Passwords by gamepad (Story related): A box lists the code buttons as your pad or keys as a hint. Button icons are your gamepad ones.\r\n- World map: Diagonal walking added. Added smooth clouds movement in Present.\r\n\r\n## Fixes\r\n- Android battles: Taller Attack/Tech/Item and target buttons. Tapping another enemy in the attack meny first selects it, a second tap attacks.\r\n- Android battles: The battle UI no longer disappears when a counterattack kills an enemy while you're selecting one.\r\n- Android: Added button to exit the Era map.\r\n- Epoch flight: The background no longer shakes in place in one screen mode.\r\n- Explostion and Fire II effects drawn correctly at the screen's edges.\r\n- Main Menu: No ghost card appears besides the first character card when only one is present.\r\n- One screen mode Main Menu: Restored MP animations now start where they should.\r\n- Intro: Crono's mother opening the curtains no longer make the room jump.\r\n- Dojo and lists: Tabs and the move's sound fixed.\r\n- Minimap: Outline rooms keep their paths. Parchment cut-out fixed.\r\n- Widescreen: The room's edges go under text boxes.\r\n- Fixed some textboxes being cut.\r\n\r\n---\r\n\r\n```\r\nEgg of Time\r\n===========\r\n\r\nA native PC port of Chrono Trigger (Nintendo DS), made by static recompilation.\r\n\r\nThis download contains no part of the game. You need your own dump of Chrono Trigger for the\r\nNintendo DS, one of:\r\n  USA     YQUE  SHA-1 11f9e8204e484eab42181b210c9f214584be75bf\r\n  Europe  YQUP  SHA-1 a6c69d789a6f2e31b27fba950423bea3c2f30a37\r\n  Japan   YQUJ  SHA-1 afc91a3f1f6c1bd02845b76416239e4dabfae19f\r\n\r\nGetting started\r\n---------------\r\n1. Unzip this folder anywhere you can write to (not Program Files).\r\n2. Start \"Egg of Time.exe\" and choose your ROM file (.nds). It is copied to rom\\CT.nds.\r\n3. The first start builds the game from your ROM: a few minutes, with a progress bar. Later starts\r\n   begin at once. A new version of Egg of Time builds it again when it needs to.\r\n\r\nThe build uses the tools in kit\\ (dsd, Python, LLVM/clang); nothing is installed and nothing is\r\ndownloaded. What it makes stays in game\\. If it fails, game\\build.log has the details.\r\nMessages and errors (shaders, mods) go to eggoftime.log.\r\n\r\nYour saves (rom\\CT.sav), save states (rom\\CT.state, F5 / F7) and settings (eggoftime.ini) stay in\r\nthis folder. To update, unzip the new version over this one.\r\n\r\nControls: arrows = D-pad, X = A, Z = B, S = X, A = Y, Q = L, W = R, Enter = Start, Backspace = Select,\r\nF1 System Settings, F2 layout, F3 swap screens, F4 filter, F11 fullscreen, hold Left Shift to fast forward, hold Esc for 3 seconds to quit.\r\nGamepads work too (hold the right trigger to fast forward, Back for 3 seconds to quit). Remap keys and gamepad buttons in\r\nSystem Settings > Controls.\r\nMods: replacement cutscenes, music and sounds go in mods\\cutscenes, mods\\music and mods\\sounds, and translation patches\r\n(.ips, .bps, .xdelta, .delta) in mods\\translation (see the readme files there). A translation\r\npatch is applied to your ROM when the game is built, in memory: rom\\CT.nds stays the unmodified\r\ndump. Patches made for Chrono Trigger (Japan) or (Europe) work too, with your dump of that version\r\nbeside them. RetroArch shaders go in mods\\shaders\\glsl (.glslp, .glsl) and mods\\shaders\\slang\r\n(.slangp, .slang), and are chosen in System ...",
-        "assets": [
-          {
-            "name": "EggOfTime-v1.7.3-android-beta.apk",
-            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.3/EggOfTime-v1.7.3-android-beta.apk",
-            "size": 12591566
-          },
-          {
-            "name": "EggOfTime-v1.7.3-linux-x64.tar.gz",
-            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.3/EggOfTime-v1.7.3-linux-x64.tar.gz",
-            "size": 130493214
-          },
-          {
-            "name": "EggOfTime-v1.7.3-macos-arm64.zip",
-            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.3/EggOfTime-v1.7.3-macos-arm64.zip",
-            "size": 107951441
-          },
-          {
-            "name": "EggOfTime-v1.7.3-windows-x64.zip",
-            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.3/EggOfTime-v1.7.3-windows-x64.zip",
-            "size": 133310421
-          },
-          {
-            "name": "EggOfTime-v1.7.3-x86_64.AppImage",
-            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.3/EggOfTime-v1.7.3-x86_64.AppImage",
-            "size": 119876088
-          },
-          {
-            "name": "EggOfTime-v1.7.3-x86_64.AppImage.zsync",
-            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.3/EggOfTime-v1.7.3-x86_64.AppImage.zsync",
-            "size": 205105
           }
         ]
       }
@@ -24474,6 +24488,65 @@
     ],
     "skuza-oss/downhill-revived": [
       {
+        "tag": "v0.9.0",
+        "name": "Downhill Revived 0.9.0",
+        "date": "2026-12-22T00:59:49Z",
+        "page": "https://github.com/skuza-oss/downhill-revived/releases/tag/v0.9.0",
+        "notes": "## Graphics and controls\r\n\r\n- Try **1.25x, 1.5x or 1.75x** on the native renderer if 1x looks rough and 2x runs slowly.\r\n- Smooth edges with **FXAA or SMAA** and sharpen distant track textures with **anisotropic filtering up to 16x**. Both settings start off.\r\n- On Windows with a compatible GeForce card and Direct3D 12, try **NVIDIA Reflex** for lower input latency. **On + Boost** can use more power. Reflex starts off.\r\n- Test and remap up to four controllers in the desktop launcher. The diagram shows button presses, stick movement and trigger pressure.\r\n- On Android and iOS, steer with the stick and tap the D-pad at the same time. Adjust stick range and control opacity in Touch Controls.\r\n\r\n## RecompLauncher\r\n\r\nRecompLauncher manages updates when you start the game through it. On Linux and macOS it also supplies the data folder.\r\n\r\n**Linux beta players** should choose their disc again and back up saves before uninstalling the old package. Copy older saves from `usr/bin/saves` in the unpacked AppImage or `~/.local/share/downhill-revived/saves` into `recompdata/saves`. Keep newer saves if the names match.\r\n\r\nThe online server and race protocol are unchanged.\r\n\r\n## Android (experimental)\r\n\r\n`DownhillRevived-0.9.0-android-experimental.apk` is the game for Android phones and tablets.\r\nIt is experimental: recent phones hold 60 fps at 2x resolution, slower ones (and 4x) may not.\r\nOn a slower phone, OPTIONS > SETTINGS > Graphics tab > Performance Mode turns off the riders'\r\nshadows and the sun's glow, the lens flare and the particles, which helps the most. Native VU (the\r\nsame tab, on by default) lets the phone's graphics chip run part of the PS2's work, which is\r\nfaster; if something in the picture looks wrong, turn it OFF and send us the log.\r\nPlay with the touch controls (Classic pad or Thumb zones; steer with the stick, by tilting the\r\nphone or with a D-pad: OPTIONS > SETTINGS > Controls tab > Touch Controls; Button Style shows\r\nthe PS2 symbols (Symbols, the default) or what each button does (Actions); Edit Layout moves and\r\nsizes each button, 25 % to 600 %, with undo; tablets get their own larger defaults) or a controller. A\r\n**SKIP** button ends the flight over the track before a race, the movies and the title's demo. The\r\ngame's cheat codes are typed on the touch pause menu's **CODES** page.\r\nChoose **Stick + D-pad** to steer while tapping the arrows with another finger.\r\nLower **Stick Range** for more sensitive steering or **Opacity** to see more of the track.\r\n\r\n**What you need**\r\n- Any arm64 phone or tablet with Android 10 or later and Vulkan (most phones since 2018),\r\n  older arm64 cores such as the Snapdragon 680's and Mali GPUs on Arm's newer drivers included.\r\n- Your own disc image of Downhill Domination (USA, SCUS-97177) as an `.iso` file, like the PC\r\n  version. No game data comes with the app.\r\n- A few GB of free storage: the disc image is copied into the app once.\r\n\r\n**Install**\r\n1. Download the APK on the phone.\r\n2. Open it. Android asks once to allow installs from your browser or file manager (\"Install\r\n   unknown apps\"); allow it, then install. The app is not on Google Play.\r\n3. Start Downhill Revived: its launcher opens (the PC launcher's look, upright or sideways).\r\n   Choose your `.iso` there; the copy takes a minute or two. Then PLAY.\r\n\r\n**The launcher** opens before the game at every start: PLAY, your disc, the settings that are\r\nfiddly in the game (resolution, frame rate, Performance mode, Native VU, widescreen, the touch\r\nlayout, hand, steering and size, Edit the touch layout: the layout editor on its own, DONE brings\r\nyou back), your rider name, updates and Help (Share log, links, licences). They are the same settings as SETTINGS in the game. To start the game\r\ndirectly, turn off Settings > Game > Open the launcher at every start; turn it back on in the\r\ngame's SETTINGS (Game tab, Launcher At Start) or long-press the icon and pick **Launcher**.\r\nThe launcher speaks English, Brazilian Portuguese, Spanis...",
+        "assets": [
+          {
+            "name": "DownhillRevived-0.9.0-android-experimental.apk",
+            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.9.0/DownhillRevived-0.9.0-android-experimental.apk",
+            "size": 36819889
+          },
+          {
+            "name": "DownhillRevived-0.9.0-ios-experimental.ipa",
+            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.9.0/DownhillRevived-0.9.0-ios-experimental.ipa",
+            "size": 15292235
+          },
+          {
+            "name": "DownhillRevived-0.9.0-linux-experimental.AppImage",
+            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.9.0/DownhillRevived-0.9.0-linux-experimental.AppImage",
+            "size": 97753592
+          },
+          {
+            "name": "DownhillRevived-0.9.0-linux-experimental.zip",
+            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.9.0/DownhillRevived-0.9.0-linux-experimental.zip",
+            "size": 20748725
+          },
+          {
+            "name": "DownhillRevived-0.9.0-mac-experimental.dmg",
+            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.9.0/DownhillRevived-0.9.0-mac-experimental.dmg",
+            "size": 19107327
+          },
+          {
+            "name": "DownhillRevived-0.9.0-mac-experimental.zip",
+            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.9.0/DownhillRevived-0.9.0-mac-experimental.zip",
+            "size": 18023309
+          },
+          {
+            "name": "DownhillRevived-0.9.0-win-setup.exe",
+            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.9.0/DownhillRevived-0.9.0-win-setup.exe",
+            "size": 19132560
+          },
+          {
+            "name": "DownhillRevived-0.9.0-win.zip",
+            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.9.0/DownhillRevived-0.9.0-win.zip",
+            "size": 25406964
+          },
+          {
+            "name": "latest.json",
+            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.9.0/latest.json",
+            "size": 1881
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.9.0/SHA256SUMS",
+            "size": 943
+          }
+        ]
+      },
+      {
         "tag": "v0.8.13",
         "name": "Downhill Revived 0.8.13",
         "date": "2026-11-25T00:36:53Z",
@@ -24764,65 +24837,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.9/SHA256SUMS",
-            "size": 943
-          }
-        ]
-      },
-      {
-        "tag": "v0.8.8",
-        "name": "Downhill Revived 0.8.8",
-        "date": "2026-11-16T09:13:58Z",
-        "page": "https://github.com/skuza-oss/downhill-revived/releases/tag/v0.8.8",
-        "notes": "A small release: weak Android phones start with the settings that run smoothly, PCs without graphics acceleration are told so, short key presses are never lost, and more of the game is drawn by Native VU.\n\n## What's new\n\n**Android**\n- **Phones with a Mali-G52 MC2 graphics chip** (Redmi 9 class: Helio G70 to G88) now start a new install with **Performance Mode on** (shadows, lens flare and particles off) at the usual 2x resolution. On our Redmi 9 those settings took a race from 48.6 to 61 frames a second at 2x (measured in 0.8.6). Phones with an **Adreno 610** start with Performance Mode on too (at 1x, as before). The launcher tells you once; turn it off in Settings > Graphics. Settings you already saved are never changed. To be honest: the new rule itself has not been run on a Redmi 9 yet (the phone was not available). If it does not recognise your phone, nothing changes there.\n\n**PC**\n- **When your PC's graphics chip has no Direct3D 12 or Vulkan**, the game now says so (a notice at the main menu, and in the launcher) instead of just running very slowly.\n\n**Everyone**\n- **A short key or button press is no longer lost** when the game runs at a low frame rate.\n- **More of the game is drawn by Native VU**: the menus and the first part of the lit objects in races.\n- The start-up crash guard of 0.8.7 no longer gets confused when two games run from one folder.\n\n## Racing online with 0.8.7\n0.8.7 can still race online, but only with other 0.8.7 players: every player in a room needs the same release, and rooms of another release show as OTHER VERSION in the list. Update to join 0.8.8 rooms; the launcher offers the update.\n\n## Known issues\n- Being away from an online race for more than about 20 seconds (no network, or the app left) loses your place in it: you see CONNECTION LOST. This is on purpose for now.\n- Not tried on real hardware yet: four real controllers at once, a real Bluetooth controller on Android, the slow-phone defaults, and everything on iOS (no real iPhone or iPad so far; tell us how it runs on yours). TURN over TLS from a phone is still untested.\n- Black screen at start on some PowerVR phones (#82, #92; not fixed; the log shows where a start stops: Help > **Share log** in the launcher and send it to us).\n- iOS and Android: the quit dialog's title draws a wrong first letter (\"QUIT COWNHILL REVIVED?\").\n- iOS: the game's own list menus (OPTIONS and others) have no BACK you can tap; swipe in from the screen's left edge.\n- The \"Actions\" button pictures are a first version.\n- When the host's game freezes for a moment, its riders take a short step when they ride on.\n- At high ping (about 150 ms and up) computer riders follow their racing line less tightly.\n\nMac, Linux, Android and iOS builds stay experimental.\n\n## Installing on iOS\n\n`DownhillRevived-0.8.8-ios-experimental.ipa` is the game for iPhone and iPad with **iOS 17 or later**.\nIt is **unsigned**: iOS runs an app from outside the App Store only once it is signed for your\ndevice, and the sideloading tool does that with your own Apple ID.\n\n**What you need**\n- An iPhone or iPad with iOS 17 or later.\n- Your own disc image of Downhill Domination (USA, SCUS-97177) as an `.iso` file, like the PC\n  version. No game data comes with the app.\n- A few GB of free storage: the disc image is copied into the app once.\n- A sideloading tool (AltStore, SideStore or Sideloadly) and an Apple ID.\n\n**Install**\n1. Install AltStore or SideStore (on the device, with a helper on a computer the first time) or\n   Sideloadly (on a computer, the device on a cable).\n2. Open the IPA with it and sign in with your Apple ID when it asks. With a free Apple ID the app\n   runs for 7 days, then the tool has to refresh it (AltStore and SideStore do that by\n   themselves); with a paid Apple developer account, for a year. Turn on Developer Mode once\n   (Settings > Privacy & Security) when iOS asks for it.\n3. Start Downhill Revived: the launcher opens. Choose your `.iso` there through the Files picker\n   (Files...",
-        "assets": [
-          {
-            "name": "DownhillRevived-0.8.8-android-experimental.apk",
-            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.8/DownhillRevived-0.8.8-android-experimental.apk",
-            "size": 36659922
-          },
-          {
-            "name": "DownhillRevived-0.8.8-ios-experimental.ipa",
-            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.8/DownhillRevived-0.8.8-ios-experimental.ipa",
-            "size": 14937056
-          },
-          {
-            "name": "DownhillRevived-0.8.8-linux-experimental.AppImage",
-            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.8/DownhillRevived-0.8.8-linux-experimental.AppImage",
-            "size": 97565176
-          },
-          {
-            "name": "DownhillRevived-0.8.8-linux-experimental.zip",
-            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.8/DownhillRevived-0.8.8-linux-experimental.zip",
-            "size": 20542721
-          },
-          {
-            "name": "DownhillRevived-0.8.8-mac-experimental.dmg",
-            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.8/DownhillRevived-0.8.8-mac-experimental.dmg",
-            "size": 18923899
-          },
-          {
-            "name": "DownhillRevived-0.8.8-mac-experimental.zip",
-            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.8/DownhillRevived-0.8.8-mac-experimental.zip",
-            "size": 17849725
-          },
-          {
-            "name": "DownhillRevived-0.8.8-win-setup.exe",
-            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.8/DownhillRevived-0.8.8-win-setup.exe",
-            "size": 18882772
-          },
-          {
-            "name": "DownhillRevived-0.8.8-win.zip",
-            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.8/DownhillRevived-0.8.8-win.zip",
-            "size": 25112403
-          },
-          {
-            "name": "latest.json",
-            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.8/latest.json",
-            "size": 1841
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/skuza-oss/downhill-revived/releases/download/v0.8.8/SHA256SUMS",
             "size": 943
           }
         ]
@@ -27011,6 +27025,180 @@
       }
     ],
     "sprucey149/openbf": [
+      {
+        "tag": "v0.4.0",
+        "name": "OpenBF v0.4.0",
+        "date": "2026-12-22T02:53:20Z",
+        "page": "https://github.com/sprucey149/openbf/releases/tag/v0.4.0",
+        "notes": "Mouse and WASD menus, profile renaming, soldiers you can see from far away, and\nfixes for enemies that vanished when killed.\n\nOpenBF is an open-source remake of Star Wars: Battlefront (2004) and\nStar Wars: Battlefront II (2005), combined into one game for Windows, Linux\nand macOS. You supply your own copy of the games, and the launcher builds the\ngame from it on your own machine. No game files are included in this release.\n\nUnofficial fan project. Not affiliated with or endorsed by Lucasfilm, Disney,\nElectronic Arts, LucasArts or Pandemic Studios.\n\nThe launcher offers this update by itself. Press **Install**, then close the\nlauncher and start it again. On **Play**, press **Rebuild game** once; keep\nyour game files at hand. Your profiles, saves and mods are kept. Everyone in a\nLAN game needs this version.\n\n## Before you update\n\n- **One rebuild.** Maps, classes and sides (soldiers, weapons and vehicles)\n  are built again. Parts that did not change are reused where possible. On\n  Windows and macOS the sounds are likely to be built again too, so it takes\n  longer there. Coming from v0.2.0 or older, everything is built again.\n- **LAN games.** v0.4.0 cannot play with v0.3.0 or older. Every player,\n  the host included, must update.\n- **Do not go back to v0.3.0 after renaming a profile.** The older version\n  looks for your Galactic Conquest saves under the new name, so they seem to\n  be gone until you return to v0.4.0. A profile made there with your old name\n  can overwrite them.\n\n## What's New\n\n- Use W, A, S, D in the menus and click the button prompts\n- Rename your profile and keep your saves, career and settings\n- See far soldiers that used to disappear\n- Keep your medals and the flag when you change class\n\n**Details**\n\n- Rename your profile from the main menu: **Options > Game Options > Rename\n  Profile**. Your saves, career and settings stay with it\n- Click the button prompts at the bottom of the screen with the mouse, in the\n  menus, Galactic Conquest and the pause menu. The LAN pages and the\n  Splitscreen player page do not have this yet\n- Move through menus with W, A, S and D, and switch the galaxy tabs with Q\n  and E\n- Aim assist for pilots on mouse and keyboard: a shot that would pass close\n  to the lead point is bent onto it. Your ship is never steered for you\n- Far soldiers stay visible: past a certain distance, at most the 10 nearest\n  were drawn, and none on some maps. Now they are drawn as simple models until\n  they are too small to see (on Low, the nearest 32). Battlefront II maps that\n  fade into the sky, such as Yavin, are unchanged\n- Keep your medals, awards and a carried flag when you change class\n- High and Ultra look closer to Medium: the teal ball at the Death Star\n  reactor, the faint command post beams, the thick dust on Geonosis and the\n  gray haze in the space hangars are fixed\n- Battlefront II soldiers near you sometimes shout a warning about an enemy\n  rocket. The original game has these voice lines but never plays them\n- Battles load with less waiting, and big battles need less work per frame\n- Galactic Conquest: an enemy planet offers **Attack** and a friendly one\n  **Move Fleet**, never both\n- Instant Action: the Capture the Flag page in Session Options now opens, so\n  you can set bots, score and time\n- Galactic Conquest: a custom campaign starts on the Random layout, and the\n  Sides screen looks closer to the original\n- Pieces of destroyed droids stay on the ground longer in big fights\n\n## Bug Fixes\n\n- Bots from the start of a battle no longer vanish when killed\n- Dead droids without break-apart pieces leave a body instead of vanishing\n- Powerups dropped by heroes are visible on Battlefront I maps\n- Galactic Conquest: battles on other-era maps now have ships and vehicles\n- Galactic Conquest: saving under a name another save already has is refused,\n  so a save is no longer lost that way\n- Galactic Conquest: saving over a save and changing only the capital letters\n  in its name no longer deletes it (W...",
+        "assets": [
+          {
+            "name": "ffmpeg-8.1.4.tar.xz",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/ffmpeg-8.1.4.tar.xz",
+            "size": 11782376
+          },
+          {
+            "name": "libogg-1.3.6.tar.xz",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/libogg-1.3.6.tar.xz",
+            "size": 439952
+          },
+          {
+            "name": "libvorbis-1.3.7.tar.xz",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/libvorbis-1.3.7.tar.xz",
+            "size": 1203792
+          },
+          {
+            "name": "openbf-linux-x64--licenses--FFMPEG_LICENSE.LGPL.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-linux-x64--licenses--FFMPEG_LICENSE.LGPL.zst",
+            "size": 8940
+          },
+          {
+            "name": "openbf-linux-x64--licenses--FFMPEG_NOTICE.txt.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-linux-x64--licenses--FFMPEG_NOTICE.txt.zst",
+            "size": 2058
+          },
+          {
+            "name": "openbf-linux-x64-ffmpeg.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-linux-x64-ffmpeg.zst",
+            "size": 1559406
+          },
+          {
+            "name": "openbf-linux-x64-openbf-bake.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-linux-x64-openbf-bake.zst",
+            "size": 4124768
+          },
+          {
+            "name": "openbf-linux-x64-openbf-engine.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-linux-x64-openbf-engine.zst",
+            "size": 14789788
+          },
+          {
+            "name": "openbf-linux-x64-OpenBF.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-linux-x64-OpenBF.zst",
+            "size": 8479417
+          },
+          {
+            "name": "openbf-linux-x64-THIRD_PARTY_LICENSES.txt.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-linux-x64-THIRD_PARTY_LICENSES.txt.zst",
+            "size": 33088
+          },
+          {
+            "name": "openbf-linux-x64.tar.gz",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-linux-x64.tar.gz",
+            "size": 37403615
+          },
+          {
+            "name": "openbf-macos-arm64--OpenBF.app--Contents--Info.plist.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-macos-arm64--OpenBF.app--Contents--Info.plist.zst",
+            "size": 294
+          },
+          {
+            "name": "openbf-macos-arm64--OpenBF.app--Contents--Resources--licenses--FFMPEG_LICENSE.LGPL.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-macos-arm64--OpenBF.app--Contents--Resources--licenses--FFMPEG_LICENSE.LGPL.zst",
+            "size": 8940
+          },
+          {
+            "name": "openbf-macos-arm64--OpenBF.app--Contents--Resources--licenses--FFMPEG_NOTICE.txt.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-macos-arm64--OpenBF.app--Contents--Resources--licenses--FFMPEG_NOTICE.txt.zst",
+            "size": 2093
+          },
+          {
+            "name": "openbf-macos-arm64--OpenBF.app--Contents--Resources--OpenBF.icns.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-macos-arm64--OpenBF.app--Contents--Resources--OpenBF.icns.zst",
+            "size": 217102
+          },
+          {
+            "name": "openbf-macos-arm64-CodeResources.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-macos-arm64-CodeResources.zst",
+            "size": 1095
+          },
+          {
+            "name": "openbf-macos-arm64-ffmpeg.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-macos-arm64-ffmpeg.zst",
+            "size": 1614135
+          },
+          {
+            "name": "openbf-macos-arm64-openbf-bake.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-macos-arm64-openbf-bake.zst",
+            "size": 3707706
+          },
+          {
+            "name": "openbf-macos-arm64-openbf-engine.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-macos-arm64-openbf-engine.zst",
+            "size": 11721318
+          },
+          {
+            "name": "openbf-macos-arm64-OpenBF.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-macos-arm64-OpenBF.zst",
+            "size": 6056471
+          },
+          {
+            "name": "openbf-macos-arm64-THIRD_PARTY_LICENSES.txt.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-macos-arm64-THIRD_PARTY_LICENSES.txt.zst",
+            "size": 33123
+          },
+          {
+            "name": "openbf-macos-arm64.tar.gz",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-macos-arm64.tar.gz",
+            "size": 29821769
+          },
+          {
+            "name": "openbf-windows-x64--licenses--FFMPEG_LICENSE.LGPL.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-windows-x64--licenses--FFMPEG_LICENSE.LGPL.zst",
+            "size": 8940
+          },
+          {
+            "name": "openbf-windows-x64--licenses--FFMPEG_NOTICE.txt.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-windows-x64--licenses--FFMPEG_NOTICE.txt.zst",
+            "size": 2107
+          },
+          {
+            "name": "openbf-windows-x64-ffmpeg.exe.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-windows-x64-ffmpeg.exe.zst",
+            "size": 1544777
+          },
+          {
+            "name": "openbf-windows-x64-openbf-bake.exe.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-windows-x64-openbf-bake.exe.zst",
+            "size": 4206103
+          },
+          {
+            "name": "openbf-windows-x64-openbf-engine.exe.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-windows-x64-openbf-engine.exe.zst",
+            "size": 13553364
+          },
+          {
+            "name": "openbf-windows-x64-OpenBF.exe.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-windows-x64-OpenBF.exe.zst",
+            "size": 7289011
+          },
+          {
+            "name": "openbf-windows-x64-THIRD_PARTY_LICENSES.txt.zst",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-windows-x64-THIRD_PARTY_LICENSES.txt.zst",
+            "size": 33233
+          },
+          {
+            "name": "openbf-windows-x64.zip",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/openbf-windows-x64.zip",
+            "size": 33866933
+          },
+          {
+            "name": "release-manifest.json",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/release-manifest.json",
+            "size": 11264
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/SHA256SUMS.txt",
+            "size": 3032
+          },
+          {
+            "name": "SHA256SUMS.txt.minisig",
+            "url": "https://github.com/sprucey149/openbf/releases/download/v0.4.0/SHA256SUMS.txt.minisig",
+            "size": 313
+          }
+        ]
+      },
       {
         "tag": "v0.3.0",
         "name": "OpenBF v0.3.0",
@@ -30738,44 +30926,44 @@
       {
         "tag": "x-preview",
         "name": "UZDoom Preview",
-        "date": "2026-12-21T01:23:31Z",
+        "date": "2026-12-22T04:50:41Z",
         "page": "https://github.com/UZDoom/UZDoom/releases/tag/x-preview",
-        "notes": "These builds are automatically generated based on the latest commit to `trunk`.\n\nThey are development builds, so they may be unstable and have issues. Please report any problems you find.\n\n**Version:** `5.1.0-pre.411+986311b`\n**Message:** Fix C4702\n**Workflow:** [Logs](https://github.com/UZDoom/UZDoom/actions/runs/50704122055) - [Artifacts](https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/50704122055)",
+        "notes": "These builds are automatically generated based on the latest commit to `trunk`.\n\nThey are development builds, so they may be unstable and have issues. Please report any problems you find.\n\n**Version:** `5.1.0-pre.417+eb6efb2`\n**Message:** Update dependancies\n**Workflow:** [Logs](https://github.com/UZDoom/UZDoom/actions/runs/50862136548) - [Artifacts](https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/50862136548)",
         "assets": [
           {
             "name": "Linux-UZDoom-Preview-x86_64.AppImage",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Linux-UZDoom-Preview-x86_64.AppImage",
-            "size": 51329528
+            "size": 51321336
           },
           {
             "name": "Linux-UZDoom-Preview-x86_64.AppImage.zsync",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Linux-UZDoom-Preview-x86_64.AppImage.zsync",
-            "size": 175663
+            "size": 175635
           },
           {
             "name": "MacOS-UZDoom-Preview-ARM64.dmg",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/MacOS-UZDoom-Preview-ARM64.dmg",
-            "size": 43548160
+            "size": 43534848
           },
           {
             "name": "source.tar.lz",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/source.tar.lz",
-            "size": 54531970
+            "size": 54528891
           },
           {
             "name": "Windows-UZDoom-Preview-x86_64.pdb.zip",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Windows-UZDoom-Preview-x86_64.pdb.zip",
-            "size": 39981191
+            "size": 40191923
           },
           {
             "name": "Windows-UZDoom-Preview-x86_64.zip",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Windows-UZDoom-Preview-x86_64.zip",
-            "size": 39113734
+            "size": 39113742
           },
           {
             "name": "_release.json",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/_release.json",
-            "size": 1476
+            "size": 1486
           },
           {
             "name": "_release.json.asc",
@@ -31174,6 +31362,60 @@
     ],
     "vyanhursky/defjamffny-recomp": [
       {
+        "tag": "v1.3.4",
+        "name": "Def Jam: Fight for NY — Recompiled v1.3.4",
+        "date": "2026-12-22T02:35:49Z",
+        "page": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/tag/v1.3.4",
+        "notes": "# v1.3.4\n\n## Performance reporting\n\n- Open **Help → Performance reporting** in the launcher to opt in to **Timings** or **Detailed**. Start or restart the game to apply the setting. During play, use **F1 → Help → Save marked report** to save the recent window. Detailed reports include up to 30 seconds of frame data. Reports stay on your computer. You can inspect the JSON in the reports folder before sharing it. [PR #384](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/384)\n- The developer recorder keeps its existing F9 shortcut and can run alongside performance reporting. Include a marked report when following up on [#383](https://github.com/vyanhursky/DefJamFFNY-recomp/issues/383) or [#379](https://github.com/vyanhursky/DefJamFFNY-recomp/issues/379).\n\n## Fighter Mods\n\n- A validated Fighter Mod can use CAF gameplay with multiple standalone full-model outfits. Select the outfits from one roster entry. Each outfit uses its own model and portrait and retains the fighter's CAF combat attributes, finishers, voice and supported cinematics. [PR #382](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/382)\n\n## Windows startup\n\n- Fix repeated freezes during the opening movies when the GPU interrupt worker contends for its lock. [PR #385](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/385)\n\n## Installation and qualification\n\nFollow the [installation guide](https://github.com/vyanhursky/DefJamFFNY-recomp/blob/v1.3.4/docs/install-guide.md) to build locally from your own supported USA Xbox ISO or extraction. The previous stable release is [v1.3.3](https://github.com/vyanhursky/DefJamFFNY-recomp/releases/tag/v1.3.3).\n\nWindows passed all 17 applicable native regression checks, and macOS passed all 21. Fresh install and Clean Update passed on both platforms. The Windows before-and-after playtest confirmed the startup freeze fix. Linux packages passed automated CI. Native Linux playtesting was waived for this release. [Release qualification](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/385) [macOS results](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/385#issuecomment-7931281193)",
+        "assets": [
+          {
+            "name": "DefJamRecompiled-1.3.4-linux-x86_64.AppImage",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.4/DefJamRecompiled-1.3.4-linux-x86_64.AppImage",
+            "size": 205208056
+          },
+          {
+            "name": "DefJamRecompiled-1.3.4-linux-x86_64.provenance.json",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.4/DefJamRecompiled-1.3.4-linux-x86_64.provenance.json",
+            "size": 1311839
+          },
+          {
+            "name": "DefJamRecompiled-1.3.4-linux-x86_64.sha256",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.4/DefJamRecompiled-1.3.4-linux-x86_64.sha256",
+            "size": 111
+          },
+          {
+            "name": "DefJamRecompiled-1.3.4-macos-arm64.provenance.json",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.4/DefJamRecompiled-1.3.4-macos-arm64.provenance.json",
+            "size": 737104
+          },
+          {
+            "name": "DefJamRecompiled-1.3.4-macos-arm64.sha256",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.4/DefJamRecompiled-1.3.4-macos-arm64.sha256",
+            "size": 105
+          },
+          {
+            "name": "DefJamRecompiled-1.3.4-macos-arm64.zip",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.4/DefJamRecompiled-1.3.4-macos-arm64.zip",
+            "size": 72390957
+          },
+          {
+            "name": "DefJamRecompiled-1.3.4-windows-x64.exe",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.4/DefJamRecompiled-1.3.4-windows-x64.exe",
+            "size": 155553280
+          },
+          {
+            "name": "DefJamRecompiled-1.3.4-windows-x64.provenance.json",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.4/DefJamRecompiled-1.3.4-windows-x64.provenance.json",
+            "size": 1547833
+          },
+          {
+            "name": "DefJamRecompiled-1.3.4-windows-x64.sha256",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.4/DefJamRecompiled-1.3.4-windows-x64.sha256",
+            "size": 106
+          }
+        ]
+      },
+      {
         "tag": "v1.3.3",
         "name": "Def Jam: Fight for NY — Recompiled v1.3.3",
         "date": "2026-12-17T06:13:29Z",
@@ -31439,60 +31681,6 @@
           {
             "name": "DefJamRecompiled-1.3.0-windows-x64.sha256",
             "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.0/DefJamRecompiled-1.3.0-windows-x64.sha256",
-            "size": 106
-          }
-        ]
-      },
-      {
-        "tag": "v1.2.4",
-        "name": "Def Jam: Fight for NY — Recompiled v1.2.4",
-        "date": "2026-11-26T16:55:26Z",
-        "page": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/tag/v1.2.4",
-        "notes": "# v1.2.4 — Story customization HD support and build cleanup\n\nAdds runtime support for compatible Story customization HD source packs and\nreclaims space from obsolete installation builds after successful activation.\n\nYou need your own supported USA Xbox dump. The game-free app verifies it and\ncompiles locally; no game executable, game data or texture pack is included.\nSource builds use recursive tag `v1.2.4`; see the [Windows](../build-and-play.md)\nand [macOS/Linux](../build-macos-linux.md) guides.\n\n## Changes\n\n- **Story customization HD source packs:** enabled packs declaring `story-caf-v1`\n  can replace clothing, skin, hair, tattoo and jewelry source layers. The runtime\n  follows native layer composition and palette changes, preserves native material\n  alpha and allocation sizes, and falls back to native rendering for missing or\n  unsupported inputs. Restored tattoo/source alpha survives blending. Existing\n  authored custom-fighter HD recipes retain priority under shared memory pressure.\n  Packs require recomp **1.2.4 or newer** and the capability declaration; this\n  release does not publish any pack or catalogue entry. See [the contract](../research/story-caf-hd-compositor.md)\n  and [PR #318](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/318).\n- **Obsolete-build cleanup:** after successful, durable activation, setup retains\n  the active build and its actual immediate predecessor for rollback, then removes\n  older generated builds and abandoned attempts. Data, the supplied dump, redirected\n  paths, unknown folders and the running setup host are protected. Locked obsolete\n  files defer cleanup without failing the installed game. Failed activation never\n  prunes. See [PR #299](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/299).\n  This does not compact existing save images or close the broader [disk-space issue #180](https://github.com/vyanhursky/DefJamFFNY-recomp/issues/180).\n\n## Downloads and updating\n\nGame-free app downloads: `DefJamRecompiled-1.2.4-windows-x64.exe`,\n`DefJamRecompiled-1.2.4-macos-arm64.zip` and\n`DefJamRecompiled-1.2.4-linux-x86_64.AppImage`, each with its SHA-256 sidecar\nand source/toolkit provenance. Keep your existing data folder when updating.\n\n## Validation and explicit limits\n\nThe owner requested **minimal testing**, inclusion of #299, merging both PRs and\nthen tagging. This release carries the PR evidence below and focused combined-tree\nchecks. A new full native release regression and fresh packaged install/Clean Update\nwere **not run** under that instruction. This is reduced qualification, not a claim\nthat the full platform release matrix passed.\n\n- #318 head `32971ca`, toolkit `d15f7275c88daa8cd9f58d987ce498d639448917`:\n  **35/35 CI**, native Mac build, fresh quick regression **5/5**\n  (`regress-20261125-134020.txt`, 2,885 units passed, 74 skipped, one slow\n  deselected), and shared Crib/Gym **2/2** (`regress-20261125-134153.txt`).\n  Representative High 3× tattoo/barber/jewelry checks and matched native/HD\n  captures cover the final opacity correction. Earlier Medium/High/Ultra pack\n  integrity and native sampling predate that correction; alpha-only native CPU\n  fixtures cover 2×/3×/4× after it. This is not every item/outfit combination.\n- **Approved Story visual baseline remains unavailable** on the author's Mac.\n  No replacement baseline was generated or approved, and owner visual/play-test\n  acceptance is not inferred from the instruction to merge/tag. Windows/Linux\n  native gameplay qualification for this feature remains unperformed.\n- #299 head `421f954`: **35/35 CI**, Windows real install (468.4 s), packaging\n  and focused retention checks. Native Mac/Deck end-user install acceptance\n  remains unperformed. The game runtime is unchanged by this PR.\n- Combined-tree Mac focused checks: **178 passed, six skipped**, including\n  real filesystem pruning, actual-predecessor retention, failed-activation safety,\n  dump/data/setup-host protection, redirected paths, the Story compositor/pix...",
-        "assets": [
-          {
-            "name": "DefJamRecompiled-1.2.4-linux-x86_64.AppImage",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.2.4/DefJamRecompiled-1.2.4-linux-x86_64.AppImage",
-            "size": 205060600
-          },
-          {
-            "name": "DefJamRecompiled-1.2.4-linux-x86_64.provenance.json",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.2.4/DefJamRecompiled-1.2.4-linux-x86_64.provenance.json",
-            "size": 1307774
-          },
-          {
-            "name": "DefJamRecompiled-1.2.4-linux-x86_64.sha256",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.2.4/DefJamRecompiled-1.2.4-linux-x86_64.sha256",
-            "size": 111
-          },
-          {
-            "name": "DefJamRecompiled-1.2.4-macos-arm64.provenance.json",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.2.4/DefJamRecompiled-1.2.4-macos-arm64.provenance.json",
-            "size": 733039
-          },
-          {
-            "name": "DefJamRecompiled-1.2.4-macos-arm64.sha256",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.2.4/DefJamRecompiled-1.2.4-macos-arm64.sha256",
-            "size": 105
-          },
-          {
-            "name": "DefJamRecompiled-1.2.4-macos-arm64.zip",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.2.4/DefJamRecompiled-1.2.4-macos-arm64.zip",
-            "size": 72218940
-          },
-          {
-            "name": "DefJamRecompiled-1.2.4-windows-x64.exe",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.2.4/DefJamRecompiled-1.2.4-windows-x64.exe",
-            "size": 66993664
-          },
-          {
-            "name": "DefJamRecompiled-1.2.4-windows-x64.provenance.json",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.2.4/DefJamRecompiled-1.2.4-windows-x64.provenance.json",
-            "size": 656904
-          },
-          {
-            "name": "DefJamRecompiled-1.2.4-windows-x64.sha256",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.2.4/DefJamRecompiled-1.2.4-windows-x64.sha256",
             "size": 106
           }
         ]
