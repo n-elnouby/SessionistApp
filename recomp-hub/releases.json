@@ -1,7 +1,109 @@
 {
-  "updatedAt": "2026-12-22T13:58:56Z",
+  "updatedAt": "2026-12-22T23:05:16Z",
   "repos": {
     "abedegno/underworld-exhumed": [
+      {
+        "tag": "uw2-v1.2.9",
+        "name": "Ultima Underworld II port 1.2.9",
+        "date": "2026-12-22T22:55:43Z",
+        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw2-v1.2.9",
+        "notes": "- Fast diagonal movement and rebounds from walls now match the original DOS calculations.\n- At long range, creatures now use the same distance calculation as DOS when deciding whether to attack, turn toward you or steer around you.\n- Creatures now stop adding squares to a direct route when it reaches the 63-square limit. Crowded tiles also respect the limit of eight simultaneous object collisions.\n- Homing darts now follow the original DOS trajectory when tracking a target below them.\n\nExisting saves remain compatible. New tests verify that DOS and the port can load each other's saves, save again in a second slot and restore the new position without changing the first slot.",
+        "assets": [
+          {
+            "name": "third-party-sources.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.9/third-party-sources.tar.gz",
+            "size": 681052
+          },
+          {
+            "name": "UW2-v1.2.9-linux-x86_64.AppImage",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.9/UW2-v1.2.9-linux-x86_64.AppImage",
+            "size": 3267064
+          },
+          {
+            "name": "UW2-v1.2.9-linux-x86_64.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.9/UW2-v1.2.9-linux-x86_64.tar.gz",
+            "size": 2564586
+          },
+          {
+            "name": "UW2-v1.2.9-macos.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.9/UW2-v1.2.9-macos.zip",
+            "size": 5086431
+          },
+          {
+            "name": "UW2-v1.2.9-windows-x86_64.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.9/UW2-v1.2.9-windows-x86_64.zip",
+            "size": 3735916
+          }
+        ]
+      },
+      {
+        "tag": "uw2-v1.2.8",
+        "name": "Ultima Underworld II port 1.2.8",
+        "date": "2026-12-22T16:56:09Z",
+        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw2-v1.2.8",
+        "notes": "- **Fixed:** combat damage scaling now keeps the original game's 16-bit multiplication. At high damage and power values, the port could inflict damage where DOS reduces the hit to zero. Existing saves remain compatible.\n- **Fixed:** creatures now turn toward targets using signed direction components as DOS does. A negative component could be divided as unsigned in the port and send the creature the wrong way.\n- **Maintenance:** added DOS arithmetic checks and controlled full-game combat replays, including a check that the previous calculation changes the target's health.",
+        "assets": [
+          {
+            "name": "third-party-sources.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.8/third-party-sources.tar.gz",
+            "size": 681051
+          },
+          {
+            "name": "UW2-v1.2.8-linux-x86_64.AppImage",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.8/UW2-v1.2.8-linux-x86_64.AppImage",
+            "size": 3267064
+          },
+          {
+            "name": "UW2-v1.2.8-linux-x86_64.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.8/UW2-v1.2.8-linux-x86_64.tar.gz",
+            "size": 2564623
+          },
+          {
+            "name": "UW2-v1.2.8-macos.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.8/UW2-v1.2.8-macos.zip",
+            "size": 5086205
+          },
+          {
+            "name": "UW2-v1.2.8-windows-x86_64.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.8/UW2-v1.2.8-windows-x86_64.zip",
+            "size": 3735895
+          }
+        ]
+      },
+      {
+        "tag": "uw2-v1.2.7",
+        "name": "Ultima Underworld II port 1.2.7",
+        "date": "2026-12-22T14:30:37Z",
+        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw2-v1.2.7",
+        "notes": "- **Fixed:** a conversation that runs out of script memory now stops with the game's low-memory error A004 instead of a host fault. Existing saves remain compatible.\n- **Fixed:** object sorting could write beyond its buffers when a tile's objects and objects held from neighbouring tiles exceeded the sorting capacity. Deferred object queues now also respect their capacity.\n- **Maintenance:** corrected internal spell callback signatures and added automated checks for callback compatibility, conversation heap handling and renderer buffer limits.",
+        "assets": [
+          {
+            "name": "third-party-sources.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.7/third-party-sources.tar.gz",
+            "size": 681053
+          },
+          {
+            "name": "UW2-v1.2.7-linux-x86_64.AppImage",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.7/UW2-v1.2.7-linux-x86_64.AppImage",
+            "size": 3267064
+          },
+          {
+            "name": "UW2-v1.2.7-linux-x86_64.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.7/UW2-v1.2.7-linux-x86_64.tar.gz",
+            "size": 2564597
+          },
+          {
+            "name": "UW2-v1.2.7-macos.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.7/UW2-v1.2.7-macos.zip",
+            "size": 5086201
+          },
+          {
+            "name": "UW2-v1.2.7-windows-x86_64.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.7/UW2-v1.2.7-windows-x86_64.zip",
+            "size": 3735891
+          }
+        ]
+      },
       {
         "tag": "uw2-v1.2.6",
         "name": "Ultima Underworld II port 1.2.6",
@@ -37,172 +139,70 @@
         ]
       },
       {
-        "tag": "uw1-v1.0.4",
-        "name": "Ultima Underworld port 1.0.4",
-        "date": "2026-12-22T11:15:13Z",
-        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw1-v1.0.4",
-        "notes": "- **Fixed:** casting Reveal from runes or reading a Scroll of Reveal could crash the game as soon as the spell found an object to check. Existing saves work without changes.",
+        "tag": "uw1-v1.0.7",
+        "name": "Ultima Underworld port 1.0.7",
+        "date": "2026-12-22T22:55:42Z",
+        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw1-v1.0.7",
+        "notes": "- Fast diagonal movement and rebounds from walls now match the original DOS calculations.\n- At long range, creatures now use the same distance calculation as DOS when deciding whether to attack, turn toward you or steer around you.\n- Creatures now stop adding squares to a direct route when it reaches the 63-square limit. Crowded tiles also respect the limit of eight simultaneous object collisions.\n\nExisting saves remain compatible. New tests verify that DOS and the port can load each other's saves, save again in a second slot and restore the new position without changing the first slot.",
         "assets": [
           {
             "name": "third-party-sources.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.4/third-party-sources.tar.gz",
-            "size": 681055
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.7/third-party-sources.tar.gz",
+            "size": 681053
           },
           {
-            "name": "UW1-v1.0.4-linux-x86_64.AppImage",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.4/UW1-v1.0.4-linux-x86_64.AppImage",
+            "name": "UW1-v1.0.7-linux-x86_64.AppImage",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.7/UW1-v1.0.7-linux-x86_64.AppImage",
             "size": 3308024
           },
           {
-            "name": "UW1-v1.0.4-linux-x86_64.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.4/UW1-v1.0.4-linux-x86_64.tar.gz",
-            "size": 2620001
+            "name": "UW1-v1.0.7-linux-x86_64.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.7/UW1-v1.0.7-linux-x86_64.tar.gz",
+            "size": 2620005
           },
           {
-            "name": "UW1-v1.0.4-macos.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.4/UW1-v1.0.4-macos.zip",
-            "size": 5139143
+            "name": "UW1-v1.0.7-macos.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.7/UW1-v1.0.7-macos.zip",
+            "size": 5139276
           },
           {
-            "name": "UW1-v1.0.4-windows-x86_64.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.4/UW1-v1.0.4-windows-x86_64.zip",
-            "size": 3797216
+            "name": "UW1-v1.0.7-windows-x86_64.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.7/UW1-v1.0.7-windows-x86_64.zip",
+            "size": 3797154
           }
         ]
       },
       {
-        "tag": "uw2-v1.2.5",
-        "name": "Ultima Underworld II port 1.2.5",
-        "date": "2026-12-10T21:28:58Z",
-        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw2-v1.2.5",
-        "notes": "- **Fixed:** walking through the portcullis on Bishop’s floor of the Prison Tower could stop the web port.",
+        "tag": "uw1-v1.0.6",
+        "name": "Ultima Underworld port 1.0.6",
+        "date": "2026-12-22T16:56:07Z",
+        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw1-v1.0.6",
+        "notes": "- **Fixed:** combat damage scaling now keeps the original game's 16-bit multiplication. At high damage and power values, the port could inflict damage where DOS reduces the hit to zero. Existing saves remain compatible.\n- **Fixed:** creatures now turn toward targets using signed direction components as DOS does. A negative component could be divided as unsigned in the port and send the creature the wrong way.\n- **Maintenance:** added DOS arithmetic checks and controlled full-game combat replays, including a check that the previous calculation changes the target's health.",
         "assets": [
           {
             "name": "third-party-sources.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.5/third-party-sources.tar.gz",
-            "size": 681033
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.6/third-party-sources.tar.gz",
+            "size": 681052
           },
           {
-            "name": "UW2-v1.2.5-linux-x86_64.AppImage",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.5/UW2-v1.2.5-linux-x86_64.AppImage",
-            "size": 3267064
-          },
-          {
-            "name": "UW2-v1.2.5-linux-x86_64.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.5/UW2-v1.2.5-linux-x86_64.tar.gz",
-            "size": 2564533
-          },
-          {
-            "name": "UW2-v1.2.5-macos.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.5/UW2-v1.2.5-macos.zip",
-            "size": 5086101
-          },
-          {
-            "name": "UW2-v1.2.5-windows-x86_64.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.5/UW2-v1.2.5-windows-x86_64.zip",
-            "size": 3733968
-          }
-        ]
-      },
-      {
-        "tag": "uw2-v1.2.4",
-        "name": "Ultima Underworld II port 1.2.4",
-        "date": "2026-11-15T13:56:49Z",
-        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw2-v1.2.4",
-        "notes": "- **Fixed:** with a carried weight that had gone wrong (a saved game edited elsewhere can hold 0 while the pack is full), dropping something could show a large negative number as the weight you can still carry, and the game then refused everything you tried to pick up as too heavy. DOS works these out in 16 bits, where the weight wraps round; the port worked them out in 32 bits. It now does as DOS does, there and in the three other places that read the carried weight (catching a fish, the load while swimming, and how fast a heavily laden player walks). Found in the UW1 port, whose code here is the same.\n- **Changed:** the optional changes that correct a fault of the original game are now called fixes and kept apart from the enhancements: restore-at-rest is on a new Fixes tab of the settings screen, listed after the enhancements by `--enhance list` and logged on a `fix:` line of their own. They are turned on as before (`--enhance NAME`), and a settings file that already has one on keeps it.\n- **New:** the fix plain-debris (`--enhance plain-debris`, or the settings screen's Fixes tab). An enchanted object that breaks loses its spell. Before, the debris it left kept the spell, so an enchanted scroll thrown at a wall until it broke gave debris that cast the spell every time it was used, for ever.\n- **New:** the fix armour-spells (`--enhance armour-spells`, or the settings screen's Fixes tab). Resist Blows, Thick Skin and Iron Flesh now add to your armour, as they were meant to. In the original they cost their mana and show their icon but add nothing: the game keeps the spell's level and then loses it before adding it to your armour. With the fix the best of them active adds 2, 3 or 5 to your armour everywhere on your body, so blows that land do less damage.\n- **New:** the fix true-enchants (`--enhance true-enchants`, or the settings screen's Fixes tab). A melee weapon's enchantment is named for what it does: the original calls the enchantments that add damage \"of ... Accuracy\" and those that add to hit \"of ... Damage\". With this on, a sword that adds 5 damage is \"of Great Damage\". Only the names change; the weapons work as before.\n- **New:** optional enhancement key-ring (`--enhance key-ring`). Using a key on a lock it does not fit tries the other keys you carry, bags included, and locks or unlocks the lock with the one that fits (\"Another key unlocks the lock.\"), or says \"No key fits.\"\n- **Fixed:** on the web page, a browser on a display scaled to 110% or 121% (Windows set to 110%, say) played the game's sound but showed no picture, and at 125% the picture stayed at one size instead of filling the page. The page now shows the game at any scale.",
-        "assets": [
-          {
-            "name": "third-party-sources.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.4/third-party-sources.tar.gz",
-            "size": 681027
-          },
-          {
-            "name": "UW2-v1.2.4-linux-x86_64.AppImage",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.4/UW2-v1.2.4-linux-x86_64.AppImage",
-            "size": 3267064
-          },
-          {
-            "name": "UW2-v1.2.4-linux-x86_64.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.4/UW2-v1.2.4-linux-x86_64.tar.gz",
-            "size": 2564426
-          },
-          {
-            "name": "UW2-v1.2.4-macos.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.4/UW2-v1.2.4-macos.zip",
-            "size": 5085638
-          },
-          {
-            "name": "UW2-v1.2.4-windows-x86_64.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.4/UW2-v1.2.4-windows-x86_64.zip",
-            "size": 3729467
-          }
-        ]
-      },
-      {
-        "tag": "uw1-v1.0.3",
-        "name": "Ultima Underworld port 1.0.3",
-        "date": "2026-11-15T13:56:50Z",
-        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw1-v1.0.3",
-        "notes": "- **Fixed:** the port stopped with a host fault as soon as the player arrived in the Ethereal Void (level 9) after destroying the last talisman, so the game could not be finished. The Slasher of Veils there is set to follow a target it does not have, and the original reads that target from memory a DOS program does not own; the port now reads what DOS reads there, so the Slasher does as it did in DOS.\n- **Fixed:** with a carried weight that had gone wrong (a saved game edited elsewhere can hold 0 while the pack is full), dropping something showed a large negative number as the weight you can still carry, and the game then refused everything you tried to pick up as too heavy. DOS works these out in 16 bits, where the weight wraps round, so it showed a sensible number and let you pick things up; the port worked them out in 32 bits. It now does as DOS does, there and in the three other places that read the carried weight (catching a fish, the load while swimming, and how fast a heavily laden player walks).\n- **Changed:** the optional changes that correct a fault of the original game are now called fixes and kept apart from the enhancements: tidy-objects and restore-at-rest are on a new Fixes tab of the settings screen, listed after the enhancements by `--enhance list` and logged on a `fix:` line of their own. They are turned on as before (`--enhance NAME`), and a settings file that already has one on keeps it.\n- **New:** the fix plain-debris (`--enhance plain-debris`, or the settings screen's Fixes tab). An enchanted object that breaks loses its spell. Before, the debris it left kept the spell, so an enchanted scroll thrown at a wall until it broke gave debris that cast the spell every time it was used, for ever.\n- **New:** the fix armour-spells (`--enhance armour-spells`, or the settings screen's Fixes tab). Resist Blows, Thick Skin and Iron Flesh now add to your armour, as they were meant to. In the original they cost their mana and show their icon but add nothing: the game keeps the spell's level and then loses it before adding it to your armour. With the fix the best of them active adds 2, 3 or 5 to your armour everywhere on your body, so blows that land do less damage.\n- **New:** optional enhancement key-ring (`--enhance key-ring`). Using a key on a lock it does not fit tries the other keys you carry, bags included, and locks or unlocks the lock with the one that fits (\"Another key unlocks the lock.\"), or says \"No key fits.\"\n- **Fixed:** on the web page, a browser on a display scaled to 110% or 121% (Windows set to 110%, say) played the game's sound but showed no picture, and at 125% the picture stayed at one size instead of filling the page. The page now shows the game at any scale.",
-        "assets": [
-          {
-            "name": "third-party-sources.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.3/third-party-sources.tar.gz",
-            "size": 681027
-          },
-          {
-            "name": "UW1-v1.0.3-linux-x86_64.AppImage",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.3/UW1-v1.0.3-linux-x86_64.AppImage",
+            "name": "UW1-v1.0.6-linux-x86_64.AppImage",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.6/UW1-v1.0.6-linux-x86_64.AppImage",
             "size": 3308024
           },
           {
-            "name": "UW1-v1.0.3-linux-x86_64.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.3/UW1-v1.0.3-linux-x86_64.tar.gz",
-            "size": 2619955
+            "name": "UW1-v1.0.6-linux-x86_64.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.6/UW1-v1.0.6-linux-x86_64.tar.gz",
+            "size": 2619971
           },
           {
-            "name": "UW1-v1.0.3-macos.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.3/UW1-v1.0.3-macos.zip",
-            "size": 5139149
+            "name": "UW1-v1.0.6-macos.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.6/UW1-v1.0.6-macos.zip",
+            "size": 5139227
           },
           {
-            "name": "UW1-v1.0.3-windows-x86_64.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.3/UW1-v1.0.3-windows-x86_64.zip",
-            "size": 3790782
-          }
-        ]
-      },
-      {
-        "tag": "uw2-v1.2.3",
-        "name": "Ultima Underworld II port 1.2.3",
-        "date": "2026-10-14T17:03:23Z",
-        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw2-v1.2.3",
-        "notes": "- **Fixed:** creating a female character crashed the game on choosing any portrait but the first (UW1's issue 8, which UW2 shares). DOS draws her; the port now does too.\n- **Fixed:** a map note with no end in a damaged or edited save could crash the game when the map was opened. The port now cuts such a note short, as the UW1 port does for its issue 7.\n- **Fixed:** the recording of a session the port crashed in could be cut short on Windows, so that it did not replay to the crash: the crash handler did not see a fault on the game's thread, where the game runs. This was found from UW1's issue 8, whose crash recordings from Windows were cut short; the UW2 port had the same fault and gets the same fix. The handler is now installed on the game's thread too, so the recording is written out whole.\n- **Changed:** a session's recording folder now holds only what a replay of it needs from the home folder: the saved games and the `DATA` folder (`UW.CFG`, and any file of yours there that the port reads in place of the game's own, such as a translated `STRINGS.PAK`). Before, it copied everything else there too: a game copied out of GOG's CD image (`gog-cd`), MT-32 ROMs, or a game folder you put there, none of which belongs in a bug report. Links to folders or files elsewhere are not followed.\n- **Fixed:** once the game had been running for a few minutes, a cutscene's colour cycling turned on every pass instead of at its own pace. It now keeps DOS's pace however long the game has run.\n- **Fixed:** a strings file with a block larger than 32 KB (only modified or translated files have one; the GOG release's do not) gave garbled text. The port now reads it as DOS does.\n- **Fixed:** restoring a game while running fast or falling could put you down a little further on than DOS does (UW1's issue 10, which UW2 shares in its code). The original works out the first step after a restore in 16 bits, and the result wraps; the port worked it out in 32 bits. It now does as DOS does.\n- **Fixed:** offering a trader far more than their goods are worth could be refused in DOS, with your own appraisal calling it \"an excellent deal\", where the port accepted it and called it \"a terrible deal\" (found in UW1, whose code UW2 shares here). The original works out the deal in 16 bits, so a large enough gap wraps round; the port worked it out in 32 bits. It now does as DOS does.\n- **Fixed:** a fall at walking pace, paused partway (by opening and closing the restore prompt, say), could stop for a moment in mid-air in DOS, as if landing, where the port carried on down (found in UW1, whose code UW2 shares here). The port now does as DOS does.\n- **Fixed:** five more places where the original works in 16 bits and the port worked in 32 now do as DOS does (found in UW1, whose code UW2 shares here): how hard a heavy creature knocks an object it falls on, the distance from a critter to a target 23 tiles or more away, the shading of an object about 23 tiles off, a value that conversations save for an NPC with 128 hit points or more, and the acceleration of a player with strength 30 carrying nearly all they can.\n- **New:** optional enhancement restore-at-rest (UW1's issue 10, which UW2 shares in its code; `--enhance restore-at-rest`). A restored game starts at rest where it was saved, instead of keeping the speed and any fall of the game you restored from. A game saved in mid-air still falls, from rest.",
-        "assets": [
-          {
-            "name": "third-party-sources.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.3/third-party-sources.tar.gz",
-            "size": 681077
-          },
-          {
-            "name": "UW2-v1.2.3-linux-x86_64.AppImage",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.3/UW2-v1.2.3-linux-x86_64.AppImage",
-            "size": 3262968
-          },
-          {
-            "name": "UW2-v1.2.3-linux-x86_64.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.3/UW2-v1.2.3-linux-x86_64.tar.gz",
-            "size": 2561608
-          },
-          {
-            "name": "UW2-v1.2.3-macos.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.3/UW2-v1.2.3-macos.zip",
-            "size": 5080735
-          },
-          {
-            "name": "UW2-v1.2.3-windows-x86_64.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.3/UW2-v1.2.3-windows-x86_64.zip",
-            "size": 3728012
+            "name": "UW1-v1.0.6-windows-x86_64.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.6/UW1-v1.0.6-windows-x86_64.zip",
+            "size": 3797217
           }
         ]
       }
@@ -812,6 +812,55 @@
     ],
     "artemnikonov/hpengine": [
       {
+        "tag": "v1.4.5",
+        "name": "HPEngine 1.4.5",
+        "date": "2026-12-22T19:38:20Z",
+        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.4.5",
+        "notes": "# HPEngine 1.4.5\n\nSmoother play in all three games, mostly on the Steam Deck and other handhelds. Nothing in the games' logic changes.\n\n- Prisoner of Azkaban and Chamber of Secrets: no more short freeze at the start of a cutscene the first time it plays (the cutscene's script was read from the disk at that moment; a drive that had gone idle took 35 ms to answer on the Steam Deck).\n- All three games: the first dialogue line, song, menu picture or spell effect of a session no longer waits for the disk; the game's files are read in the background at start.\n- Prisoner of Azkaban: memory no longer grows by about 200 MB with every level visited.\n- Prisoner of Azkaban: characters' mouths move again for a line heard a second time after a level change or a load.\n- Prisoner of Azkaban: shorter level starts and fewer stalls in play (first spell, first subtitle, student spawns, a new sound), and much less graphics work per frame in large scenes.\n- Philosopher's Stone and Chamber of Secrets: a save stalls the game for less time, frame steps are even, and the 30 Hz logic fallback no longer switches on because of a level's first seconds.\n- Chamber of Secrets on the Steam Deck: steadier play in the hubs, a shorter stall when a chest throws out its cards.\n- Windows (Direct3D 12): draws with many textures in one frame could overrun a driver table (all three games).\n- The run log names what a slow tick or frame created for the first time and the machine's load, which makes performance reports easier to read.\n\nSome stutters remain on the Steam Deck (short garbage-collection pauses, an occasional late frame); I am working on them for the next version.\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
+        "assets": [
+          {
+            "name": "HPEngine-Launcher-macOS.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-Launcher-macOS.zip",
+            "size": 120396877
+          },
+          {
+            "name": "HPEngine-Launcher-macOS.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-Launcher-macOS.zip.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-linux-x64.tar.gz",
+            "size": 109917626
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-linux-x64.tar.gz.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-osx-arm64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-osx-arm64.tar.gz",
+            "size": 49938883
+          },
+          {
+            "name": "HPEngine-osx-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-osx-x64.tar.gz",
+            "size": 54042847
+          },
+          {
+            "name": "HPEngine-win-x64.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-win-x64.zip",
+            "size": 113028093
+          },
+          {
+            "name": "HPEngine-win-x64.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-win-x64.zip.sig",
+            "size": 88
+          }
+        ]
+      },
+      {
         "tag": "v1.4.4",
         "name": "HPEngine 1.4.4",
         "date": "2026-12-21T17:58:33Z",
@@ -1052,55 +1101,6 @@
           {
             "name": "HPEngine-win-x64.zip.sig",
             "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-win-x64.zip.sig",
-            "size": 88
-          }
-        ]
-      },
-      {
-        "tag": "v1.3.1",
-        "name": "HPEngine 1.3.1",
-        "date": "2026-12-17T09:03:02Z",
-        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.3.1",
-        "notes": "**Prisoner of Azkaban runs smoother and lighter.**\n\n- Prisoner of Azkaban: smooth motion is now on by default, as in the other two games (`SmoothMotion=False` turns it off; improved, not original). Game logic still runs at most 90 ticks per second.\n- Prisoner of Azkaban: each frame costs less to submit (about 1.4 to 2 times less on the Steam Deck); on the Steam Deck frames follow the frame limit set in Steam (addresses part of #21).\n- Known issue: on the Steam Deck the game can rarely stop with an error in an enemy's AI (also in 1.3.0); it is being investigated.\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
-        "assets": [
-          {
-            "name": "HPEngine-Launcher-macOS.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.1/HPEngine-Launcher-macOS.zip",
-            "size": 108415070
-          },
-          {
-            "name": "HPEngine-Launcher-macOS.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.1/HPEngine-Launcher-macOS.zip.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.1/HPEngine-linux-x64.tar.gz",
-            "size": 99858669
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.1/HPEngine-linux-x64.tar.gz.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-osx-arm64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.1/HPEngine-osx-arm64.tar.gz",
-            "size": 45119906
-          },
-          {
-            "name": "HPEngine-osx-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.1/HPEngine-osx-x64.tar.gz",
-            "size": 48359847
-          },
-          {
-            "name": "HPEngine-win-x64.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.1/HPEngine-win-x64.zip",
-            "size": 100679711
-          },
-          {
-            "name": "HPEngine-win-x64.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.1/HPEngine-win-x64.zip.sig",
             "size": 88
           }
         ]
@@ -1971,6 +1971,55 @@
     ],
     "bytesnrust/spirited-drive": [
       {
+        "tag": "v0.19.0",
+        "name": "Spirited Drive 0.19.0",
+        "date": "2026-12-22T22:05:59Z",
+        "page": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.19.0",
+        "notes": "**Spirited Drive** 0.19.0 brings wide-screen dashboards for nine cars, a time-trial ghost in Restomod and every controller setting for any device.\r\n\r\n<p>\r\n<img height=\"621\" alt=\"wide diablo\" src=\"https://github.com/user-attachments/assets/59031daa-8347-4fe6-b66d-008aae2588c9\" />\r\n<img  height=\"620\" alt=\"wide viper\" src=\"https://github.com/user-attachments/assets/b0cd9b9b-f7a9-49a7-a7e6-0ee5c44b8754\" />\r\n</p>\r\n\r\n## Install\r\n\r\nDownload the file for your system below:\r\n\r\n| System | File |\r\n|---|---|\r\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.19.0-macos.dmg` |\r\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.19.0-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\r\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.19.0-linux-amd64.deb` |\r\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.19.0-linux-x86_64.AppImage` |\r\n\r\nOn the first start, Spirited Drive Manager asks for your CD (a folder with its files, or an ISO image of your own disc) and where to keep your data. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\r\n\r\n**Updating?** Install the new version over the old one; your profile, settings and records are kept, in the same folder as before. With the Windows zip, delete the old folder first: don't unzip over it.\r\n\r\n## New in 0.19.0\r\n\r\n- **Wide-screen dashboards.** On screens wider than 4:3, Restored and Restomod now draw the in-car dash out to the sides with new art for nine cars, instead of stretching the original. The wide dash zooms with the field of view.\r\n- **Time-trial ghost.** In Restomod, your best lap of each track drives along with you as a see-through checkered car. Press G to hide or show it.\r\n- **Every tuning row for any device.** Controls Setup, Controller, Tuning now shows every row whatever the device is: a gamepad can set Wheel rotation and the wheel's force rows, and a wheel base the pad's rows. Wheel rotation under 360 degrees now also works on a stick or pad, for a quicker full steer.\r\n- **Device type.** A new row under Controller, between Device and Test: Auto (what the device says it is), Wheel or Gamepad. Use it when a wheel is read as something else, for example a wheel base in a console (PS4 or PS5) compatibility mode: set it to Wheel and the wheel's rows and menu buttons appear. Refs #549.\r\n- A Fanatec base in a PlayStation compatibility mode is now recognised as a wheel.\r\n\r\n## Always in the workshop\r\n\r\nRestomod's car shine and colours and its track lighting are being tuned track by track and car by car. Expect some reflections in the wrong place, paint that does not take its colour, and tunnels or shadows that look off. The engine is solid; this is art and tuning, and it gets better with every update. Stock '96 and Restored '96 are not affected.\r\n\r\n## Known issues\r\n\r\n- The Windows app is not signed: Windows asks you to allow it the first time (see Install).\r\n- **Wheels:** the new force feedback was tuned on a few wheels, so how it feels will differ from one wheel to another. If yours feels wrong, tell us the model and what it does, with `spirited-drive.log`.\r\n- **Network races** work in all three modes, on macOS, Windows and Linux, over your local network (LAN) and over the internet. They are **very beta**: expect problems and let us know what you find. Use the same version on every computer. There is no server to find games: the host sends an invitation. Internet races are encrypted; LAN races are not. [How to play](https://github.com/BytesNRust/spirited-drive/blob/main/docs/online.md).\r\n- Linux has been tried on Ubuntu, Linux Mint, Debian and Fedora, on X11 and Wayland. L...",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.19.0/SHA256SUMS.txt",
+            "size": 737
+          },
+          {
+            "name": "Spirited-Drive-0.19.0-linux-amd64.deb",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.19.0/Spirited-Drive-0.19.0-linux-amd64.deb",
+            "size": 16027916
+          },
+          {
+            "name": "Spirited-Drive-0.19.0-linux-x86_64.AppImage",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.19.0/Spirited-Drive-0.19.0-linux-x86_64.AppImage",
+            "size": 18885112
+          },
+          {
+            "name": "Spirited-Drive-0.19.0-macos-universal.zip",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.19.0/Spirited-Drive-0.19.0-macos-universal.zip",
+            "size": 23610892
+          },
+          {
+            "name": "Spirited-Drive-0.19.0-macos.dmg",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.19.0/Spirited-Drive-0.19.0-macos.dmg",
+            "size": 36775471
+          },
+          {
+            "name": "Spirited-Drive-0.19.0-windows-x64-setup.exe",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.19.0/Spirited-Drive-0.19.0-windows-x64-setup.exe",
+            "size": 19015006
+          },
+          {
+            "name": "Spirited-Drive-0.19.0-windows-x64.zip",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.19.0/Spirited-Drive-0.19.0-windows-x64.zip",
+            "size": 19513075
+          },
+          {
+            "name": "Spirited-Drive-linux-x86_64.AppImage",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.19.0/Spirited-Drive-linux-x86_64.AppImage",
+            "size": 18885112
+          }
+        ]
+      },
+      {
         "tag": "v0.18.0",
         "name": "Spirited Drive 0.18.0",
         "date": "2026-12-20T20:28:54Z",
@@ -2207,50 +2256,6 @@
             "name": "Spirited-Drive-linux-x86_64.AppImage",
             "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.4/Spirited-Drive-linux-x86_64.AppImage",
             "size": 8817144
-          }
-        ]
-      },
-      {
-        "tag": "v0.16.3",
-        "name": "Spirited Drive 0.16.3",
-        "date": "2026-12-12T18:52:06Z",
-        "page": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.16.3",
-        "notes": "**Spirited Drive** 0.16.3 reorganises Customize Spirited Drive into five screens, gives controller tuning three pages, groups Controls Setup by keyboard and controller, and smooths the videos and the frames in rain and storms.\r\n\r\n<p>\r\n<img width=\"400\" alt=\"controls main\" src=\"https://github.com/user-attachments/assets/c6edd17c-fee9-449a-a94b-3d10ccb78348\" />\r\n<img width=\"400\" alt=\"controls controller\" src=\"https://github.com/user-attachments/assets/0a648e3a-708c-4703-9f34-ac8994c817b4\" />\r\n</p>\r\n\r\n## Install\r\n\r\nDownload the file for your system below:\r\n\r\n| System | File |\r\n|---|---|\r\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.16.3-macos.dmg` |\r\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.16.3-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\r\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.16.3-linux-amd64.deb` |\r\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.16.3-linux-x86_64.AppImage` |\r\n\r\nOn the first start, point the game at your CD, a folder with its files, or an ISO image of your own disc. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\r\n\r\n**Updating?** Install the new version over the old one; your profile, settings and records are kept. With the Windows zip, delete the old folder first: don't unzip over it.\r\n\r\n## New in 0.16.3\r\n\r\n- **Customize Spirited Drive in five screens.** The screen that was called Customize Game is now Customize Spirited Drive, and its three pages became five screens, one topic each. The main list says what is set on each screen (for example «2 cheats on» or «mph, Original»). Done saves what you changed on a screen; Cancel, Escape or the right mouse button undo it. In Stock and Restored, a screen with nothing you can change there is dimmed and says why. Your saved settings and your codes are unchanged.\r\n- **A tidier Controls Setup.** Its first screen is now in two groups, Keyboard and Controller. The controller's assignments list the same actions as the keyboard's, in the same order, and Pause and Race menu moved to the controller hotkeys. Your bindings are kept.\r\n- **Controller tuning in three pages.** Steering, Pedals and Feedback, each with its own Defaults. Steering adds an end stop, a choice of steering curve (Auto, Linear, Original, Soft, Very soft) and a speed sensitivity setting for gamepads, off by default. Pedals sets the dead zone and end stop of the gas and the brake, on a wheel's pedals or a gamepad's triggers.\r\n- **Separate force and rumble, and live bars while you tune.** The Feedback page has Force feedback, for a wheel, and Rumble, for a gamepad, so lowering one no longer changes the other. Force now starts at 30 % and moves 1 % at a time below 20 %. Two new sliders, Road effects and Impacts, set the shake of the road and the kicks of crashes, walls and gear changes on top of that strength; both start at 100 %, which is what you felt before. A Test feedback row pushes once to each side, or says «Not supported». The Steering and Pedals pages show what the game reads from your controller right now, with the dead zone and the end stop marked, so you can see what a setting does as you move.\r\n- **The game picks the best controller you have plugged in.** A device with force feedback comes first, then a wheel, then a gamepad. A wheel driver's second, empty entry under the same name is no longer taken. With two or more devices connected, the one that moves when you capture a binding is the one the game plays with, and Cancel puts back the one it played with before.\r\n- **Full lock at low sensitivity.** With Sensitivity below 100 %, pushing the stick ...",
-        "assets": [
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.3/SHA256SUMS.txt",
-            "size": 629
-          },
-          {
-            "name": "Spirited-Drive-0.16.3-linux-amd64.deb",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.3/Spirited-Drive-0.16.3-linux-amd64.deb",
-            "size": 7155148
-          },
-          {
-            "name": "Spirited-Drive-0.16.3-linux-x86_64.AppImage",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.3/Spirited-Drive-0.16.3-linux-x86_64.AppImage",
-            "size": 8710648
-          },
-          {
-            "name": "Spirited-Drive-0.16.3-macos.dmg",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.3/Spirited-Drive-0.16.3-macos.dmg",
-            "size": 12165975
-          },
-          {
-            "name": "Spirited-Drive-0.16.3-windows-x64-setup.exe",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.3/Spirited-Drive-0.16.3-windows-x64-setup.exe",
-            "size": 9921736
-          },
-          {
-            "name": "Spirited-Drive-0.16.3-windows-x64.zip",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.3/Spirited-Drive-0.16.3-windows-x64.zip",
-            "size": 9359304
-          },
-          {
-            "name": "Spirited-Drive-linux-x86_64.AppImage",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.3/Spirited-Drive-linux-x86_64.AppImage",
-            "size": 8710648
           }
         ]
       }
@@ -12502,79 +12507,79 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-22T06:57:02Z",
+        "date": "2026-12-22T19:03:42Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/50990574906",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/51119603099",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 13995836
+            "size": 13995797
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12907409
+            "size": 12907331
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23713662
+            "size": 23715035
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24224412
+            "size": 24224331
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2464906
+            "size": 2464907
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1070644
+            "size": 1070635
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3570590
+            "size": 3570693
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2489192
+            "size": 2489190
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4304755
+            "size": 4304726
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2280392
+            "size": 2280430
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20219860
+            "size": 20219549
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21445574
+            "size": 21445657
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1441039
+            "size": 1441126
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2339979
+            "size": 2339907
           },
           {
             "name": "isle-assets.zip",
@@ -12589,7 +12594,7 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3129040
+            "size": 3129016
           },
           {
             "name": "isle.cia",
@@ -12604,22 +12609,22 @@
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7262693
+            "size": 7262681
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/Isle_Portable-x86_64.AppImage",
-            "size": 31271416
+            "size": 31267320
           },
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2520992
+            "size": 2507680
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2740336
+            "size": 2742208
           }
         ]
       }
@@ -13333,36 +13338,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6",
-        "name": "Pre-release-GR2port-2026-12-22-284bb9aea",
-        "date": "2026-12-22T06:01:18Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6",
-        "notes": "Commit: [284bb9aeafe42931158d73ac6466c38ff174e3c6](https://github.com/junminlee2004/GR2port/commit/284bb9aeafe42931158d73ac6466c38ff174e3c6)",
+        "tag": "Pre-release-GR2port-2026-12-22-6237eebe6a30f45982e47b0008f5cefd5f1e10ec",
+        "name": "Pre-release-GR2port-2026-12-22-6237eebe6",
+        "date": "2026-12-22T18:05:58Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-22-6237eebe6a30f45982e47b0008f5cefd5f1e10ec",
+        "notes": "Commit: [6237eebe6a30f45982e47b0008f5cefd5f1e10ec](https://github.com/junminlee2004/GR2port/commit/6237eebe6a30f45982e47b0008f5cefd5f1e10ec)",
         "assets": [
           {
-            "name": "GR2port.build.284bb9ae.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6/GR2port.build.284bb9ae.Android.zip",
-            "size": 106241276
+            "name": "GR2port.build.6237eebe.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-6237eebe6a30f45982e47b0008f5cefd5f1e10ec/GR2port.build.6237eebe.Android.zip",
+            "size": 106389102
           },
           {
-            "name": "GR2port.build.284bb9ae.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6/GR2port.build.284bb9ae.Linux.ARM64.zip",
-            "size": 70225307
+            "name": "GR2port.build.6237eebe.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-6237eebe6a30f45982e47b0008f5cefd5f1e10ec/GR2port.build.6237eebe.Linux.ARM64.zip",
+            "size": 70289965
           },
           {
-            "name": "GR2port.build.284bb9ae.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6/GR2port.build.284bb9ae.Linux.zip",
-            "size": 101759086
+            "name": "GR2port.build.6237eebe.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-6237eebe6a30f45982e47b0008f5cefd5f1e10ec/GR2port.build.6237eebe.Linux.zip",
+            "size": 101904201
           },
           {
-            "name": "GR2port.build.284bb9ae.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6/GR2port.build.284bb9ae.macOS.zip",
-            "size": 74834690
+            "name": "GR2port.build.6237eebe.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-6237eebe6a30f45982e47b0008f5cefd5f1e10ec/GR2port.build.6237eebe.macOS.zip",
+            "size": 74992400
           },
           {
-            "name": "GR2port.build.284bb9ae.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-284bb9aeafe42931158d73ac6466c38ff174e3c6/GR2port.build.284bb9ae.Windows.zip",
-            "size": 141292448
+            "name": "GR2port.build.6237eebe.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-22-6237eebe6a30f45982e47b0008f5cefd5f1e10ec/GR2port.build.6237eebe.Windows.zip",
+            "size": 141450357
           }
         ]
       },
@@ -15331,27 +15336,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **7a12d2f6532debe6156af5c5b5491dfd8743c77e** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
+        "notes": "**Unreleased** – **ae1d98a562777cc66b9f6f5cba7f376b50776fef** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
         "assets": [
           {
-            "name": "TRX-1.12-303-g7a12d2f-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-303-g7a12d2f-TombEditor.zip",
-            "size": 80832925
+            "name": "TRX-1.12-307-gae1d98a-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-307-gae1d98a-Windows.zip",
+            "size": 88024785
           },
           {
-            "name": "TRX-1.12-303-g7a12d2f-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-303-g7a12d2f-Windows_32-bit.zip",
-            "size": 82737027
+            "name": "TRX-1.12-307-gae1d98a-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-307-gae1d98a-Linux.zip",
+            "size": 67144239
           },
           {
-            "name": "TRX-1.12-303-g7a12d2f-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-303-g7a12d2f-Linux.zip",
-            "size": 67143352
+            "name": "TRX-1.12-307-gae1d98a-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-307-gae1d98a-Windows_32-bit.zip",
+            "size": 82738723
           },
           {
-            "name": "TRX-1.12-303-g7a12d2f-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-303-g7a12d2f-Windows.zip",
-            "size": 88023090
+            "name": "TRX-1.12-307-gae1d98a-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-307-gae1d98a-TombEditor.zip",
+            "size": 80835556
           }
         ]
       },
@@ -20247,6 +20252,44 @@
     ],
     "opend2k/opend2k": [
       {
+        "tag": "v0.0.8-test4",
+        "name": "OpenD2K 0.0.8 test build 4 (Android)",
+        "date": "2026-12-22T21:36:37Z",
+        "page": "https://github.com/OpenD2K/opend2k/releases/tag/v0.0.8-test4",
+        "notes": "**Test build for Android, not a release.** This is the first look at the whole 0.0.8 on phones, tablets and TVs. On other systems please stay with [0.0.7](https://github.com/OpenD2K/opend2k/releases/latest).\n\nAs always, you need your own copy of the original Dune 2000 data (see the README).\n\n**Before you install:** your old saves load, but games you save in this version can't be opened in older versions any more.\n\n## For everyone whose game crashed, froze or was slow (#73, #110)\n- **The frozen picture is fixed.** It came from VSync being off. Phones, tablets and TVs now always use VSync.\n- **Better settings for phones with a small graphics chip**, chosen automatically: the lighter ground, a simple shroud and no HDR. On the phone that helped us find them, Enhanced went from 2 or 3 to about 30 frames per second.\n- **A question before 3D** on such phones. 3D is still heavy, 3D Classic is lighter.\n- **Much less memory in 3D**, and 3D models load while you play instead of all at the start.\n- Settings you change during a battle are kept when Android closes the game.\n\n## New to try\n- **Long press for attack-move:** select units, hold a finger on the map and let go. Hold and drag still draws the selection box. You can switch it off in Options, Controls.\n- Larger text in the menus (#109), a mod manager, achievements, orders for allied computer players, random start positions that are really random, and split screen with two gamepads on tablets and TVs\n- Many fixes from your reports\n\nBig thanks to Tempgame, who tested build 1 in every graphics mode, found the best settings with us and had the idea for the long press.\n\n## Install\nDownload the APK below and install it **over** the version you have. Your saves, settings, game data and art packs stay. If you use Enhanced, choose **Enhanced** once in Options, Graphics, so that the new settings are used.\n\n## Please tell us\nYour phone model, and how it runs after two minutes in a mission. If something goes wrong, **start the game again** and send us the log: Options, General, Copy log.\n\n## Good to know\n- We tested it on an emulator, not on real phones.\n- On an emulator with software graphics, the first start right after booting sometimes freezes the whole emulator. Earlier versions do this too, and we have not seen it with a real graphics chip. If your phone hangs at the first start, close the game, start it again and tell us.\n- Some new models (palaces, light infantry) need new art packs that come with the 0.0.8 release. Until then you see the current ones.\n- You can only play online with players who have the same test build.\n\nThe source code of this build is in the branch `test/0.0.8-test4`.",
+        "assets": [
+          {
+            "name": "OpenD2K-0.0.8-test4-android.apk",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8-test4/OpenD2K-0.0.8-test4-android.apk",
+            "size": 141003397
+          },
+          {
+            "name": "OpenD2K-0.0.8-test4-android.apk.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8-test4/OpenD2K-0.0.8-test4-android.apk.sha256",
+            "size": 98
+          }
+        ]
+      },
+      {
+        "tag": "v0.0.8-test1",
+        "name": "OpenD2K 0.0.8 test build 1 (Android)",
+        "date": "2026-12-22T14:44:50Z",
+        "page": "https://github.com/OpenD2K/opend2k/releases/tag/v0.0.8-test1",
+        "notes": "**Test build for Android, not a release.** It's 0.0.7 plus a few fixes, for players whose game crashes or closes on Android (#73, #110) or whose menu text is too small (#109). On other systems please stay with [0.0.7](https://github.com/OpenD2K/opend2k/releases/latest).\n\nAs always, you need your own copy of the original Dune 2000 data (see the README).\n\n## What's different from 0.0.7\n- **Crashes:** the game asks much less of the graphics chip. The Graphics page no longer draws 3D scenes in the background, the Enhanced ground is built in smaller steps and uses less memory. If the graphics driver still stops, the next start uses a lighter ground.\n- **Larger text on phones** in the menu during a battle, the options, the loading screen and the briefings. The UI scale setting now works there too.\n- Some smaller fixes that will also be in 0.0.8\n\n## Install\nDownload the APK below and install it **over** 0.0.7. Your saves, settings, game data and art packs stay.\n\n## Please try this\n1. Start the game, wait half a minute in the main menu.\n2. Open Options, Graphics and look at each tab.\n3. Play a mission in Enhanced for a few minutes: scroll, zoom, build.\n\nThen tell us in #73 (or on Discord) which phone you have and whether it works. If it still crashes, **start the game again** and send us the log: Options, General, Copy log.\n\n## Good to know\n- We tested it on an emulator, not on the phones that crash. That's why we need you.\n- You can't play online with players who have 0.0.7.\n- Known: on the Join on LAN page a line of text overlaps a tab, and some multiplayer pages are a little smaller than in 0.0.7.\n\nThe source code of this build is in the branch `test/0.0.8-test1`.",
+        "assets": [
+          {
+            "name": "OpenD2K-0.0.8-test1-android.apk",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8-test1/OpenD2K-0.0.8-test1-android.apk",
+            "size": 136895245
+          },
+          {
+            "name": "OpenD2K-0.0.8-test1-android.apk.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8-test1/OpenD2K-0.0.8-test1-android.apk.sha256",
+            "size": 98
+          }
+        ]
+      },
+      {
         "tag": "v0.0.7",
         "name": "OpenD2K 0.0.7",
         "date": "2026-12-19T20:13:57Z",
@@ -20696,77 +20739,67 @@
             "size": 300
           }
         ]
-      },
-      {
-        "tag": "v0.0.6-test2",
-        "name": "OpenD2K 0.0.6 test build 2 (Ukrainian, Chinese)",
-        "date": "2026-12-07T16:14:25Z",
-        "page": "https://github.com/OpenD2K/opend2k/releases/tag/v0.0.6-test2",
-        "notes": "**Test build, not a release.** A preview of 0.0.6 for testing, mainly the two new languages. Expect rough edges; settings and saves may change before 0.0.6. **macOS (universal) and Windows x64** (unzip and start OpenD2K.exe, like 0.0.5). As always, you need your own copy of the original Dune 2000 data (see the README).\n\n## What to test\n\n### New languages\n- **Українська (Ukrainian)** by nitogel (#70): Options → Language → Українська (`--language uk`, `ua` works too). The interface, the campaign briefings, unit descriptions and the Emperor campaign, whose announcer and troops speak Ukrainian.\n- **简体中文 (Simplified Chinese)** by zhouyq (#72): Options → Language → 简体中文. Interface, briefings, the Emperor campaign; also on the first-run data page.\n- **Graphics: Original now shows Cyrillic and Chinese text** without any extra files: OpenD2K draws its own Cyrillic bitmap letters (Russian and Ukrainian), and Chinese with the bundled Noto Sans SC font.\n\n### Ukrainian AI voices\n- `OpenD2K-uk-ai-voices-pack-0.0.6.zip`: all 250 lines of the original speech in Ukrainian, generated by **nitogel** (#70) with his generator, CC BY-NC-SA 4.0. Unzip and rename the folder `uk-ai-voices` to `uk-ai` inside `Voices/` in the settings folder (Options → Open data folder), so that `Voices/uk-ai/GAMESFX/*.AUD` exists, then pick Українська.\n- `OpenD2K-uk-voices-review1.zip`: the earlier review set (55 lines as WAV with a table).\n\n### Also new since test 1\n- **Emperor campaign on the original territory map**, with the Emperor's lands in violet; Prev / Next on the map only go to missions you have reached (Nixon, l0cal).\n- **Your house**: play a mission or a whole campaign with another great house (Luca, TAK02).\n- **Original 1998 CD data** plays with the 1.06 rules online, and buildings no longer go missing in Enhanced with CD data (#69).\n- **Gamepad build ring** (hold RB), **Receive files over Wi-Fi** with a QR code, **zoom-out limit** option, carryalls can no longer be selected.\n\nPlease report in the matching PR (#70 Ukrainian, #72 Chinese) or as an issue. Thank you!",
-        "assets": [
-          {
-            "name": "OpenD2K-0.0.6-test2-macos-universal.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test2/OpenD2K-0.0.6-test2-macos-universal.zip",
-            "size": 93380282
-          },
-          {
-            "name": "OpenD2K-0.0.6-test2-macos-universal.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test2/OpenD2K-0.0.6-test2-macos-universal.zip.sha256",
-            "size": 106
-          },
-          {
-            "name": "OpenD2K-0.0.6-test2-windows-x64.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test2/OpenD2K-0.0.6-test2-windows-x64.zip",
-            "size": 87661324
-          },
-          {
-            "name": "OpenD2K-0.0.6-test2-windows-x64.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test2/OpenD2K-0.0.6-test2-windows-x64.zip.sha256",
-            "size": 102
-          },
-          {
-            "name": "OpenD2K-uk-ai-voices-pack-0.0.6.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test2/OpenD2K-uk-ai-voices-pack-0.0.6.zip",
-            "size": 3865290
-          },
-          {
-            "name": "OpenD2K-uk-ai-voices-pack-0.0.6.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test2/OpenD2K-uk-ai-voices-pack-0.0.6.zip.sha256",
-            "size": 102
-          },
-          {
-            "name": "OpenD2K-uk-voices-review1.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test2/OpenD2K-uk-voices-review1.zip",
-            "size": 2812231
-          },
-          {
-            "name": "SHA256SUMS-uk-review1.txt",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test2/SHA256SUMS-uk-review1.txt",
-            "size": 200
-          }
-        ]
-      },
-      {
-        "tag": "v0.0.6-test1",
-        "name": "OpenD2K 0.0.6 test build 1 (VR test)",
-        "date": "2026-12-06T08:31:16Z",
-        "page": "https://github.com/OpenD2K/opend2k/releases/tag/v0.0.6-test1",
-        "notes": "**Test build, not a release.** This is a preview of what is coming in 0.0.6, shared for testing (VR in particular, discussion #26). Expect rough edges; settings and saves may change before 0.0.6. Windows x64 only for now (the zip runs like the 0.0.5 one: unzip, start OpenD2K.exe). As always, you need your own copy of the original Dune 2000 data (see the README).\n\n## What to test\n\n### Stereo 3D (VR) (PKgamer425 #31, rodion-dolin #26, JinXter on Discord)\nOptions -> Graphics -> 3D, then Stereo 3D (VR):\n- **Side by side** (squeezed half-SBS), **Side by side (true aspect)** or **Top-bottom**\n- Sliders: **Eye separation**, **Convergence**, **World scale** (small = miniature diorama, large = life size), and **Swap eyes**\n- The 3D battlefield is rendered once per eye (geometric stereo, no depth-buffer trick). The interface sits at screen depth in both eyes, and the mouse works in either half.\n- With SteamVR, use the Theater screen in SBS mode (Quest 3, Pico, ...), or a 3D TV.\n- It costs about twice the mono 3D rendering. If it is slow, try 3D Classic or turn off Ambient occlusion / Bloom / Photo terrain.\n\nPlease tell us in discussion #26: your headset and GPU, frame rate, which slider values feel right, whether the sandstorm (shroud) depth looks right, and anything that hurts the eyes.\n\n### Also new in this build\n- **Gamepad and TV remote controls** (edemirkan #35): a cursor on the left stick, Y opens the build panel (half transparent like the PlayStation version), LB opens the command ring. Details in docs/gamepad.md.\n- **Key bindings** (WindyQ #41): Options -> Controls -> Key bindings, with Original / Modern / WASD presets.\n- **Offline team skirmish**: you and computer allies against computer enemies; the multiplayer lobby can start with only computer opponents.\n\nMultiplayer: this build uses protocol 20, so it only plays with other test1 builds, not with 0.0.5.\n\nSource: this exact code is the tag `v0.0.6-test1` (branch `test/0.0.6-test1`); `main` stays at 0.0.5 until the release.",
-        "assets": [
-          {
-            "name": "OpenD2K-0.0.6-test1-windows-x64.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test1/OpenD2K-0.0.6-test1-windows-x64.zip",
-            "size": 84598503
-          },
-          {
-            "name": "OpenD2K-0.0.6-test1-windows-x64.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test1/OpenD2K-0.0.6-test1-windows-x64.zip.sha256",
-            "size": 102
-          }
-        ]
       }
     ],
     "opengp-dev/opengp": [
+      {
+        "tag": "v1.1.3",
+        "name": "OpenGP 1.1.3",
+        "date": "2026-12-22T22:55:31Z",
+        "page": "https://github.com/OpenGP-dev/OpenGP/releases/tag/v1.1.3",
+        "notes": "A welcome page for first-time setup and a **Beta builds** setting in the launcher for players who want to help test fixes. No gameplay changes.\n\n- New installs now open on a welcome page where you can add your disc images, choose full screen, resolution and aspect ratio (and the graphics API on Windows), and sign in to the Internet Ranking with Discord if you want. Updating from an earlier version skips it, and you can open it any time in Settings > Launcher > **Welcome page** ([opengp-launcher#7](https://github.com/OpenGP-dev/opengp-launcher/pull/7))\n- Added a **Beta builds** setting in Settings > Launcher (off by default) so the launcher can also offer test builds with fixes that need trying on more PCs. Turning it off again offers a way back to the normal release ([opengp-launcher#13](https://github.com/OpenGP-dev/opengp-launcher/pull/13))\n- The launcher's update prompt now explains more clearly that after OpenGP restarts, you press **Update** on each installed game before playing, which takes a few minutes per game. Updating to 1.1.3 still shows the old prompt, and the new one appears from the next update on ([opengp-launcher#13](https://github.com/OpenGP-dev/opengp-launcher/pull/13))\n- RecompLauncher: OpenGP now tells RecompLauncher that the game shows its own Discord status, so from RecompLauncher's next version Discord will no longer show two statuses at once. Thank you to Xarishark ([#83](https://github.com/OpenGP-dev/OpenGP/pull/83))\n- Hang reports (written when a game stops responding) now name about 1,000 more of GP 1's functions, which makes reported hangs easier to find\n- For contributors: `tools/alignmatch.py` applies GP 2's function names to GP 1 when functions are in the same place but their code differs",
+        "assets": [
+          {
+            "name": "OpenGP-1.1.3-linux-x64.tar.gz",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.3/OpenGP-1.1.3-linux-x64.tar.gz",
+            "size": 49068450
+          },
+          {
+            "name": "OpenGP-1.1.3-macos-arm64.tar.gz",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.3/OpenGP-1.1.3-macos-arm64.tar.gz",
+            "size": 54913707
+          },
+          {
+            "name": "OpenGP-1.1.3-windows-x64.zip",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.3/OpenGP-1.1.3-windows-x64.zip",
+            "size": 43992171
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.3/SHA256SUMS",
+            "size": 289
+          }
+        ]
+      },
+      {
+        "tag": "v1.1.3.1",
+        "name": "OpenGP 1.1.3.1 beta",
+        "date": "2026-12-22T23:04:12Z",
+        "page": "https://github.com/OpenGP-dev/OpenGP/releases/tag/v1.1.3.1",
+        "notes": "# OpenGP beta\n\nA test build of OpenGP 1.1.3 with three fixes for older PCs. If OpenGP already runs well on your PC, you don't need it. Fixes may not work, or may break something else.\n\nReport in the fix's issue whether it worked, your PC (processor, graphics card and operating system) and the version the launcher shows.\n\nIf you download it from this page instead of through the launcher, unpack it into a new folder so your own OpenGP and saves stay untouched.\n\n## To test\n\n### Slow PC mode ([#80](https://github.com/OpenGP-dev/OpenGP/issues/80))\n\nFor PCs that run races in slow motion. It keeps the game at full speed, or closer to it, by drawing fewer pictures per second, so a less smooth picture is normal and not a fault. It does nothing while cabinets are linked.\n\n- **Turn on:** Off by default. In the game, open the menu with Escape, go to the **Video** tab and turn on **Slow PC mode**, or set `slow_pc_mode = true` under `[video]` in `user/settings.toml`. The launcher's Settings don't have it yet.\n- **Test:** Race the same course with it on and off (on GP 1 and GP 2 if you have both). Time a lap with a stopwatch and compare with the game's lap time: with the mode on, both should match or be much closer.\n- **Check for:** Wrong pictures (shadows, photo screens, the picture while a race loads) and races that run too fast.\n\n### Faster on CPUs without FMA3 ([#80](https://github.com/OpenGP-dev/OpenGP/issues/80))\n\nFor processors without FMA3 (a processor feature): Intel before Haswell (3rd generation Core and older), Pentiums and Celerons before Alder Lake, and older AMD processors.\n\n- **Test:** Nothing to turn on. With **Slow PC mode** off, compare race speed with 1.1.3. Everything else should work the same, including linked races with other PCs.\n\n### First-generation GCN Radeon cards on Linux ([#81](https://github.com/OpenGP-dev/OpenGP/issues/81))\n\nFor AMD cards such as the Radeon HD 7700 to 7900, R7 240, R7 250 and R9 270 to 280, on Linux with Mesa's driver (RADV), where OpenGP said it found no graphics card or drew slowly on the processor.\n\n- **Test:** Nothing to turn on. Start a game without any workaround. It should start and print a line in the console with the card's name saying it is untested. Report how the menus and a race look.\n- **Other cards and Windows:** Nothing should change on other cards; report it if the game picks another card or prints that line. On Windows, a PC whose only Vulkan driver draws with the processor now uses Direct3D 12 instead.",
+        "assets": [
+          {
+            "name": "OpenGP-1.1.3.1-linux-x64.tar.gz",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.3.1/OpenGP-1.1.3.1-linux-x64.tar.gz",
+            "size": 49082686
+          },
+          {
+            "name": "OpenGP-1.1.3.1-macos-arm64.tar.gz",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.3.1/OpenGP-1.1.3.1-macos-arm64.tar.gz",
+            "size": 54926599
+          },
+          {
+            "name": "OpenGP-1.1.3.1-windows-x64.zip",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.3.1/OpenGP-1.1.3.1-windows-x64.zip",
+            "size": 44003996
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.3.1/SHA256SUMS",
+            "size": 295
+          }
+        ]
+      },
       {
         "tag": "v1.1.2",
         "name": "OpenGP 1.1.2",
@@ -20879,64 +20912,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.0.6/SHA256SUMS",
-            "size": 289
-          }
-        ]
-      },
-      {
-        "tag": "v1.0.5",
-        "name": "OpenGP 1.0.5",
-        "date": "2026-11-17T19:46:52Z",
-        "page": "https://github.com/OpenGP-dev/OpenGP/releases/tag/v1.0.5",
-        "notes": "This release pulls in the latest changes from [mkgp2-decomp](https://github.com/naari3/mkgp2-decomp), the GP 2 decompilation. Thank you to naari3 and everyone working on it! Thousands more of the games' functions and data now have names, which makes hang reports easier to read and the code easier to work on. No gameplay changes.\n\n- Updated the game's names from the latest [mkgp2-decomp](https://github.com/naari3/mkgp2-decomp) (CC0): GP 2 now has 4,296 of its 7,612 functions and 5,794 of its data objects named (up from 3,427 and 488). Most of the new data names say which part of the game the data belongs to rather than what it is. Hang reports and status backtraces show the new names\n- GP 1 picks up GP 2's new names wherever the two games share code: 1,560 functions and 1,269 data objects (up from 1,021 and 77)\n- 34 GP 2 functions named earlier by signature matching or by older decomp names now use the decomp's names, which are checked against the game's code (for example `GX_SetNumTevStages` is now `GXSetNumTexGens` and `dGeomDisable` is now `sndConvertMs`). GP 1 gets the same corrections for the 27 of these functions it shares\n- 48 GP 2 data objects are split into their named parts, as the decomp has them. This changes the recompiled code slightly (the recompiler bounds jump tables by object size); both games have been rebuilt and played through a race\n- `tools/decompnames.py`: data is paired only where its address agrees with the distance between the two releases there, which stops names landing on the wrong object where the releases lay data out differently. Addresses inside the decomp's names are converted to the US release's (names that can't be converted are skipped), the decomp's placeholder names for unnamed data are skipped, and a list of fixes corrects names the decomp has wrong (`GXGetCPUFifo`)\n- `tools/decompnames.py` and `tools/crossmatch.py`: the new `--rename-differing` option replaces existing function names with the decomp's or GP 2's (names used by OpenGP's own code are kept)\n- `tools/crossmatch.py` no longer renames a label that shares its address with a function instead of the function, and converts addresses inside names",
-        "assets": [
-          {
-            "name": "OpenGP-1.0.5-linux-x64.tar.gz",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.0.5/OpenGP-1.0.5-linux-x64.tar.gz",
-            "size": 47854421
-          },
-          {
-            "name": "OpenGP-1.0.5-macos-arm64.tar.gz",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.0.5/OpenGP-1.0.5-macos-arm64.tar.gz",
-            "size": 54050858
-          },
-          {
-            "name": "OpenGP-1.0.5-windows-x64.zip",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.0.5/OpenGP-1.0.5-windows-x64.zip",
-            "size": 42997945
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.0.5/SHA256SUMS",
-            "size": 289
-          }
-        ]
-      },
-      {
-        "tag": "v1.0.4",
-        "name": "OpenGP 1.0.4",
-        "date": "2026-11-12T15:44:40Z",
-        "page": "https://github.com/OpenGP-dev/OpenGP/releases/tag/v1.0.4",
-        "notes": "- Added a configurable toggle to enable going back to the previous menu (GP2 only)\r\n> Dev Note: Going back skips the photo screen and stops working once the gas confirms a choice on the current screen. Menu history resets when a race starts. This feature is disabled in linked play and does not apply to GP 1.\r\n- Added a live profiler overlay which shows fps, frametimes and more",
-        "assets": [
-          {
-            "name": "OpenGP-1.0.4-linux-x64.tar.gz",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.0.4/OpenGP-1.0.4-linux-x64.tar.gz",
-            "size": 47821872
-          },
-          {
-            "name": "OpenGP-1.0.4-macos-arm64.tar.gz",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.0.4/OpenGP-1.0.4-macos-arm64.tar.gz",
-            "size": 54016134
-          },
-          {
-            "name": "OpenGP-1.0.4-windows-x64.zip",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.0.4/OpenGP-1.0.4-windows-x64.zip",
-            "size": 42960921
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.0.4/SHA256SUMS",
             "size": 289
           }
         ]
@@ -29489,6 +29464,34 @@
     ],
     "tmcleroy/cps2recomp": [
       {
+        "tag": "test-2026-12-22-windows-2",
+        "name": "Test build 2 2026-12-22 (Windows): Super Turbo, Cammy's stage",
+        "date": "2026-12-22T19:21:55Z",
+        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/test-2026-12-22-windows-2",
+        "notes": "A test build for Windows of [#849](https://github.com/tmcleroy/cps2recomp/pull/849): **Super Street Fighter II Turbo only**, with a fix for the background on Cammy's stage. It replaces the first test build of the same day, which made the jump rarer but didn't remove it. It isn't merged, and no launcher offers it as an update.\n\n**What to try:** Cammy's stage, in training mode and in a normal run, without run-ahead. In 2.7.0 the lower part of the background sometimes jumps sideways for a single frame. It shouldn't now. If it does, say when it happened (round start, a super, a KO) and roughly how many rounds you had played.\n\n- A small tear at the bottom of the aurora when the camera moves up or down is still there. Arcade footage shows it too.\n- Anything else that looks different from 2.7.0 is worth reporting. A video helps most.\n\n**To install:** unpack the zip into a new folder, **not over your normal copy** (it has this one game in it). Then start `cps2recomp-launcher.exe`. It keeps its settings and saves in its own folder, and the first time it offers to copy yours there; nothing is taken from your normal copy. If it can't find your ROM set, choose it again.\n\n**Online:** it plays only with others on this same build, not with 2.7.0.\n\n**To remove it:** delete the folder.",
+        "assets": [
+          {
+            "name": "CPS2Recomp-SuperTurbo-test2-windows-x64.zip",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/test-2026-12-22-windows-2/CPS2Recomp-SuperTurbo-test2-windows-x64.zip",
+            "size": 22405192
+          }
+        ]
+      },
+      {
+        "tag": "test-2026-12-22-windows",
+        "name": "Test build 2026-12-22 (Windows): Super Turbo, Cammy's stage",
+        "date": "2026-12-22T16:27:32Z",
+        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/test-2026-12-22-windows",
+        "notes": "**Replaced by [a newer test build](https://github.com/tmcleroy/cps2recomp/releases/tag/test-2026-12-22-windows-2).** This one makes the jump rarer but does not remove it.\n\nA test build for Windows of [#844](https://github.com/tmcleroy/cps2recomp/pull/844): **Super Street Fighter II Turbo only**, with a fix for the background on Cammy's stage. It isn't merged, and no launcher offers it as an update.\n\n**What to try:** Cammy's stage, a few rounds, without run-ahead. In 2.7.0 the lower part of the background sometimes jumps sideways for a single frame. It shouldn't now.\n\n- A small tear at the bottom of the aurora when the camera moves up or down is still there. Arcade footage shows it too.\n- Anything else on any stage that looks different from 2.7.0 is worth reporting: a line out of place, a flicker, ground missing. A video helps most.\n\n**To install:** unpack the zip into a new folder, **not over your normal copy** (it has this one game in it). Then start `cps2recomp-launcher.exe`. It keeps its settings and saves in its own folder, and the first time it offers to copy yours there; nothing is taken from your normal copy. If it can't find your ROM set, choose it again.\n\n**Online:** it plays only with others on this same build, not with 2.7.0.\n\n**To remove it:** delete the folder.",
+        "assets": [
+          {
+            "name": "CPS2Recomp-SuperTurbo-test-windows-x64.zip",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/test-2026-12-22-windows/CPS2Recomp-SuperTurbo-test-windows-x64.zip",
+            "size": 22405150
+          }
+        ]
+      },
+      {
         "tag": "test-2026-12-19-windows",
         "name": "Test build 2026-12-19 (Windows): online joins that drop",
         "date": "2026-12-19T18:48:36Z",
@@ -29641,134 +29644,6 @@
             "name": "update-windows-x64.txt",
             "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.6.0/update-windows-x64.txt",
             "size": 18652
-          }
-        ]
-      },
-      {
-        "tag": "v2.5.0",
-        "name": "v2.5.0",
-        "date": "2026-12-11T04:20:38Z",
-        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.5.0",
-        "notes": "**Mars Matrix, Street Fighter Alpha 3 MAX and Darkstalkers Chronicle EX, a frame less input lag in 40 fighting games,\nand each opponent's own stages.** Takumi's shoot-'em-up joins the collection with training mode, score attack and the\nrest, and strygo's Alpha 3 MAX and Darkstalkers Chronicle EX play as versions of Alpha 3 and Vampire Savior 2. One frame\nless (Game › Input latency, off by default) shows each frame a frame sooner than the board does, with the game running\nexactly the same. Online, spectating works through the relay and a relayed match keeps trying to connect directly. The\nlauncher reads ROM sets kept as .rar and in folders inside the chosen one. **Online, both players need this version.**\n\nUnofficial native ports of Capcom's CPS-2 (and CPS-1) arcade games, in one download with one launcher. **No game\nis included: you need your own ROM sets** ([which ones](https://github.com/tmcleroy/cps2recomp#what-you-need)).\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 13 or later, Apple silicon or Intel | **CPS2Recomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **CPS2Recomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **CPS2Recomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64: ARM handhelds, single-board computers) | **CPS2Recomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM phones and tablets | **CPS2Recomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **CPS-2 Recomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"CPS-2 Recomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `CPS2Recomp` folder, open **cps2recomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**. If Windows Security takes a game\n   away as `Program:Win32/Wacapew.A!ml` (its guess about new programs, not something it found in it), restore it\n   from **Protection history**; the programs are built in public from this repository.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf CPS2Recomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `CPS2Recomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/CPS2Recomp/cps2recomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Android\n1. Download the APK on your phone or tablet and open it to install it (allow installs from your browser or file\n   manager when asked).\n2. Copy your ROM sets to the phone (USB, or any file manager). In the app, on the **Games** page, press **Add ROM\n   sets…** and choose them. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux file. In the file manager (Dolphin), right-click it, choose **Extract → Extract archive\n   here**, and move the `CPS2Recomp` folder where it can stay (for example a new `Appl...",
-        "assets": [
-          {
-            "name": "CPS2Recomp-android.apk",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.5.0/CPS2Recomp-android.apk",
-            "size": 334719371
-          },
-          {
-            "name": "CPS2Recomp-linux-arm64.tar.gz",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.5.0/CPS2Recomp-linux-arm64.tar.gz",
-            "size": 447069844
-          },
-          {
-            "name": "CPS2Recomp-linux-x86_64.tar.gz",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.5.0/CPS2Recomp-linux-x86_64.tar.gz",
-            "size": 446856754
-          },
-          {
-            "name": "CPS2Recomp-macOS.zip",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.5.0/CPS2Recomp-macOS.zip",
-            "size": 759353091
-          },
-          {
-            "name": "CPS2Recomp-windows-x64.zip",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.5.0/CPS2Recomp-windows-x64.zip",
-            "size": 344762959
-          },
-          {
-            "name": "csl-patcher.html",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.5.0/csl-patcher.html",
-            "size": 153926
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.5.0/SHA256SUMS.txt",
-            "size": 462
-          },
-          {
-            "name": "update-linux-arm64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.5.0/update-linux-arm64.txt",
-            "size": 17820
-          },
-          {
-            "name": "update-linux-x86_64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.5.0/update-linux-x86_64.txt",
-            "size": 17822
-          },
-          {
-            "name": "update-macos.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.5.0/update-macos.txt",
-            "size": 20773
-          },
-          {
-            "name": "update-windows-x64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.5.0/update-windows-x64.txt",
-            "size": 18466
-          }
-        ]
-      },
-      {
-        "tag": "v2.4.0",
-        "name": "v2.4.0",
-        "date": "2026-12-08T13:34:21Z",
-        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.4.0",
-        "notes": "**1941, 19XX, 1944 and Cyberbots EX, the CPS-2's timing matched to a real board, and the classic Street Fighter IIs'\nstages in the other fighting games.** Three Capcom vertical shoot-'em-ups join the collection with training mode, score\nattack and the rest, and strygo's Cyberbots EX plays as a set of Cyberbots. Every CPS-2 game's timing now matches a real\nboard's measurements. The launcher has covers (each game's arcade flyer), searchable lists and an Export to MP4 for kept\nmatches; buttons can be set up from the in-game menu on a picture of an arcade panel. Online, both players can reset the\ngame (F3), the lobby shows each match's ping, and the board's settings can be changed in a match. **Online, both players\nneed this version.**\n\nUnofficial native ports of Capcom's CPS-2 (and CPS-1) arcade games, in one download with one launcher. **No game\nis included: you need your own ROM sets** ([which ones](https://github.com/tmcleroy/cps2recomp#what-you-need)).\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 13 or later, Apple silicon or Intel | **CPS2Recomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **CPS2Recomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **CPS2Recomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64: ARM handhelds, single-board computers) | **CPS2Recomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM phones and tablets | **CPS2Recomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **CPS-2 Recomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"CPS-2 Recomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `CPS2Recomp` folder, open **cps2recomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**. If Windows Security takes a game\n   away as `Program:Win32/Wacapew.A!ml` (its guess about new programs, not something it found in it), restore it\n   from **Protection history**; the programs are built in public from this repository.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf CPS2Recomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `CPS2Recomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/CPS2Recomp/cps2recomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Android\n1. Download the APK on your phone or tablet and open it to install it (allow installs from your browser or file\n   manager when asked).\n2. Copy your ROM sets to the phone (USB, or any file manager). In the app, on the **Games** page, press **Add ROM\n   sets…** and choose them. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux file. In the file manager (Dolphin), right-click it, choose **Extract → Extract archive\n   here**, and move the `CPS2Recomp` folder where it can s...",
-        "assets": [
-          {
-            "name": "CPS2Recomp-android.apk",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.4.0/CPS2Recomp-android.apk",
-            "size": 323614093
-          },
-          {
-            "name": "CPS2Recomp-linux-arm64.tar.gz",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.4.0/CPS2Recomp-linux-arm64.tar.gz",
-            "size": 432283131
-          },
-          {
-            "name": "CPS2Recomp-linux-x86_64.tar.gz",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.4.0/CPS2Recomp-linux-x86_64.tar.gz",
-            "size": 431777716
-          },
-          {
-            "name": "CPS2Recomp-macOS.zip",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.4.0/CPS2Recomp-macOS.zip",
-            "size": 735643756
-          },
-          {
-            "name": "CPS2Recomp-windows-x64.zip",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.4.0/CPS2Recomp-windows-x64.zip",
-            "size": 331052852
-          },
-          {
-            "name": "csl-patcher.html",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.4.0/csl-patcher.html",
-            "size": 153926
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.4.0/SHA256SUMS.txt",
-            "size": 462
-          },
-          {
-            "name": "update-linux-arm64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.4.0/update-linux-arm64.txt",
-            "size": 17617
-          },
-          {
-            "name": "update-linux-x86_64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.4.0/update-linux-x86_64.txt",
-            "size": 17619
-          },
-          {
-            "name": "update-macos.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.4.0/update-macos.txt",
-            "size": 20536
-          },
-          {
-            "name": "update-windows-x64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.4.0/update-windows-x64.txt",
-            "size": 18257
           }
         ]
       }
