@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:46:44Z",
+  "updatedAt": "2026-12-23T22:55:45Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -2761,6 +2761,60 @@
     ],
     "cheviman/outrunners-port": [
       {
+        "tag": "v2.0.6",
+        "name": "OutRunners v2.0.6",
+        "date": "2026-12-23T21:52:18Z",
+        "page": "https://github.com/cheviman/outrunners-port/releases/tag/v2.0.6",
+        "notes": "OutRunners 2.0.6: up to four players on one Switch, each with a controller and a quarter of the screen, and a lighter\ndrawing on every device. As before, nothing of the game comes in these packages: keep your own `orunners.zip` (MAME's ROM\nset, World) beside the game, and it takes its assets out of it the first time it starts. The packages, each platform and\ndevice in its own: `outrunners-v2.0.6-windows-x64.zip`, `outrunners-v2.0.6-linux-x64.tar.gz`,\n`outrunners-v2.0.6-macos-universal.zip`, `outrunners-v2.0.6-raspberrypi-arm64.tar.gz`, `outrunners-v2.0.6-switch.zip`,\n`outrunners-v2.0.6-android.zip`, `outrunners-v2.0.6-ios.zip`, `outrunners-v2.0.6-anbernic.zip`,\n`outrunners-v2.0.6-r36s.zip`.\n\n![Four players on one Switch: the start of the race, a quarter of the screen each](https://raw.githubusercontent.com/cheviman/outrunners-port/v2.0.6/docs/screenshots/four_players.png)\n\n**New**\n\n- **Up to four players on one Switch** (#35): 2 PLAYERS is MULTIPLAYER there. With three game controllers or more it asks\n  who plays: A on each one, then +. Three or four race together, a quarter of the screen each, in WIDE, with one pause\n  for all and one radio, the first player's. With three, the fourth quarter is the route map. With one or two players it\n  is as it was. NETWORK stays at one or two players a device.\n\n**Changed**\n\n- **The picture drawn on the processor takes about half the work**: the Switch with one or two players, macOS, iOS, a\n  Raspberry Pi 3, and any device whose GPU is too slow for the game. The picture is the same, pixel for pixel.\n- **Less work in every frame, on every device**: the game no longer works out a check of its whole memory that only its\n  tests read.\n\n**Fixed**\n\n- **CRT on a Raspberry Pi 4** (#86): OPTIONS > VIDEO and its menus are at 60 frames a second again, no frame left out, with\n  shaders that ask less of the GPU. The player who reported it tried it: it works.\n- **CRT and CRT SOFT's scanlines** (#89): even at any size of the picture. They came and went down the screen, most of all\n  while it moved.\n- **CONTROLS without its buttons' pictures on the Switch** (#88).\n- **NETWORK**: a race's START could stop the game, or leave a device racing on its own (#43, #20).\n- **A broken frame from the results to the title** (#31), and from the demo's race and QUIT GAME.\n- **Touch controls**: a finger the system takes away (a notification pulled down, a call) no longer leaves the wheel or a\n  pedal held.\n\nYour saves and settings stay as they are, and so do the assets: on computers, iOS and the Raspberry Pi the game keeps the\npack 2.0.0 made. On the Switch, Android, Anbernic's handhelds and the R36S, make your game with this release's tool (a 1.x\ngame's assets are not taken by 2.0, as 2.0.0's notes say).\n\nNot checked: four players on a real Switch. In an emulator they ran at 60 frames a second drawn on the processor, with a\nstop of under half a second as the four screens come up; three players fell to 55 on a busy computer. A real Switch tries\nits GPU first and goes to the processor if the picture is wrong or late. If yours is slow, send\n`/switch/outrunners/outrunners.log` in an issue: it says which one draws and how long each frame takes. The records of\nplayers 3 and 4 are not kept. The network's fixes were checked with two games on one computer, not on two devices.\n\n`README.txt` in each package says what its tools need. What a tool makes is yours alone: never share it.\nOutRunners is a trademark of SEGA; this project is not affiliated with or endorsed by SEGA, Nintendo, Google,\nApple, Raspberry Pi or Anbernic.",
+        "assets": [
+          {
+            "name": "outrunners-v2.0.6-anbernic.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.6/outrunners-v2.0.6-anbernic.zip",
+            "size": 8592709
+          },
+          {
+            "name": "outrunners-v2.0.6-android.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.6/outrunners-v2.0.6-android.zip",
+            "size": 8437348
+          },
+          {
+            "name": "outrunners-v2.0.6-ios.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.6/outrunners-v2.0.6-ios.zip",
+            "size": 1350315
+          },
+          {
+            "name": "outrunners-v2.0.6-linux-x64.tar.gz",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.6/outrunners-v2.0.6-linux-x64.tar.gz",
+            "size": 4644229
+          },
+          {
+            "name": "outrunners-v2.0.6-macos-universal.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.6/outrunners-v2.0.6-macos-universal.zip",
+            "size": 7224666
+          },
+          {
+            "name": "outrunners-v2.0.6-r36s.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.6/outrunners-v2.0.6-r36s.zip",
+            "size": 8647888
+          },
+          {
+            "name": "outrunners-v2.0.6-raspberrypi-arm64.tar.gz",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.6/outrunners-v2.0.6-raspberrypi-arm64.tar.gz",
+            "size": 4086947
+          },
+          {
+            "name": "outrunners-v2.0.6-switch.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.6/outrunners-v2.0.6-switch.zip",
+            "size": 10457680
+          },
+          {
+            "name": "outrunners-v2.0.6-windows-x64.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.6/outrunners-v2.0.6-windows-x64.zip",
+            "size": 3315027
+          }
+        ]
+      },
+      {
         "tag": "v2.0.5",
         "name": "OutRunners v2.0.5",
         "date": "2026-12-22T03:48:08Z",
@@ -3027,60 +3081,6 @@
             "name": "outrunners-v2.0.1-windows-x64.zip",
             "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.1/outrunners-v2.0.1-windows-x64.zip",
             "size": 3303103
-          }
-        ]
-      },
-      {
-        "tag": "v2.0.0",
-        "name": "OutRunners v2.0.0",
-        "date": "2026-12-20T02:42:29Z",
-        "page": "https://github.com/cheviman/outrunners-port/releases/tag/v2.0.0",
-        "notes": "OutRunners 2.0.0: the picture drawn on the GPU, room codes for NETWORK, VSYNC paced by the screen, and the game\nbuilt on the whole arcade program decompiled. As before, nothing of the game comes in these packages: keep your\nown `orunners.zip` (MAME's ROM set, World) beside the game, and it takes its assets out of it the first time it\nstarts. The packages, each platform and device in its own: `outrunners-v2.0.0-windows-x64.zip`,\n`outrunners-v2.0.0-linux-x64.tar.gz`, `outrunners-v2.0.0-macos-universal.zip`,\n`outrunners-v2.0.0-raspberrypi-arm64.tar.gz`, `outrunners-v2.0.0-switch.zip`, `outrunners-v2.0.0-android.zip`,\n`outrunners-v2.0.0-ios.zip`, `outrunners-v2.0.0-anbernic.zip`, `outrunners-v2.0.0-r36s.zip`.\n\n**Added**\n\n- **The picture drawn on the GPU**: where the system gives the game OpenGL 3 or OpenGL ES 3 (Windows, Linux,\n  the Raspberry Pi 4 and 5, Android, the Switch, Anbernic's handhelds and the R36S), the graphics chip draws the\n  board's layers and sprites and mixes them, and the processor only runs the game and its sound. The picture is\n  the same, pixel for pixel. On a Ryzen 9 the processor's time a frame went from 3.5 ms to 1.7 ms; on a handheld\n  that is what keeps it at 60 frames a second. Where there is no such GL (macOS and iOS, which draw with Metal,\n  or a Raspberry Pi 3), the processor draws it as before. On a computer, `--cpu-mixer` keeps it all on the\n  processor, as 1.4 did.\n- **Room codes** (#33): NETWORK > ROOM CODE ON makes the rooms you host ask for a code of 4 letters, which the\n  host's ROOM page shows. JOIN marks such a room CODE, and its CODE page takes the letters; a wrong code goes back\n  to NETWORK with THE ROOM'S CODE IS WRONG. Everything the room's devices send is signed with the code, so a device\n  without it cannot join nor get into the race. With ROOM CODE OFF (as it starts), rooms are open as before.\n- **VSYNC paced by the screen**: on a 60 Hz screen (59.94 too) or one of 120 Hz, the screen's refresh now paces\n  the game, each frame shown for the same number of refreshes, so the scrolling is smooth; the sound plays a hair\n  faster or slower to keep with it. On other screens (75 Hz, 144 Hz) the game keeps its own clock as before.\n\n**Changed**\n\n- **SMOOTH and CRT on the GPU**: both are now a shader, worked out for each pixel at the size of your window or\n  screen (CRT's scanlines, phosphors and vignette as before). On Windows the game now draws with OpenGL (Direct3D\n  11 before). macOS, iOS and the handhelds keep the filters as they were.\n- **The R36S draws every frame**: 1.4 drew the picture on its processor and left out a frame already late to keep\n  60 a second (a quarter of them in a race). 2.0 draws it on the R36S's GPU, every frame.\n- **The game on the whole arcade program decompiled**: the game's code is now the finished decompilation of the\n  arcade program, its video and sound boards included. What you see is the same as 1.4.5's, frame for frame.\n- **NETWORK speaks a new version**: a 2.0 game does not see the rooms of 1.x games, nor they its rooms. Every\n  device of a race needs 2.0.\n\n**Fixed**\n\n- **The Switch's log**: `outrunners.log` on the Switch was left empty when the game ended badly. It is written as\n  it goes now, so it says what happened.\n\nYour saves and settings stay as they are; ROOM CODE is a new setting, OFF. The assets are made again: on\ncomputers and iOS the game makes its new pack from `orunners.zip` the first time 2.0 starts, so put the ROM set\nback beside it if you deleted it, and the `assets` folder of the versions before can be deleted (2.0 no longer\nreads it). On the Switch, Android, Anbernic's handhelds and the R36S, a pack made by 1.x's tools is not taken:\nmake yours again with this release's tool, from the same `orunners.zip`.\n\nNot checked: the picture on the GPU on the devices themselves (a Switch, an Android phone, a handheld, a\nRaspberry Pi) and on a GPU other than NVIDIA's (it was checked on a computer, pixel for pixel against the\nprocessor's, in the ga...",
-        "assets": [
-          {
-            "name": "outrunners-v2.0.0-anbernic.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-anbernic.zip",
-            "size": 8576058
-          },
-          {
-            "name": "outrunners-v2.0.0-android.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-android.zip",
-            "size": 8412439
-          },
-          {
-            "name": "outrunners-v2.0.0-ios.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-ios.zip",
-            "size": 1313243
-          },
-          {
-            "name": "outrunners-v2.0.0-linux-x64.tar.gz",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-linux-x64.tar.gz",
-            "size": 4619224
-          },
-          {
-            "name": "outrunners-v2.0.0-macos-universal.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-macos-universal.zip",
-            "size": 7180899
-          },
-          {
-            "name": "outrunners-v2.0.0-r36s.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-r36s.zip",
-            "size": 8627444
-          },
-          {
-            "name": "outrunners-v2.0.0-raspberrypi-arm64.tar.gz",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-raspberrypi-arm64.tar.gz",
-            "size": 4063925
-          },
-          {
-            "name": "outrunners-v2.0.0-switch.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-switch.zip",
-            "size": 10216543
-          },
-          {
-            "name": "outrunners-v2.0.0-windows-x64.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.0/outrunners-v2.0.0-windows-x64.zip",
-            "size": 3302235
           }
         ]
       }
@@ -13338,36 +13338,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-23-92b617a4c88c5d963d0b46365da1b499d611a7a1",
-        "name": "Pre-release-GR2port-2026-12-23-92b617a4c",
-        "date": "2026-12-23T13:11:09Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-23-92b617a4c88c5d963d0b46365da1b499d611a7a1",
-        "notes": "Commit: [92b617a4c88c5d963d0b46365da1b499d611a7a1](https://github.com/junminlee2004/GR2port/commit/92b617a4c88c5d963d0b46365da1b499d611a7a1)",
+        "tag": "Pre-release-GR2port-2026-12-23-03655bcdfe903f575efc6b9f38a0f5260850ab93",
+        "name": "Pre-release-GR2port-2026-12-23-03655bcdf",
+        "date": "2026-12-23T20:59:16Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-23-03655bcdfe903f575efc6b9f38a0f5260850ab93",
+        "notes": "Commit: [03655bcdfe903f575efc6b9f38a0f5260850ab93](https://github.com/junminlee2004/GR2port/commit/03655bcdfe903f575efc6b9f38a0f5260850ab93)",
         "assets": [
           {
-            "name": "GR2port.build.92b617a4.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-92b617a4c88c5d963d0b46365da1b499d611a7a1/GR2port.build.92b617a4.Android.zip",
-            "size": 106407664
+            "name": "GR2port.build.03655bcd.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-03655bcdfe903f575efc6b9f38a0f5260850ab93/GR2port.build.03655bcd.Android.zip",
+            "size": 106397566
           },
           {
-            "name": "GR2port.build.92b617a4.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-92b617a4c88c5d963d0b46365da1b499d611a7a1/GR2port.build.92b617a4.Linux.ARM64.zip",
-            "size": 70308939
+            "name": "GR2port.build.03655bcd.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-03655bcdfe903f575efc6b9f38a0f5260850ab93/GR2port.build.03655bcd.Linux.ARM64.zip",
+            "size": 70343047
           },
           {
-            "name": "GR2port.build.92b617a4.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-92b617a4c88c5d963d0b46365da1b499d611a7a1/GR2port.build.92b617a4.Linux.zip",
-            "size": 101893465
+            "name": "GR2port.build.03655bcd.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-03655bcdfe903f575efc6b9f38a0f5260850ab93/GR2port.build.03655bcd.Linux.zip",
+            "size": 101909471
           },
           {
-            "name": "GR2port.build.92b617a4.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-92b617a4c88c5d963d0b46365da1b499d611a7a1/GR2port.build.92b617a4.macOS.zip",
-            "size": 74970117
+            "name": "GR2port.build.03655bcd.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-03655bcdfe903f575efc6b9f38a0f5260850ab93/GR2port.build.03655bcd.macOS.zip",
+            "size": 74986749
           },
           {
-            "name": "GR2port.build.92b617a4.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-92b617a4c88c5d963d0b46365da1b499d611a7a1/GR2port.build.92b617a4.Windows.zip",
-            "size": 141434156
+            "name": "GR2port.build.03655bcd.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-03655bcdfe903f575efc6b9f38a0f5260850ab93/GR2port.build.03655bcd.Windows.zip",
+            "size": 141447164
           }
         ]
       },
@@ -15336,27 +15336,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **03d61537463107e9d137543e0c73cf8b15686516** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
+        "notes": "**Unreleased** – **cd73c6aeae96ea5187b56ba62bd24a0e28b4bb69** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
         "assets": [
           {
-            "name": "TRX-1.12-309-g03d6153-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-309-g03d6153-TombEditor.zip",
-            "size": 80835175
-          },
-          {
-            "name": "TRX-1.12-309-g03d6153-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-309-g03d6153-Windows_32-bit.zip",
+            "name": "TRX-1.12-310-gcd73c6a-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-310-gcd73c6a-Windows_32-bit.zip",
             "size": 82739039
           },
           {
-            "name": "TRX-1.12-309-g03d6153-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-309-g03d6153-Windows.zip",
-            "size": 88025101
+            "name": "TRX-1.12-310-gcd73c6a-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-310-gcd73c6a-Windows.zip",
+            "size": 88025613
           },
           {
-            "name": "TRX-1.12-309-g03d6153-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-309-g03d6153-Linux.zip",
-            "size": 67144595
+            "name": "TRX-1.12-310-gcd73c6a-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-310-gcd73c6a-Linux.zip",
+            "size": 67144667
+          },
+          {
+            "name": "TRX-1.12-310-gcd73c6a-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-310-gcd73c6a-TombEditor.zip",
+            "size": 80835124
           }
         ]
       },
@@ -15699,50 +15699,50 @@
       },
       {
         "tag": "nightly",
-        "name": "GT3 Revisited nightly 0.9.8-nightly.20261221",
-        "date": "2026-12-21T18:12:56Z",
+        "name": "GT3 Revisited nightly 0.10.1-nightly.20261223",
+        "date": "2026-12-23T16:02:12Z",
         "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.9.8-nightly.20261221**, made automatically from master (d0ef6a07bb5c00827637d09e1036c01bcdd531e3) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.9.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.9.7\n- Android: ask for the display's fastest refresh (4b8f58e)\n- Courses: the road as a layer of the course .glb, its surfaces retypable (b632e95)\n- Courses: recipes (a base, parts of other courses, a wet or dry road) (5b7f15a)\n- Vfs: where course recipes are served and how they are built, settable (74f284f)\n- Courses: the road of a course .glb reshaped, its block made again around it (ff39e50)\n- Courses: reshaping the road documented; GTRW's checkpoint lists, layout and grid rule (9006dd7)\n- Courses: walls, start grid, checkpoints and AI lines as objects of the course .glb (97fd1bd)\n- Courses: the layout objects documented; the made ring raced with the player's car on the AI (30370d8)\n- Courses: a scenery of one's own in a course .glb; markers keep their share of a new lap (79fe692)\n- Courses: the layout layer's reader shared (walls, places, checkpoint lines, AI chains) (44d06d6)\n- glTF: an empty's yaw read from a point 1 km along its axis (c4a38a1)\n- Courses: weather of a mod course (rain, lightning with thunder, darkness) (162c9a6)\n- Docs: a mod course's weather ([weather] keys, a thunderstorm recipe, the race's weather, the setting) (1ac4b91)\n- Courses: a course .glb through Blender reads back byte for byte (92accd4)\n- Exact suspend/resume format core (42bc395)\n- Live ExactField suspend/resume boundary (02f9b4e)\n- Suspend checkpoint file lifecycle core (2a8fffa)\n- Manual exact-race suspend and resume UX (490f875)\n- Mobile background suspend checkpoint (56a67a0)\n- C6 suspend compression, discovery, and GT Mode resume (a1f4313)\n- Merge origin/master into t3/course-editing (07c270a)\n- Merge remote-tracking branch 'origin/master' into fix/pr-757 (d1d7f6e)\n- Courses: a moved, copied or hand-made piece of a course .glb reads as it stands, and a recipe keeps to its label (56dd95e)\n- Phones: 60 fps by default; the display mode follows the limit (0855173)\n- Courses: an exported layer of a course .glb that lost its name is refused, not read as one made by hand (8005cbc)\n- Tests: the Asian Tokyo-Geneva discs' ending combs at its own frame (c6d0398)\n- Merge origin/master into t3/course-editing (15260a5)\n- Merge master into suspend-format-pr1 (2131ca1)\n- Build: the tests need the git stamp header (1566ee7)\n- Suspend and resume: a resumed race is the race it was, to its end (13f6bd2)\n- Merge pull request #772 from matt-pulsipher/fix/asian-ending-comb-test (47e53f2)\n- Windows: full paths in mod car files, and two disc tests (a376568)\n- Suspend and resume: ask before a suspended race is lost, keep the ghost (4b3d74b)\n- Merge remote-tracking branch 'origin/master' into t3/suspend-resume (871bbeb)\n- Suspend test: one integer type in a comparison (390caec)\n- Merge origin/master into t3/course-editing (4fa859e)\n- Courses: textures on a scenery made in a 3D program (5c15b3c)\n- Courses: faces copied from an exported scenery into one's own keep their brightness; the textures documented (f8f6c2a)\n- Docs: pieces copied into a scenery of one's own stand still (39d8ab4)\n- Suspend and resume: the title, Home and the page say \"Resume race\" (a6d2c20)\n- Suspend from \"Exit race?\", and save a race when the game is closed (2d99233)\n- The Exit question with a suspend: SUSPEND & EXIT, EXIT, CANCEL (9f60036)\n- Title: a Resume race button on touch screens, and a click on the line elsewhere (583fb9e)\n- README, issue chooser: link the official GT Revisited Discord (1909f1d)\n- CI: post stable releases and announcements on Discord (874e6c5)\n-...",
+        "notes": "Nightly build **0.10.1-nightly.20261223**, made automatically from master (16fccc340296ced0b0ea3c268cde6ae3c30ea89f) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.10.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.10.0\n- Keep the outside replay speed and gear beside the pedal gauges (daa852d)\n- Match GT3's whole-unit widescreen shift for the replay meter and pedals (83812c4)\n- Merge pull request #794 from matt-pulsipher/fix/replay-tachometer-681 (16fccc3)",
         "assets": [
           {
             "name": "gt3r-android.apk",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-android.apk",
-            "size": 39940129
+            "size": 51800051
           },
           {
             "name": "gt3r-linux-arm64-vr.AppImage",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-arm64-vr.AppImage",
-            "size": 16292360
+            "size": 20482568
           },
           {
             "name": "gt3r-linux-x86_64.tar.gz",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-x86_64.tar.gz",
-            "size": 17314278
+            "size": 22140194
           },
           {
             "name": "gt3r-macos-arm64.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-macos-arm64.zip",
-            "size": 13226887
+            "size": 16543432
           },
           {
             "name": "gt3r-quest.apk",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-quest.apk",
-            "size": 20858137
+            "size": 26598191
           },
           {
             "name": "gt3r-windows-x64-vr.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64-vr.zip",
-            "size": 13292374
+            "size": 14823658
           },
           {
             "name": "gt3r-windows-x64.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64.zip",
-            "size": 12384961
+            "size": 13912634
           },
           {
             "name": "gt3r-x86_64.AppImage",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-x86_64.AppImage",
-            "size": 16841208
+            "size": 21223928
           },
           {
             "name": "SHA256SUMS",
@@ -15995,50 +15995,50 @@
       },
       {
         "tag": "nightly",
-        "name": "GT4 Revisited nightly 0.2.3-nightly.20261221",
-        "date": "2026-12-21T18:30:45Z",
+        "name": "GT4 Revisited nightly 0.3.1-nightly.20261223",
+        "date": "2026-12-23T18:23:55Z",
         "page": "https://github.com/matt-pulsipher/GT4-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.2.3-nightly.20261221**, made automatically from master (8dc1a4036862972bd17856e7be3519d2776bcee5) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.2.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.2.2\n- Courses: a course file as a .glb and back, its road's surfaces retypable (d386c74)\n- Mod courses: recipes (a base, parts of other courses, a wet or dry road) (6bb9b6e)\n- Courses: a reshaped road of a course .glb, its RNW4 made again around it (8c88b60)\n- Courses: the layout layer of a course .glb (walls, places, checkpoints, drivers' lines) (21435a1)\n- Courses: a scenery made in a 3D program, written as the course's own MDLS set (ffac3ba)\n- Courses: weather of a mod course (rain, lightning with thunder, darkness) (6a859a0)\n- Courses: a course .glb through Blender reads back byte for byte (24dde80)\n- AI: read a mod course's driver file or lines through the mods' files (bb9a9d3)\n- AI: pass VFS in screen_race for mod course pit zones and ghost planners (32a9355)\n- AI: add unit test for reading mod course .ad and slot 31 via VFS (ec29cec)\n- Quick race: list mods' own courses (courses/<label>.ini: name, cars) (7c8e9f0)\n- Merge origin/master into t3/set-course-surface-type (b0d88d8)\n- Courses: mod courses keep their numbers and priority, the rain stops with the pause, walls can be drawn on a bare road (2ec4a8a)\n- Full lighting: motion blur in the replays and race cameras only (5ce5c5b)\n- Engine: GT3 Revisited's course editing, an exported layer that lost its name refused (218a5be)\n- Merge origin/master into t3/set-course-surface-type, with the engine's branch that has GT3 Revisited's master (e36ed06)\n- Mod courses: a name the menus' font cannot draw shows as the label; a test of the drivers' lines from a mod (from #687) (04b5662)\n- Courses: textures on a scenery made in a 3D program (4cfd20d)\n- Merge origin/master into t3/set-course-surface-type (0011446)\n- README, issue chooser: link the official GT Revisited Discord (77d8925)\n- CI: post stable releases and announcements on Discord (646e079)\n- Merge pull request #723 from matt-pulsipher/t3/link-official-discord (748fcf7)\n- Merge pull request #722 from matt-pulsipher/t3/discord-notifications (ea22364)\n- Performance benchmark: says it tries its own settings, and Stopped when the player leaves it (#713) (0c0dc8f)\n- Performance benchmark: Use the benchmark's settings (#713) (ce31a53)\n- Performance benchmark: plainer Settings text (#713) (cfa8eea)\n- Settings: a default chosen after a benchmark is kept; removing a large mod does not freeze the game (#713) (3345bb1)\n- Engine: GT3 Revisited's master with the benchmark and mod removal changes; zstd linked (#713) (3c1a508)\n- Merge pull request #706 from matt-pulsipher/t3/set-course-surface-type (9ffa3b6)\n- Engine: GT3 Revisited's master with course editing; zstd linked (c0518d4)\n- Merge origin/master into t3/fix-max-setting-performance, with GT3 Revisited's master that has course editing (#713) (8c0afe2)\n- Merge pull request #725 from matt-pulsipher/t3/fix-max-setting-performance (ff42dcc)\n- Merge pull request #726 from matt-pulsipher/t3/engine-course-editing (4d5632b)\n- Merge master into mod-course-ai (3a690aa)\n- Merge pull request #687 from MrGarapablo/mod-course-ai (d3f8b8c)\n- Nightly builds: the version comes from GT4R_VERSION_NUMBER (24559be)\n- Build information at the top of the log: this repository, the engine's and the build (687f37d)\n- --version: the build information (ce41c6f)\n- Race: every rim's highlight layers clamped, mod and fitted rims too (7d9932a)\n- Settings: Automatic for what the benchmark chooses; display settings on a launcher's page (GT3-revisited#777) (bb961fa)\n- Merge pull request #727 fro...",
+        "notes": "Nightly build **0.3.1-nightly.20261223**, made automatically from master (861d9ad6a3eb934d69be9957feac513276443e8a) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.3.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.3.0\n- Refresh custom cameras and race settings when returning from pre-race Options (dcda1e7)\n- Keep menu cars and prizes at the selected resolution during fades (f7de01c)\n- Use the replay camera for B-spec standing starts (89f0034)\n- Merge pull request #763 from matt-pulsipher/t3/fix-race-entry-effect (ebccc37)\n- Merge pull request #765 from matt-pulsipher/fix/menu-model-resolution-759 (3488841)\n- Merge pull request #768 from matt-pulsipher/t3/bspec-start-camera-721 (861d9ad)",
         "assets": [
           {
             "name": "gt4r-android.apk",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-android.apk",
-            "size": 59357697
+            "size": 72896375
           },
           {
             "name": "gt4r-linux-arm64-vr.AppImage",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-arm64-vr.AppImage",
-            "size": 25065992
+            "size": 29825544
           },
           {
             "name": "gt4r-linux-x86_64.AppImage",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.AppImage",
-            "size": 27167224
+            "size": 32299512
           },
           {
             "name": "gt4r-linux-x86_64.tar.gz",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.tar.gz",
-            "size": 28445642
+            "size": 34073872
           },
           {
             "name": "gt4r-macos-arm64.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-macos-arm64.zip",
-            "size": 20945749
+            "size": 24874444
           },
           {
             "name": "gt4r-quest.apk",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-quest.apk",
-            "size": 30071957
+            "size": 36596955
           },
           {
             "name": "gt4r-windows-x64-vr.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64-vr.zip",
-            "size": 17291854
+            "size": 19410389
           },
           {
             "name": "gt4r-windows-x64.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64.zip",
-            "size": 16375157
+            "size": 18488421
           },
           {
             "name": "SHA256SUMS",
@@ -17505,10 +17505,10 @@
     "misteralex95/xrecomp": [
       {
         "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (e41e65e6)",
-        "date": "2026-12-23T12:16:05Z",
+        "name": "XRecomp, latest main (73da4123)",
+        "date": "2026-12-23T22:02:46Z",
         "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at e41e65e6: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-e41e65e6.apk on the device, or adb install -r xrecomp-e41e65e6.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "notes": "XRecomp for Android built by CI from main at 73da4123: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-73da4123.apk on the device, or adb install -r xrecomp-73da4123.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.\n\n\n### Desktop\n\n- `*-macos-arm64.zip`: the XRecomp app for Macs with Apple silicon (macOS 14+) in the toolkit folder it drives.\n  Keep `XRecomp.app` inside that folder. It is not notarized: before the first launch, run\n  `xattr -dr com.apple.quarantine <the XRecomp folder>` in Terminal (otherwise macOS blocks the app, or\n  runs it from a copy that cannot see its toolkit). Setup lists the Homebrew packages and Python it needs.\n- `*-linux-x86_64.tar.gz`, `*-linux-arm64.tar.gz`: the toolkit for Linux, with its prebuilt runtime and the\n  GBA / PS1 / N64 players: `bash tools/linux/install_deps.sh`, then `./xrecomp prepare /path/to/game.iso`,\n  `./xrecomp play <game>` (docs/desktop/cli.md « Install »).\n- `*-windows-x86_64.zip` (experimental, Xbox games only): the toolkit for Windows 10/11 x86-64. Python 3 and\n  Visual Studio's Build Tools (C++), then `xrecomp.cmd prepare C:\\path\\to\\game.iso` and\n  `xrecomp.cmd play <game>` (docs/desktop/windows.md).\n\nNo game inside: you prepare your own games on your computer.",
         "assets": [
           {
             "name": "ffmpeg-7.0.2.tar.xz",
@@ -17516,9 +17516,49 @@
             "size": 10795332
           },
           {
-            "name": "xrecomp-e41e65e6.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-e41e65e6.apk",
-            "size": 63504651
+            "name": "xrecomp-73da4123-linux-arm64.tar.gz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-linux-arm64.tar.gz",
+            "size": 28756032
+          },
+          {
+            "name": "xrecomp-73da4123-linux-arm64.tar.gz.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-linux-arm64.tar.gz.sha256",
+            "size": 102
+          },
+          {
+            "name": "xrecomp-73da4123-linux-x86_64.tar.gz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-linux-x86_64.tar.gz",
+            "size": 28873592
+          },
+          {
+            "name": "xrecomp-73da4123-linux-x86_64.tar.gz.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-linux-x86_64.tar.gz.sha256",
+            "size": 103
+          },
+          {
+            "name": "xrecomp-73da4123-macos-arm64.zip",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-macos-arm64.zip",
+            "size": 31429706
+          },
+          {
+            "name": "xrecomp-73da4123-macos-arm64.zip.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-macos-arm64.zip.sha256",
+            "size": 99
+          },
+          {
+            "name": "xrecomp-73da4123-windows-x86_64.zip",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-windows-x86_64.zip",
+            "size": 27214985
+          },
+          {
+            "name": "xrecomp-73da4123-windows-x86_64.zip.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-windows-x86_64.zip.sha256",
+            "size": 102
+          },
+          {
+            "name": "xrecomp-73da4123.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123.apk",
+            "size": 63523403
           }
         ]
       },
@@ -19107,7 +19147,7 @@
         "name": "v0.17.0",
         "date": "2026-12-23T04:48:27Z",
         "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.17.0",
-        "notes": "## Changelog\n\nSettings → Mods can create an empty mod from a dialog for name, author, version, and description, reopen that dialog from **Edit Mod Metadata**, add stock levels inside it, and show an English name for every stock level.\n**Edit mod** starts off and hides **Edit**, **Open**, **Reload**, and **Hot reload level on change**.\nCheck **Edit mod** to show those controls.\nOn desktop, **Edit** opens that copy in Pyamoto.\n**Open** starts that course the same way `--open` does.\n**Hot reload level on change** starts off.\nWhen it is on, a change waits until the file stops changing, then reloads the live course in place and skips the world-map transition.\nTerrain, background items, tilesets, and actors update in that reload.\nA moved enemy stays on the platform you placed it on.\n**Reload** leaves that course and enters the pack again.\nA hot reload of a level saved from Pyamoto no longer crashes.\nOn a desktop with display scaling, the window draws at the screen pixel size, so the picture and Settings stay sharp.\nThe TV window starts at the same size each time, including when Internal resolution changes.\nA script can change Internal resolution while the game is running.\nEntering a course no longer freezes the picture for about a third of a second.\nThe first picture of a course at 2x Internal resolution hitches for less time.\nSaving a state no longer freezes the picture while the slot thumbnail is written.\nFull save states and crash recovery are gone; F1–F5 and **Settings → Save states** use portable states only.\nSetup and **Recompile shaders** now compile more course shaders, including draws from later rooms.\nAbove 720p, soft course clouds no longer show a diamond hatch (#69).\nHolding Start and Select together for about half a second asks before the game closes (#145).\nSelect does not close Settings.\n\n### Removed\n\n- **Settings → Debug environment groups.**\n  The **Advanced** filter, automation toggle, and grouped environment-variable controls are gone from Settings → Debug.\n  Logs, world-map settings, and the collision viewer stay on that tab.\n  Set a `dbg.*` value in `settings.ini` or the shell when a developer doc names a variable.\n\n- **Full save states and crash recovery.**\n  Settings no longer offers full-memory snapshots or automatic crash-recovery slots.\n  Save/load shortcuts and the saves tab keep portable states only (progress and position, no game data).\n  Older `slot#.bin` files in the states folder are ignored; you can delete them to free space.\n\n### New\n\n- **Quit from a controller.**\n  Hold **Start** and **Select** together for about half a second.\n  A confirmation appears over the game while those buttons stay down, and it warns you when a save file is open.\n  A shorter tap of both buttons opens Settings when you let go.\n  Settings does not open from the hold that opens quit (#145).\n\n- **Save file editor.**\n  **Settings → Saves** shows the three story files as **File 1**, **File 2**, and **File 3**.\n  The page lists lives, coins, score, map position, and each course as a card with its star coins.\n  Editing is enabled only while **Enable cheats** is on in **Settings → Cheats**.\n  **Save to disk** writes `rp_savedata.dat`.\n  **Apply to game** copies the edits into the running game.\n\n- **Invincible cheat.**\n  **Settings → Cheats** has **Invincible**.\n  Mario takes no damage and pits do not kill him.\n  He keeps normal movement and collision.\n  There is no star music and no rainbow.\n  That is still **Super Star**.\n\n- **New mod.**\n  **Settings → Mods** has **New mod**.\n  A dialog asks for **Name**, **Author**, **Version**, and **Description**.\n  **Create** writes an empty content mod with those values and turns it on.\n  **Edit Mod Metadata** on that mod reopens the same dialog with the current values.\n  **Save** updates the name, author, version, and description.\n  The mod folder stays the same.\n  **Add level** inside that mod copies a stock level from your game files.\n  The expanded row lists every level in that mod, wi...",
+        "notes": "## Changelog\n\n**Settings → Mods** can create and edit content mods, **Settings → Saves** has a save file editor, and a controller can quit or open Settings with **Start** and **Select** (#145).\nFull save states are gone; shortcuts and **Settings → Saves** keep portable states only.\nCourse entry and save-state thumbnails hitch less, scaled desktop windows stay sharp, and soft clouds above 720p stay smooth (#69).\n\n### Removed\n\n- **Settings → Debug environment groups.**\n  The **Advanced** filter, automation toggle, and grouped environment-variable controls are gone from Settings → Debug.\n  Logs, world-map settings, and the collision viewer stay on that tab.\n  Set a `dbg.*` value in `settings.ini` or the shell when a developer doc names a variable.\n\n- **Full save states and crash recovery.**\n  Settings no longer offers full-memory snapshots or automatic crash-recovery slots.\n  Save/load shortcuts and the saves tab keep portable states only (progress and position, no game data).\n  Older `slot#.bin` files in the states folder are ignored; you can delete them to free space.\n\n### New\n\n- **Quit from a controller.**\n  Hold **Start** and **Select** together for about half a second.\n  A confirmation appears over the game while those buttons stay down, and it warns you when a save file is open.\n  A shorter tap of both buttons opens Settings when you let go.\n  Settings does not open from the hold that opens quit (#145).\n\n- **Save file editor.**\n  **Settings → Saves** shows the three story files as **File 1**, **File 2**, and **File 3**.\n  The page lists lives, coins, score, map position, and each course as a card with its star coins.\n  Editing is enabled only while **Enable cheats** is on in **Settings → Cheats**.\n  **Save to disk** writes `rp_savedata.dat`.\n  **Apply to game** copies the edits into the running game.\n\n- **Invincible cheat.**\n  **Settings → Cheats** has **Invincible**.\n  Mario takes no damage and pits do not kill him.\n  He keeps normal movement and collision.\n  There is no star music and no rainbow.\n  That is still **Super Star**.\n\n- **New mod.**\n  **Settings → Mods** has **New mod**.\n  A dialog asks for **Name**, **Author**, **Version**, and **Description**.\n  **Create** writes an empty content mod with those values and turns it on.\n  **Edit Mod Metadata** on that mod reopens the same dialog with the current values.\n  **Save** updates the name, author, version, and description.\n  The mod folder stays the same.\n  **Add level** inside that mod copies a stock level from your game files.\n  The expanded row lists every level in that mod, with the English name beside the pack token.\n  **Edit mod** starts off.\n  While it is off, **Edit**, **Open**, **Reload**, and **Hot reload level on change** stay hidden.\n  Check **Edit mod** to show those controls.\n  On desktop, **Edit** opens that copied level in Pyamoto.\n  **Open** starts that course the same way `--open` does.\n  **Hot reload level on change** sits under **Edit mod** and starts off.\n  Turn it on to reload the live course when that pack changes.\n  The game waits until the file stops changing.\n  The reload stays in place.\n  The world-map transition does not play.\n  **Reload** leaves the live course, plays the world-map transition, and enters that pack again.\n\n### Changed\n\n- **Start and Select quit hold.**\n  The quit question appears after about half a second of holding both buttons, not two seconds (#145).\n\n- **Confirmation dim.**\n  A confirmation such as the Start and Select quit question used to wash the game in transparent white.\n  That dim is now transparent black.\n\n- **Settings tabs for saves and pictures.**\n  Portable save states are on **Settings → Saves** via the **Save States** button (same row as File 1–3, after File 3).\n  Game progress and the save file editor use the **File** buttons on that row.\n  Screenshot options moved to **Settings → Display**.\n  `overlay_open(tab=\"save-states\")` still selects **Save States** there.\n\n- **Script internal resolution.**\n  A scr...",
         "assets": [
           {
             "name": "NSMBU-v0.17.0-android-arm64.apk",
@@ -19140,6 +19180,11 @@
             "size": 47162078
           },
           {
+            "name": "NSMBU-v0.17.0-macos-arm64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.17.0/NSMBU-v0.17.0-macos-arm64.zip",
+            "size": 5892121
+          },
+          {
             "name": "NSMBU-v0.17.0-windows-arm64.zip",
             "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.17.0/NSMBU-v0.17.0-windows-arm64.zip",
             "size": 21797754
@@ -19152,7 +19197,7 @@
           {
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/v0.17.0/SHA256SUMS.txt",
-            "size": 794
+            "size": 890
           }
         ]
       },
@@ -20262,6 +20307,25 @@
     ],
     "opend2k/opend2k": [
       {
+        "tag": "v0.0.8-test5",
+        "name": "OpenD2K 0.0.8 test build 5 (Android)",
+        "date": "2026-12-23T19:20:22Z",
+        "page": "https://github.com/OpenD2K/opend2k/releases/tag/v0.0.8-test5",
+        "notes": "**Test build for Android, not a release.** On other systems please stay with [0.0.7](https://github.com/OpenD2K/opend2k/releases/latest).\n\nAs always, you need your own copy of the original Dune 2000 data (see the README).\n\n**Before you install:** your old saves load, but games you save in this version can't be opened in older versions any more.\n\n## New since test build 4\n- **3D needs less work and less memory.** The ground is painted once and reused, models get simpler when you zoom out, and the minimap no longer redraws the whole map after every change. How much faster it runs depends on your phone: please tell us.\n- **Quality: Low, Medium, High and Ultra**, the first choice in Options, Graphics, Display. If 3D is slow, try Low.\n- **V and X to place buildings.** The building stands on the map as soon as you choose it. Drag it or tap the map, then press V to build or X to cancel.\n- **The fps line moved in** from the edge of the screen, where a curved display hid it (Tempgame).\n- On TVs with a large UI scale the building cards no longer fall off the screen.\n\n## Which graphics mode?\nOn a phone with a small graphics chip (we tried a Galaxy A16), **Enhanced** runs best, at about 25 to 30 frames per second. 3D Classic is slower and full 3D is still very slow there. On an Android TV with little memory the game still gets slower after a few seconds; we are working on that.\n\n## Install\nDownload the APK below and install it **over** the version you have. Your saves, settings, game data and art packs stay.\n\n## Please tell us\nYour phone model, and the frames per second in Enhanced, 3D Classic and 3D after two minutes in a mission. If something goes wrong, **start the game again** and send us the log: Options, General, Copy log.\n\n## Good to know\n- Some new models (palaces, light infantry) and the simpler models for zooming out need new art packs that come with the 0.0.8 release.\n- You can only play online with players who have the same test build.\n\nThe source code of this build is in the branch `test/0.0.8-test5`.",
+        "assets": [
+          {
+            "name": "OpenD2K-0.0.8-test5-android.apk",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8-test5/OpenD2K-0.0.8-test5-android.apk",
+            "size": 121027498
+          },
+          {
+            "name": "OpenD2K-0.0.8-test5-android.apk.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8-test5/OpenD2K-0.0.8-test5-android.apk.sha256",
+            "size": 98
+          }
+        ]
+      },
+      {
         "tag": "v0.0.8-test4",
         "name": "OpenD2K 0.0.8 test build 4 (Android)",
         "date": "2026-12-22T21:36:37Z",
@@ -20698,55 +20762,6 @@
             "name": "OpenD2K-nl-ai-voices-pack-0.0.6.zip.sha256",
             "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test4/OpenD2K-nl-ai-voices-pack-0.0.6.zip.sha256",
             "size": 102
-          }
-        ]
-      },
-      {
-        "tag": "v0.0.6-test3",
-        "name": "OpenD2K 0.0.6 test build 3 (Chinese and Ukrainian voices)",
-        "date": "2026-12-07T20:03:36Z",
-        "page": "https://github.com/OpenD2K/opend2k/releases/tag/v0.0.6-test3",
-        "notes": "**Test build, not a release.** A preview of 0.0.6, mainly for the new languages and their voices. Expect rough edges; settings and saves may change before 0.0.6. **macOS (universal) and Windows x64** (unzip and start OpenD2K.exe). As always, you need your own copy of the original Dune 2000 data (see the README).\n\n## What's new since test 2\n\n### Chinese voices (zhouyq, #72: please check)\n- **The Emperor campaign speaks Chinese**: announcer, troop replies and the territory-map announcements (OpenD2K's own generated voices).\n- `OpenD2K-zh-ai-voices-pack-0.0.6.zip`: optional Chinese AI voices for all 250 lines of the original speech. Unzip and rename the folder `zh-ai-voices` to `zh-ai` inside `Voices/` in the settings folder (Options → Open data folder), so `Voices/zh-ai/GAMESFX/*.AUD` exists, then pick 简体中文.\n- `OpenD2K-zh-voices-review1.zip`: the lines to check as WAV (Chinese audio only) with a table.\n\n### Ukrainian AI voices (nitogel, #70)\n- `OpenD2K-uk-ai-voices-pack-0.0.6.zip`: nitogel's set for all 250 lines of the original speech, CC BY-NC-SA 4.0. Same install as above with `uk-ai`.\n\n### Emperor campaign\n- The territory map only grows violet (no House takes back the Emperor's regions or appears out of nowhere); after the last mission a final map turns all of Arrakis violet before the credits.\n- New map announcements in English, Russian, Ukrainian, German, French, Spanish and Chinese.\n\n### Fixes\n- Carryalls (and other air units) can no longer be selected with a box.\n- Ukrainian: the Emperor's announcer and the Sardaukar spoke English.\n\nEverything from test 2 is included (Ukrainian and Chinese languages, Graphics: Original with Cyrillic and Chinese text, Your house, ...). Please report in #70 / #72 or as an issue. Thank you!",
-        "assets": [
-          {
-            "name": "OpenD2K-0.0.6-test3-macos-universal.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test3/OpenD2K-0.0.6-test3-macos-universal.zip",
-            "size": 96782236
-          },
-          {
-            "name": "OpenD2K-0.0.6-test3-macos-universal.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test3/OpenD2K-0.0.6-test3-macos-universal.zip.sha256",
-            "size": 106
-          },
-          {
-            "name": "OpenD2K-0.0.6-test3-windows-x64.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test3/OpenD2K-0.0.6-test3-windows-x64.zip",
-            "size": 91039295
-          },
-          {
-            "name": "OpenD2K-0.0.6-test3-windows-x64.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test3/OpenD2K-0.0.6-test3-windows-x64.zip.sha256",
-            "size": 102
-          },
-          {
-            "name": "OpenD2K-uk-ai-voices-pack-0.0.6.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test3/OpenD2K-uk-ai-voices-pack-0.0.6.zip",
-            "size": 3865290
-          },
-          {
-            "name": "OpenD2K-zh-ai-voices-pack-0.0.6.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test3/OpenD2K-zh-ai-voices-pack-0.0.6.zip",
-            "size": 3538328
-          },
-          {
-            "name": "OpenD2K-zh-voices-review1.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test3/OpenD2K-zh-voices-review1.zip",
-            "size": 7166089
-          },
-          {
-            "name": "SHA256SUMS-voices.txt",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test3/SHA256SUMS-voices.txt",
-            "size": 300
           }
         ]
       }
