@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:59:18Z",
+  "updatedAt": "2026-12-23T13:46:44Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -1975,7 +1975,7 @@
         "name": "Spirited Drive 0.19.0",
         "date": "2026-12-22T22:05:59Z",
         "page": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.19.0",
-        "notes": "**Spirited Drive** 0.19.0 brings wide-screen dashboards for nine cars, a time-trial ghost in Restomod and every controller setting for any device.\r\n\r\n<p>\r\n<img height=\"621\" alt=\"wide diablo\" src=\"https://github.com/user-attachments/assets/59031daa-8347-4fe6-b66d-008aae2588c9\" />\r\n<img  height=\"620\" alt=\"wide viper\" src=\"https://github.com/user-attachments/assets/b0cd9b9b-f7a9-49a7-a7e6-0ee5c44b8754\" />\r\n</p>\r\n\r\n## Install\r\n\r\nDownload the file for your system below:\r\n\r\n| System | File |\r\n|---|---|\r\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.19.0-macos.dmg` |\r\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.19.0-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\r\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.19.0-linux-amd64.deb` |\r\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.19.0-linux-x86_64.AppImage` |\r\n\r\nOn the first start, Spirited Drive Manager asks for your CD (a folder with its files, or an ISO image of your own disc) and where to keep your data. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\r\n\r\n**Updating?** Install the new version over the old one; your profile, settings and records are kept, in the same folder as before. With the Windows zip, delete the old folder first: don't unzip over it.\r\n\r\n## New in 0.19.0\r\n\r\n- **Wide-screen dashboards.** On screens wider than 4:3, Restored and Restomod now draw the in-car dash out to the sides with new art for nine cars, instead of stretching the original. The wide dash zooms with the field of view.\r\n- **Time-trial ghost.** In Restomod, your best lap of each track drives along with you as a see-through checkered car. Press G to hide or show it.\r\n- **Every tuning row for any device.** Controls Setup, Controller, Tuning now shows every row whatever the device is: a gamepad can set Wheel rotation and the wheel's force rows, and a wheel base the pad's rows. Wheel rotation under 360 degrees now also works on a stick or pad, for a quicker full steer.\r\n- **Device type.** A new row under Controller, between Device and Test: Auto (what the device says it is), Wheel or Gamepad. Use it when a wheel is read as something else, for example a wheel base in a console (PS4 or PS5) compatibility mode: set it to Wheel and the wheel's rows and menu buttons appear. Refs #549.\r\n- A Fanatec base in a PlayStation compatibility mode is now recognised as a wheel.\r\n\r\n## Always in the workshop\r\n\r\nRestomod's car shine and colours and its track lighting are being tuned track by track and car by car. Expect some reflections in the wrong place, paint that does not take its colour, and tunnels or shadows that look off. The engine is solid; this is art and tuning, and it gets better with every update. Stock '96 and Restored '96 are not affected.\r\n\r\n## Known issues\r\n\r\n- The Windows app is not signed: Windows asks you to allow it the first time (see Install).\r\n- **Wheels:** the new force feedback was tuned on a few wheels, so how it feels will differ from one wheel to another. If yours feels wrong, tell us the model and what it does, with `spirited-drive.log`.\r\n- **Network races** work in all three modes, on macOS, Windows and Linux, over your local network (LAN) and over the internet. They are **very beta**: expect problems and let us know what you find. Use the same version on every computer. There is no server to find games: the host sends an invitation. Internet races are encrypted; LAN races are not. [How to play](https://github.com/BytesNRust/spirited-drive/blob/main/docs/online.md).\r\n- Linux has been tried on Ubuntu, Linux Mint, Debian and Fedora, on X11 and Wayland. L...",
+        "notes": "**Spirited Drive** 0.19.0 brings wide-screen dashboards for nine cars, a time-trial ghost in Restomod and every controller setting for any device.\r\n\r\n<p>\r\n<img width=\"49%\" alt=\"wide diablo\" src=\"https://github.com/user-attachments/assets/59031daa-8347-4fe6-b66d-008aae2588c9\" />\r\n<img width=\"49%\" alt=\"wide viper\" src=\"https://github.com/user-attachments/assets/b0cd9b9b-f7a9-49a7-a7e6-0ee5c44b8754\" />\r\n</p>\r\n## Install\r\n\r\nDownload the file for your system below:\r\n\r\n| System | File |\r\n|---|---|\r\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.19.0-macos.dmg` |\r\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.19.0-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\r\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.19.0-linux-amd64.deb` |\r\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.19.0-linux-x86_64.AppImage` |\r\n\r\nOn the first start, Spirited Drive Manager asks for your CD (a folder with its files, or an ISO image of your own disc) and where to keep your data. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\r\n\r\n**Updating?** Install the new version over the old one; your profile, settings and records are kept, in the same folder as before. With the Windows zip, delete the old folder first: don't unzip over it.\r\n\r\n## New in 0.19.0\r\n\r\n- **Wide-screen dashboards.** On screens wider than 4:3, Restored and Restomod now draw the in-car dash out to the sides with new art for nine cars, instead of stretching the original. The wide dash zooms with the field of view.\r\n- **Time-trial ghost.** In Restomod, your best lap of each track drives along with you as a see-through checkered car. Press G to hide or show it.\r\n- **Every tuning row for any device.** Controls Setup, Controller, Tuning now shows every row whatever the device is: a gamepad can set Wheel rotation and the wheel's force rows, and a wheel base the pad's rows. Wheel rotation under 360 degrees now also works on a stick or pad, for a quicker full steer.\r\n- **Device type.** A new row under Controller, between Device and Test: Auto (what the device says it is), Wheel or Gamepad. Use it when a wheel is read as something else, for example a wheel base in a console (PS4 or PS5) compatibility mode: set it to Wheel and the wheel's rows and menu buttons appear. Refs #549.\r\n- A Fanatec base in a PlayStation compatibility mode is now recognised as a wheel.\r\n\r\n## Always in the workshop\r\n\r\nRestomod's car shine and colours and its track lighting are being tuned track by track and car by car. Expect some reflections in the wrong place, paint that does not take its colour, and tunnels or shadows that look off. The engine is solid; this is art and tuning, and it gets better with every update. Stock '96 and Restored '96 are not affected.\r\n\r\n## Known issues\r\n\r\n- The Windows app is not signed: Windows asks you to allow it the first time (see Install).\r\n- **Wheels:** the new force feedback was tuned on a few wheels, so how it feels will differ from one wheel to another. If yours feels wrong, tell us the model and what it does, with `spirited-drive.log`.\r\n- **Network races** work in all three modes, on macOS, Windows and Linux, over your local network (LAN) and over the internet. They are **very beta**: expect problems and let us know what you find. Use the same version on every computer. There is no server to find games: the host sends an invitation. Internet races are encrypted; LAN races are not. [How to play](https://github.com/BytesNRust/spirited-drive/blob/main/docs/online.md).\r\n- Linux has been tried on Ubuntu, Linux Mint, Debian and Fedora, on X11 and Wayland. Let us...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -10162,81 +10162,160 @@
     ],
     "fthomys/resettlered4": [
       {
-        "tag": "nightly",
-        "name": "ReSettlered IV nightly",
-        "date": "2026-12-20T14:26:54Z",
-        "page": "https://github.com/fthomys/ReSettlered4/releases/tag/nightly",
-        "notes": "The newest build of main, nightly-20261220-e32c027, made by the CI for every push.\nIt may break things that worked; the releases are the tested versions.\n\n<!-- resettlered-build sha=e32c027 time=1797776422 version=nightly-20261220-e32c027 -->",
+        "tag": "v1.2.6",
+        "name": "ReSettlered IV v1.2.6",
+        "date": "2026-12-23T12:26:54Z",
+        "page": "https://github.com/fthomys/ReSettlered4/releases/tag/v1.2.6",
+        "notes": "## Changelog\n\n- On Android a button at the top right of the map sets the game speed while you play: a tap steps through 1x, 1.5x and 2x, as the number pad's 1, 2 and 3 do on a PC. Hold it and let go to jump a minute ahead, like F12 ([#19](https://github.com/fthomys/ReSettlered4/issues/19)). The button is not shown in the menus, and **Speed button** under Patches turns it off.\n- **Join Discord** in the launcher opens an invite to the server's general channel.\n- Each release is announced on the Discord server. Only those who asked for release pings get one.\n\nEarlier versions: [CHANGELOG.md](https://github.com/fthomys/ReSettlered4/blob/v1.2.6/CHANGELOG.md).\n\n## Install\n\nReSettlered IV plays The Settlers IV Gold Edition as a native program. The game is not included: you need your own copy, the Gold Edition from GOG.\n\n- Windows: the setup (`-setup.exe`) installs for your user; the zip runs from any folder. The program is not signed: if SmartScreen stops it, choose \"More info\", then \"Run anyway\".\n- Linux: take `-linux-x86_64` on a PC, `-linux-aarch64` on an ARM machine. Make the `.AppImage` executable (`chmod +x`) and start it, or unpack the `.tar.gz` and start `resettlered4` in it.\n- macOS 11 or newer: open the `-macos-arm64.dmg` (Apple Silicon) or the `-macos-x86_64.dmg` (Intel) and drag ReSettlered4.app into Applications. The app is not signed: open it once, then allow it under System Settings, Privacy & Security (\"Open Anyway\"). The macOS zip is the portable download for RecompLauncher.\n- Android 10 or newer (experimental): install `-android-arm64.apk` on a phone or tablet with a 64-bit ARM chip, `-android-x86_64.apk` on an x86_64 device, and allow your browser or file manager to install apps when Android asks.\n\nThe first start asks for the folder the game is installed in. Saved games, settings and the log go to the data folder (`%APPDATA%\\ReSettlered4`, `~/.local/share/ReSettlered4`, `~/Library/Application Support/ReSettlered4`; on Android the folder you choose, `Documents/ReSettlered4` by default).\n\n**Full Changelog**: https://github.com/fthomys/ReSettlered4/compare/v1.2.5...v1.2.6\n\n<!-- resettlered-build sha=502b767 time=1798028407 version=v1.2.6 -->",
         "assets": [
           {
-            "name": "ReSettlered4-nightly-20261220-e32c027-android-arm64.apk",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261220-e32c027-android-arm64.apk",
-            "size": 71441329
+            "name": "ReSettlered4-v1.2.6-android-arm64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-android-arm64.apk",
+            "size": 71444912
           },
           {
-            "name": "ReSettlered4-nightly-20261220-e32c027-android-x86_64.apk",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261220-e32c027-android-x86_64.apk",
-            "size": 73512847
+            "name": "ReSettlered4-v1.2.6-android-x86_64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-android-x86_64.apk",
+            "size": 73516662
           },
           {
-            "name": "ReSettlered4-nightly-20261220-e32c027-linux-aarch64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261220-e32c027-linux-aarch64.AppImage",
-            "size": 19393032
+            "name": "ReSettlered4-v1.2.6-linux-aarch64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-linux-aarch64.AppImage",
+            "size": 19397128
           },
           {
-            "name": "ReSettlered4-nightly-20261220-e32c027-linux-aarch64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261220-e32c027-linux-aarch64.tar.gz",
-            "size": 20193956
+            "name": "ReSettlered4-v1.2.6-linux-aarch64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-linux-aarch64.tar.gz",
+            "size": 20194978
           },
           {
-            "name": "ReSettlered4-nightly-20261220-e32c027-linux-x86_64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261220-e32c027-linux-x86_64.AppImage",
+            "name": "ReSettlered4-v1.2.6-linux-x86_64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-linux-x86_64.AppImage",
             "size": 21920248
           },
           {
-            "name": "ReSettlered4-nightly-20261220-e32c027-linux-x86_64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261220-e32c027-linux-x86_64.tar.gz",
-            "size": 22639417
+            "name": "ReSettlered4-v1.2.6-linux-x86_64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-linux-x86_64.tar.gz",
+            "size": 22642363
           },
           {
-            "name": "ReSettlered4-nightly-20261220-e32c027-macos-arm64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261220-e32c027-macos-arm64.dmg",
-            "size": 101760141
+            "name": "ReSettlered4-v1.2.6-macos-arm64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-macos-arm64.dmg",
+            "size": 101762888
           },
           {
-            "name": "ReSettlered4-nightly-20261220-e32c027-macos-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261220-e32c027-macos-arm64.zip",
-            "size": 92166726
+            "name": "ReSettlered4-v1.2.6-macos-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-macos-arm64.zip",
+            "size": 92168369
           },
           {
-            "name": "ReSettlered4-nightly-20261220-e32c027-macos-x86_64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261220-e32c027-macos-x86_64.dmg",
-            "size": 80257315
+            "name": "ReSettlered4-v1.2.6-macos-x86_64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-macos-x86_64.dmg",
+            "size": 79713266
           },
           {
-            "name": "ReSettlered4-nightly-20261220-e32c027-macos-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261220-e32c027-macos-x86_64.zip",
-            "size": 70625575
+            "name": "ReSettlered4-v1.2.6-macos-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-macos-x86_64.zip",
+            "size": 70627049
           },
           {
-            "name": "ReSettlered4-nightly-20261220-e32c027-windows-arm64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261220-e32c027-windows-arm64-setup.exe",
-            "size": 50568696
+            "name": "ReSettlered4-v1.2.6-windows-arm64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-windows-arm64-setup.exe",
+            "size": 50554320
           },
           {
-            "name": "ReSettlered4-nightly-20261220-e32c027-windows-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261220-e32c027-windows-arm64.zip",
-            "size": 76313056
+            "name": "ReSettlered4-v1.2.6-windows-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-windows-arm64.zip",
+            "size": 76314926
           },
           {
-            "name": "ReSettlered4-nightly-20261220-e32c027-windows-x86_64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261220-e32c027-windows-x86_64-setup.exe",
-            "size": 22710712
+            "name": "ReSettlered4-v1.2.6-windows-x86_64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-windows-x86_64-setup.exe",
+            "size": 22701139
           },
           {
-            "name": "ReSettlered4-nightly-20261220-e32c027-windows-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261220-e32c027-windows-x86_64.zip",
-            "size": 30486773
+            "name": "ReSettlered4-v1.2.6-windows-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-windows-x86_64.zip",
+            "size": 30488541
+          }
+        ]
+      },
+      {
+        "tag": "nightly",
+        "name": "ReSettlered IV nightly",
+        "date": "2026-12-23T12:27:17Z",
+        "page": "https://github.com/fthomys/ReSettlered4/releases/tag/nightly",
+        "notes": "The newest build of main, nightly-20261223-502b767, made by the CI for every push.\nIt may break things that worked; the releases are the tested versions.\n\n<!-- resettlered-build sha=502b767 time=1798028407 version=nightly-20261223-502b767 -->",
+        "assets": [
+          {
+            "name": "ReSettlered4-nightly-20261223-502b767-android-arm64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-android-arm64.apk",
+            "size": 71445064
+          },
+          {
+            "name": "ReSettlered4-nightly-20261223-502b767-android-x86_64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-android-x86_64.apk",
+            "size": 73516690
+          },
+          {
+            "name": "ReSettlered4-nightly-20261223-502b767-linux-aarch64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-linux-aarch64.AppImage",
+            "size": 19397128
+          },
+          {
+            "name": "ReSettlered4-nightly-20261223-502b767-linux-aarch64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-linux-aarch64.tar.gz",
+            "size": 20195506
+          },
+          {
+            "name": "ReSettlered4-nightly-20261223-502b767-linux-x86_64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-linux-x86_64.AppImage",
+            "size": 21920248
+          },
+          {
+            "name": "ReSettlered4-nightly-20261223-502b767-linux-x86_64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-linux-x86_64.tar.gz",
+            "size": 22642398
+          },
+          {
+            "name": "ReSettlered4-nightly-20261223-502b767-macos-arm64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-macos-arm64.dmg",
+            "size": 102828315
+          },
+          {
+            "name": "ReSettlered4-nightly-20261223-502b767-macos-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-macos-arm64.zip",
+            "size": 92168439
+          },
+          {
+            "name": "ReSettlered4-nightly-20261223-502b767-macos-x86_64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-macos-x86_64.dmg",
+            "size": 79700430
+          },
+          {
+            "name": "ReSettlered4-nightly-20261223-502b767-macos-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-macos-x86_64.zip",
+            "size": 70627077
+          },
+          {
+            "name": "ReSettlered4-nightly-20261223-502b767-windows-arm64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-windows-arm64-setup.exe",
+            "size": 50558083
+          },
+          {
+            "name": "ReSettlered4-nightly-20261223-502b767-windows-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-windows-arm64.zip",
+            "size": 76314958
+          },
+          {
+            "name": "ReSettlered4-nightly-20261223-502b767-windows-x86_64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-windows-x86_64-setup.exe",
+            "size": 22711734
+          },
+          {
+            "name": "ReSettlered4-nightly-20261223-502b767-windows-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-windows-x86_64.zip",
+            "size": 30488205
           }
         ]
       },
@@ -10553,85 +10632,6 @@
             "name": "ReSettlered4-v1.2.2-windows-x86_64.zip",
             "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.2/ReSettlered4-v1.2.2-windows-x86_64.zip",
             "size": 30484300
-          }
-        ]
-      },
-      {
-        "tag": "v1.2.1",
-        "name": "ReSettlered IV v1.2.1",
-        "date": "2026-12-15T14:52:04Z",
-        "page": "https://github.com/fthomys/ReSettlered4/releases/tag/v1.2.1",
-        "notes": "## Changelog\n\n- The mouse wheel zooms as in the original game again: five of the game's own small steps a notch, around its own zoom point. The six fixed zoom levels are gone.\n- On Android a pinch zooms without steps, following your fingers. **Fine wheel zoom** on the Patches page takes the place of **Zoom in steps**; switched off, a pinch zooms a notch at a time.\n- The line at the bottom of the game's main menu and the launcher shows the version and the date and time it was built, in UTC.\n- `resettlered4.log` names your system, the game folder, every patch with its state, the graphics card, the sound device and the screen, and every line says how many seconds after the start it was written. Started from a terminal, the launcher also shows the game's lines.\n\nEarlier versions: [CHANGELOG.md](https://github.com/fthomys/ReSettlered4/blob/v1.2.1/CHANGELOG.md).\n\n## Install\n\nReSettlered IV plays The Settlers IV Gold Edition as a native program. The game is not included: you need your own copy, the Gold Edition from GOG.\n\n- Windows: the setup (`-setup.exe`) installs for your user; the zip runs from any folder. The program is not signed: if SmartScreen stops it, choose \"More info\", then \"Run anyway\".\n- Linux: take `-linux-x86_64` on a PC, `-linux-aarch64` on an ARM machine. Make the `.AppImage` executable (`chmod +x`) and start it, or unpack the `.tar.gz` and start `resettlered4` in it.\n- macOS 11 or newer: open the `-macos-arm64.dmg` (Apple Silicon) or the `-macos-x86_64.dmg` (Intel) and drag ReSettlered4.app into Applications. The app is not signed: open it once, then allow it under System Settings, Privacy & Security (\"Open Anyway\"). The macOS zip is the portable download for RecompLauncher.\n- Android 10 or newer (experimental): install `-android-arm64.apk` on a phone or tablet with a 64-bit ARM chip, `-android-x86_64.apk` on an x86_64 device, and allow your browser or file manager to install apps when Android asks.\n\nThe first start asks for the folder the game is installed in. Saved games, settings and the log go to the data folder (`%APPDATA%\\ReSettlered4`, `~/.local/share/ReSettlered4`, `~/Library/Application Support/ReSettlered4`; on Android the folder you choose, `Documents/ReSettlered4` by default).\n\n**Full Changelog**: https://github.com/fthomys/ReSettlered4/compare/v1.2.0...v1.2.1\n\n<!-- resettlered-build sha=15f1aa2 time=1797345934 version=v1.2.1 -->",
-        "assets": [
-          {
-            "name": "ReSettlered4-v1.2.1-android-arm64.apk",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.1/ReSettlered4-v1.2.1-android-arm64.apk",
-            "size": 71428008
-          },
-          {
-            "name": "ReSettlered4-v1.2.1-android-x86_64.apk",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.1/ReSettlered4-v1.2.1-android-x86_64.apk",
-            "size": 73498409
-          },
-          {
-            "name": "ReSettlered4-v1.2.1-linux-aarch64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.1/ReSettlered4-v1.2.1-linux-aarch64.AppImage",
-            "size": 19380744
-          },
-          {
-            "name": "ReSettlered4-v1.2.1-linux-aarch64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.1/ReSettlered4-v1.2.1-linux-aarch64.tar.gz",
-            "size": 20183167
-          },
-          {
-            "name": "ReSettlered4-v1.2.1-linux-x86_64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.1/ReSettlered4-v1.2.1-linux-x86_64.AppImage",
-            "size": 21907960
-          },
-          {
-            "name": "ReSettlered4-v1.2.1-linux-x86_64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.1/ReSettlered4-v1.2.1-linux-x86_64.tar.gz",
-            "size": 22625573
-          },
-          {
-            "name": "ReSettlered4-v1.2.1-macos-arm64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.1/ReSettlered4-v1.2.1-macos-arm64.dmg",
-            "size": 101432729
-          },
-          {
-            "name": "ReSettlered4-v1.2.1-macos-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.1/ReSettlered4-v1.2.1-macos-arm64.zip",
-            "size": 92153823
-          },
-          {
-            "name": "ReSettlered4-v1.2.1-macos-x86_64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.1/ReSettlered4-v1.2.1-macos-x86_64.dmg",
-            "size": 79667096
-          },
-          {
-            "name": "ReSettlered4-v1.2.1-macos-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.1/ReSettlered4-v1.2.1-macos-x86_64.zip",
-            "size": 70614149
-          },
-          {
-            "name": "ReSettlered4-v1.2.1-windows-arm64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.1/ReSettlered4-v1.2.1-windows-arm64-setup.exe",
-            "size": 50536389
-          },
-          {
-            "name": "ReSettlered4-v1.2.1-windows-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.1/ReSettlered4-v1.2.1-windows-arm64.zip",
-            "size": 76303804
-          },
-          {
-            "name": "ReSettlered4-v1.2.1-windows-x86_64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.1/ReSettlered4-v1.2.1-windows-x86_64-setup.exe",
-            "size": 22700903
-          },
-          {
-            "name": "ReSettlered4-v1.2.1-windows-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.1/ReSettlered4-v1.2.1-windows-x86_64.zip",
-            "size": 30472278
           }
         ]
       }
@@ -13338,36 +13338,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-23-b2ba6dc53595155bfdb1b351ad1bce18e5e04b31",
-        "name": "Pre-release-GR2port-2026-12-23-b2ba6dc53",
-        "date": "2026-12-23T02:53:30Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-23-b2ba6dc53595155bfdb1b351ad1bce18e5e04b31",
-        "notes": "Commit: [b2ba6dc53595155bfdb1b351ad1bce18e5e04b31](https://github.com/junminlee2004/GR2port/commit/b2ba6dc53595155bfdb1b351ad1bce18e5e04b31)",
+        "tag": "Pre-release-GR2port-2026-12-23-92b617a4c88c5d963d0b46365da1b499d611a7a1",
+        "name": "Pre-release-GR2port-2026-12-23-92b617a4c",
+        "date": "2026-12-23T13:11:09Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-23-92b617a4c88c5d963d0b46365da1b499d611a7a1",
+        "notes": "Commit: [92b617a4c88c5d963d0b46365da1b499d611a7a1](https://github.com/junminlee2004/GR2port/commit/92b617a4c88c5d963d0b46365da1b499d611a7a1)",
         "assets": [
           {
-            "name": "GR2port.build.b2ba6dc5.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-b2ba6dc53595155bfdb1b351ad1bce18e5e04b31/GR2port.build.b2ba6dc5.Android.zip",
-            "size": 106404612
+            "name": "GR2port.build.92b617a4.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-92b617a4c88c5d963d0b46365da1b499d611a7a1/GR2port.build.92b617a4.Android.zip",
+            "size": 106407664
           },
           {
-            "name": "GR2port.build.b2ba6dc5.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-b2ba6dc53595155bfdb1b351ad1bce18e5e04b31/GR2port.build.b2ba6dc5.Linux.ARM64.zip",
-            "size": 70376748
+            "name": "GR2port.build.92b617a4.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-92b617a4c88c5d963d0b46365da1b499d611a7a1/GR2port.build.92b617a4.Linux.ARM64.zip",
+            "size": 70308939
           },
           {
-            "name": "GR2port.build.b2ba6dc5.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-b2ba6dc53595155bfdb1b351ad1bce18e5e04b31/GR2port.build.b2ba6dc5.Linux.zip",
-            "size": 101894806
+            "name": "GR2port.build.92b617a4.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-92b617a4c88c5d963d0b46365da1b499d611a7a1/GR2port.build.92b617a4.Linux.zip",
+            "size": 101893465
           },
           {
-            "name": "GR2port.build.b2ba6dc5.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-b2ba6dc53595155bfdb1b351ad1bce18e5e04b31/GR2port.build.b2ba6dc5.macOS.zip",
-            "size": 75004607
+            "name": "GR2port.build.92b617a4.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-92b617a4c88c5d963d0b46365da1b499d611a7a1/GR2port.build.92b617a4.macOS.zip",
+            "size": 74970117
           },
           {
-            "name": "GR2port.build.b2ba6dc5.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-b2ba6dc53595155bfdb1b351ad1bce18e5e04b31/GR2port.build.b2ba6dc5.Windows.zip",
-            "size": 141465593
+            "name": "GR2port.build.92b617a4.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-92b617a4c88c5d963d0b46365da1b499d611a7a1/GR2port.build.92b617a4.Windows.zip",
+            "size": 141434156
           }
         ]
       },
@@ -15336,27 +15336,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **ae1d98a562777cc66b9f6f5cba7f376b50776fef** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
+        "notes": "**Unreleased** – **03d61537463107e9d137543e0c73cf8b15686516** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
         "assets": [
           {
-            "name": "TRX-1.12-307-gae1d98a-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-307-gae1d98a-Windows.zip",
-            "size": 88024785
+            "name": "TRX-1.12-309-g03d6153-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-309-g03d6153-TombEditor.zip",
+            "size": 80835175
           },
           {
-            "name": "TRX-1.12-307-gae1d98a-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-307-gae1d98a-Linux.zip",
-            "size": 67144239
+            "name": "TRX-1.12-309-g03d6153-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-309-g03d6153-Windows_32-bit.zip",
+            "size": 82739039
           },
           {
-            "name": "TRX-1.12-307-gae1d98a-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-307-gae1d98a-Windows_32-bit.zip",
-            "size": 82738723
+            "name": "TRX-1.12-309-g03d6153-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-309-g03d6153-Windows.zip",
+            "size": 88025101
           },
           {
-            "name": "TRX-1.12-307-gae1d98a-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-307-gae1d98a-TombEditor.zip",
-            "size": 80835556
+            "name": "TRX-1.12-309-g03d6153-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-309-g03d6153-Linux.zip",
+            "size": 67144595
           }
         ]
       },
@@ -17504,6 +17504,25 @@
     ],
     "misteralex95/xrecomp": [
       {
+        "tag": "xrecomp-latest",
+        "name": "XRecomp, latest main (e41e65e6)",
+        "date": "2026-12-23T12:16:05Z",
+        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
+        "notes": "XRecomp for Android built by CI from main at e41e65e6: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-e41e65e6.apk on the device, or adb install -r xrecomp-e41e65e6.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "assets": [
+          {
+            "name": "ffmpeg-7.0.2.tar.xz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/ffmpeg-7.0.2.tar.xz",
+            "size": 10795332
+          },
+          {
+            "name": "xrecomp-e41e65e6.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-e41e65e6.apk",
+            "size": 63504651
+          }
+        ]
+      },
+      {
         "tag": "xrecomp-v0.19.10",
         "name": "XRecomp v0.19.10",
         "date": "2026-12-17T18:19:50Z",
@@ -17569,25 +17588,6 @@
             "name": "xrecomp-v0.19.10.apk.sha256",
             "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.10/xrecomp-v0.19.10.apk.sha256",
             "size": 87
-          }
-        ]
-      },
-      {
-        "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (0a364495)",
-        "date": "2026-12-17T18:17:34Z",
-        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at 0a364495: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-0a364495.apk on the device, or adb install -r xrecomp-0a364495.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
-        "assets": [
-          {
-            "name": "ffmpeg-7.0.2.tar.xz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/ffmpeg-7.0.2.tar.xz",
-            "size": 10795332
-          },
-          {
-            "name": "xrecomp-0a364495.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-0a364495.apk",
-            "size": 63502799
           }
         ]
       },
@@ -19158,60 +19158,55 @@
       },
       {
         "tag": "devel-build",
-        "name": "Development build (main @ 441954b, 2026-12-20)",
-        "date": "2026-12-20T08:35:20Z",
+        "name": "Development build (main @ c6f863c, 2026-12-23)",
+        "date": "2026-12-23T09:12:07Z",
         "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/devel-build",
-        "notes": "**Development build of main @ 441954b: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(441954b) when you report a problem. The latest release is on the Releases page.\n\n## Changelog\n\nSettings → Mods can create an empty mod from a dialog for name, author, version, and description, reopen that dialog from **Edit Mod Metadata**, add stock levels inside it, and show an English name for every stock level.\n**Edit mod** starts off and hides **Edit**, **Open**, **Reload**, and **Hot reload level on change**.\nCheck **Edit mod** to show those controls.\nOn desktop, **Edit** opens that copy in Pyamoto.\n**Open** starts that course the same way `--open` does.\n**Hot reload level on change** starts off.\nWhen it is on, a change waits until the file stops changing, then reloads the live course in place and skips the world-map transition.\nTerrain, background items, tilesets, and actors update in that reload.\nA moved enemy stays on the platform you placed it on.\n**Reload** leaves that course and enters the pack again.\nOn a desktop with display scaling, the window draws at the screen pixel size, so the picture and Settings stay sharp.\nThe TV window starts at the same size each time, including when Internal resolution changes.\n\n### New\n\n- **Invincible cheat.**\n  **Settings → Cheats** has **Invincible**.\n  Mario takes no damage and pits do not kill him.\n  He keeps normal movement and collision.\n  There is no star music and no rainbow.\n  That is still **Super Star**.\n\n- **New mod.**\n  **Settings → Mods** has **New mod**.\n  A dialog asks for **Name**, **Author**, **Version**, and **Description**.\n  **Create** writes an empty content mod with those values and turns it on.\n  **Edit Mod Metadata** on that mod reopens the same dialog with the current values.\n  **Save** updates the name, author, version, and description.\n  The mod folder stays the same.\n  **Add level** inside that mod copies a stock level from your game files.\n  The expanded row lists every level in that mod, with the English name beside the pack token.\n  **Edit mod** starts off.\n  While it is off, **Edit**, **Open**, **Reload**, and **Hot reload level on change** stay hidden.\n  Check **Edit mod** to show those controls.\n  On desktop, **Edit** opens that copied level in Pyamoto.\n  **Open** starts that course the same way `--open` does.\n  **Hot reload level on change** sits under **Edit mod** and starts off.\n  Turn it on to reload the live course when that pack changes.\n  The game waits until the file stops changing.\n  The reload stays in place.\n  The world-map transition does not play.\n  **Reload** leaves the live course, plays the world-map transition, and enters that pack again.\n\n### Changed\n\n- **Mods tab.**\n  The Mods tab lists **Level files**, **Game files**, or **Graphics pack**.\n  A content pack turns on without a restart.\n  A graphics pack still asks you to restart.\n\n### Fixed\n\n- **Level hot reload.**\n  A Mods tab reload of the live course left to the world map and entered the course again.\n  Repeated saves did that until the file settled.\n  The course now stays on screen while the new level bytes load.\n  A Goomba or other ground enemy that you move onto a platform stayed on the ground under that platform.\n  The enemy now stands on the platform after **Open** and after a hot reload.\n  Terrain, background items, and tileset pictures stayed as they were after that in-place reload.\n  Those parts of the course now update with the rest of the level.\n\n- **Soft picture and Settings on a scaled display.**\n  On a desktop with display scaling, the window drew at the smaller logical size and the desktop stretched it.\n  The picture and Settings text looked soft.\n  The window now draws at the display pixel size.\n\n- **Startup window size.**\n  The TV window could start at a different size from one launch to the next.\n  The window could open on another display and shrink to fit that display....",
+        "notes": "**Development build of main @ c6f863c: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(c6f863c) when you report a problem. The latest release is on the Releases page.\n\n## Changelog\n\nSee CHANGELOG.md.",
         "assets": [
           {
-            "name": "NSMBU-v0.16.1-devel.441954bf-android-arm64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-android-arm64.apk",
-            "size": 138599730
+            "name": "NSMBU-v0.17.0-devel.c6f863cb-android-arm64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-android-arm64.apk",
+            "size": 138530390
           },
           {
-            "name": "NSMBU-v0.16.1-devel.441954bf-android-x86_64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-android-x86_64.apk",
-            "size": 141581511
+            "name": "NSMBU-v0.17.0-devel.c6f863cb-android-x86_64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-android-x86_64.apk",
+            "size": 141510323
           },
           {
-            "name": "NSMBU-v0.16.1-devel.441954bf-linux-aarch64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-linux-aarch64.AppImage",
-            "size": 36268552
+            "name": "NSMBU-v0.17.0-devel.c6f863cb-linux-aarch64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-linux-aarch64.AppImage",
+            "size": 35711496
           },
           {
-            "name": "NSMBU-v0.16.1-devel.441954bf-linux-aarch64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-linux-aarch64.zip",
-            "size": 48143106
+            "name": "NSMBU-v0.17.0-devel.c6f863cb-linux-aarch64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-linux-aarch64.zip",
+            "size": 47399030
           },
           {
-            "name": "NSMBU-v0.16.1-devel.441954bf-linux-x86_64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-linux-x86_64.AppImage",
-            "size": 36329976
+            "name": "NSMBU-v0.17.0-devel.c6f863cb-linux-x86_64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-linux-x86_64.AppImage",
+            "size": 35789304
           },
           {
-            "name": "NSMBU-v0.16.1-devel.441954bf-linux-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-linux-x86_64.zip",
-            "size": 47890376
+            "name": "NSMBU-v0.17.0-devel.c6f863cb-linux-x86_64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-linux-x86_64.zip",
+            "size": 47168006
           },
           {
-            "name": "NSMBU-v0.16.1-devel.441954bf-macos-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-macos-arm64.zip",
-            "size": 5949127
+            "name": "NSMBU-v0.17.0-devel.c6f863cb-windows-arm64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-windows-arm64.zip",
+            "size": 21804836
           },
           {
-            "name": "NSMBU-v0.16.1-devel.441954bf-windows-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-windows-arm64.zip",
-            "size": 21878617
-          },
-          {
-            "name": "NSMBU-v0.16.1-devel.441954bf-windows-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.16.1-devel.441954bf-windows-x86_64.zip",
-            "size": 23238613
+            "name": "NSMBU-v0.17.0-devel.c6f863cb-windows-x86_64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-windows-x86_64.zip",
+            "size": 23161571
           },
           {
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/SHA256SUMS.txt",
-            "size": 1025
+            "size": 914
           }
         ]
       },
@@ -19408,6 +19403,85 @@
       }
     ],
     "open-annihilation/open-annihilation": [
+      {
+        "tag": "v0.9.10",
+        "name": "Open Annihilation v0.9.10",
+        "date": "2026-12-23T12:37:26Z",
+        "page": "https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.10",
+        "notes": "Open Annihilation v0.9.10, an open-source engine for playing Total Annihilation on macOS, Windows, Linux, iPhone and iPad, and, experimentally, the Steam Deck, with the game data from your own copy of the game.\n\n**You need an installed copy of Total Annihilation with the 3.1 update** (for example the GOG edition), **or the free 1997 Total Annihilation demo** (see [Playing the demo](https://github.com/open-annihilation/open-annihilation#playing-the-demo)). No game data is included.\n\n## What's new in 0.9.10\n\n### Changed\n\n- **A computer player that falls behind keeps playing.** A brain, a computer player from the Library such as Warden, has a quarter of a second for each turn. Until now, one turn that ran longer, on a slower computer late in a large game, stopped the brain for the rest of the match, and the built-in computer player took its seat. Now a long turn may run up to ten times its time, and the brain makes the time up from its shorter turns after it. A brain that falls far behind skips turns until it has caught up. Only a brain that runs for 15 seconds without finishing a turn is stopped. The same holds for a turn that uses too many instructions. In a network game only the computer that runs the brain does this, so every player sees the same match.\n- **Brain Lab says when a brain is behind.** Every ten seconds of a match it notes in the console a brain that owes time or instructions, with how many of its turns were cut short or skipped since the last note. The brain's log names each turn cut short and where its script was.\n\n## Downloads\n\n| System | File | Notes |\n|---|---|---|\n| macOS 11 or later (Intel and Apple silicon) | `open-annihilation-v0.9.10-macos-universal.pkg` | Installs **Open Annihilation.app** in Applications. Signed with a Developer ID and notarized by Apple |\n| | `open-annihilation-v0.9.10-macos-universal.zip` | The same app in a zip |\n| Windows 64-bit | `open-annihilation-v0.9.10-windows-x64-setup.exe` | Installer; `open-annihilation-v0.9.10-windows-x64.zip` holds the same files |\n| Windows 32-bit, including XP SP3 | `open-annihilation-v0.9.10-windows-x86-setup.exe` | Installer, or the `.zip`. Needs a Pentium III, Athlon XP or newer |\n| Windows 11 on ARM | `open-annihilation-v0.9.10-windows-arm64-setup.exe` | Installer, or the `.zip` |\n| Windows 95, 98 or Me | `open-annihilation-v0.9.10-windows-95-setup.exe` | Installer, or the `.zip`. Needs a Pentium II or newer |\n| Linux x86-64 | `open-annihilation-v0.9.10-linux-x86_64.zip` | glibc 2.28 or later; an X11 or Wayland desktop |\n| Steam Deck (LCD and OLED) | `open-annihilation-v0.9.10-steam-deck.zip` | Experimental. The Linux x86-64 package with the Steam Input templates and library artwork |\n| Linux ARM64, including Raspberry Pi OS 64-bit | `open-annihilation-v0.9.10-linux-arm64.zip` | glibc 2.28 or later |\n| Linux 32-bit ARM (ARMv7), including Raspberry Pi OS 32-bit Bookworm | `open-annihilation-v0.9.10-linux-armhf.zip` | glibc 2.36 or later (Debian 12) |\n\nStart **Open Annihilation.app** on macOS, `open-annihilation.exe` on Windows or `open-annihilation` on Linux. On first start the setup asks for your language and your Total Annihilation folder or installer, and copies the game once.\n\nLicensed under the GNU GPL v3; bundled third-party libraries and fonts are listed in [ATTRIBUTIONS.md](https://github.com/open-annihilation/open-annihilation/blob/main/ATTRIBUTIONS.md). The Open Annihilation name, logo and icons are not covered by the GPL; see [COPYRIGHT](https://github.com/open-annihilation/open-annihilation/blob/main/COPYRIGHT).\n\n**SHA-256**\n\n```\nab09eaaf5eefa201522368343f2ca822d57dbebc3097a93a3d878f114add7785  open-annihilation-v0.9.10-macos-universal.zip\nbca535a7878a56b52b2229450c9eab708ba6fcc1dc8121f46b3a615e0a128824  open-annihilation-v0.9.10-macos-universal.pkg\ne93cac9ae32562a6b52bd561d2a7e5266f7edf4bd27bc58e2de10e4a3a1b6ed0  open-annihilation-v0.9.10-windows-x64.zip\na362919b163d5b058e7ac5cd69abc7aa91cb351af19741b60c8b44b46075ccb7  open-annihilati...",
+        "assets": [
+          {
+            "name": "open-annihilation-v0.9.10-linux-arm64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-linux-arm64.zip",
+            "size": 31306391
+          },
+          {
+            "name": "open-annihilation-v0.9.10-linux-armhf.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-linux-armhf.zip",
+            "size": 27699694
+          },
+          {
+            "name": "open-annihilation-v0.9.10-linux-x86_64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-linux-x86_64.zip",
+            "size": 32543200
+          },
+          {
+            "name": "open-annihilation-v0.9.10-macos-universal.pkg",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-macos-universal.pkg",
+            "size": 47470565
+          },
+          {
+            "name": "open-annihilation-v0.9.10-macos-universal.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-macos-universal.zip",
+            "size": 47628686
+          },
+          {
+            "name": "open-annihilation-v0.9.10-steam-deck.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-steam-deck.zip",
+            "size": 33696868
+          },
+          {
+            "name": "open-annihilation-v0.9.10-windows-95-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-95-setup.exe",
+            "size": 34617736
+          },
+          {
+            "name": "open-annihilation-v0.9.10-windows-95.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-95.zip",
+            "size": 46776536
+          },
+          {
+            "name": "open-annihilation-v0.9.10-windows-arm64-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-arm64-setup.exe",
+            "size": 20714125
+          },
+          {
+            "name": "open-annihilation-v0.9.10-windows-arm64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-arm64.zip",
+            "size": 30091150
+          },
+          {
+            "name": "open-annihilation-v0.9.10-windows-x64-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-x64-setup.exe",
+            "size": 23197648
+          },
+          {
+            "name": "open-annihilation-v0.9.10-windows-x64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-x64.zip",
+            "size": 32132834
+          },
+          {
+            "name": "open-annihilation-v0.9.10-windows-x86-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-x86-setup.exe",
+            "size": 25135702
+          },
+          {
+            "name": "open-annihilation-v0.9.10-windows-x86.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-x86.zip",
+            "size": 34241903
+          }
+        ]
+      },
       {
         "tag": "v0.9.9",
         "name": "Open Annihilation v0.9.9",
@@ -19800,85 +19874,6 @@
             "name": "open-annihilation-v0.9.5-windows-x86.zip",
             "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-windows-x86.zip",
             "size": 33644840
-          }
-        ]
-      },
-      {
-        "tag": "v0.9.4",
-        "name": "Open Annihilation v0.9.4",
-        "date": "2026-12-01T14:24:59Z",
-        "page": "https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.4",
-        "notes": "Open Annihilation v0.9.4, an open-source engine for playing Total Annihilation on macOS, Windows, Linux, iPhone and iPad, and, experimentally, the Steam Deck, with the game data from your own copy of the game.\n\n**You need an installed copy of Total Annihilation with the 3.1 update** (for example the GOG edition), **or the free 1997 Total Annihilation demo** (see [Playing the demo](https://github.com/open-annihilation/open-annihilation#playing-the-demo)). No game data is included.\n\n## What's new in 0.9.4\n\n### Graphics\n\n- **Four renderers to choose from,** under Settings › Graphics › Graphics mode: Software, Hardware 2D, Legacy 3D and Full 3D. Full 3D draws the turned view on the graphics card; Legacy 3D is 0.9.3's turned view, kept for the cards Full 3D does not suit. A player who chose Full hardware acceleration before starts on Full 3D, and `--renderer=` chooses one for a run.\n- **Full 3D checks itself** the first time it draws on a graphics card. Where the card places the units' models otherwise than the processor does, the game uses Legacy 3D instead, says so once, and keeps to it on that card until a new version, or until Full 3D is chosen again under Graphics.\n- **Graphics card:** on a computer with two graphics cards, Settings › Graphics › Graphics card asks the system for the high-performance or the power-saving one from the next start. With one card, the row names it.\n- **The Graphics page is in six sections:** Graphics mode, Display, Camera, Units, Effects and Water.\n- **Full 3D is faster.** The graphics card places the units' models itself and draws each type's units together, and a turning camera no longer rebuilds the ground's index every frame. On a Mac Studio the frame bench's still view runs at 97 frames a second instead of 76, its turning view at 80 instead of 64, and a 10,000-unit battle seen whole draws in 25 ms instead of 38.\n- **The nearest units keep their models** when a battle holds more than the turned view can draw in full: the farthest are drawn as dots first.\n- **Software and Hardware 2D open no 3D graphics device,** which they never draw on, and so leave its memory free.\n\n### +stats\n\n- **+stats is in sections,** Timings and Drawing, with the game mode and the version at the top right, so a screenshot shows which build took it.\n- **It shows the graphics card's video memory,** as in \"2021 MB of 3072\", and the turned view's card where it is another, with the display and the size the battle is drawn at. One card is shown once, whatever names its drivers give it.\n- **In a game played with others,** with Developer Mode off, the unit count holds your own units and the ones you are shown, marked \"+ others\", so it tells no more than the battlefield does.\n- **At 640x480 it leaves detail out** to fit the battlefield's corner, the graph first.\n\n### Minimap\n\n- **A unit under fire stays on the minimap,** flashing bright. 3.1c left it off at every other blink, so in a large battle half of each army vanished from the minimap at a time.\n\n### Brain Lab\n\n- **Brain Lab plays a match of computer players only,** 2 to 10 seats of the built-in players or installed brains, on one map, for brain authors to watch: the whole map, or one seat's view and sight with Tab and Q. Open it from Library › Brains › Open in Brain Lab, or play a setup file with `--brain-lab SETUP`, in a window or headless.\n\n### For developers\n\n- **The Benchmark Suite,** `--benchmark-suite quick`, `full` or a list of scenes, plays staged battles of 2,000 to 20,000 units, each run in a fresh copy of the game with pinned settings, and writes one JSON result: the machine, its graphics card and video memory, and for each scene the mean frame rate, its slowest and fastest second, the 1% low and the frame and tick times. `--benchmark-runs` sets the runs, `--benchmark-resolution` a window every machine of a comparison holds, and `tools/bench/suite_result.py` prints a result, compares two, and with `--matrix` sets several machines side by side.\n- **New preferen...",
-        "assets": [
-          {
-            "name": "open-annihilation-v0.9.4-linux-arm64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-linux-arm64.zip",
-            "size": 30643881
-          },
-          {
-            "name": "open-annihilation-v0.9.4-linux-armhf.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-linux-armhf.zip",
-            "size": 27151302
-          },
-          {
-            "name": "open-annihilation-v0.9.4-linux-x86_64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-linux-x86_64.zip",
-            "size": 31857878
-          },
-          {
-            "name": "open-annihilation-v0.9.4-macos-universal.pkg",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-macos-universal.pkg",
-            "size": 46516441
-          },
-          {
-            "name": "open-annihilation-v0.9.4-macos-universal.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-macos-universal.zip",
-            "size": 46667989
-          },
-          {
-            "name": "open-annihilation-v0.9.4-steam-deck.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-steam-deck.zip",
-            "size": 33011526
-          },
-          {
-            "name": "open-annihilation-v0.9.4-windows-95-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-windows-95-setup.exe",
-            "size": 33926466
-          },
-          {
-            "name": "open-annihilation-v0.9.4-windows-95.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-windows-95.zip",
-            "size": 45927431
-          },
-          {
-            "name": "open-annihilation-v0.9.4-windows-arm64-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-windows-arm64-setup.exe",
-            "size": 20265623
-          },
-          {
-            "name": "open-annihilation-v0.9.4-windows-arm64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-windows-arm64.zip",
-            "size": 29563101
-          },
-          {
-            "name": "open-annihilation-v0.9.4-windows-x64-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-windows-x64-setup.exe",
-            "size": 22730949
-          },
-          {
-            "name": "open-annihilation-v0.9.4-windows-x64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-windows-x64.zip",
-            "size": 31583632
-          },
-          {
-            "name": "open-annihilation-v0.9.4-windows-x86-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-windows-x86-setup.exe",
-            "size": 24616819
-          },
-          {
-            "name": "open-annihilation-v0.9.4-windows-x86.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.4/open-annihilation-v0.9.4-windows-x86.zip",
-            "size": 33621765
           }
         ]
       }
@@ -20758,6 +20753,35 @@
     ],
     "opengp-dev/opengp": [
       {
+        "tag": "v1.1.3.2",
+        "name": "OpenGP 1.1.3.2 beta",
+        "date": "2026-12-23T13:39:53Z",
+        "page": "https://github.com/OpenGP-dev/OpenGP/releases/tag/v1.1.3.2",
+        "notes": "# OpenGP beta\n\nA test build of OpenGP 1.1.3 with four fixes for slower and older PCs. If OpenGP already runs well on your PC, you don't need it. Fixes may not work, or may break something else.\n\nNew in 1.1.3.2: **Faster drawing**, and the launcher and the games now say when you're on a beta.\n\nReport in the fix's issue whether it worked, your PC (processor, graphics card and operating system) and the version the launcher shows.\n\nIf you download it from this page instead of through the launcher, unpack it into a new folder so your own OpenGP and saves stay untouched.\n\n## To test\n\n### Faster drawing ([#85](https://github.com/OpenGP-dev/OpenGP/issues/85))\n\nFor PCs where busy races drop to half speed. OpenGP now prepares the picture on a second processor core while the game runs, and does it in fewer steps. Thank you to iuridiniz, who wrote it.\n\n- **Test:** Nothing to turn on, and it runs on every PC. With **Slow PC mode** off, race a busy course on GP 1 and GP 2 (if you have both) and compare the speed with 1.1.3.\n- **Check for:** Wrong or flickering pictures (karts, items, shadows, photo screens), stutter, and freezes. If the game stops responding, attach `user/hang-report.txt`.\n\n### Slow PC mode ([#80](https://github.com/OpenGP-dev/OpenGP/issues/80))\n\nFor PCs that run races in slow motion. It keeps the game at full speed, or closer to it, by drawing fewer pictures per second, so a less smooth picture is normal and not a fault. It does nothing while cabinets are linked.\n\n- **Turn on:** Off by default. In the game, open the menu with Escape, go to the **Video** tab and turn on **Slow PC mode**, or set `slow_pc_mode = true` under `[video]` in `user/settings.toml`. The launcher's Settings don't have it yet.\n- **Test:** Race the same course with it on and off (on GP 1 and GP 2 if you have both). Time a lap with a stopwatch and compare with the game's lap time: with the mode on, both should match or be much closer.\n- **Check for:** Wrong pictures (shadows, photo screens, the picture while a race loads) and races that run too fast.\n\n### Faster on CPUs without FMA3 ([#80](https://github.com/OpenGP-dev/OpenGP/issues/80))\n\nFor processors without FMA3 (a processor feature): Intel before Haswell (3rd generation Core and older), Pentiums and Celerons before Alder Lake, and older AMD processors.\n\n- **Test:** Nothing to turn on. With **Slow PC mode** off, compare race speed with 1.1.3. Everything else should work the same, including linked races with other PCs.\n\n### First-generation GCN Radeon cards on Linux ([#81](https://github.com/OpenGP-dev/OpenGP/issues/81))\n\nFor AMD cards such as the Radeon HD 7700 to 7900, R7 240, R7 250 and R9 270 to 280, on Linux with Mesa's driver (RADV), where OpenGP said it found no graphics card or drew slowly on the processor.\n\n- **Test:** Nothing to turn on. Start a game without any workaround. It should start and print a line in the console with the card's name saying it is untested. Report how the menus and a race look.\n- **Other cards and Windows:** Nothing should change on other cards; report it if the game picks another card or prints that line. On Windows, a PC whose only Vulkan driver draws with the processor now uses Direct3D 12 instead.",
+        "assets": [
+          {
+            "name": "OpenGP-1.1.3.2-linux-x64.tar.gz",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.3.2/OpenGP-1.1.3.2-linux-x64.tar.gz",
+            "size": 49117580
+          },
+          {
+            "name": "OpenGP-1.1.3.2-macos-arm64.tar.gz",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.3.2/OpenGP-1.1.3.2-macos-arm64.tar.gz",
+            "size": 54956611
+          },
+          {
+            "name": "OpenGP-1.1.3.2-windows-x64.zip",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.3.2/OpenGP-1.1.3.2-windows-x64.zip",
+            "size": 44033399
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.3.2/SHA256SUMS",
+            "size": 295
+          }
+        ]
+      },
+      {
         "tag": "v1.1.3",
         "name": "OpenGP 1.1.3",
         "date": "2026-12-22T22:55:31Z",
@@ -20898,35 +20922,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.0/SHA256SUMS",
-            "size": 289
-          }
-        ]
-      },
-      {
-        "tag": "v1.0.6",
-        "name": "OpenGP 1.0.6",
-        "date": "2026-11-17T22:07:00Z",
-        "page": "https://github.com/OpenGP-dev/OpenGP/releases/tag/v1.0.6",
-        "notes": "OpenGP can now be installed and played from [RecompLauncher](https://recomplauncher.com/game/opengp): pick your GP 2 disc image there, and it builds the game and starts it, with OpenGP's settings on the game's page. No gameplay changes.\n\n- The package carries a `recomplauncher.json`. RecompLauncher asks for your Mario Kart Arcade GP 2 disc image (GGPE02), builds the game from it, and starts it with Play. Each new version of OpenGP builds the game again there. GP 1 is built and played from OpenGP's own launcher, as before\n- OpenGP's settings show on the game's page in RecompLauncher: window, window size, aspect ratio, resolution, V-Sync, even frame pacing, volume, free play, brake goes back, pausing, camera, Discord status and linked cabinets. RecompLauncher's save backups pick up your Mario Cards, the game's records, settings and controls\n- `opengp-cli --only ID` builds just that game; an image of the other game is refused, with a message naming it. `opengp-cli --prepare` prints its progress as `progress <0..1> <text>` lines for other launchers, and doesn't wait for a key at the end\n- The README has a \"Get it on RecompLauncher\" badge",
-        "assets": [
-          {
-            "name": "OpenGP-1.0.6-linux-x64.tar.gz",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.0.6/OpenGP-1.0.6-linux-x64.tar.gz",
-            "size": 47861599
-          },
-          {
-            "name": "OpenGP-1.0.6-macos-arm64.tar.gz",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.0.6/OpenGP-1.0.6-macos-arm64.tar.gz",
-            "size": 54058705
-          },
-          {
-            "name": "OpenGP-1.0.6-windows-x64.zip",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.0.6/OpenGP-1.0.6-windows-x64.zip",
-            "size": 43004629
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.0.6/SHA256SUMS",
             "size": 289
           }
         ]
@@ -30381,6 +30376,65 @@
     ],
     "tmcleroy/spelunkomp": [
       {
+        "tag": "v0.14.0-beta.1",
+        "name": "Spelunkomp 0.14.0-beta.1",
+        "date": "2026-12-23T08:47:50Z",
+        "page": "https://github.com/tmcleroy/spelunkomp/releases/tag/v0.14.0-beta.1",
+        "notes": "Eleven more games on five more boards: Gun Frontier (Taito F2), Storm Blade and Twin Eagle II (Seta SSV), Raiden\nFighters (Seibu SPI), Cyvern and Sengeki Striker (Kaneko Super Nova), and Samurai Aces, Gunbird, Strikers 1945, Tengai\nand Space Bomber (Psikyo), all with training features. The CV1000 games' exact slowdown costs about half of what it\ndid, saving a state no longer holds the game, and Score by stage keeps your best scores in nearly every game. The port\nspeaks Korean, touch movement 1:1 comes to 34 more games on Android, and saves and settings left behind by a December\nlauncher update are back.\n\nUnofficial native ports of Cave's arcade shooting games (the CV1000, Cave's 68000 boards and IGS's PGM), in one\ndownload with one launcher. **No game is included: you need your own ROM sets**\n([which ones](https://github.com/tmcleroy/spelunkomp#what-you-need)).\nEach download includes `spelunkomp.dat` for this version, for a ROM manager (**clrmamepro**, **ROMVault**) to check\nand rebuild your sets; see [MAME's guide to ROM sets](https://docs.mamedev.org/usingmame/aboutromsets.html) for how\nsplit, merged and non-merged sets work and why files may be missing.\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 13 or later, Apple silicon or Intel | **Spelunkomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **Spelunkomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **Spelunkomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64) | **Spelunkomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM, with Vulkan | **Spelunkomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **Spelunkomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"Spelunkomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `Spelunkomp` folder, open **spelunkomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf Spelunkomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `Spelunkomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/Spelunkomp/spelunkomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux x86_64 file. In the file manager (Dolphin), right-click it, choose **Extract → Extract\n   archive here**, and move the `Spelunkomp` folder where it can stay (for example a new `Applications` folder\n   in your home folder).\n3. Put your ROM sets in one folder on the device.\n4. In the `Spelunkomp` folder, open **spelunkomp-launcher**, press **Choose folder…** on the **Games** page and pick that folder.\n5. On each game's page, press **Add to Steam**. Go back with **Return to Gaming Mode**: the games are in your\n   Library under **Non-Steam**.\n\n### A...",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.14.0-beta.1/SHA256SUMS.txt",
+            "size": 462
+          },
+          {
+            "name": "Spelunkomp-android.apk",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.14.0-beta.1/Spelunkomp-android.apk",
+            "size": 266415970
+          },
+          {
+            "name": "Spelunkomp-linux-arm64.tar.gz",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.14.0-beta.1/Spelunkomp-linux-arm64.tar.gz",
+            "size": 333780212
+          },
+          {
+            "name": "Spelunkomp-linux-x86_64.tar.gz",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.14.0-beta.1/Spelunkomp-linux-x86_64.tar.gz",
+            "size": 335137901
+          },
+          {
+            "name": "Spelunkomp-macOS.zip",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.14.0-beta.1/Spelunkomp-macOS.zip",
+            "size": 575285668
+          },
+          {
+            "name": "Spelunkomp-windows-x64.zip",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.14.0-beta.1/Spelunkomp-windows-x64.zip",
+            "size": 255451621
+          },
+          {
+            "name": "update-linux-arm64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.14.0-beta.1/update-linux-arm64.txt",
+            "size": 18439
+          },
+          {
+            "name": "update-linux-x86_64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.14.0-beta.1/update-linux-x86_64.txt",
+            "size": 18442
+          },
+          {
+            "name": "update-macos.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.14.0-beta.1/update-macos.txt",
+            "size": 21481
+          },
+          {
+            "name": "update-windows-x64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.14.0-beta.1/update-windows-x64.txt",
+            "size": 19087
+          }
+        ]
+      },
+      {
         "tag": "v0.13.0-beta.1",
         "name": "Spelunkomp 0.13.0-beta.1",
         "date": "2026-12-20T05:22:17Z",
@@ -30626,65 +30680,6 @@
           {
             "name": "update-windows-x64.txt",
             "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.4-beta.1/update-windows-x64.txt",
-            "size": 16297
-          }
-        ]
-      },
-      {
-        "tag": "v0.10.3-beta.1",
-        "name": "Spelunkomp 0.10.3-beta.1",
-        "date": "2026-12-09T23:05:32Z",
-        "page": "https://github.com/tmcleroy/spelunkomp/releases/tag/v0.10.3-beta.1",
-        "notes": "Every system: Slowdown is one row (Arcade perfect, None, Light, Lighter) and is in the in-game menu too, where it\ntakes effect at once; the launcher shows the icon; and on Android the covers download and the launcher's Settings\npage has every setting. 0.10.1-beta.1 and 0.10.2-beta.1 were Android only; this brings their changes to macOS,\nLinux and Windows.\n\n### Fixed\n\nUnofficial native ports of Cave's arcade shooting games (the CV1000, Cave's 68000 boards and IGS's PGM), in one\ndownload with one launcher. **No game is included: you need your own ROM sets**\n([which ones](https://github.com/tmcleroy/spelunkomp#what-you-need)).\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 13 or later, Apple silicon or Intel | **Spelunkomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **Spelunkomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **Spelunkomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64) | **Spelunkomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM, with Vulkan | **Spelunkomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **Spelunkomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"Spelunkomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `Spelunkomp` folder, open **spelunkomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf Spelunkomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `Spelunkomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/Spelunkomp/spelunkomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux x86_64 file. In the file manager (Dolphin), right-click it, choose **Extract → Extract\n   archive here**, and move the `Spelunkomp` folder where it can stay (for example a new `Applications` folder\n   in your home folder).\n3. Put your ROM sets in one folder on the device.\n4. In the `Spelunkomp` folder, open **spelunkomp-launcher**, press **Choose folder…** on the **Games** page and pick that folder.\n5. On each game's page, press **Add to Steam**. Go back with **Return to Gaming Mode**: the games are in your\n   Library under **Non-Steam**.\n\n### Android\n1. Download **Spelunkomp-android.apk** on the phone or tablet and open it. Android asks to allow installs from the\n   browser or file manager the first time: allow it, then press **Install**.\n2. Open **Spelunkomp**, press **Add ROM sets…** and pick your ROM sets' zips: they are copied into the app.\n3. Press **Play** beside a game. The screen's own controls show until a gamepad is used.\n\n## Update\n\nFrom this release on, the launcher updates itself to the next ones. It checks for a new version when it opens (the\n**Check when the lau...",
-        "assets": [
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.3-beta.1/SHA256SUMS.txt",
-            "size": 462
-          },
-          {
-            "name": "Spelunkomp-android.apk",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.3-beta.1/Spelunkomp-android.apk",
-            "size": 141899554
-          },
-          {
-            "name": "Spelunkomp-linux-arm64.tar.gz",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.3-beta.1/Spelunkomp-linux-arm64.tar.gz",
-            "size": 191748664
-          },
-          {
-            "name": "Spelunkomp-linux-x86_64.tar.gz",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.3-beta.1/Spelunkomp-linux-x86_64.tar.gz",
-            "size": 193256540
-          },
-          {
-            "name": "Spelunkomp-macOS.zip",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.3-beta.1/Spelunkomp-macOS.zip",
-            "size": 302978640
-          },
-          {
-            "name": "Spelunkomp-windows-x64.zip",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.3-beta.1/Spelunkomp-windows-x64.zip",
-            "size": 137247439
-          },
-          {
-            "name": "update-linux-arm64.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.3-beta.1/update-linux-arm64.txt",
-            "size": 15757
-          },
-          {
-            "name": "update-linux-x86_64.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.3-beta.1/update-linux-x86_64.txt",
-            "size": 15759
-          },
-          {
-            "name": "update-macos.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.3-beta.1/update-macos.txt",
-            "size": 18340
-          },
-          {
-            "name": "update-windows-x64.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.3-beta.1/update-windows-x64.txt",
             "size": 16297
           }
         ]
@@ -33161,6 +33156,65 @@
     ],
     "yuutatsubasa/free-riders-recompiled": [
       {
+        "tag": "v0.10.83",
+        "name": "v0.10.83 — Smooth motion and a faster first start",
+        "date": "2026-12-23T13:38:47Z",
+        "page": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.83",
+        "notes": "## Changes\n\n- **Smooth motion (Graphics page, off by default).** On a display faster than 60 Hz, races show extra in-between pictures made from two game frames, so motion looks smoother. The game itself still runs at 60 fps, and the picture is about a frame later. It does nothing on a 60 Hz display, on Android, or with Vulkan and Vertical sync on. This comes from knuckleslee's new core (#467).\n- **A faster first start, with fewer stutters.** The graphics prepared before the first race now cover every course of both World Grand Prix cups. A course no longer stutters the first time it is raced: on the first four Standard Cup courses, the stutters caused by graphics being made went from 11 to 0. The preparation also runs on several threads. On a first start with empty caches it takes about 3 seconds instead of 7–8 on Windows, and about 7.5 seconds on an AYN Thor, which now prepares more graphics than before.\n- **Window title on Linux and macOS.** The game window's title shows the frame rate, frame times, graphics and window size, as on Windows (Graphics › Performance in the window title).\n\n## Validation\n\n- **Smooth motion**, measured before the release on a 144 Hz display (Windows, Direct3D 12 and Vulkan): about 2.35 pictures per game frame, so nearly every refresh shows a new picture. The race stays at full speed. Vulkan's validation layer reports no errors. The release package with Smooth motion on was checked on a 60 Hz display, where it stays off and the race runs at full speed.\n- **Windows x64 package:** a whole Dolphin Resort race on Vulkan with the validation layer (no errors) and on Direct3D 12; Direct3D 11 (experimental) at feature levels 11.1 and 11.0; the copy without AVX; the title movie, an Avatar award, resizing, ultrawide, the Plain race loading screen, touch buttons, choosing AVATAR with no model, bike tricks, and the update check.\n- **Linux archive** (Ubuntu 22.04 build, software rendering): X11 at 1920x1080 and 1024x768, the copy without AVX, native Wayland, resizing during a race, and the application menu entry. The window title shows the frame rate.\n- **macOS (M1) package:** a whole race at full speed, with sound, with CPU difficulty Hard, with the Plain race loading screen, and with touch layout. The first start prepares the new graphics once, about 8 seconds; later starts take about 1.3 seconds.\n- **AYN Thor:**\n  - A whole race: 0.9995.\n  - Touch and tilt: 0.999.\n  - All game threads on one CPU core, with sound: 0.97–0.99. The Thor ran slower that day, and the 0.10.82 release, run on the same day, also gave 0.987.\n- **Android APKs:** same signing key as before, so they install over 0.10.82.\n- **Unit tests:** Windows 211 passed; Linux 203 passed; macOS 199 of 201 passed (the same 2 as earlier releases). GitHub Actions builds and tests passed on Windows, Linux, macOS and Android.\n- **Not tested:** Smooth motion in full screen or on a variable refresh rate (VRR) display; the first start on AMD, Intel or Mali GPUs, or on a PC with few CPU threads; the window title on a real Linux or macOS desktop (only checked on software rendering and through the build); an online race with several players; an iPhone (the iOS app was built only).\n\n## Downloads\n\n- **Windows x64:** download and extract the Windows ZIP; run `FreeRidersRecompiled.exe`.\n- **Linux x64:** download and extract the Linux archive; run `FreeRidersRecompiled` (after that, it is in your application menu).\n- **Android 10 or later:** prefer `android10-arm64.apk`.\n- **Android 9:** use `android-arm64.apk`.\n- **Android version code:** 131. The companion licence archive applies to both APKs.\n- **macOS 14 or later (Apple Silicon):** download and extract the macOS ZIP; open `FreeRidersRecompiled.app` (right-click › Open the first time).\n- **iOS:** `ios-arm64.ipa`, to install with your own sideloading tool.\n- **Online server:** `docker pull ghcr.io/yuutatsubasa/free-riders-server:0.10.31` (unchanged).\n- **Checksums:** `SHA256SUMS.txt`.\n\nUse your own game disc ima...",
+        "assets": [
+          {
+            "name": "FreeRidersRecompiled-0.10.83-android-arm64-licenses.zip",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.83/FreeRidersRecompiled-0.10.83-android-arm64-licenses.zip",
+            "size": 78226
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.83-android-arm64.apk",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.83/FreeRidersRecompiled-0.10.83-android-arm64.apk",
+            "size": 104691108
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.83-android-arm64.apk.idsig",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.83/FreeRidersRecompiled-0.10.83-android-arm64.apk.idsig",
+            "size": 832899
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.83-android10-arm64.apk",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.83/FreeRidersRecompiled-0.10.83-android10-arm64.apk",
+            "size": 104707492
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.83-android10-arm64.apk.idsig",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.83/FreeRidersRecompiled-0.10.83-android10-arm64.apk.idsig",
+            "size": 832899
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.83-ios-arm64.ipa",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.83/FreeRidersRecompiled-0.10.83-ios-arm64.ipa",
+            "size": 44424568
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.83-linux-x64.tar.gz",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.83/FreeRidersRecompiled-0.10.83-linux-x64.tar.gz",
+            "size": 62034283
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.83-macos-arm64.zip",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.83/FreeRidersRecompiled-0.10.83-macos-arm64.zip",
+            "size": 47636650
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.83-windows-x64.zip",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.83/FreeRidersRecompiled-0.10.83-windows-x64.zip",
+            "size": 69328827
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.83/SHA256SUMS.txt",
+            "size": 1033
+          }
+        ]
+      },
+      {
         "tag": "v0.10.82",
         "name": "v0.10.82 — Bike tricks on a pad",
         "date": "2026-12-18T18:42:35Z",
@@ -33451,65 +33505,6 @@
           {
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.78/SHA256SUMS.txt",
-            "size": 1033
-          }
-        ]
-      },
-      {
-        "tag": "v0.10.77",
-        "name": "v0.10.77 — Lower CPU use during races on Android",
-        "date": "2026-11-26T22:57:33Z",
-        "page": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.77",
-        "notes": "## Changes\n\n- **Lower CPU use during races on Android.** A check the game makes very often (whenever two game threads coordinate) now skips work it had already done, so races need less of the phone's CPU. This is aimed at slower phones such as the Pixel 10a, where the CPU is the limit. On the AYN Thor the game used about 15–20% less CPU time in the middle of a race. The picture and the race are unchanged. For #176\n\n## Validation\n\n- **CPU time on the AYN Thor** (the middle of a Dolphin Resort race, CPU seconds the game used per second): 1.81 against 2.19 in 0.10.76 for a normal race, 1.78 against 2.18 with touch and tilt, 1.81 against 2.18 with camera motion, 2.51 against 3.15 at Race step rate 120, 1.87 against 2.20 with CPU difficulty Hard.\n- **The rest, as in 0.10.76:**\n  - **Windows x64 package:**\n    - A whole Dolphin Resort race on Vulkan with the validation layer: no errors, full speed (1.000).\n    - The title movie, Sharp scaling and an Avatar award in the middle of a race.\n    - Direct3D 11 (experimental) at feature levels 11.1 and 11.0.\n    - The copy without AVX: full speed, and no AVX instructions outside Microsoft's C runtime.\n    - The picture redrawn after resizing the window on Vulkan, Direct3D 12 and Direct3D 11.\n    - The Plain race loading screen at 16:9 and 20:9, with pad input and its silence.\n    - Touch buttons: round in a 19.5:9 window, hidden or unnamed buttons, and a moved and resized layout.\n    - The update check.\n  - **Linux archive** (Ubuntu 22.04 build, software rendering): it raced on a 1920x1080 and a 1024x768 display, the copy without AVX raced too, it opened a native Wayland window, and the window was resized during a race. The launcher still adds itself to the application menu.\n  - **macOS (M1) package:** a whole race at full speed with no MoltenVK errors, plus a race with sound, one with CPU difficulty Hard and one with the Plain race loading screen.\n  - **AYN Thor** (120 Hz screen):\n    - a whole race (0.999);\n    - touch and tilt (0.999);\n    - camera motion (0.999);\n    - Race step rate 120 (0.988);\n    - CPU difficulty Hard offline (0.999);\n    - all game threads on one CPU core, with sound (0.999).\n- **Android APKs:** same signing key as before, so they install over 0.10.76.\n- **Unit tests:**\n  - Windows: 201 passed.\n  - Linux: 193 passed.\n  - macOS: 189 of 191 passed. The 2 that failed are the same tests that earlier releases failed.\n  - GitHub Actions builds and tests passed on Windows, Linux, macOS and Android.\n- **Not tested:** a phone with a Mali GPU (like the Pixel 10a in #176), Final Factory on Expert, an iPhone (the iOS app was built only), and choosing AVATAR with no model set on Windows (the test was disturbed by the mouse pointer; this release does not change it).\n\n## Downloads\n\n- **Windows x64:** download and extract the Windows ZIP; run `FreeRidersRecompiled.exe`.\n- **Linux x64:** download and extract the Linux archive; run `FreeRidersRecompiled` (after that, it is in your application menu).\n- **Android 10 or later:** prefer `android10-arm64.apk`.\n- **Android 9:** use `android-arm64.apk`.\n- **Android version code:** 125. The companion licence archive applies to both APKs.\n- **macOS 14 or later (Apple Silicon):** download and extract the macOS ZIP; open `FreeRidersRecompiled.app` (right-click › Open the first time).\n- **iOS:** `ios-arm64.ipa`, to install with your own sideloading tool.\n- **Online server:** `docker pull ghcr.io/yuutatsubasa/free-riders-server:0.10.31` (unchanged).\n- **Checksums:** `SHA256SUMS.txt`.\n\nUse your own game disc image. No game data, private saves or test overrides are included.\n\n## Known limitations\n\nThe same as [v0.10.6](https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.6#known-limitations).",
-        "assets": [
-          {
-            "name": "FreeRidersRecompiled-0.10.77-android-arm64-licenses.zip",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.77/FreeRidersRecompiled-0.10.77-android-arm64-licenses.zip",
-            "size": 78185
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.77-android-arm64.apk",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.77/FreeRidersRecompiled-0.10.77-android-arm64.apk",
-            "size": 106341796
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.77-android-arm64.apk.idsig",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.77/FreeRidersRecompiled-0.10.77-android-arm64.apk.idsig",
-            "size": 845187
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.77-android10-arm64.apk",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.77/FreeRidersRecompiled-0.10.77-android10-arm64.apk",
-            "size": 106358180
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.77-android10-arm64.apk.idsig",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.77/FreeRidersRecompiled-0.10.77-android10-arm64.apk.idsig",
-            "size": 845187
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.77-ios-arm64.ipa",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.77/FreeRidersRecompiled-0.10.77-ios-arm64.ipa",
-            "size": 44608907
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.77-linux-x64.tar.gz",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.77/FreeRidersRecompiled-0.10.77-linux-x64.tar.gz",
-            "size": 62234463
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.77-macos-arm64.zip",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.77/FreeRidersRecompiled-0.10.77-macos-arm64.zip",
-            "size": 47812260
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.77-windows-x64.zip",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.77/FreeRidersRecompiled-0.10.77-windows-x64.zip",
-            "size": 69533076
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.77/SHA256SUMS.txt",
             "size": 1033
           }
         ]
