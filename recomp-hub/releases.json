@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:01:55Z",
+  "updatedAt": "2026-12-24T13:51:35Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -13372,36 +13372,36 @@
         ]
       },
       {
-        "tag": "Pre-release-GR2port-2026-12-24-dee3d8ba797bc76a8066579c6e25d59362ac4fe6",
-        "name": "Pre-release-GR2port-2026-12-24-dee3d8ba7",
-        "date": "2026-12-24T04:10:45Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-24-dee3d8ba797bc76a8066579c6e25d59362ac4fe6",
-        "notes": "Commit: [dee3d8ba797bc76a8066579c6e25d59362ac4fe6](https://github.com/junminlee2004/GR2port/commit/dee3d8ba797bc76a8066579c6e25d59362ac4fe6)",
+        "tag": "Pre-release-GR2port-2026-12-24-6d0a82bbefc007507bd032991d4ba2b784b99ad5",
+        "name": "Pre-release-GR2port-2026-12-24-6d0a82bbe",
+        "date": "2026-12-24T11:13:34Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-24-6d0a82bbefc007507bd032991d4ba2b784b99ad5",
+        "notes": "Commit: [6d0a82bbefc007507bd032991d4ba2b784b99ad5](https://github.com/junminlee2004/GR2port/commit/6d0a82bbefc007507bd032991d4ba2b784b99ad5)",
         "assets": [
           {
-            "name": "GR2port.build.dee3d8ba.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dee3d8ba797bc76a8066579c6e25d59362ac4fe6/GR2port.build.dee3d8ba.Android.zip",
-            "size": 106689420
+            "name": "GR2port.build.6d0a82bb.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-6d0a82bbefc007507bd032991d4ba2b784b99ad5/GR2port.build.6d0a82bb.Android.zip",
+            "size": 106705482
           },
           {
-            "name": "GR2port.build.dee3d8ba.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dee3d8ba797bc76a8066579c6e25d59362ac4fe6/GR2port.build.dee3d8ba.Linux.ARM64.zip",
-            "size": 70584871
+            "name": "GR2port.build.6d0a82bb.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-6d0a82bbefc007507bd032991d4ba2b784b99ad5/GR2port.build.6d0a82bb.Linux.ARM64.zip",
+            "size": 70564732
           },
           {
-            "name": "GR2port.build.dee3d8ba.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dee3d8ba797bc76a8066579c6e25d59362ac4fe6/GR2port.build.dee3d8ba.Linux.zip",
-            "size": 102145438
+            "name": "GR2port.build.6d0a82bb.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-6d0a82bbefc007507bd032991d4ba2b784b99ad5/GR2port.build.6d0a82bb.Linux.zip",
+            "size": 102133922
           },
           {
-            "name": "GR2port.build.dee3d8ba.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dee3d8ba797bc76a8066579c6e25d59362ac4fe6/GR2port.build.dee3d8ba.macOS.zip",
-            "size": 75273883
+            "name": "GR2port.build.6d0a82bb.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-6d0a82bbefc007507bd032991d4ba2b784b99ad5/GR2port.build.6d0a82bb.macOS.zip",
+            "size": 75282785
           },
           {
-            "name": "GR2port.build.dee3d8ba.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dee3d8ba797bc76a8066579c6e25d59362ac4fe6/GR2port.build.dee3d8ba.Windows.zip",
-            "size": 141727237
+            "name": "GR2port.build.6d0a82bb.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-6d0a82bbefc007507bd032991d4ba2b784b99ad5/GR2port.build.6d0a82bb.Windows.zip",
+            "size": 141737211
           }
         ]
       },
@@ -15342,31 +15342,65 @@
     ],
     "lostartefacts/trx": [
       {
+        "tag": "trx-1.13",
+        "name": "TRX 1.13",
+        "date": "2026-12-24T11:10:59Z",
+        "page": "https://github.com/LostArtefacts/TRX/releases/tag/trx-1.13",
+        "notes": "**1.13** – 2026-12-24 - **a9f3e479e741dcc89544d2bd60d390169983820f** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...trx-1.13) · [History](https://github.com/LostArtefacts/TRX/commits/trx-1.13/)\n\n[![Video](https://i.ytimg.com/vi/z60YBXcOTO0/maxresdefault.jpg)](https://www.youtube.com/watch?v=z60YBXcOTO0)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignit...",
+        "assets": [
+          {
+            "name": "TRX-1.13-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.13/TRX-1.13-Windows_32-bit.zip",
+            "size": 361464683
+          },
+          {
+            "name": "TRX-1.13-Windows_Installer.exe",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.13/TRX-1.13-Windows_Installer.exe",
+            "size": 363544942
+          },
+          {
+            "name": "TRX-1.13-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.13/TRX-1.13-TombEditor.zip",
+            "size": 38808877
+          },
+          {
+            "name": "TRX-1.13-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.13/TRX-1.13-Linux.zip",
+            "size": 361650981
+          },
+          {
+            "name": "TRX-1.13-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.13/TRX-1.13-Windows.zip",
+            "size": 361828701
+          }
+        ]
+      },
+      {
         "tag": "latest",
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **eb4a69a1edf3fe777f87593a83eab8de25329ef2** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
+        "notes": "**Unreleased** – **a9f3e479e741dcc89544d2bd60d390169983820f** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n(no changes yet)",
         "assets": [
           {
-            "name": "TRX-1.12-311-geb4a69a-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-311-geb4a69a-Windows.zip",
-            "size": 88025613
+            "name": "TRX-1.13-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-Windows_32-bit.zip",
+            "size": 82738527
           },
           {
-            "name": "TRX-1.12-311-geb4a69a-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-311-geb4a69a-Windows_32-bit.zip",
-            "size": 82739039
+            "name": "TRX-1.13-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-TombEditor.zip",
+            "size": 80835235
           },
           {
-            "name": "TRX-1.12-311-geb4a69a-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-311-geb4a69a-Linux.zip",
-            "size": 67144675
+            "name": "TRX-1.13-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-Linux.zip",
+            "size": 67144779
           },
           {
-            "name": "TRX-1.12-311-geb4a69a-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-311-geb4a69a-TombEditor.zip",
-            "size": 80834848
+            "name": "TRX-1.13-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-Windows.zip",
+            "size": 88025101
           }
         ]
       },
@@ -15503,40 +15537,6 @@
             "name": "TRX-1.10.2-Windows.zip",
             "url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.10.2/TRX-1.10.2-Windows.zip",
             "size": 354883349
-          }
-        ]
-      },
-      {
-        "tag": "trx-1.10.1",
-        "name": "TRX 1.10.1",
-        "date": "2026-08-16T18:05:00Z",
-        "page": "https://github.com/LostArtefacts/TRX/releases/tag/trx-1.10.1",
-        "notes": "**1.10.1** – 2026-08-16 - **4dda2fdc6d5ac5beda0fc5a41dfc4ae70c1cb3fc** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.10...trx-1.10.1) · [History](https://github.com/LostArtefacts/TRX/commits/trx-1.10.1/)\n\n**UI**\n- Changed the tab arrows to no longer vanish once the selection moved into the list below them\n- Fixed the controls key list jumping after switching to a tab with fewer keys (regression from 1.3)\n- Fixed the settings and controls dialog tabs ignoring rebound step left and step right keys\n- Fixed the settings dialogs scrolling their list back to the top when the selection moved up to the tabs\n- Fixed the water color setting staying editable while a PS1 water color preset was picked (#6265)\n\n**Options and menus**\n- Changed the TR1 PC bars appearance to be named TR1, the bars being the ones both TR1 releases draw (Graphic Options → Bars → Bars appearance) (#6260)\n- Changed the PlayStation presets to place the health and air bars on the right, where the PlayStation releases put them (#6261)\n- Changed the PC presets to name the corners the health and air bars sit in, which they had been taking from the defaults\n- Fixed the TR1 PS1 preset picking the TR2 PS1 bars, where TR1 draws the same bars on both platforms (#6260)\n\n**Rendering**\n- Fixed the water particles and the lightning bolts growing as the supersampling factor is raised, and following the resolution besides (regression from 1.10)\n- Fixed the sparks that keep a fixed size, such as ricochets, shrinking as the supersampling factor is raised (regression from 1.10)\n- Fixed the wireframe and debug portal lines thinning as the supersampling factor is raised (regression from 1.10)\n\n**Miscellaneous**\n- Fixed the Cabin in Natla's Mines remaining visible after dropping to the floor (regression from 1.10)\n- Fixed flames not being drawn if TR4 is launched and the game is then switched to a different mod (regression from 1.10)\n- Fixed doors disappearing when seen from the far side of their doorway after loading a save (regression from 1.9)\n- Fixed breeze defaulting to being off in fresh installations (regression from 1.10)\n- Fixed Lara having the wrong state while grabbing a zipline (regression from 1.10)\n- Fixed key icons ignoring the active keyboard layout, which swapped Z and Y on QWERTZ (#6257)\n- Fixed the PS1 water color preset showing as unnamed text in The Lost Artefact and Golden Mask (#6265)\n- Fixed a lit flare's sparks hanging in the air in front of the camera while the binoculars are up (#6269)",
-        "assets": [
-          {
-            "name": "TRX-1.10.1-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.10.1/TRX-1.10.1-TombEditor.zip",
-            "size": 34708739
-          },
-          {
-            "name": "TRX-1.10.1-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.10.1/TRX-1.10.1-Windows.zip",
-            "size": 354780949
-          },
-          {
-            "name": "TRX-1.10.1-Windows_Installer.exe",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.10.1/TRX-1.10.1-Windows_Installer.exe",
-            "size": 356479342
-          },
-          {
-            "name": "TRX-1.10.1-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.10.1/TRX-1.10.1-Linux.zip",
-            "size": 355114895
-          },
-          {
-            "name": "TRX-1.10.1-Mac.dmg",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.10.1/TRX-1.10.1-Mac.dmg",
-            "size": 350971350
           }
         ]
       }
@@ -17514,11 +17514,40 @@
     ],
     "misteralex95/xrecomp": [
       {
+        "tag": "xrecomp-v0.19.11",
+        "name": "XRecomp v0.19.11",
+        "date": "2026-12-24T09:49:28Z",
+        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-v0.19.11",
+        "notes": "# XRecomp 0.19.11\n\n<!-- Highlights: what changed, what works, known problems. Written by hand, kept across updates. -->\n\nOriginal Xbox: several games that stopped at start, or soon after, now go further. The fixes are general, none is for\none game.\n\n- **Damaged discs start**: one bad or displaced entry in a disc's directory no longer refuses the whole disc or loses a\n  file (Morrowind, Max Payne).\n- **Early Xbox games no longer freeze at the first frames**: the graphics library is recognised on more versions, the\n  first ones included, and waits on the screen's current line now end (Crash Bandicoot: The Wrath of Cortex, Jet Set\n  Radio Future, Max Payne, Project Gotham Racing, Soul Calibur II).\n- **Controller data no longer overwrites a game's memory** (Project Gotham Racing, Halo 2).\n- **Halo 2 no longer leaves before its first picture**: it plays its intro and answers the controller in its menu.\n- **Picture**: GTA San Andreas fills the screen again instead of its left part, Beyond Good & Evil's menu has its labels\n  and its scene again, and flat shading is drawn.\n- **Reports**: a game that stops on its own error now says which one in its log.\n\nWhat was tested:\n\n- On an AYN Thor: GTA San Andreas only, full picture in the menus, the intro movie and in game, before the last picture\n  fix (Beyond Good & Evil's), which was checked on a computer only.\n- On a computer, without a screen, with simulated button presses, as each fix was made: Crash Bandicoot, Jet Set Radio\n  Future, Soul Calibur II, Morrowind, Max Payne, Project Gotham Racing and Dead or Alive 3 each held a 3-minute run,\n  Halo 2 held 90 seconds. **This means they start and keep running, not that they are playable**: nobody has played\n  them yet on this version, and their picture, sound and speed are not checked.\n\n## Known problems\n\n- None of these games but GTA San Andreas has been tried on an Android device with this version.\n- Halo 2 has not been tried in a mission.\n- On a damaged disc, a file whose entry cannot be read stays missing.\n- The colour of flat-shaded surfaces follows OpenGL's rules and has not been compared with a console.\n\n## Changes\n\n<!-- release:changes start (generated from the commits; rewritten on every push to main) -->\n\n### Compat\n\n- collect.py, one text report of what a stopped title left (7f13b5ca)\n- an early exit names the log's reason (fcf43d33)\n- a whole round on another computer in one command (XBA-62) (167bb447)\n- a run is timed on the monotonic clock, and the Mac kept awake (XBA-62) (4eb16a77)\n\n### Compat collector\n\n- what a spinning loop waits on, and late hangs reached (b486b74d)\n\n### D3D\n\n- the GPU semaphore from the GPU's own state, on any XDK build (XBA-349) (20beb23c)\n- the device by its shape on builds whose layout moved, and the first XDKs' swap count (XBA-364, XBA-365) (79058db0)\n- keep the swaps and the fence event that come before the device is found (XBA-364) (75c8665a)\n- the first XDKs' fence event is set by method 0x310 (XBA-364) (010744ca)\n\n### Disc\n\n- one damaged directory entry no longer stops the game (XBA-363) (2c211c99)\n- say what is damaged, and keep what a bad link no longer reaches (XBA-363) (b12310bf)\n- a table past the image's end is read as far as it goes (XBA-363) (7ae639f0)\n- find the entry that moved past its table's last sector (XBA-363) (8866ba65)\n\n### Kernel\n\n- a partition's cluster size is what its FATX header says (096e9b12)\n\n### NV2A\n\n- the scanline register advances (XBA-364) (12516b4f)\n- the scanline runs through the blank, and a title reads this moment's (XBA-364) (5650ca5f)\n- flat shading, a primitive in its provoking vertex's colour (XBA-120) (0ceae5ca)\n- a flip shows the frame, not a bigger texture drawn on the way (7e8577aa)\n- a clear keeps to its rectangle, a flip shows the frame rather than the next scene (9bd80852)\n\n### OHCI\n\n- a report for a heap buffer goes to the heap, not to the window's page (XBA-364) (14d173ba)\n- a transfer for a buffer on the title's stack goes to the stack (377e7984)...",
+        "assets": [
+          {
+            "name": "ffmpeg-7.0.2.tar.xz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.11/ffmpeg-7.0.2.tar.xz",
+            "size": 10795332
+          },
+          {
+            "name": "xrecomp-v0.19.11-symbols.tar.gz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.11/xrecomp-v0.19.11-symbols.tar.gz",
+            "size": 46946168
+          },
+          {
+            "name": "xrecomp-v0.19.11.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.11/xrecomp-v0.19.11.apk",
+            "size": 59211327
+          },
+          {
+            "name": "xrecomp-v0.19.11.apk.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.11/xrecomp-v0.19.11.apk.sha256",
+            "size": 87
+          }
+        ]
+      },
+      {
         "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (1d40b786)",
-        "date": "2026-12-24T00:52:52Z",
+        "name": "XRecomp, latest main (5e71113f)",
+        "date": "2026-12-24T13:24:02Z",
         "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at 1d40b786: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-1d40b786.apk on the device, or adb install -r xrecomp-1d40b786.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "notes": "XRecomp for Android built by CI from main at 5e71113f: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-5e71113f.apk on the device, or adb install -r xrecomp-5e71113f.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
         "assets": [
           {
             "name": "ffmpeg-7.0.2.tar.xz",
@@ -17526,9 +17555,9 @@
             "size": 10795332
           },
           {
-            "name": "xrecomp-1d40b786.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-1d40b786.apk",
-            "size": 63531579
+            "name": "xrecomp-5e71113f.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-5e71113f.apk",
+            "size": 63545343
           }
         ]
       },
@@ -17804,75 +17833,6 @@
           {
             "name": "xrecomp-v0.19.7.apk.sha256",
             "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.7/xrecomp-v0.19.7.apk.sha256",
-            "size": 86
-          }
-        ]
-      },
-      {
-        "tag": "xrecomp-v0.19.6",
-        "name": "XRecomp v0.19.6",
-        "date": "2026-12-10T19:46:56Z",
-        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-v0.19.6",
-        "notes": "# XRecomp 0.19.6\n\n<!-- Highlights: what changed, what works, known problems. Written by hand, kept across updates. -->\n\nTwo changes from a failure report sent from the app (XRECOMP-13: a GameCube disc that stayed black).\n\n- **A note when an unprepared game runs far below speed**: a console game started without being prepared runs in\n  its interpreter. On a slow phone a heavy one (a GameCube disc at 7 % speed) can show nothing for minutes, which\n  looked broken. After 15 s of play, a speed under half for 10 s in a row now shows « Not prepared: running at N %\n  speed. Prepare it for a playable speed. » at the top of the screen for a few seconds, once per run.\n- **Resume no longer brings back a black start (GameCube)**: leaving such a game before its first picture saved\n  that point, and every Resume started black again. The automatic slot is now written only once the game has shown\n  a picture. One resumed without a picture is dropped, so the next start boots the game afresh.\n\nKnown: both were built from the report's log and tested on our own test programs, not on that device or disc. The\nspeed of an unprepared GameCube game on slow phones is unchanged: prepare it. The black screen of D3D8 4361 Xbox\ntitles stays until XBA-349 is done.\n\n## Changes\n\n<!-- release:changes start (generated from the commits; rewritten on every push to main) -->\n\n### GameCube\n\n- no automatic slot before the first picture; a note when an unprepared game runs far below speed (f1fd9ee8)\n\n<!-- release:changes end -->\n\n---\n\nBuilt by CI from c34529a5. arm64-v8a, Android 11+. No game inside.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\n\n### Desktop\n\n- `*-macos-arm64.zip`: the XRecomp app for Macs with Apple silicon (macOS 14+) in the toolkit folder it drives.\n  Keep `XRecomp.app` inside that folder. It is not notarized: before the first launch, run\n  `xattr -dr com.apple.quarantine <the XRecomp folder>` in Terminal (otherwise macOS blocks the app, or\n  runs it from a copy that cannot see its toolkit). Setup lists the Homebrew packages and Python it needs.\n- `*-linux-x86_64.tar.gz`, `*-linux-arm64.tar.gz`: the toolkit for Linux, with its prebuilt runtime and the\n  GBA / PS1 / N64 players: `bash tools/linux/install_deps.sh`, then `./xrecomp prepare /path/to/game.iso`,\n  `./xrecomp play <game>` (docs/desktop/cli.md « Install »).\n- `*-windows-x86_64.zip` (experimental, Xbox games only): the toolkit for Windows 10/11 x86-64. Python 3 and\n  Visual Studio's Build Tools (C++), then `xrecomp.cmd prepare C:\\path\\to\\game.iso` and\n  `xrecomp.cmd play <game>` (docs/desktop/windows.md).\n\nNo game inside: you prepare your own games on your computer.",
-        "assets": [
-          {
-            "name": "ffmpeg-7.0.2.tar.xz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.6/ffmpeg-7.0.2.tar.xz",
-            "size": 10795332
-          },
-          {
-            "name": "xrecomp-v0.19.6-linux-arm64.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.6/xrecomp-v0.19.6-linux-arm64.tar.gz",
-            "size": 28692896
-          },
-          {
-            "name": "xrecomp-v0.19.6-linux-arm64.tar.gz.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.6/xrecomp-v0.19.6-linux-arm64.tar.gz.sha256",
-            "size": 101
-          },
-          {
-            "name": "xrecomp-v0.19.6-linux-x86_64.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.6/xrecomp-v0.19.6-linux-x86_64.tar.gz",
-            "size": 28810721
-          },
-          {
-            "name": "xrecomp-v0.19.6-linux-x86_64.tar.gz.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.6/xrecomp-v0.19.6-linux-x86_64.tar.gz.sha256",
-            "size": 102
-          },
-          {
-            "name": "xrecomp-v0.19.6-macos-arm64.zip",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.6/xrecomp-v0.19.6-macos-arm64.zip",
-            "size": 31329696
-          },
-          {
-            "name": "xrecomp-v0.19.6-macos-arm64.zip.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.6/xrecomp-v0.19.6-macos-arm64.zip.sha256",
-            "size": 98
-          },
-          {
-            "name": "xrecomp-v0.19.6-symbols.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.6/xrecomp-v0.19.6-symbols.tar.gz",
-            "size": 46935911
-          },
-          {
-            "name": "xrecomp-v0.19.6-windows-x86_64.zip",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.6/xrecomp-v0.19.6-windows-x86_64.zip",
-            "size": 27141104
-          },
-          {
-            "name": "xrecomp-v0.19.6-windows-x86_64.zip.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.6/xrecomp-v0.19.6-windows-x86_64.zip.sha256",
-            "size": 101
-          },
-          {
-            "name": "xrecomp-v0.19.6.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.6/xrecomp-v0.19.6.apk",
-            "size": 59177791
-          },
-          {
-            "name": "xrecomp-v0.19.6.apk.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.6/xrecomp-v0.19.6.apk.sha256",
             "size": 86
           }
         ]
@@ -18967,6 +18927,30 @@
     ],
     "norain211/doa3-re": [
       {
+        "tag": "v0.8.5",
+        "name": "0.8.5",
+        "date": "2026-12-24T09:20:48Z",
+        "page": "https://github.com/NoRain211/Shizzo3/releases/tag/v0.8.5",
+        "notes": "## 0.8.5\n\n**Download:** [DOA3-0.8.5.zip](https://github.com/NoRain211/Shizzo3/releases/download/v0.8.5/DOA3-0.8.5.zip) for Windows, [DOA3-0.8.5-macOS.tar.gz](https://github.com/NoRain211/Shizzo3/releases/download/v0.8.5/DOA3-0.8.5-macOS.tar.gz) for macOS and [DOA3-0.8.5-Linux.tar.gz](https://github.com/NoRain211/Shizzo3/releases/download/v0.8.5/DOA3-0.8.5-Linux.tar.gz) for Linux and SteamOS. Each package holds the source and setup tools. It has no game files and no prebuilt game: the build makes the game from your own disc.\n\nThis is a small fix for the music that stopped in 0.8.3. There is no 0.8.4 release.\n\nTo update, choose UPDATE > Install in the launcher, then Build again. Your saves and settings stay.\n\n### Fixed in 0.8.5\n\n- **Music stopped** ([#208](https://github.com/NoRain211/Shizzo3/issues/208), [#209](https://github.com/NoRain211/Shizzo3/pull/209)). In 0.8.3 the menu and character select music, and every other track from the 14th on, went silent once the game had copied its music to its cache, and stayed silent on later starts. It happened even if you never used the Jukebox. Thanks to @friedheroes-lgtm for the report and log, and to @iwantkill for confirming it.\n- **Very long Jukebox tracks** ([#209](https://github.com/NoRain211/Shizzo3/pull/209)). The game cannot address a music archive past 2 GB. If an imported track is about 26 minutes or longer, the disc's own music now plays and tracks cannot be assigned until you remove it.\n\n### Verification notes\n\n- USA 3.0, built from this ZIP with an existing save: the music kept playing when the game switched from the disc to its cache in the middle of a session, and again after a restart (menu, demo and fight music).\n- Japan 3.1, built from the same runtime code: the menu music plays from the cache. The same run without the fix goes silent.\n- Not run in game: Europe 3.2, DOA3++, and the macOS and Linux builds. They share this code, and the automated tests pass on Windows, macOS and Linux.\n\n0.8.3 players cannot join 0.8.5 rooms, so update both sides before playing online.\n\n[Support me on Ko-fi](https://ko-fi.com/norainsrecomps)",
+        "assets": [
+          {
+            "name": "DOA3-0.8.5-Linux.tar.gz",
+            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.5/DOA3-0.8.5-Linux.tar.gz",
+            "size": 13280497
+          },
+          {
+            "name": "DOA3-0.8.5-macOS.tar.gz",
+            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.5/DOA3-0.8.5-macOS.tar.gz",
+            "size": 11387551
+          },
+          {
+            "name": "DOA3-0.8.5.zip",
+            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.5/DOA3-0.8.5.zip",
+            "size": 25511214
+          }
+        ]
+      },
+      {
         "tag": "v0.8.3",
         "name": "0.8.3",
         "date": "2026-12-23T03:16:26Z",
@@ -19085,30 +19069,6 @@
             "size": 11145161
           }
         ]
-      },
-      {
-        "tag": "v0.7.0",
-        "name": "0.7.0",
-        "date": "2026-11-16T15:25:46Z",
-        "page": "https://github.com/NoRain211/Shizzo3/releases/tag/v0.7.0",
-        "notes": "## 0.7.0\n\n**Download:** [DOA3-0.7.0.zip](https://github.com/NoRain211/doa3-re/releases/download/v0.7.0/DOA3-0.7.0.zip) for Windows, [DOA3-0.7.0-macOS.tar.gz](https://github.com/NoRain211/doa3-re/releases/download/v0.7.0/DOA3-0.7.0-macOS.tar.gz) for macOS and [DOA3-0.7.0-Linux.tar.gz](https://github.com/NoRain211/doa3-re/releases/download/v0.7.0/DOA3-0.7.0-Linux.tar.gz) for Linux and SteamOS. Each package holds the source and setup tools. It has no game files and no prebuilt game: the build makes the game from your own disc.\n\n**Re-uploaded 2026-11-16.** The first 0.7.0 upload carried a Steam Deck build script that stopped at SDL's configure step ([#118](https://github.com/NoRain211/doa3-re/issues/118)). If you downloaded 0.7.0 earlier, download it again.\n\n### New in 0.7.0\n\n- **Build from the launcher on Linux and macOS** ([#117](https://github.com/NoRain211/doa3-re/issues/117)). Windows had a BUILD GAME page that finds your disc and builds; now Linux and macOS have the same one. Run `./launcher.sh`: while the game is not built, it opens on BUILD GAME. Choose your disc with DISC ISO or DISC FOLDER, or drop it on the window, set MOVIES and choose BUILD. The page shows the build's latest line and keeps the full output in `private/build.log`. Leaving while it runs asks twice, then stops it.\n- **Nothing to install first on Linux.** The Linux package ships a prebuilt launcher (x86-64, glibc 2.34 or newer), so the page opens on a Steam Deck before any compiler exists. On SteamOS, BUILD runs `build_steamdeck.sh`, which sets up its own container. The build itself still needs the tools in [docs/building.md](https://github.com/NoRain211/doa3-re/blob/v0.7.0/docs/building.md) on other distributions. On macOS the launcher compiles on first use and needs the Xcode command line tools.\n- **Steam Deck build script** (0.6.7). `./build_steamdeck.sh /path/to/doa3.iso` does the container setup and the build from Konsole, if you prefer the terminal.\n- **Steam Deck build fix** ([#118](https://github.com/NoRain211/doa3-re/issues/118)). The Steam Deck build script, and the launcher's Build button on SteamOS, now install `libxtst-dev`, which SDL3 needs. Without it the build stopped right after the lift.\n- **Smaller fixes.** `build_game.sh` creates its own Python environment, so the build no longer stops on systems that refuse a global `pip install`. Updating from the Linux launcher no longer fails with \"text file busy\" while the launcher runs.\n\nThe game itself is unchanged from 0.6.7, so you do not need to rebuild it.\n\nThe full list is in [CHANGELOG.md](https://github.com/NoRain211/doa3-re/blob/v0.7.0/CHANGELOG.md).\n\n### Upgrading\n\n**Windows players can skip this release.** It changes only the Linux and macOS launchers.\n\n**From 0.6.7 on Linux or macOS:** open the launcher's **UPDATE** page and choose **Install**, then start `./launcher.sh` again. No rebuild is needed. **From 0.6.6 or earlier:** see the [0.6.6 notes](https://github.com/NoRain211/doa3-re/releases/tag/v0.6.6) for the rebuild and the netplay changes.\n\n### Setup\n\n**Windows:**\n\n1. Extract the ZIP into a new folder with a short path, for example `C:\\DOA3`.\n2. Double-click `Launcher.exe`.\n3. Drag your **Dead or Alive 3 (Xbox) ISO** (Japan 3.1 or USA) onto the launcher's window. An extracted disc folder that contains `default.xbe` also works.\n4. Set Movies and choose **Build**.\n5. When you see **Build complete**, choose **START GAME**.\n\nAfter that, `DOA3.exe` starts the game immediately. You need Windows 10/11 x64, Python 3.12+, and an internet connection for the first build, which downloads the llvm-mingw compiler, CMake, SDL3, Dear ImGui and the Capstone Python package.\n\n**Screen shape:** in the launcher, set **VIDEO SETTINGS** > **Screen** to the shape of your monitor: 16:9 for most screens, 16:10 for 1920x1200 or 2560x1600, and Ultrawide for 21:9 or 32:9.\n\n**Swimsuits:**\n\n1. Put your **Dead or Alive Xtreme Beach Volleyball** disc in the `private` folder: the `.iso` (with _xtreme_, _doax_ o...",
-        "assets": [
-          {
-            "name": "DOA3-0.7.0-Linux.tar.gz",
-            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.7.0/DOA3-0.7.0-Linux.tar.gz",
-            "size": 12572069
-          },
-          {
-            "name": "DOA3-0.7.0-macOS.tar.gz",
-            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.7.0/DOA3-0.7.0-macOS.tar.gz",
-            "size": 10685969
-          },
-          {
-            "name": "DOA3-0.7.0.zip",
-            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.7.0/DOA3-0.7.0.zip",
-            "size": 11142515
-          }
-        ]
       }
     ],
     "nsmbu-recomp/nsmbu-recomp": [
@@ -19173,55 +19133,60 @@
       },
       {
         "tag": "devel-build",
-        "name": "Development build (main @ c6f863c, 2026-12-23)",
-        "date": "2026-12-23T09:12:07Z",
+        "name": "Development build (main @ f6d85da, 2026-12-24)",
+        "date": "2026-12-24T09:08:25Z",
         "page": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/devel-build",
-        "notes": "**Development build of main @ c6f863c: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(c6f863c) when you report a problem. The latest release is on the Releases page.\n\n## Changelog\n\nSee CHANGELOG.md.",
+        "notes": "**Development build of main @ f6d85da: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(f6d85da) when you report a problem. The latest release is on the Releases page.\n\n## Changelog\n\n### Changed\n\n- **`nsmbu.log` is quieter during normal play.**\n  The repeating GX2 frame-pace and slow-frame lines, and interpolation lines such as logic steps per second, print only when Settings → Debug → Logs → Performance is on.\n\n- **Settings → Graphics has Fast shader compile again.**\n  The checkbox is off by default.\n  Off waits for each shader so the picture stays complete.\n  Fast can skip a draw for a moment while its shader compiles, for smoother frame pacing in new places.",
         "assets": [
           {
-            "name": "NSMBU-v0.17.0-devel.c6f863cb-android-arm64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-android-arm64.apk",
-            "size": 138530390
+            "name": "NSMBU-v0.17.0-devel.f6d85dab-android-arm64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.f6d85dab-android-arm64.apk",
+            "size": 138535122
           },
           {
-            "name": "NSMBU-v0.17.0-devel.c6f863cb-android-x86_64.apk",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-android-x86_64.apk",
-            "size": 141510323
+            "name": "NSMBU-v0.17.0-devel.f6d85dab-android-x86_64.apk",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.f6d85dab-android-x86_64.apk",
+            "size": 141514831
           },
           {
-            "name": "NSMBU-v0.17.0-devel.c6f863cb-linux-aarch64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-linux-aarch64.AppImage",
-            "size": 35711496
+            "name": "NSMBU-v0.17.0-devel.f6d85dab-linux-aarch64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.f6d85dab-linux-aarch64.AppImage",
+            "size": 35736072
           },
           {
-            "name": "NSMBU-v0.17.0-devel.c6f863cb-linux-aarch64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-linux-aarch64.zip",
-            "size": 47399030
+            "name": "NSMBU-v0.17.0-devel.f6d85dab-linux-aarch64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.f6d85dab-linux-aarch64.zip",
+            "size": 47420640
           },
           {
-            "name": "NSMBU-v0.17.0-devel.c6f863cb-linux-x86_64.AppImage",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-linux-x86_64.AppImage",
-            "size": 35789304
+            "name": "NSMBU-v0.17.0-devel.f6d85dab-linux-x86_64.AppImage",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.f6d85dab-linux-x86_64.AppImage",
+            "size": 35797496
           },
           {
-            "name": "NSMBU-v0.17.0-devel.c6f863cb-linux-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-linux-x86_64.zip",
-            "size": 47168006
+            "name": "NSMBU-v0.17.0-devel.f6d85dab-linux-x86_64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.f6d85dab-linux-x86_64.zip",
+            "size": 47188350
           },
           {
-            "name": "NSMBU-v0.17.0-devel.c6f863cb-windows-arm64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-windows-arm64.zip",
-            "size": 21804836
+            "name": "NSMBU-v0.17.0-devel.f6d85dab-macos-arm64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.f6d85dab-macos-arm64.zip",
+            "size": 5888692
           },
           {
-            "name": "NSMBU-v0.17.0-devel.c6f863cb-windows-x86_64.zip",
-            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.c6f863cb-windows-x86_64.zip",
-            "size": 23161571
+            "name": "NSMBU-v0.17.0-devel.f6d85dab-windows-arm64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.f6d85dab-windows-arm64.zip",
+            "size": 21809751
+          },
+          {
+            "name": "NSMBU-v0.17.0-devel.f6d85dab-windows-x86_64.zip",
+            "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/NSMBU-v0.17.0-devel.f6d85dab-windows-x86_64.zip",
+            "size": 23165886
           },
           {
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/download/devel-build/SHA256SUMS.txt",
-            "size": 914
+            "size": 1025
           }
         ]
       },
@@ -28577,97 +28542,97 @@
         "tag": "v0.16.1",
         "name": "openPR06 0.16.1",
         "date": "2026-12-24T00:04:25Z",
-        "page": "https://github.com/DarkMatter-Productions/openPR06/releases/tag/v0.16.1",
+        "page": "https://github.com/SLOPGATE/openPR06/releases/tag/v0.16.1",
         "notes": "**If you play MultiPrey or run a server, update before your next match.** Server overrides no longer replace your saved preferences, and the game won't reuse your join password on another server. You can also browse matches by arena and vote on where to play next.\n\n**Playing the campaign?** Finish your current chapter before you upgrade. Version 0.16.1 can't load saves from 0.16.0. Keep your old installation and saves until you're ready to switch.\n\n## MultiPrey\n\n- The server browser opens in **Tiled** view, with a picture of each arena. Choose **Compound** for wide banners or **Table** to fit more servers on screen. Hover over a game type icon to see its name.\n- Hosts can set up a map rotation and let players pick the next arena at the end of a match. A slow map change no longer causes the server to skip ahead in the rotation.\n- Use the **Minimum Players** slider to have bots fill empty spots and make room as people join. Only people get a vote.\n- Chat, the scoreboard and spectator notices are easier to read. Opening the multiplayer menu softens the action behind it and hides the chat overlay.\n- Empty dedicated servers pause the match simulation while they wait for players. They still answer server browser queries. Servers with active bots keep running.\n\n## Security and stability\n\n- Server changes to your player settings stay out of your configuration file. The game also checks map votes and rejects malformed multiplayer updates.\n- A join password works for one connection and its retries. Expect a fresh prompt when you reconnect to a protected server.\n- The game checks player and weapon data as it arrives. Servers now finish handling a player's action before dropping them if the network queue fills up.\n- Unverified add-on packs can no longer supply scripts for `exec` or run console commands through a menu's `consolecmd` action. You can still use your own configuration files outside those packs.\n- Starting a mod directly now loads your usual settings. A broken mod menu no longer crashes the game on reload.\n\n## Sound and video\n\n- Repeated shots sound less alike, including the Leech Gun's plasma fire. Set `s_weaponSoundVariants 0` to use the original samples alone.\n- Windows uses the system OpenGL loader. The old `r_glDriver` setting has been retired.\n- If you record video with FFmpeg, put it beside the game or on your system's `PATH`. To use a specific copy, supply its full local path at launch with `+set com_videoFFmpeg`. The game ignores paths saved in configuration files.\n\n## Installing the update\n\nInstall the complete package in its own folder and use the same version on clients and servers. Leave your copy of **PREY (2006)** where it is. openPR06 needs the original game data and doesn't include it.\n\nWindows and Linux downloads are available for x64 and ARM64. Linux ARM64 and the two Apple silicon builds are previews. On Apple silicon, choose OpenGL or the Metal bridge.\n\n[Getting started](https://github.com/DarkMatter-Productions/openPR06/blob/v0.16.1/docs/user/getting-started.md) · [Report a problem](https://github.com/DarkMatter-Productions/openPR06/issues) · [Changes since 0.16.0](https://github.com/DarkMatter-Productions/openPR06/compare/v0.16.0...v0.16.1)",
         "assets": [
           {
             "name": "openpr06-0.16.1-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 145000188
           },
           {
             "name": "openpr06-0.16.1-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-linux-arm64-preview.tar.xz",
             "size": 335135364
           },
           {
             "name": "openpr06-0.16.1-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-linux-x64-debugsymbols.tar.xz",
             "size": 149534064
           },
           {
             "name": "openpr06-0.16.1-linux-x64.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-linux-x64.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-linux-x64.tar.xz",
             "size": 337141816
           },
           {
             "name": "openpr06-0.16.1-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 89042600
           },
           {
             "name": "openpr06-0.16.1-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-macos-arm64-metal-unsigned.tar.gz",
             "size": 357816345
           },
           {
             "name": "openpr06-0.16.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 89023684
           },
           {
             "name": "openpr06-0.16.1-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-macos-arm64-opengl-unsigned.tar.gz",
             "size": 357816881
           },
           {
             "name": "openpr06-0.16.1-preview-aarch64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-preview-aarch64.AppImage",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-preview-aarch64.AppImage",
             "size": 349088264
           },
           {
             "name": "openpr06-0.16.1-preview-aarch64.AppImage.zsync",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-preview-aarch64.AppImage.zsync",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-preview-aarch64.AppImage.zsync",
             "size": 596841
           },
           {
             "name": "openpr06-0.16.1-windows-arm64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-arm64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-arm64-setup.exe",
             "size": 339824522
           },
           {
             "name": "openpr06-0.16.1-windows-arm64-symbols.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-arm64-symbols.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-arm64-symbols.zip",
             "size": 119588656
           },
           {
             "name": "openpr06-0.16.1-windows-arm64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-arm64.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-arm64.zip",
             "size": 355337319
           },
           {
             "name": "openpr06-0.16.1-windows-x64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-x64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-x64-setup.exe",
             "size": 341696939
           },
           {
             "name": "openpr06-0.16.1-windows-x64-symbols.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-x64-symbols.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-x64-symbols.zip",
             "size": 127156576
           },
           {
             "name": "openpr06-0.16.1-windows-x64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-x64.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-x64.zip",
             "size": 357740335
           },
           {
             "name": "openpr06-0.16.1-x86_64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-x86_64.AppImage",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-x86_64.AppImage",
             "size": 350128632
           },
           {
             "name": "openpr06-0.16.1-x86_64.AppImage.zsync",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-x86_64.AppImage.zsync",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-x86_64.AppImage.zsync",
             "size": 598601
           }
         ]
@@ -28676,97 +28641,97 @@
         "tag": "v0.16.0",
         "name": "openPR06 0.16.0: Talon Edition",
         "date": "2026-12-15T19:55:02Z",
-        "page": "https://github.com/DarkMatter-Productions/openPR06/releases/tag/v0.16.0",
+        "page": "https://github.com/SLOPGATE/openPR06/releases/tag/v0.16.0",
         "notes": "## openPR06 0.16.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.16.0` |\n| Release tag | `v0.16.0` |\n| Commit | [`26e63b18`](https://github.com/themuffinator/openPR06/commit/26e63b188c8c2d96d51963b13a4cb67c73f00d41) |\n| Generated | `2026-12-15 19:51 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [49626944895](https://github.com/themuffinator/openPR06/actions/runs/49626944895) |\n| Since | [`v0.15.0`](https://github.com/themuffinator/openPR06/releases/tag/v0.15.0) ([compare](https://github.com/themuffinator/openPR06/compare/v0.15.0...26e63b188c8c2d96d51963b13a4cb67c73f00d41)) |\n\n# openPR06 0.16.0: Talon Edition\n\n**openPR06 0.16.0 is the Talon Edition, named for Tommy's spirit-hawk guide, whose crest now opens the game.** Dying sends you on PREY's deathwalk again, a new Single Player page lets you replay any chapter you've reached, 2,570 silent speakers play again and every room has its own reverb, portals hold up from every angle, and Vulkan runs PREY's own shaders. Bring your own copy of PREY, follow Talon, and tell us what breaks.\n\n## Highlights\n\n- 🦅 **Talon leads the way.** A new startup splash sets Talon's steel crest over the PREY wordmark in deep space, with a teal sweep along its foot while the engine loads, and the mouse stays free while levels load.\n- 💀 **Death is a journey again.** From Feeding Tower C on, dying starts PREY's deathwalk instead of the death menu: fight your way back as in retail PREY.\n- 📖 **Chapter Selection.** The title's New Game opens a Single Player page: Normal, and Cherokee and Casino once you've unlocked them, with a Campaign Progress card, and a Chapters tab that lists all 22 campaign chapters and starts any you've reached.\n- 🔊 **PREY sounds like PREY.** 2,570 map speakers that played nothing are heard again (Art Bell's radio among them), each room plays its own reverb, spirit walk muffles the world, sound carries through open portals, and PREY's 22 kHz sounds keep their treble.\n- 🌀 **Portals and effects as in retail.** Portals no longer go black from the side, show a second view edge-on or cut away what stands at their exit; the Land of the Ancients sky no longer washes out; smoke stops flickering above 60 fps; and beam arcs, fires, membranes and holograms look as they were authored.\n- 🎨 **Vulkan runs PREY's own shaders.** Skin, cloth, hair and the organic walls draw with PREY's own per-light programs on Vulkan too, so Shader Detail works on both renderers, and Vulkan's glow now matches OpenGL's. Post anti-aliasing works on both.\n- 🎯 **A weapon wheel.** Hold Q (or LB) to pick from Tommy's weapons on a ring, and a newly acquired weapon pulls the focus onto itself while he examines it.\n- 🏆 **Multiplayer for 32.** The scoreboard makes room for 32 players, kills show as a graphical feed with an icon for every weapon, and Create Server's bots keep a server at a minimum number of players.\n- 🧭 **Sharper, friendlier menus.** The new interface now draws PREY's own menu art, traced at four times its size for 1440p and 4K, every menu names its keys for the device in use, Options rows explain themselves in tooltips, and there are new pages for files and storage, VR, HDR calibration, demos and controller testing.\n- 🛠️ **Steadier.** Loading a save from the main menu, loading a mod and long sessions no longer crash, a fatal error on Windows leaves a log, and the Windows installer no longer installs over openQ4.\n\n## What openPR06 is\n\nopenPR06 replaces PREY's engine and game binaries with its own: a GPLv3 engine built on [openQ4](https://github.com/themuffinator/openQ4), and a source-available game module built from Human Head Studios' PREY SDK. It runs the official retail PREY (2006) assets and ships none of them. You need your own copy of PREY, from the original discs or another legitimate source.\n\n0.16.0 follows [0.15.0, the First Contact Edition](https://github.com/themuffinator/openPR06/releases/tag/v0.15.0), and carries openQ4's engin...",
         "assets": [
           {
             "name": "openpr06-0.16.0-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 144519784
           },
           {
             "name": "openpr06-0.16.0-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-linux-arm64-preview.tar.xz",
             "size": 334567652
           },
           {
             "name": "openpr06-0.16.0-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-linux-x64-debugsymbols.tar.xz",
             "size": 149042516
           },
           {
             "name": "openpr06-0.16.0-linux-x64.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-linux-x64.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-linux-x64.tar.xz",
             "size": 336559952
           },
           {
             "name": "openpr06-0.16.0-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 88707620
           },
           {
             "name": "openpr06-0.16.0-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-macos-arm64-metal-unsigned.tar.gz",
             "size": 357054358
           },
           {
             "name": "openpr06-0.16.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 88734176
           },
           {
             "name": "openpr06-0.16.0-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-macos-arm64-opengl-unsigned.tar.gz",
             "size": 357054732
           },
           {
             "name": "openpr06-0.16.0-preview-aarch64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-preview-aarch64.AppImage",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-preview-aarch64.AppImage",
             "size": 348346888
           },
           {
             "name": "openpr06-0.16.0-preview-aarch64.AppImage.zsync",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-preview-aarch64.AppImage.zsync",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-preview-aarch64.AppImage.zsync",
             "size": 595574
           },
           {
             "name": "openpr06-0.16.0-windows-arm64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-windows-arm64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-windows-arm64-setup.exe",
             "size": 339129634
           },
           {
             "name": "openpr06-0.16.0-windows-arm64-symbols.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-windows-arm64-symbols.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-windows-arm64-symbols.zip",
             "size": 119289037
           },
           {
             "name": "openpr06-0.16.0-windows-arm64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-windows-arm64.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-windows-arm64.zip",
             "size": 354536319
           },
           {
             "name": "openpr06-0.16.0-windows-x64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-windows-x64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-windows-x64-setup.exe",
             "size": 340733159
           },
           {
             "name": "openpr06-0.16.0-windows-x64-symbols.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-windows-x64-symbols.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-windows-x64-symbols.zip",
             "size": 125560209
           },
           {
             "name": "openpr06-0.16.0-windows-x64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-windows-x64.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-windows-x64.zip",
             "size": 356659152
           },
           {
             "name": "openpr06-0.16.0-x86_64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-x86_64.AppImage",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-x86_64.AppImage",
             "size": 349387256
           },
           {
             "name": "openpr06-0.16.0-x86_64.AppImage.zsync",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.0/openpr06-0.16.0-x86_64.AppImage.zsync",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.0/openpr06-0.16.0-x86_64.AppImage.zsync",
             "size": 597334
           }
         ]
@@ -28775,97 +28740,97 @@
         "tag": "v0.15.0",
         "name": "openPR06 0.15.0",
         "date": "2026-11-22T16:55:22Z",
-        "page": "https://github.com/DarkMatter-Productions/openPR06/releases/tag/v0.15.0",
+        "page": "https://github.com/SLOPGATE/openPR06/releases/tag/v0.15.0",
         "notes": "## openPR06 0.15.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.15.0` |\n| Release tag | `v0.15.0` |\n| Commit | [`77b95170`](https://github.com/themuffinator/openPR06/commit/77b95170c6ad788cf5938a55f3f3e1a7b26200da) |\n| Generated | `2026-11-22 16:52 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [45043495407](https://github.com/themuffinator/openPR06/actions/runs/45043495407) |\n\n# openPR06 0.15.0: First Contact Edition\n\n**openPR06 0.15.0 is the First Contact Edition, openPR06's first real release.** Play the original PREY (2006) on today's Windows, Linux and Mac computers with a modern open-source engine: OpenGL or Vulkan, shadow maps on every light, sun shadows across the Land of the Ancients, every loading screen recaptured at wide aspect, and a new interface for PREY's menus. Bring your own copy of PREY, play, and tell us what breaks.\n\n## Highlights\n\n- 🛸 **PREY on a modern engine.** openPR06 replaces PREY's engine with the open-source [openQ4](https://github.com/themuffinator/openQ4) engine, the same one behind openQ4 0.15.0, and its game code with one 64-bit module built from the PREY SDK for single-player and multiplayer. Your retail game files load as they are.\n- 💻 **Packages for every platform openQ4 ships on:** Windows x64 and ARM64 (installer or zip), Linux x64 and ARM64 (`.tar.xz` or AppImage; ARM64 is a preview), and macOS on Apple silicon in OpenGL and Metal-bridge variants (preview).\n- 💿 **Finds your copy of PREY.** CD-era and other retail installs are found through the registry, App Paths, uninstall entries and the usual install folders, with no Steam or GOG assumptions, and the game files are checked against their official checksums, CD layout included.\n- 🌗 **Shadow maps on every light.** Shadows are now shadow-mapped by default on every preset that draws them, the sun casts cascaded shadows across the Land of the Ancients, and PREY's own skin, hair and organic-wall shaders take soft shadows like everything else.\n- 🖼️ **Every loading screen, recaptured.** All 33 in-game loading screens were re-rendered at retail's own cameras with shadow-mapped lighting, and extended to fill widescreen and tall windows, so a level loads over its own art again.\n- ✨ **PREY's effects, restored.** The glow overlay matches retail, forcefield and energy beams are visible again, mirrors and portals clip correctly, and heat haze holds up at any aspect.\n- 🌍 **A 3D title screen.** The main menu opens on a hollow, lit Sphere and an Earth built from the game's own map, after a new start-up screen of portal energy.\n- 🧭 **A new interface for PREY's menus.** The menus, loading screen and system check are now drawn as sharp, resolution-independent vectors at PREY's own layout, with full keyboard and controller navigation and a reorganised Options page with dozens of new settings.\n- 🖥️ **Modern windows and displays** through SDL3: windowed, borderless and exclusive fullscreen, monitor selection, any aspect ratio, and native Wayland or X11 on Linux.\n- 🤖 **Multiplayer bots (experimental):** nineteen named characters on PREY's own artificial player, each with a fighting style and chat. They walk PREY's walkways, take its portals and land their shots, and Create Server can fill a match with them.\n\n## What openPR06 is\n\nopenPR06 replaces PREY's engine and game binaries with its own: a GPLv3 engine built on openQ4, and a source-available game module built from Human Head Studios' PREY SDK. It runs the official retail PREY (2006) assets and ships none of them. You need your own copy of PREY, from the original discs or another legitimate source.\n\nThis is the first release built on the openQ4 engine. The nightly builds from April 2026 on the Releases page predate that move and are superseded by this one.\n\n## Getting started\n\n- **Finds CD-era installs on its own.** openPR06 checks the folder it starts in, the Windows registry (install keys, App Paths and uninstall entries) and the usua...",
         "assets": [
           {
             "name": "openpr06-0.15.0-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 131516052
           },
           {
             "name": "openpr06-0.15.0-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-linux-arm64-preview.tar.xz",
             "size": 432498740
           },
           {
             "name": "openpr06-0.15.0-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-linux-x64-debugsymbols.tar.xz",
             "size": 135279520
           },
           {
             "name": "openpr06-0.15.0-linux-x64.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-linux-x64.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-linux-x64.tar.xz",
             "size": 434236208
           },
           {
             "name": "openpr06-0.15.0-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 78803760
           },
           {
             "name": "openpr06-0.15.0-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-macos-arm64-metal-unsigned.tar.gz",
             "size": 452172439
           },
           {
             "name": "openpr06-0.15.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 78817320
           },
           {
             "name": "openpr06-0.15.0-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-macos-arm64-opengl-unsigned.tar.gz",
             "size": 452171536
           },
           {
             "name": "openpr06-0.15.0-preview-aarch64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-preview-aarch64.AppImage",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-preview-aarch64.AppImage",
             "size": 444398088
           },
           {
             "name": "openpr06-0.15.0-preview-aarch64.AppImage.zsync",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-preview-aarch64.AppImage.zsync",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-preview-aarch64.AppImage.zsync",
             "size": 868220
           },
           {
             "name": "openpr06-0.15.0-windows-arm64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-windows-arm64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-windows-arm64-setup.exe",
             "size": 438141566
           },
           {
             "name": "openpr06-0.15.0-windows-arm64-symbols.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-windows-arm64-symbols.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-windows-arm64-symbols.zip",
             "size": 74007447
           },
           {
             "name": "openpr06-0.15.0-windows-arm64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-windows-arm64.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-windows-arm64.zip",
             "size": 450765891
           },
           {
             "name": "openpr06-0.15.0-windows-x64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-windows-x64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-windows-x64-setup.exe",
             "size": 439714483
           },
           {
             "name": "openpr06-0.15.0-windows-x64-symbols.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-windows-x64-symbols.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-windows-x64-symbols.zip",
             "size": 78215006
           },
           {
             "name": "openpr06-0.15.0-windows-x64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-windows-x64.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-windows-x64.zip",
             "size": 452920861
           },
           {
             "name": "openpr06-0.15.0-x86_64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-x86_64.AppImage",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-x86_64.AppImage",
             "size": 445258232
           },
           {
             "name": "openpr06-0.15.0-x86_64.AppImage.zsync",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.15.0/openpr06-0.15.0-x86_64.AppImage.zsync",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.15.0/openpr06-0.15.0-x86_64.AppImage.zsync",
             "size": 869882
           }
         ]
@@ -28874,22 +28839,22 @@
         "tag": "nightly-0.0.1-nightly.20260426.81.1-c9601e08",
         "name": "OpenPrey Nightly 0.0.1-nightly.20260426.81.1-c9601e08",
         "date": "2026-04-26T07:20:49Z",
-        "page": "https://github.com/DarkMatter-Productions/openPR06/releases/tag/nightly-0.0.1-nightly.20260426.81.1-c9601e08",
+        "page": "https://github.com/SLOPGATE/openPR06/releases/tag/nightly-0.0.1-nightly.20260426.81.1-c9601e08",
         "notes": "## OpenPrey Nightly 0.0.1-nightly.20260426.81.1-c9601e08\n\n| Field | Value |\n| --- | --- |\n| Version | `0.0.1-nightly.20260426.81.1+c9601e08` |\n| Commit | [`c9601e08`](https://github.com/themuffinator/OpenPREY/commit/c9601e08c08f5fe66b2e96095d4b201ea8391126) |\n| Generated | `2026-04-26 07:20 UTC` |\n| Workflow | [24950938016](https://github.com/themuffinator/OpenPREY/actions/runs/24950938016) |\n| Since | [`nightly-0.0.1-nightly.20260331.55.1-5f2a030b`](https://github.com/themuffinator/OpenPREY/releases/tag/nightly-0.0.1-nightly.20260331.55.1-5f2a030b) ([compare](https://github.com/themuffinator/OpenPREY/compare/nightly-0.0.1-nightly.20260331.55.1-5f2a030b...c9601e08c08f5fe66b2e96095d4b201ea8391126)) |\n\n### Curated Release Notes\n\n_Maintained in [`docs-dev/release-completion.md`](https://github.com/themuffinator/OpenPREY/blob/HEAD/docs-dev/release-completion.md)._\n\n- Repository rebranded from OpenQ4 to OpenPrey at Meson/project tooling level.\n- Companion game-library repo wiring switched to `OpenPrey-GameLibs` defaults.\n- Legacy external companion-repo build references removed from active build/docs/tooling paths.\n- VS Code tasks/launch settings refreshed for OpenPrey naming.\n- Documentation set refreshed for OpenPrey migration scope.\n- `fs_basepath` auto-discovery switched from Quake 4 Steam/GOG assumptions to Prey CD-era registry + legacy-path discovery.\n- ... plus 6 more queued release notes.\n\n### Commit Highlights\n\n- Gate nightly releases on code changes\n\n### Change Log\n\n- Gate nightly releases on code changes ([`c8e20f3`](https://github.com/themuffinator/OpenPREY/commit/c8e20f3ae58859a5b4e9526ade7375950e9475a8), 2026-04-25)",
         "assets": [
           {
             "name": "openprey-0.0.1-nightly.20260426.81.1-c9601e08-linux.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/nightly-0.0.1-nightly.20260426.81.1-c9601e08/openprey-0.0.1-nightly.20260426.81.1-c9601e08-linux.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/nightly-0.0.1-nightly.20260426.81.1-c9601e08/openprey-0.0.1-nightly.20260426.81.1-c9601e08-linux.tar.xz",
             "size": 29846108
           },
           {
             "name": "openprey-0.0.1-nightly.20260426.81.1-c9601e08-macos.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/nightly-0.0.1-nightly.20260426.81.1-c9601e08/openprey-0.0.1-nightly.20260426.81.1-c9601e08-macos.tar.gz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/nightly-0.0.1-nightly.20260426.81.1-c9601e08/openprey-0.0.1-nightly.20260426.81.1-c9601e08-macos.tar.gz",
             "size": 38795319
           },
           {
             "name": "openprey-0.0.1-nightly.20260426.81.1-c9601e08-windows.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/nightly-0.0.1-nightly.20260426.81.1-c9601e08/openprey-0.0.1-nightly.20260426.81.1-c9601e08-windows.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/nightly-0.0.1-nightly.20260426.81.1-c9601e08/openprey-0.0.1-nightly.20260426.81.1-c9601e08-windows.zip",
             "size": 40035661
           }
         ]
@@ -28898,22 +28863,22 @@
         "tag": "nightly-0.0.1-nightly.20260425.80.1-5f2a030b",
         "name": "OpenPrey Nightly 0.0.1-nightly.20260425.80.1-5f2a030b",
         "date": "2026-04-25T07:05:58Z",
-        "page": "https://github.com/DarkMatter-Productions/openPR06/releases/tag/nightly-0.0.1-nightly.20260425.80.1-5f2a030b",
+        "page": "https://github.com/SLOPGATE/openPR06/releases/tag/nightly-0.0.1-nightly.20260425.80.1-5f2a030b",
         "notes": "## OpenPrey Nightly 0.0.1-nightly.20260425.80.1-5f2a030b\n\n| Field | Value |\n| --- | --- |\n| Version | `0.0.1-nightly.20260425.80.1+5f2a030b` |\n| Commit | [`5f2a030b`](https://github.com/themuffinator/OpenPREY/commit/5f2a030be8ad2504ec8714649ec57913338cc443) |\n| Generated | `2026-04-25 07:05 UTC` |\n| Workflow | [24925223505](https://github.com/themuffinator/OpenPREY/actions/runs/24925223505) |\n| Since | [`nightly-0.0.1-nightly.20260331.55.1-5f2a030b`](https://github.com/themuffinator/OpenPREY/releases/tag/nightly-0.0.1-nightly.20260331.55.1-5f2a030b) ([compare](https://github.com/themuffinator/OpenPREY/compare/nightly-0.0.1-nightly.20260331.55.1-5f2a030b...5f2a030be8ad2504ec8714649ec57913338cc443)) |\n\n### Highlights\n\n- Standardize 'PREY' formatting in README\n- `openprey` to `basepy` rename for base game\n- rename base game folder from openprey to basepy\n- Initial plan\n- Restructure OpenPrey docs to match OpenQ4 style: new BUILDING.md, TECHNICAL.md, rewrite README.md\n- Use static MSVC CRT policy for Windows builds\n\n### Change Log\n\n- Standardize 'PREY' formatting in README ([`5f2a030`](https://github.com/themuffinator/OpenPREY/commit/5f2a030be8ad2504ec8714649ec57913338cc443), 2026-03-30)\n- `openprey` to `basepy` rename for base game ([`968ac51`](https://github.com/themuffinator/OpenPREY/commit/968ac51b9f4dd4977f00626c61eede62862a3acb), 2026-03-30)\n- rename base game folder from openprey to basepy ([`c0aa046`](https://github.com/themuffinator/OpenPREY/commit/c0aa046aaf35b41f6d9382907c804d80f5e8b10b), 2026-03-30)\n- Initial plan ([`ecbf175`](https://github.com/themuffinator/OpenPREY/commit/ecbf175163eea4145ae73f06d586aefabf2f2ca6), 2026-03-30)\n- Restructure OpenPrey docs to match OpenQ4 style: new BUILDING.md, TECHNICAL.md, rewrite README.md ([`81d9c57`](https://github.com/themuffinator/OpenPREY/commit/81d9c575ca05b833b0edeab8a0a95b315fc23c7f), 2026-03-30)\n- Initial plan ([`73d922d`](https://github.com/themuffinator/OpenPREY/commit/73d922d0ff971fd034d82a8289b79335db4c20ea), 2026-03-30)\n- Use static MSVC CRT policy for Windows builds ([`2a3fd05`](https://github.com/themuffinator/OpenPREY/commit/2a3fd05318ee1f3d42668c8a16b3e8ccc72602af), 2026-03-30)\n- Add Sys_IsGameWindowFocused() for macOS to fix linker error ([`983079e`](https://github.com/themuffinator/OpenPREY/commit/983079ed28697a4d674014c342e1a048505ee687), 2026-03-30)\n- Initial plan ([`774b44c`](https://github.com/themuffinator/OpenPREY/commit/774b44c9fa6d3d7bb89fb45b7474077539cf739a), 2026-03-30)\n- Add map & native-fullscreen docs; engine fixes ([`d3bab3d`](https://github.com/themuffinator/OpenPREY/commit/d3bab3d643d351f683813a1c2b99be970e3c3ad7), 2026-03-09)\n- Add SSAO postprocess, shaders and UI ([`98e3a30`](https://github.com/themuffinator/OpenPREY/commit/98e3a3035979e1f02d5106de606717417615ffbd), 2026-03-08)\n- Add CRT option to graphics options ([`5f73fbe`](https://github.com/themuffinator/OpenPREY/commit/5f73fbe800aa985a2eac281376e57a4559efa8ef), 2026-03-08)\n- Add CRT post-process effect and integration ([`07857b2`](https://github.com/themuffinator/OpenPREY/commit/07857b2148a7645da1a73d5ee1393bb52616afed), 2026-03-08)\n- Support focus-based audio muting ([`b4ad72b`](https://github.com/themuffinator/OpenPREY/commit/b4ad72b6741cac7067bad6c05ee351e0b64cb92b), 2026-03-08)\n- Add advanced HDR tonemapping & color controls ([`823c6c8`](https://github.com/themuffinator/OpenPREY/commit/823c6c8e60c9dd35240858a0852907572449c2c0), 2026-03-08)\n- Skip bloom on fullscreen GUI/menu views ([`884e8a0`](https://github.com/themuffinator/OpenPREY/commit/884e8a05e40e7561086f6f89dbaf031fe420bec2), 2026-03-08)\n- Add aspect-correct GUI background expansion ([`332e516`](https://github.com/themuffinator/OpenPREY/commit/332e5166dcb1ff6c7fc3d284d6e7f184d3a1a1eb), 2026-03-08)\n- Guard clipboard stubs and Sys_Error for macOS ([`0b2e6f1`](https://github.com/themuffinator/OpenPREY/commit/0b2e6f186ab714d66853d58e7f66fa26f48ce3fd), 2026-03-08)\n- Rename OpenQ4 to OpenPrey and fix includes ([`a7ad659`](https:...",
         "assets": [
           {
             "name": "openprey-0.0.1-nightly.20260425.80.1-5f2a030b-linux.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/nightly-0.0.1-nightly.20260425.80.1-5f2a030b/openprey-0.0.1-nightly.20260425.80.1-5f2a030b-linux.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/nightly-0.0.1-nightly.20260425.80.1-5f2a030b/openprey-0.0.1-nightly.20260425.80.1-5f2a030b-linux.tar.xz",
             "size": 29831280
           },
           {
             "name": "openprey-0.0.1-nightly.20260425.80.1-5f2a030b-macos.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/nightly-0.0.1-nightly.20260425.80.1-5f2a030b/openprey-0.0.1-nightly.20260425.80.1-5f2a030b-macos.tar.gz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/nightly-0.0.1-nightly.20260425.80.1-5f2a030b/openprey-0.0.1-nightly.20260425.80.1-5f2a030b-macos.tar.gz",
             "size": 38795312
           },
           {
             "name": "openprey-0.0.1-nightly.20260425.80.1-5f2a030b-windows.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/nightly-0.0.1-nightly.20260425.80.1-5f2a030b/openprey-0.0.1-nightly.20260425.80.1-5f2a030b-windows.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/nightly-0.0.1-nightly.20260425.80.1-5f2a030b/openprey-0.0.1-nightly.20260425.80.1-5f2a030b-windows.zip",
             "size": 40035658
           }
         ]
@@ -28922,22 +28887,22 @@
         "tag": "nightly-0.0.1-nightly.20260424.79.1-5f2a030b",
         "name": "OpenPrey Nightly 0.0.1-nightly.20260424.79.1-5f2a030b",
         "date": "2026-04-24T07:52:59Z",
-        "page": "https://github.com/DarkMatter-Productions/openPR06/releases/tag/nightly-0.0.1-nightly.20260424.79.1-5f2a030b",
+        "page": "https://github.com/SLOPGATE/openPR06/releases/tag/nightly-0.0.1-nightly.20260424.79.1-5f2a030b",
         "notes": "## OpenPrey Nightly 0.0.1-nightly.20260424.79.1-5f2a030b\n\n| Field | Value |\n| --- | --- |\n| Version | `0.0.1-nightly.20260424.79.1+5f2a030b` |\n| Commit | [`5f2a030b`](https://github.com/themuffinator/OpenPREY/commit/5f2a030be8ad2504ec8714649ec57913338cc443) |\n| Generated | `2026-04-24 07:52 UTC` |\n| Workflow | [24878381193](https://github.com/themuffinator/OpenPREY/actions/runs/24878381193) |\n| Since | [`nightly-0.0.1-nightly.20260331.55.1-5f2a030b`](https://github.com/themuffinator/OpenPREY/releases/tag/nightly-0.0.1-nightly.20260331.55.1-5f2a030b) ([compare](https://github.com/themuffinator/OpenPREY/compare/nightly-0.0.1-nightly.20260331.55.1-5f2a030b...5f2a030be8ad2504ec8714649ec57913338cc443)) |\n\n### Highlights\n\n- Standardize 'PREY' formatting in README\n- `openprey` to `basepy` rename for base game\n- rename base game folder from openprey to basepy\n- Initial plan\n- Restructure OpenPrey docs to match OpenQ4 style: new BUILDING.md, TECHNICAL.md, rewrite README.md\n- Use static MSVC CRT policy for Windows builds\n\n### Change Log\n\n- Standardize 'PREY' formatting in README ([`5f2a030`](https://github.com/themuffinator/OpenPREY/commit/5f2a030be8ad2504ec8714649ec57913338cc443), 2026-03-30)\n- `openprey` to `basepy` rename for base game ([`968ac51`](https://github.com/themuffinator/OpenPREY/commit/968ac51b9f4dd4977f00626c61eede62862a3acb), 2026-03-30)\n- rename base game folder from openprey to basepy ([`c0aa046`](https://github.com/themuffinator/OpenPREY/commit/c0aa046aaf35b41f6d9382907c804d80f5e8b10b), 2026-03-30)\n- Initial plan ([`ecbf175`](https://github.com/themuffinator/OpenPREY/commit/ecbf175163eea4145ae73f06d586aefabf2f2ca6), 2026-03-30)\n- Restructure OpenPrey docs to match OpenQ4 style: new BUILDING.md, TECHNICAL.md, rewrite README.md ([`81d9c57`](https://github.com/themuffinator/OpenPREY/commit/81d9c575ca05b833b0edeab8a0a95b315fc23c7f), 2026-03-30)\n- Initial plan ([`73d922d`](https://github.com/themuffinator/OpenPREY/commit/73d922d0ff971fd034d82a8289b79335db4c20ea), 2026-03-30)\n- Use static MSVC CRT policy for Windows builds ([`2a3fd05`](https://github.com/themuffinator/OpenPREY/commit/2a3fd05318ee1f3d42668c8a16b3e8ccc72602af), 2026-03-30)\n- Add Sys_IsGameWindowFocused() for macOS to fix linker error ([`983079e`](https://github.com/themuffinator/OpenPREY/commit/983079ed28697a4d674014c342e1a048505ee687), 2026-03-30)\n- Initial plan ([`774b44c`](https://github.com/themuffinator/OpenPREY/commit/774b44c9fa6d3d7bb89fb45b7474077539cf739a), 2026-03-30)\n- Add map & native-fullscreen docs; engine fixes ([`d3bab3d`](https://github.com/themuffinator/OpenPREY/commit/d3bab3d643d351f683813a1c2b99be970e3c3ad7), 2026-03-09)\n- Add SSAO postprocess, shaders and UI ([`98e3a30`](https://github.com/themuffinator/OpenPREY/commit/98e3a3035979e1f02d5106de606717417615ffbd), 2026-03-08)\n- Add CRT option to graphics options ([`5f73fbe`](https://github.com/themuffinator/OpenPREY/commit/5f73fbe800aa985a2eac281376e57a4559efa8ef), 2026-03-08)\n- Add CRT post-process effect and integration ([`07857b2`](https://github.com/themuffinator/OpenPREY/commit/07857b2148a7645da1a73d5ee1393bb52616afed), 2026-03-08)\n- Support focus-based audio muting ([`b4ad72b`](https://github.com/themuffinator/OpenPREY/commit/b4ad72b6741cac7067bad6c05ee351e0b64cb92b), 2026-03-08)\n- Add advanced HDR tonemapping & color controls ([`823c6c8`](https://github.com/themuffinator/OpenPREY/commit/823c6c8e60c9dd35240858a0852907572449c2c0), 2026-03-08)\n- Skip bloom on fullscreen GUI/menu views ([`884e8a0`](https://github.com/themuffinator/OpenPREY/commit/884e8a05e40e7561086f6f89dbaf031fe420bec2), 2026-03-08)\n- Add aspect-correct GUI background expansion ([`332e516`](https://github.com/themuffinator/OpenPREY/commit/332e5166dcb1ff6c7fc3d284d6e7f184d3a1a1eb), 2026-03-08)\n- Guard clipboard stubs and Sys_Error for macOS ([`0b2e6f1`](https://github.com/themuffinator/OpenPREY/commit/0b2e6f186ab714d66853d58e7f66fa26f48ce3fd), 2026-03-08)\n- Rename OpenQ4 to OpenPrey and fix includes ([`a7ad659`](https:...",
         "assets": [
           {
             "name": "openprey-0.0.1-nightly.20260424.79.1-5f2a030b-linux.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/nightly-0.0.1-nightly.20260424.79.1-5f2a030b/openprey-0.0.1-nightly.20260424.79.1-5f2a030b-linux.tar.xz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/nightly-0.0.1-nightly.20260424.79.1-5f2a030b/openprey-0.0.1-nightly.20260424.79.1-5f2a030b-linux.tar.xz",
             "size": 29830064
           },
           {
             "name": "openprey-0.0.1-nightly.20260424.79.1-5f2a030b-macos.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/nightly-0.0.1-nightly.20260424.79.1-5f2a030b/openprey-0.0.1-nightly.20260424.79.1-5f2a030b-macos.tar.gz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/nightly-0.0.1-nightly.20260424.79.1-5f2a030b/openprey-0.0.1-nightly.20260424.79.1-5f2a030b-macos.tar.gz",
             "size": 38795280
           },
           {
             "name": "openprey-0.0.1-nightly.20260424.79.1-5f2a030b-windows.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/nightly-0.0.1-nightly.20260424.79.1-5f2a030b/openprey-0.0.1-nightly.20260424.79.1-5f2a030b-windows.zip",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/nightly-0.0.1-nightly.20260424.79.1-5f2a030b/openprey-0.0.1-nightly.20260424.79.1-5f2a030b-windows.zip",
             "size": 40035652
           }
         ]
@@ -28948,152 +28913,152 @@
         "tag": "v0.15.0",
         "name": "openQ4 0.15.0",
         "date": "2026-11-22T14:00:08Z",
-        "page": "https://github.com/DarkMatter-Productions/openQ4/releases/tag/v0.15.0",
+        "page": "https://github.com/SLOPGATE/openQ4/releases/tag/v0.15.0",
         "notes": "## openQ4 0.15.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.15.0` |\n| Release tag | `v0.15.0` |\n| Commit | [`0fc858e6`](https://github.com/themuffinator/openQ4/commit/0fc858e6e7ea771859c122249a255a402f9c6363) |\n| Generated | `2026-11-22 13:55 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [45026305611](https://github.com/themuffinator/openQ4/actions/runs/45026305611) |\n| Since | [`v0.14.1`](https://github.com/themuffinator/openQ4/releases/tag/v0.14.1) ([compare](https://github.com/themuffinator/openQ4/compare/v0.14.1...0fc858e6e7ea771859c122249a255a402f9c6363)) |\n\n# openQ4 0.15.0: Multiplayer Edition\n\n**openQ4 0.15.0 is the Multiplayer Edition.** Shape Quake 4's online game your way: a Quake 2-style Classic ruleset with a grappling hook, Instagib and four more modifiers, one-word presets, buying, real spectating, and netcode that keeps your shots where you aimed. **VR players, we need you:** your own body is now in the headset, and your reports from real hardware decide what gets fixed next.\n\n## Highlights\n\n- 🎯 **Play multiplayer your way.** The **Classic** ruleset plays like Quake 2 deathmatch and Threewave CTF, with a grappling hook. **Instagib**, **Quad Hog**, **Vampiric Damage**, **Weapons Frenzy** and **weapon arenas** work over any game type, and presets such as `rocketarena` or `instactf` set up a whole match in one step.\n- 🛒 **Buy your gear** by Quake 4's retail rules or The Awakening's, with the Dark Matter Gun and weapon mods such as bouncing hyperblaster bolts, from a new buy menu.\n- 📡 **Netcode you can feel.** Your own shots draw the moment you fire, every hit you land is confirmed, a slow frame no longer sends shots where you aimed a moment before, and play is smoother above 60 fps.\n- 🎥 **Spectate and cast.** Follow players by name, let the camera find the action, watch from a chase camera, and feed a live event stream to a broadcast overlay.\n- 🗺️ **Servers that run themselves.** A map rotation that fits the player count, map requests, an end-of-match pick, the votes Quake players expect, team timeouts, and every server setting in Create Server's menus.\n- 🥽 **Your own body in VR**, with real hands on the gun in either hand, every controller's buttons mapped, and steadier sessions. **Tell us how it runs on your headset.**\n- ☀️ **Sharp shadows outdoors.** Quality and Ultra give sunlight cascaded shadow maps, so characters and nearby objects cast shadows outside. Gunfire and explosions cast shadows too.\n- ⬇️ **Update from the game.** The Updates button now finds openQ4 releases, and from this release on Windows and Linux can download and install the next one for you.\n\n## Multiplayer\n\n### Change how a match plays\n- **Classic ruleset, inspired by Quake 2.** Spawn with the blaster and 100 health. Every weapon plays its Quake 2 counterpart (the shotgun is the super shotgun, the Dark Matter Gun the BFG), armour comes in jacket, combat and body tiers, mega health drains, items respawn on Quake 2 times, and a quick second jump off stairs launches you higher. Capture the Flag scores like Threewave, and a **grappling hook** that bots use too swings you across the map. See the [Classic ruleset guide](https://github.com/themuffinator/openQ4/blob/v0.15.0/docs/user/classic-ruleset.md).\n- **Modifiers for any game type.** **Instagib** (a railgun that kills in one hit, and nothing to pick up), **Quad Hog** (one Quad Damage, and only frags by or on its holder score), **Vampiric Damage** (hurting enemies heals you), **Weapons Frenzy** (fast respawns and regenerating ammo) and a **Weapon Arena** of one weapon with unlimited ammo. The server browser, loading screen and scoreboard name what is on, such as \"Quad Hog Deathmatch\".\n- **Presets.** Pick one on Create Server's **Modifiers** tab, or type `preset rocketarena`, `railarena`, `nadefest`, `instagib`, `instactf`, `quadhog`, `vampiric`, `frenzy`, `classic` or `classicctf`; `preset standard` puts everything back....",
         "assets": [
           {
             "name": "openq4-0.15.0-android-arm64-experimental.apk",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-android-arm64-experimental.apk",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-android-arm64-experimental.apk",
             "size": 782228646
           },
           {
             "name": "openq4-0.15.0-android-dependency-sources.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-android-dependency-sources.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-android-dependency-sources.tar.xz",
             "size": 14656952
           },
           {
             "name": "openq4-0.15.0-content-packs.json",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-content-packs.json",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-content-packs.json",
             "size": 1418
           },
           {
             "name": "openq4-0.15.0-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 117909840
           },
           {
             "name": "openq4-0.15.0-linux-arm64-preview-update.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-arm64-preview-update.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-arm64-preview-update.tar.xz",
             "size": 80701292
           },
           {
             "name": "openq4-0.15.0-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-arm64-preview.tar.xz",
             "size": 818816380
           },
           {
             "name": "openq4-0.15.0-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-x64-debugsymbols.tar.xz",
             "size": 121065480
           },
           {
             "name": "openq4-0.15.0-linux-x64-update.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-x64-update.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-x64-update.tar.xz",
             "size": 83570376
           },
           {
             "name": "openq4-0.15.0-linux-x64.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-x64.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-x64.tar.xz",
             "size": 821697712
           },
           {
             "name": "openq4-0.15.0-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 85768480
           },
           {
             "name": "openq4-0.15.0-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-metal-unsigned.tar.gz",
             "size": 808125029
           },
           {
             "name": "openq4-0.15.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 85750000
           },
           {
             "name": "openq4-0.15.0-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-opengl-unsigned.tar.gz",
             "size": 808123836
           },
           {
             "name": "openq4-0.15.0-preview-aarch64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-preview-aarch64.AppImage",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-preview-aarch64.AppImage",
             "size": 847620616
           },
           {
             "name": "openq4-0.15.0-preview-aarch64.AppImage.zsync",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-preview-aarch64.AppImage.zsync",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-preview-aarch64.AppImage.zsync",
             "size": 1655760
           },
           {
             "name": "openq4-0.15.0-windows-arm64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64-setup.exe",
             "size": 49954599
           },
           {
             "name": "openq4-0.15.0-windows-arm64-symbols.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64-symbols.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64-symbols.zip",
             "size": 83088350
           },
           {
             "name": "openq4-0.15.0-windows-arm64-update.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64-update.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64-update.zip",
             "size": 64758996
           },
           {
             "name": "openq4-0.15.0-windows-arm64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64.zip",
             "size": 803554729
           },
           {
             "name": "openq4-0.15.0-windows-x64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64-setup.exe",
             "size": 51595414
           },
           {
             "name": "openq4-0.15.0-windows-x64-symbols.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64-symbols.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64-symbols.zip",
             "size": 88374983
           },
           {
             "name": "openq4-0.15.0-windows-x64-update.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64-update.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64-update.zip",
             "size": 67129914
           },
           {
             "name": "openq4-0.15.0-windows-x64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64.zip",
             "size": 805923907
           },
           {
             "name": "openq4-0.15.0-x86_64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-x86_64.AppImage",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-x86_64.AppImage",
             "size": 849463800
           },
           {
             "name": "openq4-0.15.0-x86_64.AppImage.zsync",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-0.15.0-x86_64.AppImage.zsync",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-x86_64.AppImage.zsync",
             "size": 1659342
           },
           {
             "name": "openq4-update.json",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-update.json",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-update.json",
             "size": 1550
           },
           {
             "name": "openq4-update.json.sig",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/openq4-update.json.sig",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-update.json.sig",
             "size": 129
           },
           {
             "name": "pak1.pk4",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/pak1.pk4",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/pak1.pk4",
             "size": 96376779
           },
           {
             "name": "pak2.pk4",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.15.0/pak2.pk4",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/pak2.pk4",
             "size": 652599109
           }
         ]
@@ -29102,142 +29067,142 @@
         "tag": "v0.14.1",
         "name": "openQ4 0.14.1",
         "date": "2026-11-11T22:51:06Z",
-        "page": "https://github.com/DarkMatter-Productions/openQ4/releases/tag/v0.14.1",
+        "page": "https://github.com/SLOPGATE/openQ4/releases/tag/v0.14.1",
         "notes": "## openQ4 0.14.1\n\n| Field | Value |\n| --- | --- |\n| Version | `0.14.1` |\n| Release tag | `v0.14.1` |\n| Commit | [`0abaa5c4`](https://github.com/themuffinator/openQ4/commit/0abaa5c4c28625461cabf8935c35a162feca309b) |\n| Generated | `2026-11-11 22:46 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [43108547033](https://github.com/themuffinator/openQ4/actions/runs/43108547033) |\n| Since | [`v0.13.2`](https://github.com/themuffinator/openQ4/releases/tag/v0.13.2) ([compare](https://github.com/themuffinator/openQ4/compare/v0.13.2...0abaa5c4c28625461cabf8935c35a162feca309b)) |\n\n**openQ4 0.14.1 replaces the withdrawn 0.14.0 and is the biggest update since 0.13.2.** It delivers everything 0.14.0 introduced, from The Awakening and stable shadow mapping to the new interface and Android, then refines, fixes and optimizes all of it toward production quality. It is a big step on the road to 1.0.\n\n## Highlights\n\n- 🪐 **The Awakening.** Play the recovered Quake 4 expansion beside the original campaign from **Single Player → Campaign**. It is rebuilt on openQ4's own game code and keeps its own saves. You supply the expansion files.\n- 🌗 **Shadow mapping you can leave on.** Quality and Ultra cast soft, stable shadow maps on OpenGL and Vulkan, now cached, steady while you move and cheaper to draw.\n- 🖥️ **A new interface.** Rebuilt menus and settings, the Remastered HUD, weapon wheels, scopes and animated crosshairs, ready for controllers, touch, tall screens and text up to 200 %. Classic is one setting away.\n- ⚡ **Faster, and instant.** Re-tiered presets with smarter Auto-Detect and quicker loading. V-Sync, MSAA, texture quality and most presets now apply without a restart.\n- 🔺 **Vulkan on Windows** is now a supported renderer and the automatic choice for new installs, with OpenGL as the fallback.\n- 📱 **Android (experimental).** A signed ARM64 APK with touch controls, portrait play and a touch layout editor, built on Emile Belanger's port.\n- 🎯 **Multiplayer.** Bots that take orders, quick chat and voice chat, objective markers, demo markers with fast seeking, and inputs that reach the server on time again.\n- 🔊 **And more.** Room reverb as the level designers set it, subtitles and dialogue volume, six new languages, experimental VR and an experimental level editor.\n\n## Coming from 0.13.2? Here is what 0.14 brings\n\n0.14.0 was withdrawn soon after release, so most players meet these features for the first time in 0.14.1.\n\n**Campaigns**\n- **The Awakening**, the expansion Raven Software and Ritual Entertainment never released, which Justin Marshall recovered and published. All 13 maps run on openQ4's own engine and game code; its monsters, weapons and vehicles are rebuilt there, and it never loads the alpha's game DLL. Where the alpha's own code or content stopped something working as designed, openQ4 fixes it: the Valkaryne finale, the beach's death-ray turret, the Pain Lord's weak spot and Retches that could never move are the biggest examples. See the [Awakening guide](https://github.com/themuffinator/openQ4/blob/v0.14.1/docs/user/awakening.md).\n- **Separate campaigns.** Quake 4 and The Awakening keep their own saves and settings; returning to Quake 4, Arena or multiplayer removes the expansion's overrides.\n\n**Rendering**\n- **Stable shadow mapping**, turned on by the Quality and Ultra presets, with sharp contact shadows that soften with distance. Lower presets keep Quake 4's original shadows. See [Shadow Mapping](https://github.com/themuffinator/openQ4/blob/v0.14.1/docs/user/shadow-mapping.md).\n- **A supported Vulkan renderer on Windows**, tested across every stock single-player map and 20 multiplayer maps on NVIDIA and Intel graphics, recovering from driver resets on its own.\n- **Temporal anti-aliasing** that rebuilds a full-resolution image when the scene renders below native resolution, and **motion blur** that works with it.\n- **Physically based materials for mods**, with reflec...",
         "assets": [
           {
             "name": "openq4-0.14.1-android-arm64-experimental.apk",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-android-arm64-experimental.apk",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-android-arm64-experimental.apk",
             "size": 656833702
           },
           {
             "name": "openq4-0.14.1-android-dependency-sources.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-android-dependency-sources.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-android-dependency-sources.tar.xz",
             "size": 14649912
           },
           {
             "name": "openq4-0.14.1-content-packs.json",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-content-packs.json",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-content-packs.json",
             "size": 1418
           },
           {
             "name": "openq4-0.14.1-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 112553532
           },
           {
             "name": "openq4-0.14.1-linux-arm64-preview-update.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-arm64-preview-update.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-arm64-preview-update.tar.xz",
             "size": 76079928
           },
           {
             "name": "openq4-0.14.1-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-arm64-preview.tar.xz",
             "size": 693556792
           },
           {
             "name": "openq4-0.14.1-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-x64-debugsymbols.tar.xz",
             "size": 115525092
           },
           {
             "name": "openq4-0.14.1-linux-x64-update.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-x64-update.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-x64-update.tar.xz",
             "size": 78994064
           },
           {
             "name": "openq4-0.14.1-linux-x64.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-x64.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-x64.tar.xz",
             "size": 696470076
           },
           {
             "name": "openq4-0.14.1-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 82043928
           },
           {
             "name": "openq4-0.14.1-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-metal-unsigned.tar.gz",
             "size": 682989836
           },
           {
             "name": "openq4-0.14.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 82044104
           },
           {
             "name": "openq4-0.14.1-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-opengl-unsigned.tar.gz",
             "size": 682989257
           },
           {
             "name": "openq4-0.14.1-preview-aarch64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-preview-aarch64.AppImage",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-preview-aarch64.AppImage",
             "size": 720763400
           },
           {
             "name": "openq4-0.14.1-preview-aarch64.AppImage.zsync",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-preview-aarch64.AppImage.zsync",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-preview-aarch64.AppImage.zsync",
             "size": 1407992
           },
           {
             "name": "openq4-0.14.1-windows-arm64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64-setup.exe",
             "size": 46858685
           },
           {
             "name": "openq4-0.14.1-windows-arm64-symbols.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64-symbols.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64-symbols.zip",
             "size": 80083360
           },
           {
             "name": "openq4-0.14.1-windows-arm64-update.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64-update.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64-update.zip",
             "size": 60253253
           },
           {
             "name": "openq4-0.14.1-windows-arm64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64.zip",
             "size": 678257431
           },
           {
             "name": "openq4-0.14.1-windows-x64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64-setup.exe",
             "size": 48443920
           },
           {
             "name": "openq4-0.14.1-windows-x64-symbols.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64-symbols.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64-symbols.zip",
             "size": 84293201
           },
           {
             "name": "openq4-0.14.1-windows-x64-update.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64-update.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64-update.zip",
             "size": 62371819
           },
           {
             "name": "openq4-0.14.1-windows-x64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64.zip",
             "size": 680374349
           },
           {
             "name": "openq4-0.14.1-x86_64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-x86_64.AppImage",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-x86_64.AppImage",
             "size": 722561528
           },
           {
             "name": "openq4-0.14.1-x86_64.AppImage.zsync",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/openq4-0.14.1-x86_64.AppImage.zsync",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-x86_64.AppImage.zsync",
             "size": 1411486
           },
           {
             "name": "pak1.pk4",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/pak1.pk4",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/pak1.pk4",
             "size": 96376779
           },
           {
             "name": "pak2.pk4",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.14.1/pak2.pk4",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/pak2.pk4",
             "size": 530223980
           }
         ]
@@ -29246,77 +29211,77 @@
         "tag": "v0.13.2",
         "name": "openQ4 0.13.2",
         "date": "2026-09-14T20:18:39Z",
-        "page": "https://github.com/DarkMatter-Productions/openQ4/releases/tag/v0.13.2",
+        "page": "https://github.com/SLOPGATE/openQ4/releases/tag/v0.13.2",
         "notes": "## openQ4 0.13.2\n\n| Field | Value |\n| --- | --- |\n| Version | `0.13.2` |\n| Release tag | `v0.13.2` |\n| Commit | [`fcdd5696`](https://github.com/themuffinator/openQ4/commit/fcdd56967135fbbdfb1688e2d25533f8f123b1c6) |\n| Generated | `2026-09-14 20:14 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [34889058765](https://github.com/themuffinator/openQ4/actions/runs/34889058765) |\n| Since | [`v0.13.1`](https://github.com/themuffinator/openQ4/releases/tag/v0.13.1) ([compare](https://github.com/themuffinator/openQ4/compare/v0.13.1...fcdd56967135fbbdfb1688e2d25533f8f123b1c6)) |\n\n### Highlights\n\n- Stop a gui var transition aborting the save that catches it\n- Stop the mods menu corrupting the heap on a second mod\n- Give the renderer validation matrix room to finish\n- Stop the multiplayer smokes qualifying a stale runtime\n- Keep headless runs off the user's mouse\n- Point CI at the game tree that declares g\\_weaponMuzzleKick\n\n### Change Log\n\n- Stop a gui var transition aborting the save that catches it ([`fcdd5696`](https://github.com/themuffinator/openQ4/commit/fcdd56967135fbbdfb1688e2d25533f8f123b1c6), 2026-09-14)\n- Stop the mods menu corrupting the heap on a second mod ([`15fa8d14`](https://github.com/themuffinator/openQ4/commit/15fa8d14363586495ea91278c956700670ec56ba), 2026-09-14)\n- Give the renderer validation matrix room to finish ([`ec7cc5ff`](https://github.com/themuffinator/openQ4/commit/ec7cc5ff417a8d9178ab5437f8e98aaa61e697c8), 2026-09-14)\n- Stop the multiplayer smokes qualifying a stale runtime ([`3e79a4e3`](https://github.com/themuffinator/openQ4/commit/3e79a4e3a5faa02b6f30a50d1f69ad82390e52c0), 2026-09-14)\n- Keep headless runs off the user's mouse ([`8fb3606d`](https://github.com/themuffinator/openQ4/commit/8fb3606d3ff981d700239102965f6d315dbfacc5), 2026-09-14)\n- Point CI at the game tree that declares g\\_weaponMuzzleKick ([`38a646ad`](https://github.com/themuffinator/openQ4/commit/38a646add73f1f6da98948dd8fd7b36ddb33c873), 2026-09-13)\n- Ignore hyphenated build directories ([`ae87499e`](https://github.com/themuffinator/openQ4/commit/ae87499edbbc07ffe42bbc0d4b222623d29caa8c), 2026-09-13)\n- Add a Weapon Kick row to Game Options ([`526cb339`](https://github.com/themuffinator/openQ4/commit/526cb3397cdbceeb0a167729e439e4092580c09f), 2026-09-13)\n- Remove the stray root compile probe ([`4202847a`](https://github.com/themuffinator/openQ4/commit/4202847af9157ce6c4fe8a40371f1ec5e526dde8), 2026-09-13)\n- Record GLEW provenance and resync the mirrored source ([`36f7e80c`](https://github.com/themuffinator/openQ4/commit/36f7e80cc121dfa3756d4d89ceb253d57e00c68d), 2026-09-13)\n- Move CI onto the current GitHub Actions majors ([`bddffc88`](https://github.com/themuffinator/openQ4/commit/bddffc883354e5bb8535b5a6b68f41152511b028), 2026-09-13)\n- Update the pinned OpenAL Soft runtime to 1.25.2 ([`30f2e7e1`](https://github.com/themuffinator/openQ4/commit/30f2e7e16965f75f6d4335f9898c4a9a9930845d), 2026-09-13)\n- Track SDL3 3.4.16 in the bundled wrap ([`6ff97e1e`](https://github.com/themuffinator/openQ4/commit/6ff97e1ecfdc3f88660e4efa51719a1585d429ec), 2026-09-13)\n- Update the vendored Vulkan SDK to 1.4.357.0 ([`eb1c0b81`](https://github.com/themuffinator/openQ4/commit/eb1c0b8151c86ce76832afce2575c411987b6848), 2026-09-13)\n- Ignore all meson-extracted subprojects, not just SDL3 ([`9651c3ae`](https://github.com/themuffinator/openQ4/commit/9651c3ae554d014f92de3c7303f3d7423f9b9fa2), 2026-09-13)\n- Anchor multiplayer chat to the left edge of the whole screen ([`e35fe69e`](https://github.com/themuffinator/openQ4/commit/e35fe69e18b0338952dd66d290fd1afea08e46b6), 2026-09-12)\n- Record hangar2 AAS parity evidence for the reported map ([`cad0aa31`](https://github.com/themuffinator/openQ4/commit/cad0aa31882e4e126071d5bf1f059be074ab3699), 2026-09-11)\n- Compile Quake 4 AAS navigation in the engine ([`d2765041`](https://github.com/themuffinator/openQ4/commit/d2765041f3c343a619c904fe404fe4d3bd11d9bf)...",
         "assets": [
           {
             "name": "openq4-0.13.2-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 62478328
           },
           {
             "name": "openq4-0.13.2-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-arm64-preview.tar.xz",
             "size": 672428748
           },
           {
             "name": "openq4-0.13.2-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-x64-debugsymbols.tar.xz",
             "size": 63965840
           },
           {
             "name": "openq4-0.13.2-linux-x64.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-x64.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-x64.tar.xz",
             "size": 673943760
           },
           {
             "name": "openq4-0.13.2-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 36928896
           },
           {
             "name": "openq4-0.13.2-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-metal-unsigned.tar.gz",
             "size": 671790866
           },
           {
             "name": "openq4-0.13.2-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 36927600
           },
           {
             "name": "openq4-0.13.2-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-opengl-unsigned.tar.gz",
             "size": 671793736
           },
           {
             "name": "openq4-0.13.2-preview-aarch64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.2/openq4-0.13.2-preview-aarch64.AppImage",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-preview-aarch64.AppImage",
             "size": 691730952
           },
           {
             "name": "openq4-0.13.2-windows-arm64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-arm64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-arm64-setup.exe",
             "size": 690820841
           },
           {
             "name": "openq4-0.13.2-windows-arm64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-arm64.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-arm64.zip",
             "size": 715411577
           },
           {
             "name": "openq4-0.13.2-windows-x64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-x64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-x64-setup.exe",
             "size": 695180472
           },
           {
             "name": "openq4-0.13.2-windows-x64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-x64.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-x64.zip",
             "size": 721798501
           },
           {
             "name": "openq4-0.13.2-x86_64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.2/openq4-0.13.2-x86_64.AppImage",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-x86_64.AppImage",
             "size": 692582904
           }
         ]
@@ -29325,77 +29290,77 @@
         "tag": "v0.13.1",
         "name": "openQ4 0.13.1",
         "date": "2026-09-08T07:16:42Z",
-        "page": "https://github.com/DarkMatter-Productions/openQ4/releases/tag/v0.13.1",
+        "page": "https://github.com/SLOPGATE/openQ4/releases/tag/v0.13.1",
         "notes": "## openQ4 0.13.1\n\n| Field | Value |\n| --- | --- |\n| Version | `0.13.1` |\n| Release tag | `v0.13.1` |\n| Commit | [`e74ae236`](https://github.com/themuffinator/openQ4/commit/e74ae236920ee274cdfaeb8ad09686c6db16b749) |\n| Generated | `2026-09-08 07:09 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [34196053568](https://github.com/themuffinator/openQ4/actions/runs/34196053568) |\n| Since | [`v0.13.0`](https://github.com/themuffinator/openQ4/releases/tag/v0.13.0) ([compare](https://github.com/themuffinator/openQ4/compare/v0.13.0...e74ae236920ee274cdfaeb8ad09686c6db16b749)) |\n\n## Highlights\n\n- **Saving works again in release packages.** New saves no longer fail validation because the release was incorrectly identified as build 1.\n- **Release downloads are checked end to end.** Archives must decompress completely, and uploaded file sizes and SHA-256 digests must match the validated originals before a new release is published.\n- **Compiled maps carry the correct geometry checksum.** A newly generated `.proc` is no longer immediately reported as out of date.\n\n## Upgrade Notes\n\n- Replace the complete package, keeping the engine, renderer modules, game modules, and bundled data together. Retail Quake 4 assets are still required.\n- Failed save attempts in 0.13.0 did not produce a usable new save. This patch does not recover those attempts or add compatibility with unsupported older saves stamped as build 1; keep backups and use the version that wrote an older campaign save when necessary.\n- Map authors: openQ4 rebuilds render geometry and collision, but does not yet include the Quake 4 AAS compiler. Rebuild navigation with the Quake 4 SDK tools after changing map geometry. The compiler now reports this limitation explicitly; remaining navigation work is tracked in [#158](https://github.com/themuffinator/openQ4/issues/158).\n- The experimental macOS packages target Apple Silicon/arm64. Intel Mac packages are not published, and Rosetta is not a supported substitute. Linux ARM64 remains a preview.\n- The `macos_graphics_bridge=metal` package is a Metal bridge around the OpenGL renderer, not a native Metal renderer; `platform_backend=native` is comparison-only diagnostic infrastructure, not a release backend. Existing macOS visual-parity limitations remain tracked in [issue #98](https://github.com/themuffinator/openQ4/issues/98), and support promotion remains gated by `docs/dev/macos-signoff-evidence.md`.\n\n## Change Log\n\n- Corrected release build numbering and rejected stable builds made without complete Git history, preventing freshly written saves from being mistaken for unsupported development saves ([#159](https://github.com/themuffinator/openQ4/issues/159)).\n- Added full archive integrity checks and verification of the exact bytes stored by GitHub; new releases stay in draft until those checks pass ([#160](https://github.com/themuffinator/openQ4/issues/160)).\n- Replaced the map compiler's placeholder checksum with the compiled map's geometry checksum, and added a clear warning when navigation cannot be rebuilt ([#158](https://github.com/themuffinator/openQ4/issues/158)).\n\n## Linux ARM64 Support\n\nLinux ARM64 preview artifacts enabled. First-class publication remains gated on accepted real-hardware native-Wayland SP/MP, dedicated-server, audio, input, display, and package evidence.",
         "assets": [
           {
             "name": "openq4-0.13.1-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 61540404
           },
           {
             "name": "openq4-0.13.1-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-arm64-preview.tar.xz",
             "size": 672229256
           },
           {
             "name": "openq4-0.13.1-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-x64-debugsymbols.tar.xz",
             "size": 62984584
           },
           {
             "name": "openq4-0.13.1-linux-x64.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-x64.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-x64.tar.xz",
             "size": 673740456
           },
           {
             "name": "openq4-0.13.1-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 36479672
           },
           {
             "name": "openq4-0.13.1-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-metal-unsigned.tar.gz",
             "size": 671522703
           },
           {
             "name": "openq4-0.13.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 36472524
           },
           {
             "name": "openq4-0.13.1-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-opengl-unsigned.tar.gz",
             "size": 671528029
           },
           {
             "name": "openq4-0.13.1-preview-aarch64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.1/openq4-0.13.1-preview-aarch64.AppImage",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-preview-aarch64.AppImage",
             "size": 691477000
           },
           {
             "name": "openq4-0.13.1-windows-arm64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-arm64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-arm64-setup.exe",
             "size": 690526074
           },
           {
             "name": "openq4-0.13.1-windows-arm64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-arm64.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-arm64.zip",
             "size": 714883549
           },
           {
             "name": "openq4-0.13.1-windows-x64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-x64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-x64-setup.exe",
             "size": 694780444
           },
           {
             "name": "openq4-0.13.1-windows-x64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-x64.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-x64.zip",
             "size": 721278568
           },
           {
             "name": "openq4-0.13.1-x86_64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.1/openq4-0.13.1-x86_64.AppImage",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-x86_64.AppImage",
             "size": 692304376
           }
         ]
@@ -29404,77 +29369,77 @@
         "tag": "v0.13.0",
         "name": "openQ4 0.13.0",
         "date": "2026-09-07T22:14:21Z",
-        "page": "https://github.com/DarkMatter-Productions/openQ4/releases/tag/v0.13.0",
+        "page": "https://github.com/SLOPGATE/openQ4/releases/tag/v0.13.0",
         "notes": "> **Save-game fix:** Upgrade to [0.13.1](https://github.com/themuffinator/openQ4/releases/tag/v0.13.1) to fix saving in release packages. The download repairs below restore the original 0.13.0 files and do not change that build.\n\n> **Download repair — 8 September 2026:** The macOS Metal archive, Linux x64 archive, Linux x64 AppImage and Windows x64 installer were restored from their intact original CI artifacts. If an earlier download failed to unpack or install, discard that partial file and download it again. The restored files contain the original 0.13.0 build.\n\n## openQ4 0.13.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.13.0` |\n| Release tag | `v0.13.0` |\n| Commit | [`b639d265`](https://github.com/themuffinator/openQ4/commit/b639d265321e550b876ae44d6a49c1012df0bf6c) |\n| Generated | `2026-09-07 22:12 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [34164437153](https://github.com/themuffinator/openQ4/actions/runs/34164437153) |\n| Since | [`v0.12.0`](https://github.com/themuffinator/openQ4/releases/tag/v0.12.0) ([compare](https://github.com/themuffinator/openQ4/compare/v0.12.0...b639d265321e550b876ae44d6a49c1012df0bf6c)) |\n\n## Highlights\n\n- **Multiplayer matches are easier to organize, follow and replay.** Managed series support map vetoes, selected-map handoffs, persistent results and recovery between maps. Spectators can switch player cameras from Match Control, replays preserve their selected player, and the configurable chat panel retains conversations and channel drafts.\n- **High-refresh gameplay is much smoother while game logic stays at its original rate.** The camera, first-person weapon, skeletal animation, projectiles, moving world objects, lights, and effects can now present an interpolated pose between authoritative game ticks. Zoom markings and joint-bound effects follow the pose actually shown.\n- **Experimental rendering has a broader, safer foundation.** OpenGL and Vulkan now share sealed contracts for classic materials, GUIs, interactions, fog, subviews, deforms, and post effects. Optional temporal AA/upscaling, dynamic resolution, GPU skinning, PBR materials, reflections, volumetrics, and indirect-light previews remain default-off and retain complete fallback paths.\n- **Vulkan shadows are more complete and easier to diagnose.** Shadow-mapped lights can replace eligible stencil work, combine cached static and dynamic casters, reuse fitted cascades, expose receiver/debug views, and report non-blocking GPU timings without losing direct lighting when a shadow allocation fails.\n- **Complex levels load and settle faster.** The `airdefense1` opening avoids presentation work for cinematic frames that are never displayed and skips bake-only light-grid setup during ordinary play. A guarded repeat-load cache can be enabled for evaluation, while the classic source path remains the default.\n- **Saving and restoring fail safely.** Unset or invalid GUI animation values can no longer abort an otherwise valid save, malformed GUI and auxiliary data is rejected before partial state reaches the renderer, and incompatible old saves are refused before the active level is unloaded.\n- **Internet multiplayer is safer and easier to enter.** Network parsers now reject truncated state at explicit boundaries, remote administration avoids plaintext passwords by default, pure play keeps asset checks without accepting executable code from servers, and connecting opens a compact Quake 4-styled join card over the live map.\n- **Liquids and effects feel more complete.** Projectiles and hitscan shots cross liquid surfaces with matching splashes, sounds, and underwater trails; water jumping is reliable; slime, lava, and drowning have distinct feedback; and soft particles now reduce hard intersections between smoke and solid geometry.\n- **Everyday controls and presentation received focused polish.** Controller menu traversal no longer fights stale mouse focus, scalable menu...",
         "assets": [
           {
             "name": "openq4-0.13.0-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 61534648
           },
           {
             "name": "openq4-0.13.0-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-arm64-preview.tar.xz",
             "size": 672218276
           },
           {
             "name": "openq4-0.13.0-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-x64-debugsymbols.tar.xz",
             "size": 62991948
           },
           {
             "name": "openq4-0.13.0-linux-x64.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-x64.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-x64.tar.xz",
             "size": 673726320
           },
           {
             "name": "openq4-0.13.0-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 36472704
           },
           {
             "name": "openq4-0.13.0-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-metal-unsigned.tar.gz",
             "size": 671512342
           },
           {
             "name": "openq4-0.13.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 36476152
           },
           {
             "name": "openq4-0.13.0-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-opengl-unsigned.tar.gz",
             "size": 671521592
           },
           {
             "name": "openq4-0.13.0-preview-aarch64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.0/openq4-0.13.0-preview-aarch64.AppImage",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-preview-aarch64.AppImage",
             "size": 691472904
           },
           {
             "name": "openq4-0.13.0-windows-arm64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-arm64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-arm64-setup.exe",
             "size": 690459497
           },
           {
             "name": "openq4-0.13.0-windows-arm64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-arm64.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-arm64.zip",
             "size": 714897463
           },
           {
             "name": "openq4-0.13.0-windows-x64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-x64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-x64-setup.exe",
             "size": 694783649
           },
           {
             "name": "openq4-0.13.0-windows-x64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-x64.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-x64.zip",
             "size": 721144875
           },
           {
             "name": "openq4-0.13.0-x86_64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.13.0/openq4-0.13.0-x86_64.AppImage",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-x86_64.AppImage",
             "size": 692308472
           }
         ]
@@ -29483,77 +29448,77 @@
         "tag": "v0.12.0",
         "name": "openQ4 0.12.0",
         "date": "2026-08-18T22:02:09Z",
-        "page": "https://github.com/DarkMatter-Productions/openQ4/releases/tag/v0.12.0",
+        "page": "https://github.com/SLOPGATE/openQ4/releases/tag/v0.12.0",
         "notes": "## openQ4 0.12.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.12.0` |\n| Release tag | `v0.12.0` |\n| Commit | [`eab43b99`](https://github.com/themuffinator/openQ4/commit/eab43b9947e0777c19fbba189271e79fe5d423fe) |\n| Generated | `2026-08-18 22:01 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [32188915868](https://github.com/themuffinator/openQ4/actions/runs/32188915868) |\n| Since | [`v0.11.0`](https://github.com/themuffinator/openQ4/releases/tag/v0.11.0) ([compare](https://github.com/themuffinator/openQ4/compare/v0.11.0...eab43b9947e0777c19fbba189271e79fe5d423fe)) |\n\n## Highlights\n\n- **High-refresh gameplay looks smoother without changing game logic.** Players, weapons, projectiles, lights, client effects, and moving-world attachments now sample a presentation transform between authoritative game ticks. View-model effects stay anchored to the pose actually drawn, including the lightning gun beam, while simulation, networking, collision, demos, and savegames retain their original timing.\n- **Polish and Russian are now built in.** Text rendering works by Unicode code point, the Polish tables use the correct Central European encoding path, and generated font data is checksum-validated so translated menus and HUD text remain reproducible across packages.\n- **The marine hovertank has its vehicle audio back.** Single-player once again creates and updates the engine and hover-pad loops used throughout the vehicle sequence, with safe cleanup during map or engine shutdown.\n- **Arena Campaign scoring starts reliably.** Disabling ready-up now also clears the ready threshold, preventing deathmatch-backed Arena cards from remaining forever in a non-scoring warmup.\n- **Multiplayer setup is easier to control.** The server menu exposes guarded bot controls, and competitive free-for-all disclosure now accepts the active recipients intended by the match policy.\n- **Developer map compilation is more reliable.** `dmap` and other engine-side geometry tools initialize their triangle-surface allocator before generating light volumes, fixing the Windows crash seen while compiling `game/airdefense1`.\n\n## Upgrade Notes\n\n- Replace the complete openQ4 package for your platform so the engine, renderer modules, `game_sp`, `game_mp`, and bundled openQ4 data all come from 0.12.0. Do not mix modules from older releases.\n- Existing settings and compatible saves do not need to be reset. As a precaution, retain a copy of important saves before replacing an older installation.\n- Retail Quake 4 assets are still required. Point openQ4 at a complete retail installation, including the unsuffixed base dialogue archive such as `zpak_english.pk4`.\n- OpenGL remains the default and recommended renderer. Vulkan is experimental and opt-in with `r_renderApi vulkan`, applied after an engine restart. The modern OpenGL visible path also remains guarded and experimental.\n- Linux ARM64 downloads remain preview packages. The experimental macOS packages target Apple Silicon/arm64 and may be unsigned when Apple signing and notarization credentials are unavailable. Intel Mac packages are not published or supported, and Rosetta is not a supported substitute. OpenGL remains the recommended renderer; the Vulkan option runs through MoltenVK, a Vulkan-on-Metal translation layer. The `macos_graphics_bridge=metal` package is a Metal bridge around the OpenGL renderer, not a native Metal renderer, while `platform_backend=native` is comparison-only diagnostic infrastructure, not a release backend. Visual parity remains tracked by issue #98, and support promotion remains gated by `docs/dev/macos-signoff-evidence.md`.\n\n## Change Log\n\n- Added presentation-only interpolation for high-refresh rendering of actors, movers, first-person weapons, projectiles, lights, and client effects while preserving authoritative tick behavior.\n- Kept view-model client entities and the lightning gun beam attached to the exact rendered weapon pos...",
         "assets": [
           {
             "name": "openq4-0.12.0-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 55010144
           },
           {
             "name": "openq4-0.12.0-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-arm64-preview.tar.xz",
             "size": 667944844
           },
           {
             "name": "openq4-0.12.0-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-x64-debugsymbols.tar.xz",
             "size": 56397180
           },
           {
             "name": "openq4-0.12.0-linux-x64.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-x64.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-x64.tar.xz",
             "size": 669246760
           },
           {
             "name": "openq4-0.12.0-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 31695584
           },
           {
             "name": "openq4-0.12.0-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-metal-unsigned.tar.gz",
             "size": 667010615
           },
           {
             "name": "openq4-0.12.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 31691484
           },
           {
             "name": "openq4-0.12.0-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-opengl-unsigned.tar.gz",
             "size": 667009895
           },
           {
             "name": "openq4-0.12.0-preview-aarch64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.12.0/openq4-0.12.0-preview-aarch64.AppImage",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-preview-aarch64.AppImage",
             "size": 684694024
           },
           {
             "name": "openq4-0.12.0-windows-arm64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-arm64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-arm64-setup.exe",
             "size": 685830765
           },
           {
             "name": "openq4-0.12.0-windows-arm64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-arm64.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-arm64.zip",
             "size": 706867921
           },
           {
             "name": "openq4-0.12.0-windows-x64-setup.exe",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-x64-setup.exe",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-x64-setup.exe",
             "size": 688922745
           },
           {
             "name": "openq4-0.12.0-windows-x64.zip",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-x64.zip",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-x64.zip",
             "size": 711342581
           },
           {
             "name": "openq4-0.12.0-x86_64.AppImage",
-            "url": "https://github.com/DarkMatter-Productions/openQ4/releases/download/v0.12.0/openq4-0.12.0-x86_64.AppImage",
+            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-x86_64.AppImage",
             "size": 685484536
           }
         ]
@@ -33014,6 +32979,45 @@
     ],
     "yuutatsubasa/chaotixrecompiled": [
       {
+        "tag": "v0.21.0",
+        "name": "0.21.0",
+        "date": "2026-12-24T11:05:37Z",
+        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.21.0",
+        "notes": "Sonic 3 & Knuckles physics (issue #223): OPTIONS > GAMEPLAY > PHYSICS, S3K.\nOff (ORIGINAL) by default, and also in the pause menu.\n- Running has a top speed; in the air the direction pad works as in S3&K and\n  speed is kept when nothing is held; letting go of jump cuts the jump short.\n- Landing and rolling follow the slope as in S3&K, and the spin dash really\n  charges with each press.\n- Each character keeps its own speed, jump and moves.\n- Only in the five attractions' levels. TIME ATTACK and VS RACE always use the\n  original physics; with S3K, achievements and speedrun bests are not kept.\nThe ring tether can already be removed: GAMEPLAY > PARTNER > SOLO.\n\nLevel mods (issue #229, the first step towards a level editor):\n- OPTIONS > EXTRAS > MODS > DUMP LEVELS saves each level you play as text\n  files in Mods/Levels/Dump.\n- Edit them (the level's layout, its chunks and blocks, collision, and where\n  rings, monitors, enemies and springs are) and put the folder in a mod\n  pack's Levels folder: the level plays with your changes.\n- A file that cannot be used is left out and the log says why; the level\n  then stays as it was. TIME ATTACK, VS RACE and online play use the\n  original levels; while a changed level is played, achievements pause.\n- How the files work: [docs/LEVEL_MODS.md](https://github.com/YuutaTsubasa/ChaotixRecompiled/blob/v0.21.0/docs/LEVEL_MODS.md).\n\nMore about the physics option: [docs/PHYSICS.md](https://github.com/YuutaTsubasa/ChaotixRecompiled/blob/v0.21.0/docs/PHYSICS.md).\n\nDownloads: Windows (zip), Android (APK; armeabi-v7a for older 32-bit phones), Linux (tar.gz), macOS (Apple Silicon zip), iOS (ipa, sideload). You need your own Knuckles' Chaotix (32X) ROM.",
+        "assets": [
+          {
+            "name": "ChaotixRecompiled-0.21.0-android-armeabi-v7a.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.21.0/ChaotixRecompiled-0.21.0-android-armeabi-v7a.apk",
+            "size": 12962265
+          },
+          {
+            "name": "ChaotixRecompiled-0.21.0-android.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.21.0/ChaotixRecompiled-0.21.0-android.apk",
+            "size": 35576748
+          },
+          {
+            "name": "ChaotixRecompiled-0.21.0-ios-arm64.ipa",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.21.0/ChaotixRecompiled-0.21.0-ios-arm64.ipa",
+            "size": 6572852
+          },
+          {
+            "name": "ChaotixRecompiled-0.21.0-linux-x64.tar.gz",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.21.0/ChaotixRecompiled-0.21.0-linux-x64.tar.gz",
+            "size": 5829127
+          },
+          {
+            "name": "ChaotixRecompiled-0.21.0-macos-arm64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.21.0/ChaotixRecompiled-0.21.0-macos-arm64.zip",
+            "size": 5681976
+          },
+          {
+            "name": "ChaotixRecompiled-0.21.0-windows-x64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.21.0/ChaotixRecompiled-0.21.0-windows-x64.zip",
+            "size": 10431858
+          }
+        ]
+      },
+      {
         "tag": "v0.20.0",
         "name": "0.20.0",
         "date": "2026-12-20T03:46:42Z",
@@ -33205,45 +33209,6 @@
             "name": "ChaotixRecompiled-0.18.1-windows-x64.zip",
             "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.1/ChaotixRecompiled-0.18.1-windows-x64.zip",
             "size": 10271277
-          }
-        ]
-      },
-      {
-        "tag": "v0.18.0",
-        "name": "0.18.0",
-        "date": "2026-12-17T06:54:43Z",
-        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.18.0",
-        "notes": "## What's new in 0.18.0\n\n- **VS RACE** ([#203](https://github.com/YuutaTsubasa/ChaotixRecompiled/issues/203)): two players race through a level, each with their own team, and see each other as a ghost. It's on the title menu after NETPLAY.\n  - **LOCAL**: split screen on one computer or phone (top and bottom, or side by side; AUTO picks the larger), player 1 and player 2 on their own controllers.\n  - **ONLINE**: uses the NETPLAY address and port (like NETPLAY, the host needs a forwarded port or a VPN). Each side runs its own game at full speed; lag only holds the other player's ghost back.\n  - First to the goal wins; both on the same frame is a dead heat; leaving or losing the connection loses. While racing, achievements, cheats, save states, rewind and fast-forward are off, as in TIME ATTACK.\n\nSave states and ghosts from 0.17.x still load. Read READ-ME-FIRST.txt in the Windows download first.",
-        "assets": [
-          {
-            "name": "ChaotixRecompiled-0.18.0-android-armeabi-v7a.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.0/ChaotixRecompiled-0.18.0-android-armeabi-v7a.apk",
-            "size": 12688993
-          },
-          {
-            "name": "ChaotixRecompiled-0.18.0-android.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.0/ChaotixRecompiled-0.18.0-android.apk",
-            "size": 34672828
-          },
-          {
-            "name": "ChaotixRecompiled-0.18.0-ios-arm64.ipa",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.0/ChaotixRecompiled-0.18.0-ios-arm64.ipa",
-            "size": 6406777
-          },
-          {
-            "name": "ChaotixRecompiled-0.18.0-linux-x64.tar.gz",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.0/ChaotixRecompiled-0.18.0-linux-x64.tar.gz",
-            "size": 5660095
-          },
-          {
-            "name": "ChaotixRecompiled-0.18.0-macos-arm64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.0/ChaotixRecompiled-0.18.0-macos-arm64.zip",
-            "size": 5514797
-          },
-          {
-            "name": "ChaotixRecompiled-0.18.0-windows-x64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.0/ChaotixRecompiled-0.18.0-windows-x64.zip",
-            "size": 10256583
           }
         ]
       }
