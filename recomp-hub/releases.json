@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:51:35Z",
+  "updatedAt": "2026-12-24T22:52:57Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -1971,11 +1971,60 @@
     ],
     "bytesnrust/spirited-drive": [
       {
+        "tag": "v0.20.0",
+        "name": "Spirited Drive 0.20.0",
+        "date": "2026-12-24T16:34:53Z",
+        "page": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.20.0",
+        "notes": "**Spirited Drive** 0.20.0 brings three new tournaments, head-to-head settings and television replays.\n\n<p>\n<img width=\"42%\" alt=\"Control Central with the Circuit Masters tournament chosen\" src=\"https://github.com/user-attachments/assets/9f6bcb04-04ff-4f7e-aa16-2974f749a564\" />\n<img width=\"56%\" alt=\"A replay seen from a television camera, three cars on a winding road\" src=\"https://github.com/user-attachments/assets/e9a157a6-3d9a-49cd-ad06-631fe0ba06b1\" />\n</p>\n\n## Install\n\nDownload the file for your system below:\n\n| System | File |\n|---|---|\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.20.0-macos.dmg` |\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.20.0-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.20.0-linux-amd64.deb` |\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.20.0-linux-x86_64.AppImage` |\n\nOn the first start, Spirited Drive Manager asks for your CD (a folder with its files, or an ISO image of your own disc) and where to keep your data. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\n\n**Updating?** Install the new version over the old one; your profile, settings and records are kept, in the same folder as before. With the Windows zip, delete the old folder first: don't unzip over it.\n\n## New in 0.20.0\n\nRestomod gets new things to race: tournaments of its own and a head-to-head you can set up. Replays get television cameras.\n\nFor future mod makers: car and track mods get more options, a car places its radar detector and a track names its police cars ([modding guide](https://github.com/BytesNRust/spirited-drive/blob/main/docs/modding.md)).\n\n### Three new tournaments\n\nIn Restomod, the Tournament card on Control Central now steps through Class A, B and C and three new ones, each with its own painted card. They keep their own standings and progress, unlock nothing (no trophies or completion marks yet), and leave your saved 1996 tournament as it is. Each of the three new ones sets the weather, time of day, laps and track variant of its races, and the track screen shows them.\n\n- **Circuit Masters.** The five circuits, each with its own conditions: Rusty Springs at dusk, Autumn Valley the reverse way round, Burnt Sienna mirrored, Vertigo Ridge in fog and Transtropolis.\n- **Dust Devil Rally.** The rally versions of the same five.\n- **Midnight Cup.** City, Coastal and Transtropolis at night.\n\n### Head-to-head, your way\n\nCustomize Spirited Drive, Driving now has a Head-to-head block, in Restomod.\n\n- **Traffic:** None, Less or Original.\n- **Police:** Off or Original.\n\nRecords set with less traffic or no police say so in their row. These settings do not apply to network races.\n\n### Television cameras in replays\n\nIn Restomod, a replay can now be shown like a broadcast: cameras beside the road that turn and zoom after the car, a fixed one and two helicopter shots. The camera button names the television cameras and goes round them and the race's own views, AUTO mixes them in, and you can follow your rivals.\n\n### Sparks and exhaust vapour\n\nIn Restomod, cars throw sparks from the side that rubs a wall or fence, and from underneath when they land a long jump on asphalt. A car standing near yours lets out exhaust vapour, a thin thread when dry, more on a wet road and most in snow. They change only the picture; Graphics Detail, Effects turns both off.\n\n### Network races\n\n**Everyone needs 0.20.0:** it does not play online with 0.19.0. A wheel now steers as finely in a network race as on your own; this is new and little tested.\n\n### Wheels\n\nThe force feedbac...",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.20.0/SHA256SUMS.txt",
+            "size": 737
+          },
+          {
+            "name": "Spirited-Drive-0.20.0-linux-amd64.deb",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.20.0/Spirited-Drive-0.20.0-linux-amd64.deb",
+            "size": 16249848
+          },
+          {
+            "name": "Spirited-Drive-0.20.0-linux-x86_64.AppImage",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.20.0/Spirited-Drive-0.20.0-linux-x86_64.AppImage",
+            "size": 19143160
+          },
+          {
+            "name": "Spirited-Drive-0.20.0-macos-universal.zip",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.20.0/Spirited-Drive-0.20.0-macos-universal.zip",
+            "size": 23913786
+          },
+          {
+            "name": "Spirited-Drive-0.20.0-macos.dmg",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.20.0/Spirited-Drive-0.20.0-macos.dmg",
+            "size": 37093940
+          },
+          {
+            "name": "Spirited-Drive-0.20.0-windows-x64-setup.exe",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.20.0/Spirited-Drive-0.20.0-windows-x64-setup.exe",
+            "size": 19241138
+          },
+          {
+            "name": "Spirited-Drive-0.20.0-windows-x64.zip",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.20.0/Spirited-Drive-0.20.0-windows-x64.zip",
+            "size": 19765795
+          },
+          {
+            "name": "Spirited-Drive-linux-x86_64.AppImage",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.20.0/Spirited-Drive-linux-x86_64.AppImage",
+            "size": 19143160
+          }
+        ]
+      },
+      {
         "tag": "v0.19.0",
         "name": "Spirited Drive 0.19.0",
         "date": "2026-12-22T22:05:59Z",
         "page": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.19.0",
-        "notes": "**Spirited Drive** 0.19.0 brings wide-screen dashboards for nine cars, a time-trial ghost in Restomod and every controller setting for any device.\r\n\r\n<p>\r\n<img width=\"49%\" alt=\"wide diablo\" src=\"https://github.com/user-attachments/assets/59031daa-8347-4fe6-b66d-008aae2588c9\" />\r\n<img width=\"49%\" alt=\"wide viper\" src=\"https://github.com/user-attachments/assets/b0cd9b9b-f7a9-49a7-a7e6-0ee5c44b8754\" />\r\n</p>\r\n## Install\r\n\r\nDownload the file for your system below:\r\n\r\n| System | File |\r\n|---|---|\r\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.19.0-macos.dmg` |\r\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.19.0-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\r\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.19.0-linux-amd64.deb` |\r\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.19.0-linux-x86_64.AppImage` |\r\n\r\nOn the first start, Spirited Drive Manager asks for your CD (a folder with its files, or an ISO image of your own disc) and where to keep your data. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\r\n\r\n**Updating?** Install the new version over the old one; your profile, settings and records are kept, in the same folder as before. With the Windows zip, delete the old folder first: don't unzip over it.\r\n\r\n## New in 0.19.0\r\n\r\n- **Wide-screen dashboards.** On screens wider than 4:3, Restored and Restomod now draw the in-car dash out to the sides with new art for nine cars, instead of stretching the original. The wide dash zooms with the field of view.\r\n- **Time-trial ghost.** In Restomod, your best lap of each track drives along with you as a see-through checkered car. Press G to hide or show it.\r\n- **Every tuning row for any device.** Controls Setup, Controller, Tuning now shows every row whatever the device is: a gamepad can set Wheel rotation and the wheel's force rows, and a wheel base the pad's rows. Wheel rotation under 360 degrees now also works on a stick or pad, for a quicker full steer.\r\n- **Device type.** A new row under Controller, between Device and Test: Auto (what the device says it is), Wheel or Gamepad. Use it when a wheel is read as something else, for example a wheel base in a console (PS4 or PS5) compatibility mode: set it to Wheel and the wheel's rows and menu buttons appear. Refs #549.\r\n- A Fanatec base in a PlayStation compatibility mode is now recognised as a wheel.\r\n\r\n## Always in the workshop\r\n\r\nRestomod's car shine and colours and its track lighting are being tuned track by track and car by car. Expect some reflections in the wrong place, paint that does not take its colour, and tunnels or shadows that look off. The engine is solid; this is art and tuning, and it gets better with every update. Stock '96 and Restored '96 are not affected.\r\n\r\n## Known issues\r\n\r\n- The Windows app is not signed: Windows asks you to allow it the first time (see Install).\r\n- **Wheels:** the new force feedback was tuned on a few wheels, so how it feels will differ from one wheel to another. If yours feels wrong, tell us the model and what it does, with `spirited-drive.log`.\r\n- **Network races** work in all three modes, on macOS, Windows and Linux, over your local network (LAN) and over the internet. They are **very beta**: expect problems and let us know what you find. Use the same version on every computer. There is no server to find games: the host sends an invitation. Internet races are encrypted; LAN races are not. [How to play](https://github.com/BytesNRust/spirited-drive/blob/main/docs/online.md).\r\n- Linux has been tried on Ubuntu, Linux Mint, Debian and Fedora, on X11 and Wayland. Let us...",
+        "notes": "**Spirited Drive** 0.19.0 brings wide-screen dashboards for nine cars, a time-trial ghost in Restomod and every controller setting for any device.\r\n\r\n<p>\r\n<img width=\"49%\" alt=\"wide diablo\" src=\"https://github.com/user-attachments/assets/59031daa-8347-4fe6-b66d-008aae2588c9\" />\r\n<img width=\"49%\" alt=\"wide viper\" src=\"https://github.com/user-attachments/assets/b0cd9b9b-f7a9-49a7-a7e6-0ee5c44b8754\" />\r\n</p>\r\n\r\n## Install\r\n\r\nDownload the file for your system below:\r\n\r\n| System | File |\r\n|---|---|\r\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.19.0-macos.dmg` |\r\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.19.0-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\r\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.19.0-linux-amd64.deb` |\r\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.19.0-linux-x86_64.AppImage` |\r\n\r\nOn the first start, Spirited Drive Manager asks for your CD (a folder with its files, or an ISO image of your own disc) and where to keep your data. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\r\n\r\n**Updating?** Install the new version over the old one; your profile, settings and records are kept, in the same folder as before. With the Windows zip, delete the old folder first: don't unzip over it.\r\n\r\n## New in 0.19.0\r\n\r\n- **Wide-screen dashboards.** On screens wider than 4:3, Restored and Restomod now draw the in-car dash out to the sides with new art for nine cars, instead of stretching the original. The wide dash zooms with the field of view.\r\n- **Time-trial ghost.** In Restomod, your best lap of each track drives along with you as a see-through checkered car. Press G to hide or show it.\r\n- **Every tuning row for any device.** Controls Setup, Controller, Tuning now shows every row whatever the device is: a gamepad can set Wheel rotation and the wheel's force rows, and a wheel base the pad's rows. Wheel rotation under 360 degrees now also works on a stick or pad, for a quicker full steer.\r\n- **Device type.** A new row under Controller, between Device and Test: Auto (what the device says it is), Wheel or Gamepad. Use it when a wheel is read as something else, for example a wheel base in a console (PS4 or PS5) compatibility mode: set it to Wheel and the wheel's rows and menu buttons appear. Refs #549.\r\n- A Fanatec base in a PlayStation compatibility mode is now recognised as a wheel.\r\n\r\n## Always in the workshop\r\n\r\nRestomod's car shine and colours and its track lighting are being tuned track by track and car by car. Expect some reflections in the wrong place, paint that does not take its colour, and tunnels or shadows that look off. The engine is solid; this is art and tuning, and it gets better with every update. Stock '96 and Restored '96 are not affected.\r\n\r\n## Known issues\r\n\r\n- The Windows app is not signed: Windows asks you to allow it the first time (see Install).\r\n- **Wheels:** the new force feedback was tuned on a few wheels, so how it feels will differ from one wheel to another. If yours feels wrong, tell us the model and what it does, with `spirited-drive.log`.\r\n- **Network races** work in all three modes, on macOS, Windows and Linux, over your local network (LAN) and over the internet. They are **very beta**: expect problems and let us know what you find. Use the same version on every computer. There is no server to find games: the host sends an invitation. Internet races are encrypted; LAN races are not. [How to play](https://github.com/BytesNRust/spirited-drive/blob/main/docs/online.md).\r\n- Linux has been tried on Ubuntu, Linux Mint, Debian and Fedora, on X11 and Wayland. Let ...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -2212,50 +2261,6 @@
             "name": "Spirited-Drive-linux-x86_64.AppImage",
             "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.5/Spirited-Drive-linux-x86_64.AppImage",
             "size": 8821240
-          }
-        ]
-      },
-      {
-        "tag": "v0.16.4",
-        "name": "Spirited Drive 0.16.4",
-        "date": "2026-12-14T18:51:11Z",
-        "page": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.16.4",
-        "notes": "**Spirited Drive** 0.16.4.\r\n<p>\r\n<img width=\"400\" height=\"712\" alt=\"tunnel light\" src=\"https://github.com/user-attachments/assets/dda0a7ab-a6de-4d98-b2fe-085c276d43c4\" />\r\n<img width=\"350\" height=\"711\" alt=\"controls ffb\" src=\"https://github.com/user-attachments/assets/5ed75526-311f-4af0-a301-79557a82cacb\" />\r\n</p>\r\n<p>\r\n\r\n## Install\r\n\r\nDownload the file for your system below:\r\n\r\n| System | File |\r\n|---|---|\r\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.16.4-macos.dmg` |\r\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.16.4-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\r\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.16.4-linux-amd64.deb` |\r\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.16.4-linux-x86_64.AppImage` |\r\n\r\nOn the first start, point the game at your CD, a folder with its files, or an ISO image of your own disc. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\r\n\r\n**Updating?** Install the new version over the old one; your profile, settings and records are kept. With the Windows zip, delete the old folder first: don't unzip over it.\r\n\r\n## New in 0.16.4\r\n\r\n- **A curve for each pedal.** The Pedals page of the controller tuning has Gas curve and Brake curve: Linear, Soft or Very soft, for finer control near the top of the pedal or trigger.\r\n- **Full screen in the middle of a race.** Switching between full screen and window during a race broke the picture (lines, sky over the road) until you left the race. Now it stays whole.\r\n- **Night races with many car lamps in view** run a little faster, most noticeably on older computers.\r\n- **Rally races with the spray effects** run more evenly when the road's colour changes.\r\n- **Restomod track lighting adjusted on City, Coastal and Alpine.** Tunnels and the road around them were retouched.\r\n- **Tunnel mouths.** In Restomod the road before a tunnel is no longer darker than the road inside, the steps of light at a mouth match the walls beside them, and a tunnel with its own light keeps it.\r\n- **Headlights in tunnels** now also come on in the cockpit and bumper views.\r\n- **Wheel and pedals in the menus.** A pedal resting part way no longer leaves the pause menu deaf to clicks and Enter, and the wheel's hat moves through the menus.\r\n- **Invert FFB.** Controls Setup, Force feedback page: new \"Invert FFB\" row for wheels whose forces push the wrong way; it is On for wheels by default.\r\n\r\n## Always in the workshop\r\n\r\nRestomod's car shine and colours and its track lighting are being tuned track by track and car by car. Expect some reflections in the wrong place, paint that does not take its colour, and tunnels or shadows that look off. The engine is solid; this is art and tuning, and it gets better with every update. Stock '96 and Restored '96 are not affected.\r\n\r\n## Known issues\r\n\r\n- The Windows app is not signed: Windows asks you to allow it the first time (see Install).\r\n- **Network races** work in all three modes, on macOS, Windows and Linux, over your local network (LAN) and over the internet. They are **very beta**: expect problems and tell us what you find. Use the same version on every computer. There is no server to find games: the host sends an invitation. Internet races are encrypted; LAN races are not. [How to play](https://github.com/BytesNRust/spirited-drive/blob/main/docs/online.md).\r\n- Linux has been tried on Ubuntu, Linux Mint, Debian and Fedora, on X11 and Wayland. Tell us how it goes on yours.\r\n\r\n## Tell us\r\n\r\nThis game is not finished and is not meant to be: what you find shapes what comes next.\r\n\r\nBugs: [Open an issue](https://gith...",
-        "assets": [
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.4/SHA256SUMS.txt",
-            "size": 629
-          },
-          {
-            "name": "Spirited-Drive-0.16.4-linux-amd64.deb",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.4/Spirited-Drive-0.16.4-linux-amd64.deb",
-            "size": 7241148
-          },
-          {
-            "name": "Spirited-Drive-0.16.4-linux-x86_64.AppImage",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.4/Spirited-Drive-0.16.4-linux-x86_64.AppImage",
-            "size": 8817144
-          },
-          {
-            "name": "Spirited-Drive-0.16.4-macos.dmg",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.4/Spirited-Drive-0.16.4-macos.dmg",
-            "size": 12392752
-          },
-          {
-            "name": "Spirited-Drive-0.16.4-windows-x64-setup.exe",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.4/Spirited-Drive-0.16.4-windows-x64-setup.exe",
-            "size": 10001689
-          },
-          {
-            "name": "Spirited-Drive-0.16.4-windows-x64.zip",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.4/Spirited-Drive-0.16.4-windows-x64.zip",
-            "size": 9479573
-          },
-          {
-            "name": "Spirited-Drive-linux-x86_64.AppImage",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.4/Spirited-Drive-linux-x86_64.AppImage",
-            "size": 8817144
           }
         ]
       }
@@ -6946,6 +6951,45 @@
     ],
     "elforeign/nfs-most-wanted-mac": [
       {
+        "tag": "v4.16.0",
+        "name": "NFS Most Wanted Native 4.16.0",
+        "date": "2026-12-24T15:21:00Z",
+        "page": "https://github.com/elforeign/nfs-most-wanted-mac/releases/tag/v4.16.0",
+        "notes": "# NFS Most Wanted Native 4.16.0\n\nMost Wanted (2005), rebuilt natively for Apple Silicon. Setup translates the game's own code for your Mac and runs it\nwith a Metal renderer, native sound and native controllers. Updating keeps your career and settings.\n\n**Where to find us:** Discord https://discord.gg/d6HfMwdM9v for help and news; GitHub issues\nhttps://github.com/elforeign/nfs-most-wanted-mac/issues for bugs.\n\n## What's new in 4.16.0\nThis update is about light, rain and shadows. Most of it needs no setting.\n\n- **Dawn and dusk:** with the day and night clock on, the colours are warmer, with an orange horizon, and the back of your car and its plate no longer go black. F10 > Lighting > Dawn and dusk colours turns the new colours off.\n- **Night sky:** clear nights show the moon with its face, and rain clouds are soft instead of grey cut-outs on black.\n- **Night driving:** your headlights no longer cut out under crossings or beside a kerb, and fade into the distance more like real ones. Other cars' headlights follow the road, and walls block them. Street lamps you knock down go dark. Car paint no longer glows too brightly near lamps.\n- **Other cars' lights:** their headlights glow at night, and the rear mirror shows the light of street lamps and traffic. Each has its own switch: F10 > Lighting > Headlight glow and F10 > Mirror > Lamp light in mirror.\n- **Tunnels:** the lamps no longer burn out what is near them, and they light the walls.\n- **Rain:** rain, wet road and spray were missing on some open stretches and under trees; most of those have them now. The road keeps its wet shine after a bridge.\n- **Tyre spray:** it grows with your speed and takes its light from the sky, the sun and the lamps. In rain in the city it costs some graphics time; choose F10 > World > Tyre spray > Original to get that back. Natural is the default, and Bright is there too.\n- **Sea and scenery:** the sea fades into the haze and shimmers less. Some walls that were pure black show their concrete.\n- **Shadows and sun:** daytime shadows are darker. Cars keep a soft shadow under them when the sun is low. Signs and fences no longer cast shadows on themselves. The sun no longer shines through concrete.\n- **F10 menu:** larger text on big screens, clearer groups, and pad button hints from the start. On a DualSense, Triangle goes back. Street-lamp light on cars and Nearby lights colour cars now really switch off.\n- **Sound after a slow TV wake:** surround on Automatic tries again when the TV takes long to wake up.\n- **Added cars:** the McLaren F1 has its own ProStreet engine sound, and Undercover cars use their own collision shape and ride height. Run Setup's car import again to get them.\n- **Fewer stutters:** more of the picture is prepared while a race loads.\n- **Sooner into the first race:** about 7 seconds less waiting before your first race, and motion blur at 4K is lighter on the graphics card with the same image.\n- **Combined world (Setup's World choice):** a new career's name box comes filled in, and the name pad can be reopened after closing it. The opening chase now plays at night. Palmont has new water, On by default; switch it off in F10 > Picture > Palmont water.\n\nKnown: some stretches of road still stay dry in rain.\n\n## Install\n1. Download `NFS-Most-Wanted-Native-Setup-v4.16.0.dmg` below and open it, or use Update now inside the game once 4.16.0\n   is offered. If Update now can't install it, install it once with Setup.\n2. Setup is not notarized by Apple. If macOS says it can't verify Setup, click **Done**, then go to\n   **System Settings > Privacy & Security > Open Anyway** and confirm.\n3. Choose your game folder, then **Build**.",
+        "assets": [
+          {
+            "name": "NFS-Most-Wanted-Native-Setup-v4.16.0.dmg",
+            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.16.0/NFS-Most-Wanted-Native-Setup-v4.16.0.dmg",
+            "size": 118449922
+          },
+          {
+            "name": "NFS-Most-Wanted-Native-Setup-v4.16.0.dmg.manifest",
+            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.16.0/NFS-Most-Wanted-Native-Setup-v4.16.0.dmg.manifest",
+            "size": 332
+          },
+          {
+            "name": "NFS-Most-Wanted-Native-Setup-v4.16.0.dmg.manifest.sig",
+            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.16.0/NFS-Most-Wanted-Native-Setup-v4.16.0.dmg.manifest.sig",
+            "size": 72
+          },
+          {
+            "name": "NFS-Most-Wanted-Native-Setup-v4.16.0.dmg.sha256",
+            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.16.0/NFS-Most-Wanted-Native-Setup-v4.16.0.dmg.sha256",
+            "size": 107
+          },
+          {
+            "name": "NFS-Most-Wanted-Native-Setup-v4.16.0.dmg.smanifest",
+            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.16.0/NFS-Most-Wanted-Native-Setup-v4.16.0.dmg.smanifest",
+            "size": 343
+          },
+          {
+            "name": "NFS-Most-Wanted-Native-Setup-v4.16.0.dmg.smanifest.sig",
+            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.16.0/NFS-Most-Wanted-Native-Setup-v4.16.0.dmg.smanifest.sig",
+            "size": 72
+          }
+        ]
+      },
+      {
         "tag": "v4.15.2",
         "name": "NFS Most Wanted Native 4.15.2",
         "date": "2026-12-22T23:10:06Z",
@@ -7136,45 +7180,6 @@
           {
             "name": "NFS-Most-Wanted-Native-Setup-v4.14.1.dmg.smanifest.sig",
             "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.14.1/NFS-Most-Wanted-Native-Setup-v4.14.1.dmg.smanifest.sig",
-            "size": 71
-          }
-        ]
-      },
-      {
-        "tag": "v4.14.0",
-        "name": "NFS Most Wanted Native 4.14.0",
-        "date": "2026-12-10T03:17:24Z",
-        "page": "https://github.com/elforeign/nfs-most-wanted-mac/releases/tag/v4.14.0",
-        "notes": "# NFS Most Wanted Native 4.14.0\n\nMost Wanted (2005), rebuilt natively for Apple Silicon. Setup translates the game's own code for your Mac and runs it\nwith a Metal renderer, native sound and native controllers. Updating keeps your career and settings.\n\n**Where to find us:** Discord https://discord.gg/d6HfMwdM9v for help and news; GitHub issues\nhttps://github.com/elforeign/nfs-most-wanted-mac/issues for bugs.\n\n## What's new in 4.14.0\n- **Graphics menu:** F10 now lists every graphics addition in its own row, with what it does and its measured frame-rate cost; rows that need another setting say which one. The retail presets turn the additions off.\n- **Motion blur:** below 60 fps it now lengthens like a slower camera shutter, so it looks the same per second at any frame rate. Turn it off with F10 > Longer blur at low fps.\n- **120 Hz displays:** the busted meter, launch, braking and engine sound now run at the same pace as on 60 Hz.\n\n## Install\n1. Download `NFS-Most-Wanted-Native-Setup-v4.14.0.dmg` below and open it, or use Update now inside the game once 4.14.0\n   is offered. If Update now can't install it, install it once with Setup.\n2. Setup is not notarized by Apple. If macOS says it can't verify Setup, click **Done**, then go to\n   **System Settings > Privacy & Security > Open Anyway** and confirm.\n3. Choose your game folder, then **Build**.",
-        "assets": [
-          {
-            "name": "NFS-Most-Wanted-Native-Setup-v4.14.0.dmg",
-            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.14.0/NFS-Most-Wanted-Native-Setup-v4.14.0.dmg",
-            "size": 112499027
-          },
-          {
-            "name": "NFS-Most-Wanted-Native-Setup-v4.14.0.dmg.manifest",
-            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.14.0/NFS-Most-Wanted-Native-Setup-v4.14.0.dmg.manifest",
-            "size": 332
-          },
-          {
-            "name": "NFS-Most-Wanted-Native-Setup-v4.14.0.dmg.manifest.sig",
-            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.14.0/NFS-Most-Wanted-Native-Setup-v4.14.0.dmg.manifest.sig",
-            "size": 71
-          },
-          {
-            "name": "NFS-Most-Wanted-Native-Setup-v4.14.0.dmg.sha256",
-            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.14.0/NFS-Most-Wanted-Native-Setup-v4.14.0.dmg.sha256",
-            "size": 107
-          },
-          {
-            "name": "NFS-Most-Wanted-Native-Setup-v4.14.0.dmg.smanifest",
-            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.14.0/NFS-Most-Wanted-Native-Setup-v4.14.0.dmg.smanifest",
-            "size": 343
-          },
-          {
-            "name": "NFS-Most-Wanted-Native-Setup-v4.14.0.dmg.smanifest.sig",
-            "url": "https://github.com/elforeign/nfs-most-wanted-mac/releases/download/v4.14.0/NFS-Most-Wanted-Native-Setup-v4.14.0.dmg.smanifest.sig",
             "size": 71
           }
         ]
@@ -12507,79 +12512,79 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-24T02:34:46Z",
+        "date": "2026-12-24T21:06:18Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/51490225554",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/51652242723",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 13991968
+            "size": 13997483
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12903289
+            "size": 12909027
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23717419
+            "size": 23719079
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24229628
+            "size": 24230504
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2463329
+            "size": 2464076
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1070853
+            "size": 1072086
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3570597
+            "size": 3572223
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2490078
+            "size": 2492014
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4302178
+            "size": 4304516
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2281114
+            "size": 2282103
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20220673
+            "size": 20221459
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21446342
+            "size": 21447653
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1441835
+            "size": 1443054
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2344486
+            "size": 2345378
           },
           {
             "name": "isle-assets.zip",
@@ -12594,22 +12599,22 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3117376
+            "size": 3118892
           },
           {
             "name": "isle.cia",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-            "size": 2233792
+            "size": 2235328
           },
           {
             "name": "isle.nro",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.nro",
-            "size": 8907483
+            "size": 8911579
           },
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7251391
+            "size": 7252122
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
@@ -12619,12 +12624,12 @@
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2507400
+            "size": 2507912
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2733832
+            "size": 2740456
           }
         ]
       }
@@ -15380,27 +15385,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **a9f3e479e741dcc89544d2bd60d390169983820f** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n(no changes yet)",
+        "notes": "**Unreleased** – **ef062c5cbac9bc202fddbe5d86b99611f9bc2167** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n\n**Lua**\n- Added `trx.path.resolve_all`, which lists the files of a folder from the mod, the games it builds on and the configuration directory together\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n\n**TR4**\n- Added a `remove_duplicates` property to pickups, which removes the other items of the same object from the level once Lara takes one (TRX2203)\n- Fixed the Sun Goddess disappearing from view during the flyby after Lara places it in Sacred Lake (TRX2212)\n- Fixed some animating objects being visible before they are triggered (TRX2226)\n- Fixed cogs not hurting Lara while they turn, and Lara walking through a cog that is still (TRX2199)\n- Fixed the fuse flames in the Palaces levels not moving toward the oily water (TRX2210)\n- Fixed Lara's reflection disappearing from the mirror while she uses the binoculars (TRX2211)\n\n**Saves and settings**\n- Fixed loading a save into a level whose items changed, which gave an item the saved state of another object (TRX2230)",
         "assets": [
           {
-            "name": "TRX-1.13-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-Windows_32-bit.zip",
-            "size": 82738527
+            "name": "TRX-1.13-21-gef062c5-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-21-gef062c5-TombEditor.zip",
+            "size": 80896184
           },
           {
-            "name": "TRX-1.13-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-TombEditor.zip",
-            "size": 80835235
+            "name": "TRX-1.13-21-gef062c5-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-21-gef062c5-Windows.zip",
+            "size": 88061989
           },
           {
-            "name": "TRX-1.13-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-Linux.zip",
-            "size": 67144779
+            "name": "TRX-1.13-21-gef062c5-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-21-gef062c5-Linux.zip",
+            "size": 67173470
           },
           {
-            "name": "TRX-1.13-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-Windows.zip",
-            "size": 88025101
+            "name": "TRX-1.13-21-gef062c5-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-21-gef062c5-Windows_32-bit.zip",
+            "size": 82773678
           }
         ]
       },
@@ -15654,6 +15659,60 @@
     ],
     "matt-pulsipher/gt3-revisited": [
       {
+        "tag": "nightly",
+        "name": "GT3 Revisited nightly 0.10.1-nightly.20261224",
+        "date": "2026-12-24T16:02:04Z",
+        "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/nightly",
+        "notes": "Nightly build **0.10.1-nightly.20261224**, made automatically from master (2a80d9aafff3fe3e16092a3fec2a4c019cc84dd8) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.10.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.10.0\n- Input: add per-player rumble_strength setting and slider (#786) (b3d48c2)\n- Keep the outside replay speed and gear beside the pedal gauges (daa852d)\n- Android: a thermal governor that holds a frame rate a warm phone can keep (9ef13b8)\n- Match GT3's whole-unit widescreen shift for the replay meter and pedals (83812c4)\n- Merge pull request #794 from matt-pulsipher/fix/replay-tachometer-681 (16fccc3)\n- Android: pace thermal steps against the actual display (3722ec2)\n- Android: enable automatic thermal control in GT3 (071b351)\n- Reuse lighting and post-processing textures on supersampled views (c7ed943)\n- Fix Vulkan tire spray and synchronize compute sampling (e7b2996)\n- Preview shader mods on garage and showroom cars while preserving menu transparency (2fe7bb3)\n- Merge pull request #796 from matt-pulsipher/t3/gt4-755-renderer (53656fb)\n- Merge pull request #795 from Alexun78/pr/thermal-governor (89185d8)\n- Merge pull request #797 from matt-pulsipher/t3/garage-shader-preview-public (31db468)\n- Windows: suppress DLL loader dialogs in OpenGL ES probes (#799) (384189c)\n- Voice mixer: a voice at a time over the block, in straight passes (the same samples) (890b465)\n- Guard band: upload_clipped transforms vertices in runs, the planes once per item (the same output) (bb4b025)\n- Input: load rumble_strength as the slider sets it; not a number falls back to 1.00 (#786) (4b5e7f1)\n- Guard band: Geometry::positions starts empty in brace-initialized Geometry, and a mesh with no vertices returns early (fcee2d3)\n- Voice mixer: render_voice's work area as a typed struct (5a10d48)\n- Merge pull request #787 from aozerbe/rumble-strength (c1f7c21)\n- Merge pull request #801 from Alexun78/pr/mixer-straight-passes (6607931)\n- Apply the Vulkan compute sampling fix on Android and Quest (b7fe3a2)\n- Merge pull request #805 from matt-pulsipher/t3/android-compute-sampling (ef8b852)\n- Merge pull request #802 from Alexun78/pr/upload-clipped-batched (2a80d9a)",
+        "assets": [
+          {
+            "name": "gt3r-android.apk",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-android.apk",
+            "size": 51905523
+          },
+          {
+            "name": "gt3r-linux-arm64-vr.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-arm64-vr.AppImage",
+            "size": 20519432
+          },
+          {
+            "name": "gt3r-linux-x86_64.tar.gz",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-x86_64.tar.gz",
+            "size": 22191064
+          },
+          {
+            "name": "gt3r-macos-arm64.zip",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-macos-arm64.zip",
+            "size": 16577189
+          },
+          {
+            "name": "gt3r-quest.apk",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-quest.apk",
+            "size": 26631083
+          },
+          {
+            "name": "gt3r-windows-x64-vr.zip",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64-vr.zip",
+            "size": 14845171
+          },
+          {
+            "name": "gt3r-windows-x64.zip",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64.zip",
+            "size": 13936405
+          },
+          {
+            "name": "gt3r-x86_64.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-x86_64.AppImage",
+            "size": 21240312
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/SHA256SUMS",
+            "size": 701
+          }
+        ]
+      },
+      {
         "tag": "v0.10.0",
         "name": "GT3 Revisited v0.10.0",
         "date": "2026-12-23T02:02:18Z",
@@ -15703,60 +15762,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.10.0/SHA256SUMS",
-            "size": 701
-          }
-        ]
-      },
-      {
-        "tag": "nightly",
-        "name": "GT3 Revisited nightly 0.10.1-nightly.20261223",
-        "date": "2026-12-23T16:02:12Z",
-        "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.10.1-nightly.20261223**, made automatically from master (16fccc340296ced0b0ea3c268cde6ae3c30ea89f) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.10.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.10.0\n- Keep the outside replay speed and gear beside the pedal gauges (daa852d)\n- Match GT3's whole-unit widescreen shift for the replay meter and pedals (83812c4)\n- Merge pull request #794 from matt-pulsipher/fix/replay-tachometer-681 (16fccc3)",
-        "assets": [
-          {
-            "name": "gt3r-android.apk",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-android.apk",
-            "size": 51800051
-          },
-          {
-            "name": "gt3r-linux-arm64-vr.AppImage",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-arm64-vr.AppImage",
-            "size": 20482568
-          },
-          {
-            "name": "gt3r-linux-x86_64.tar.gz",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-x86_64.tar.gz",
-            "size": 22140194
-          },
-          {
-            "name": "gt3r-macos-arm64.zip",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-macos-arm64.zip",
-            "size": 16543432
-          },
-          {
-            "name": "gt3r-quest.apk",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-quest.apk",
-            "size": 26598191
-          },
-          {
-            "name": "gt3r-windows-x64-vr.zip",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64-vr.zip",
-            "size": 14823658
-          },
-          {
-            "name": "gt3r-windows-x64.zip",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64.zip",
-            "size": 13912634
-          },
-          {
-            "name": "gt3r-x86_64.AppImage",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-x86_64.AppImage",
-            "size": 21223928
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/SHA256SUMS",
             "size": 701
           }
         ]
@@ -15950,6 +15955,60 @@
     ],
     "matt-pulsipher/gt4-revisited": [
       {
+        "tag": "nightly",
+        "name": "GT4 Revisited nightly 0.3.1-nightly.20261224",
+        "date": "2026-12-24T18:15:34Z",
+        "page": "https://github.com/matt-pulsipher/GT4-revisited/releases/tag/nightly",
+        "notes": "Nightly build **0.3.1-nightly.20261224**, made automatically from master (88dc937611d751127073fc703d29329c9284e15b) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.3.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.3.0\n- Support up to four distinct wheels in a mod GLB rim (9c9569d)\n- Mod events: Gran Turismo 3's roulette for two to four prize cars (dcbe4b8)\n- Prize roulette: the car won goes on into the page's own presentation (af20ad3)\n- Prize roulette: timed to the page's music, the car revealed as its drum roll ends (9225a67)\n- Android: the thermal governor, never over the frame rate the game would draw (16516b9)\n- Android: the thermal governor asks for its first step's display mode too, and never takes the display's limit for a slow device (f63e287)\n- Refresh custom cameras and race settings when returning from pre-race Options (dcda1e7)\n- Fix additive brake lamps on mod car bodies under Full lighting (ef59c03)\n- Keep menu cars and prizes at the selected resolution during fades (f7de01c)\n- Android: let the system choose the initial refresh and keep benchmarks independent (c735286)\n- Show START at pit exit only for A-Spec (b21056a)\n- Restore race HUD shadows, anchor the course logo and fade race transitions (048db33)\n- Use the replay camera for B-spec standing starts (89f0034)\n- Merge pull request #763 from matt-pulsipher/t3/fix-race-entry-effect (ebccc37)\n- Merge pull request #765 from matt-pulsipher/fix/menu-model-resolution-759 (3488841)\n- Restore the race gap car's shadow and correct its framing (ad36dac)\n- Merge pull request #768 from matt-pulsipher/t3/bspec-start-camera-721 (861d9ad)\n- Merge upstream/master (0.3.0) into mod-event-random-prize (ccb913c)\n- Prize roulette: stands down for Spec II's prize car randomizer, which gives a car of its own (bba82e2)\n- Merge remote-tracking branch 'upstream/master' into mod-glb-four-wheels (8f0b4b3)\n- Mod GLB rims: tell the wheels apart before load_glb, which makes one mesh of all the nodes (4bbdcb6)\n- Spec II's dealer page: a mod maker's own brochure pictures, as many as its mod has (4dff00e)\n- Reuse supersampled lighting textures and fix Vulkan tire spray (dd124e9)\n- Show shader mods on garage and showroom cars with the shared renderer (f99133b)\n- Merge pull request #775 from matt-pulsipher/t3/issue-755-public (5cd677d)\n- Merge GT4 master and use GT3's thermal and renderer fixes (fc2f196)\n- Keep the renderer fixes and garage shaders together in the GT3 engine pin (494a848)\n- Merge pull request #778 from matt-pulsipher/t3/garage-shader-preview-public (6349aed)\n- Merge GT4 master and keep the newer GT3 garage shader fixes (cfa9506)\n- Merge pull request #770 from matt-pulsipher/t3/fix-render-resolution-accuracy (875e333)\n- Merge pull request #762 from Alexun78/pr/thermal-governor (6b0c252)\n- Merge pull request #767 from matt-pulsipher/t3/issue-651-public (e260d7c)\n- Show pit stops in race replays, including Dive Replay (4cd6304)\n- Merge pull request #782 from matt-pulsipher/t3/issue-718-public (0306d9f)\n- Merge public master and keep pit replay wheel visibility with body lighting (1769c4c)\n- Merge public master and keep pit replay cameras on the shared dissolve timing (a3ad4a1)\n- Merge pull request #764 from matt-pulsipher/t3/issue-758-public (2414c3e)\n- Merge pull request #766 from matt-pulsipher/fix/race-hud-fades-653 (367b8fb)\n- Honor Spec II cameras and driving assists in online races (07584ea)\n- Synchronize Vulkan compute sampling on Android and Quest (9ce27c0)\n- Controls: mouse steering in races, as GT3 Revisited has it (265413d)\n- Settings > Display: each 3D resolution size shows its picture's pixels (\"300% (11520x6480)\") (b89b07a)\n- Merge pull request #783 from ...",
+        "assets": [
+          {
+            "name": "gt4r-android.apk",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-android.apk",
+            "size": 73205115
+          },
+          {
+            "name": "gt4r-linux-arm64-vr.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-arm64-vr.AppImage",
+            "size": 29927944
+          },
+          {
+            "name": "gt4r-linux-x86_64.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.AppImage",
+            "size": 32434680
+          },
+          {
+            "name": "gt4r-linux-x86_64.tar.gz",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.tar.gz",
+            "size": 34228216
+          },
+          {
+            "name": "gt4r-macos-arm64.zip",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-macos-arm64.zip",
+            "size": 24982161
+          },
+          {
+            "name": "gt4r-quest.apk",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-quest.apk",
+            "size": 36728027
+          },
+          {
+            "name": "gt4r-windows-x64-vr.zip",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64-vr.zip",
+            "size": 19496195
+          },
+          {
+            "name": "gt4r-windows-x64.zip",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64.zip",
+            "size": 18584200
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/SHA256SUMS",
+            "size": 707
+          }
+        ]
+      },
+      {
         "tag": "v0.3.0",
         "name": "GT4 Revisited v0.3.0",
         "date": "2026-12-23T03:03:34Z",
@@ -15999,60 +16058,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.3.0/SHA256SUMS",
-            "size": 707
-          }
-        ]
-      },
-      {
-        "tag": "nightly",
-        "name": "GT4 Revisited nightly 0.3.1-nightly.20261223",
-        "date": "2026-12-23T18:23:55Z",
-        "page": "https://github.com/matt-pulsipher/GT4-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.3.1-nightly.20261223**, made automatically from master (861d9ad6a3eb934d69be9957feac513276443e8a) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.3.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.3.0\n- Refresh custom cameras and race settings when returning from pre-race Options (dcda1e7)\n- Keep menu cars and prizes at the selected resolution during fades (f7de01c)\n- Use the replay camera for B-spec standing starts (89f0034)\n- Merge pull request #763 from matt-pulsipher/t3/fix-race-entry-effect (ebccc37)\n- Merge pull request #765 from matt-pulsipher/fix/menu-model-resolution-759 (3488841)\n- Merge pull request #768 from matt-pulsipher/t3/bspec-start-camera-721 (861d9ad)",
-        "assets": [
-          {
-            "name": "gt4r-android.apk",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-android.apk",
-            "size": 72896375
-          },
-          {
-            "name": "gt4r-linux-arm64-vr.AppImage",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-arm64-vr.AppImage",
-            "size": 29825544
-          },
-          {
-            "name": "gt4r-linux-x86_64.AppImage",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.AppImage",
-            "size": 32299512
-          },
-          {
-            "name": "gt4r-linux-x86_64.tar.gz",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.tar.gz",
-            "size": 34073872
-          },
-          {
-            "name": "gt4r-macos-arm64.zip",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-macos-arm64.zip",
-            "size": 24874444
-          },
-          {
-            "name": "gt4r-quest.apk",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-quest.apk",
-            "size": 36596955
-          },
-          {
-            "name": "gt4r-windows-x64-vr.zip",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64-vr.zip",
-            "size": 19410389
-          },
-          {
-            "name": "gt4r-windows-x64.zip",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64.zip",
-            "size": 18488421
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/SHA256SUMS",
             "size": 707
           }
         ]
@@ -17544,10 +17549,10 @@
       },
       {
         "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (5e71113f)",
-        "date": "2026-12-24T13:24:02Z",
+        "name": "XRecomp, latest main (fec14d6b)",
+        "date": "2026-12-24T22:28:13Z",
         "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at 5e71113f: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-5e71113f.apk on the device, or adb install -r xrecomp-5e71113f.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "notes": "XRecomp for Android built by CI from main at fec14d6b: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-fec14d6b.apk on the device, or adb install -r xrecomp-fec14d6b.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
         "assets": [
           {
             "name": "ffmpeg-7.0.2.tar.xz",
@@ -17555,9 +17560,9 @@
             "size": 10795332
           },
           {
-            "name": "xrecomp-5e71113f.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-5e71113f.apk",
-            "size": 63545343
+            "name": "xrecomp-fec14d6b.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-fec14d6b.apk",
+            "size": 64626401
           }
         ]
       },
@@ -18927,6 +18932,54 @@
     ],
     "norain211/doa3-re": [
       {
+        "tag": "v0.8.7",
+        "name": "0.8.7",
+        "date": "2026-12-24T19:04:17Z",
+        "page": "https://github.com/NoRain211/Shizzo3/releases/tag/v0.8.7",
+        "notes": "## 0.8.7\n\n**Download:** [DOA3-0.8.7.zip](https://github.com/NoRain211/Shizzo3/releases/download/v0.8.7/DOA3-0.8.7.zip) for Windows, [DOA3-0.8.7-macOS.tar.gz](https://github.com/NoRain211/Shizzo3/releases/download/v0.8.7/DOA3-0.8.7-macOS.tar.gz) for macOS and [DOA3-0.8.7-Linux.tar.gz](https://github.com/NoRain211/Shizzo3/releases/download/v0.8.7/DOA3-0.8.7-Linux.tar.gz) for Linux and SteamOS. Each package holds the source and setup tools. It has no game files and no prebuilt game: the build makes the game from your own disc.\n\nTo update, choose UPDATE > Install in the launcher, then Build again. Your saves and settings stay.\n\n### Fixed in 0.8.7\n\n- **Gultigargar's costumes missing from new installs** ([#210](https://github.com/NoRain211/Shizzo3/pull/210)). Gultigargar updated the costume pack on December 5, and the build skipped it because it still expected the old file. New installs were missing 188 of the 218 mod costumes. If yours was one of them, update and Build again, and the costumes download. The updated pack also has a new ninja outfit for Hayate. Thanks to s1nnr. for the report.\n\nIf you already have Gultigargar's costumes, nothing changes for you: the build does not download a pack twice.\n\nIf you are coming from an older version, this also has the lighting and DOA3++ fixes from [0.8.6](https://github.com/NoRain211/Shizzo3/releases/tag/v0.8.6) and the music fix from [0.8.5](https://github.com/NoRain211/Shizzo3/releases/tag/v0.8.5).\n\n### Verification notes\n\n- USA 3.0, built from this ZIP: the build downloads both packs and installs all 218 costumes, and the game loads them.\n- An install with only usagiZ's costumes gets the other 188.\n- The game itself is the same as 0.8.6, so 0.8.6 and 0.8.7 players can play each other online.\n\n[Support me on Ko-fi](https://ko-fi.com/norainsrecomps)",
+        "assets": [
+          {
+            "name": "DOA3-0.8.7-Linux.tar.gz",
+            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.7/DOA3-0.8.7-Linux.tar.gz",
+            "size": 13282986
+          },
+          {
+            "name": "DOA3-0.8.7-macOS.tar.gz",
+            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.7/DOA3-0.8.7-macOS.tar.gz",
+            "size": 11390878
+          },
+          {
+            "name": "DOA3-0.8.7.zip",
+            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.7/DOA3-0.8.7.zip",
+            "size": 25514971
+          }
+        ]
+      },
+      {
+        "tag": "v0.8.6",
+        "name": "0.8.6",
+        "date": "2026-12-24T18:25:29Z",
+        "page": "https://github.com/NoRain211/Shizzo3/releases/tag/v0.8.6",
+        "notes": "## 0.8.6\n\n**Download:** [DOA3-0.8.6.zip](https://github.com/NoRain211/Shizzo3/releases/download/v0.8.6/DOA3-0.8.6.zip) for Windows, [DOA3-0.8.6-macOS.tar.gz](https://github.com/NoRain211/Shizzo3/releases/download/v0.8.6/DOA3-0.8.6-macOS.tar.gz) for macOS and [DOA3-0.8.6-Linux.tar.gz](https://github.com/NoRain211/Shizzo3/releases/download/v0.8.6/DOA3-0.8.6-Linux.tar.gz) for Linux and SteamOS. Each package holds the source and setup tools. It has no game files and no prebuilt game: the build makes the game from your own disc.\n\nTo update, choose UPDATE > Install in the launcher, then Build again. Your saves and settings stay.\n\n### Fixed in 0.8.6\n\n- **Iron Hell's lighting** ([#203](https://github.com/NoRain211/Shizzo3/issues/203), [#205](https://github.com/NoRain211/Shizzo3/pull/205)). The fighters flashed between flat white and dark as the stage's searchlights moved. They now keep the stage's light and brighten while a beam is on them. Some neon signs on DOATEC Hong Kong's street also no longer turn pale green while they fade. Thanks to @iwantkill for the report and video.\n- **DOA3++ stopping on a black screen** ([#204](https://github.com/NoRain211/Shizzo3/pull/204)). If you chose a folder with only the mod's files, the build finished but the game hung on black. The build now takes the missing files from Japan 3.1 if you have built it. If you have not, or a disc folder is missing files for any other reason, the build stops and tells you what is missing.\n\nIf you are coming from 0.8.3, this also has the [0.8.5](https://github.com/NoRain211/Shizzo3/releases/tag/v0.8.5) fix for the music that stopped.\n\n### Verification notes\n\n- USA 3.0: the same Iron Hell session with and without the fix. The flashing is gone, and the fighter brightens when a beam crosses. The other 19 stage areas look the same as before in the opening Sparring view, apart from tiny differences on Beach and Forest.\n- DOA3++ 1.49, built from a folder with only the mod's files plus Japan 3.1: the movies play where it used to hang.\n- Both were then built from this ZIP: USA 3.0 ran Iron Hell on Direct3D 11 and on Vulkan, and DOA3++ reached its menu.\n- Not run in game: Europe 3.2, and the macOS and Linux builds. The automated tests pass on Windows, macOS and Linux.\n\n0.8.5 players cannot join 0.8.6 rooms, so update both sides before playing online.\n\n[Support me on Ko-fi](https://ko-fi.com/norainsrecomps)",
+        "assets": [
+          {
+            "name": "DOA3-0.8.6-Linux.tar.gz",
+            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.6/DOA3-0.8.6-Linux.tar.gz",
+            "size": 13282871
+          },
+          {
+            "name": "DOA3-0.8.6-macOS.tar.gz",
+            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.6/DOA3-0.8.6-macOS.tar.gz",
+            "size": 11390813
+          },
+          {
+            "name": "DOA3-0.8.6.zip",
+            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.6/DOA3-0.8.6.zip",
+            "size": 25514844
+          }
+        ]
+      },
+      {
         "tag": "v0.8.5",
         "name": "0.8.5",
         "date": "2026-12-24T09:20:48Z",
@@ -19019,54 +19072,6 @@
             "name": "DOA3-0.8.1.zip",
             "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.1/DOA3-0.8.1.zip",
             "size": 27981584
-          }
-        ]
-      },
-      {
-        "tag": "v0.8.0",
-        "name": "0.8.0",
-        "date": "2026-11-23T18:48:00Z",
-        "page": "https://github.com/NoRain211/Shizzo3/releases/tag/v0.8.0",
-        "notes": "## 0.8.0\r\n\r\n**Download:** [DOA3-0.8.0.zip](https://github.com/NoRain211/doa3-re/releases/download/v0.8.0/DOA3-0.8.0.zip) for Windows, [DOA3-0.8.0-macOS.tar.gz](https://github.com/NoRain211/doa3-re/releases/download/v0.8.0/DOA3-0.8.0-macOS.tar.gz) for macOS and [DOA3-0.8.0-Linux.tar.gz](https://github.com/NoRain211/doa3-re/releases/download/v0.8.0/DOA3-0.8.0-Linux.tar.gz) for Linux and SteamOS. Each package holds the source and setup tools. It has no game files and no prebuilt game: the build makes the game from your own disc.\r\n\r\nTo update, choose UPDATE > Install in the launcher, then Build again. A version built before 0.8.0 stays in `build/recomp-program` until you build it again.\r\n\r\n### New in 0.8.0\r\n\r\n- **Europe 3.2 disc** ([#128](https://github.com/NoRain211/doa3-re/pull/128); Europe, Australia). Story fights, menus, movies and audio run. The main menu has no Quit Game entry yet, and the extras are untested on it. Thanks to @blueworkslabs for the port.\r\n- **Several versions side by side** ([#141](https://github.com/NoRain211/doa3-re/pull/141)). Each disc version builds into its own folder and keeps its own saves, so building one no longer replaces another. Pick the one to play on the GAME page's Version row.\r\n- **New launcher layout** ([#143](https://github.com/NoRain211/doa3-re/pull/143)). Settings are a list with five pages: GAME, VIDEO, AUDIO, GAMEPLAY and UPDATE. LB/RB, Q/E or Page Up/Down change page; START plays from any page. The Windows launcher has minimize, fullscreen and close buttons ([#142](https://github.com/NoRain211/doa3-re/pull/142)), and the launchers have an icon ([#144](https://github.com/NoRain211/doa3-re/pull/144)).\r\n- **Faster builds** ([#139](https://github.com/NoRain211/doa3-re/pull/139)). A full build took about 7.5 minutes instead of 13 on a 16-core test machine.\r\n- **Nothing to install on Windows** ([#130](https://github.com/NoRain211/doa3-re/pull/130)). The ZIP now carries Python, so it is larger (27 MB).\r\n- **Linux build tools** ([#137](https://github.com/NoRain211/doa3-re/pull/137)). `./build_game.sh` installs missing packages with apt, dnf or pacman and builds `extract-xiso` itself.\r\n- **Smoother netplay** ([#132](https://github.com/NoRain211/doa3-re/pull/132), [#133](https://github.com/NoRain211/doa3-re/pull/133)). Rollback runs faster, and netplay audio no longer crackles or bunches up on slow frames.\r\n- **Direct IPv6 path** ([#134](https://github.com/NoRain211/doa3-re/pull/134)). When both players have IPv6, rooms also try a direct IPv6 connection, which helps behind carrier NAT. The matchmaker now answers over IPv6 too.\r\n- **Swimsuit menu from the keyboard** ([#145](https://github.com/NoRain211/doa3-re/pull/145)). Tab opens and closes the DOAXBV swimsuit menu, as L3 does on a controller, and the keys bound to LB, LT, RB, RT, X, B and Y (Q, E, W, R, A, X and S by default) work it.\r\n\r\n### Fixed in 0.8.0\r\n\r\n- **A memory copy that could stop the game** ([#138](https://github.com/NoRain211/doa3-re/pull/138)). It made Europe's video settings Regulator screen exit; USA has the same code.\r\n- **Swimsuit keys did nothing on Windows** ([#127](https://github.com/NoRain211/doa3-re/issues/127), [#145](https://github.com/NoRain211/doa3-re/pull/145)). 1 / 2, F5 / F6, F and G now work in the game window.\r\n\r\n0.7.x players cannot join 0.8.0 rooms, so update both sides before playing online.",
-        "assets": [
-          {
-            "name": "DOA3-0.8.0-Linux.tar.gz",
-            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.0/DOA3-0.8.0-Linux.tar.gz",
-            "size": 12960959
-          },
-          {
-            "name": "DOA3-0.8.0-macOS.tar.gz",
-            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.0/DOA3-0.8.0-macOS.tar.gz",
-            "size": 11068808
-          },
-          {
-            "name": "DOA3-0.8.0.zip",
-            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.0/DOA3-0.8.0.zip",
-            "size": 27977124
-          }
-        ]
-      },
-      {
-        "tag": "v0.7.1",
-        "name": "0.7.1",
-        "date": "2026-11-17T15:30:26Z",
-        "page": "https://github.com/NoRain211/Shizzo3/releases/tag/v0.7.1",
-        "notes": "## 0.7.1\n\n**Download:** [DOA3-0.7.1.zip](https://github.com/NoRain211/doa3-re/releases/download/v0.7.1/DOA3-0.7.1.zip) for Windows, [DOA3-0.7.1-macOS.tar.gz](https://github.com/NoRain211/doa3-re/releases/download/v0.7.1/DOA3-0.7.1-macOS.tar.gz) for macOS and [DOA3-0.7.1-Linux.tar.gz](https://github.com/NoRain211/doa3-re/releases/download/v0.7.1/DOA3-0.7.1-Linux.tar.gz) for Linux and SteamOS. Each package holds the source and setup tools. It has no game files and no prebuilt game: the build makes the game from your own disc.\n\nTo update, choose UPDATE > Install in the launcher, then Build again.\n\n### Fixed in 0.7.1\n\n- **A one-pixel line along the top and left of the menus** ([#119](https://github.com/NoRain211/doa3-re/issues/119)). Screen-space drawing was half a pixel off from the Xbox, so menu panels missed the first row and column. 2D now lands on the pixels the Xbox fills.\n- **Bayman's necklace drew green and pink** ([#119](https://github.com/NoRain211/doa3-re/issues/119), [#122](https://github.com/NoRain211/doa3-re/issues/122)). It now renders as lit metal.\n- **Squeezed character-select portrait at widescreen** ([#122](https://github.com/NoRain211/doa3-re/issues/122)). Fighters looked tall and thin at 16:9 and wider; the portrait now matches 4:3.\n- **A one-time hitch the first time two vertex formats were drawn** ([#120](https://github.com/NoRain211/doa3-re/issues/120)). Their shaders now compile at boot with the others. This does not fix the recurring stutter reported there.\n\nOmega's armour reflections ([#122](https://github.com/NoRain211/doa3-re/issues/122)) are not fixed yet.",
-        "assets": [
-          {
-            "name": "DOA3-0.7.1-Linux.tar.gz",
-            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.7.1/DOA3-0.7.1-Linux.tar.gz",
-            "size": 12575261
-          },
-          {
-            "name": "DOA3-0.7.1-macOS.tar.gz",
-            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.7.1/DOA3-0.7.1-macOS.tar.gz",
-            "size": 10689322
-          },
-          {
-            "name": "DOA3-0.7.1.zip",
-            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.7.1/DOA3-0.7.1.zip",
-            "size": 11145161
           }
         ]
       }
@@ -21545,6 +21550,35 @@
     ],
     "openmw/openmw": [
       {
+        "tag": "openmw-0.52.0",
+        "name": "OpenMW 0.52.0 Released!",
+        "date": "2026-12-24T16:59:21Z",
+        "page": "https://github.com/OpenMW/openmw/releases/tag/openmw-0.52.0",
+        "notes": "The OpenMW team is proud to announce the release of version 0.52.0 of our open-source engine\\!\r\n\r\nThis release allows modders to create new weather, skills, attributes and magic schools through our scripting API and introduces a way to remove the per-object light limit. It also features hypnotic spinning and fixes gravity being 0.01% off.\r\n\r\n**Note:** this only lists the changes and common issues to be aware of. Read [the full announcement](https://openmw.org/2026/openmw-0-52-0-released/) on our website.\r\n\r\n**Known Issues**\r\n\r\n* On macOS, launching OpenMW from OpenMW-CS requires `OpenMW.app` and `OpenMW-CS.app` to be siblings.  \r\n* [[#8233](https://gitlab.com/OpenMW/openmw/-/issues/8233)] Hardware antialiasing may cause driver timeouts on AMD GPUs of the RX 6000 and 7000 series; this is a driver bug AMD has yet to address.  \r\n* [[#8255](https://gitlab.com/OpenMW/openmw/-/issues/8255)] On Intel GPUs, the game may freeze visually while still responding to input. This is a driver bug; as a workaround, you may need to install an older version of the driver.  \r\n* [[QTBUG-150017](https://qt-project.atlassian.net/browse/QTBUG-150017)] **macOS:** Qt tools don't use the native design because of a style change workaround applied to avoid this Qt issue.\r\n\r\n### **Gameplay**\r\n\r\n**New Features**\r\n\r\n- [[#9082](https://gitlab.com/OpenMW/openmw/-/issues/9082)] The Sound spell's audio effect is restored when the save is reloaded\r\n\r\n**Fixes**\r\n\r\n- [[#6117](https://gitlab.com/OpenMW/openmw/-/issues/6117)] Combat AI target selection prefers closer targets rather than easier targets once again  \r\n- [[#8257](https://gitlab.com/OpenMW/openmw/-/issues/8257)] Fallback to an attack animation when a casting animation is missing for non-biped creatures is now per range type, e.g., allowing centurion spiders to cast on-self spells  \r\n- [[#8813](https://gitlab.com/OpenMW/openmw/-/issues/8813)] Water-walking actors now drown when knocked out  \r\n- [[#8822](https://gitlab.com/OpenMW/openmw/-/issues/8822)] Interaction focus ignores terrain by default  \r\n- [[#9023](https://gitlab.com/OpenMW/openmw/-/issues/9023)] Guards no longer join fights against non-aggressive creatures, e.g., immobile creatures  \r\n- [[#9099](https://gitlab.com/OpenMW/openmw/-/issues/9099)] Exiting the combat stance as a werewolf no longer triggers roaring  \r\n- [[#9101](https://gitlab.com/OpenMW/openmw/-/issues/9101)] Paralysis prevents sneaking stance changes  \r\n- [[#9154](https://gitlab.com/OpenMW/openmw/-/issues/9154)] Knockdown application has been moved to built-in scripting and once again occurs before armour reduces damage  \r\n- [[#9179](https://gitlab.com/OpenMW/openmw/-/issues/9179)] Immobile creatures no longer attempt to wander  \r\n- [[#9249](https://gitlab.com/OpenMW/openmw/-/issues/9249)] Items can no longer be picked up during pause by werewolf characters  \r\n- [[#9258](https://gitlab.com/OpenMW/openmw/-/issues/9258)] Knockdown no longer breaks the equip animation and properly restarts the unequip animation  \r\n- [[#9273](https://gitlab.com/OpenMW/openmw/-/issues/9273)] Additional instances of autocalculated NPCs also get autocalculated spells  \r\n- [[#9296](https://gitlab.com/OpenMW/openmw/-/issues/9296)] Summoning no longer requires Bloodmoon to be installed  \r\n- [[#9321](https://gitlab.com/OpenMW/openmw/-/issues/9321)] The part of ranged attack animations preceding the reload animation is no longer skipped  \r\n- [[#9328](https://gitlab.com/OpenMW/openmw/-/issues/9328)] Followers of enemies no longer fight the player after Calm expires  \r\n- [[#9342](https://gitlab.com/OpenMW/openmw/-/issues/9342)] Consuming from a container no longer consumes inventory items first  \r\n- [[#9345](https://gitlab.com/OpenMW/openmw/-/issues/9345)] Spell projectile moving-target aiming has been rewritten and physical projectile moving-target aiming has been removed to match Morrowind  \r\n- [[#9361](https://gitlab.com/OpenMW/openmw/-/issues/9361)] Elemental shields react to ranged attacks  \r\n- [[#9384](...",
+        "assets": [
+          {
+            "name": "OpenMW-0.52.0-Linux-x86_64.tar.xz",
+            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-0.52.0/OpenMW-0.52.0-Linux-x86_64.tar.xz",
+            "size": 74481320
+          },
+          {
+            "name": "OpenMW-0.52.0-macOS-arm64.dmg",
+            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-0.52.0/OpenMW-0.52.0-macOS-arm64.dmg",
+            "size": 124805133
+          },
+          {
+            "name": "OpenMW-0.52.0-macOS-x86_64.dmg",
+            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-0.52.0/OpenMW-0.52.0-macOS-x86_64.dmg",
+            "size": 131560962
+          },
+          {
+            "name": "OpenMW-0.52.0-Windows-x64.exe",
+            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-0.52.0/OpenMW-0.52.0-Windows-x64.exe",
+            "size": 70485461
+          }
+        ]
+      },
+      {
         "tag": "openmw-52-rc4",
         "name": "OpenMW 0.52.0 RC4",
         "date": "2026-12-19T09:18:03Z",
@@ -21691,40 +21725,6 @@
             "name": "OpenMW-0.51.0-Windows-x64.exe",
             "url": "https://github.com/OpenMW/openmw/releases/download/openmw-0.51.0/OpenMW-0.51.0-Windows-x64.exe",
             "size": 73331347
-          }
-        ]
-      },
-      {
-        "tag": "openmw-51-rc2",
-        "name": "OpenMW 0.51.0 RC2",
-        "date": "2026-04-29T00:12:16Z",
-        "page": "https://github.com/OpenMW/openmw/releases/tag/openmw-51-rc2",
-        "notes": "This is the second round of release candidate (RC) builds of the upcoming 0.51.0 stable release, available for wider testing. Preliminary changes vs. the 0.50.0 stable release are listed in the description of the [first](https://github.com/OpenMW/openmw/releases/tag/openmw-51-rc1) RC round; further changes may occur in subsequent RC rounds and in the full release.\r\n\r\nRead the announcement blog post [here](https://openmw.org/2026/openmw-0-51-0-is-now-in-rc-phase/).\r\n\r\n[Flatpak (Linux)](https://flathub.org/beta-repo/appstream/org.openmw.OpenMW.flatpakref)\r\n\r\n**Known Issues**\r\n\r\n* On macOS, launching OpenMW from OpenMW-CS requires `OpenMW.app` and `OpenMW-CS.app` to be siblings.\r\n* \\[[\\#7511](https://gitlab.com/OpenMW/openmw/-/issues/7511)\\] On Windows, a freeze may be reported if engine startup takes too long; ignoring the message is usually harmless, as it should eventually disappear, but if it doesn't, please share the freeze dump with us\r\n* \\[[\\#8233](https://gitlab.com/OpenMW/openmw/-/issues/8233)\\] Hardware antialiasing may cause driver timeouts on AMD GPUs of the RX 6000 and 7000 series; this is a driver bug AMD has yet to address\r\n* \\[[\\#8255](https://gitlab.com/OpenMW/openmw/-/issues/8255)\\] On Intel GPUs, the game may freeze visually while still responding to input. This is a driver bug; as a workaround, you may need to install an older version of the driver\r\n* \\[[\\#8464](https://gitlab.com/OpenMW/openmw/-/issues/8464)\\] Shader rendering is tinted red on Apple Silicon; enable per-pixel lighting to prevent that\r\n\r\n\r\n**Changes since RC1**\r\n\r\n-  [[#9069](https://gitlab.com/OpenMW/openmw/-/issues/9069)] Invalid effect loading is less strict; this lets Better Enchantments mod load again\r\n-  [[#9077](https://gitlab.com/OpenMW/openmw/-/issues/9077)] The dialogue window no longer \"wraps to bottom\" when scrolling up\r\n-  [[#9078](https://gitlab.com/OpenMW/openmw/-/issues/9078)] Preview mode is disabled when the `preview if stand still` setting is disabled\r\n-  [[#9085](https://gitlab.com/OpenMW/openmw/-/issues/9085)]  **OpenMW-Lua:** Fixed a freeze when teleportation occurs while item unequipment is scheduled\r\n-  **OpenMW-Lua:** Unequip handler properly unequips slots",
-        "assets": [
-          {
-            "name": "openmw-0.51.0-Linux-64BitRC2-debug.tar.gz",
-            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-51-rc2/openmw-0.51.0-Linux-64BitRC2-debug.tar.gz",
-            "size": 629348560
-          },
-          {
-            "name": "openmw-0.51.0-Linux-64BitRC2.tar.gz",
-            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-51-rc2/openmw-0.51.0-Linux-64BitRC2.tar.gz",
-            "size": 94441935
-          },
-          {
-            "name": "OpenMW-0.51.0-RC2-macOS-arm64.dmg",
-            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-51-rc2/OpenMW-0.51.0-RC2-macOS-arm64.dmg",
-            "size": 137404398
-          },
-          {
-            "name": "OpenMW-0.51.0-RC2-macOS-x86_64.dmg",
-            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-51-rc2/OpenMW-0.51.0-RC2-macOS-x86_64.dmg",
-            "size": 145738850
-          },
-          {
-            "name": "OpenMW-0.51.0-RC2-Windows-x64.exe",
-            "url": "https://github.com/OpenMW/openmw/releases/download/openmw-51-rc2/OpenMW-0.51.0-RC2-Windows-x64.exe",
-            "size": 73332338
           }
         ]
       }
@@ -22758,6 +22758,90 @@
     ],
     "pablocpas/opencmr2": [
       {
+        "tag": "v1.10.1",
+        "name": "OpenCMR2 1.10.1",
+        "date": "2026-12-24T15:14:15Z",
+        "page": "https://github.com/pablocpas/OpenCMR2/releases/tag/v1.10.1",
+        "notes": "## In-game settings\n\n- **Options → Graphics → Pace note lead** moves the co-driver's voice and icons earlier together. Start with **2** and adjust up to **6**. **0** keeps the original timing. Each step is a point along the route, so the time gained varies with the stage and your speed. (#72)\n- **Options → Graphics → Advanced Graphics → Screen** now has **FPS limit** and **HUD width**. For example, choose **120** with Vertical Sync off, or **Full** to move the driving HUD towards the edges of an ultrawide display. The default frame limit is **Unlimited**. (#53)\n\nUse left and right to change a setting. Choose **OK** to save or **Back** to cancel.\n\n## Android\n\n- A dedicated **Look Back** button sits above the steering arrows. (#56)\n- In the launcher, open **Controls → Edit touch controls → Adjustments → Move buttons individually**. Drag and pinch to move and resize each button, including the handbrake and both gear buttons. Choose **Save** to keep the layout. You can switch back to your existing grouped layout. (#57, #73)\n\n## Fixes and compatibility\n\n- Fixed an OpenGL 3.3 shader link error involving `inEyePosition` that could prevent startup. (#76)\n- Restored the sound when selecting controller defaults and adjusted the spacing of resolution entries. (#21)\n- The resolution list now refreshes for the display hosting the game window when you open it. Android screen mirroring can still report the phone's resolution. (#70)\n- Wheel logs now report effect start failures and the first nonzero stage forces to help diagnose missing feedback. (#71)\n- Linux AppImages are available for x86-64 and ARM64 alongside the tar archives. (#68)\n\nYou need the original PC game data to play. See the [setup instructions](https://github.com/pablocpas/OpenCMR2/blob/v1.10.1/README.md).\n\n[Full changelog since v1.9.1](https://github.com/pablocpas/OpenCMR2/compare/v1.9.1...v1.10.1)",
+        "assets": [
+          {
+            "name": "OpenCMR2-Android.apk",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-Android.apk",
+            "size": 15316352
+          },
+          {
+            "name": "OpenCMR2-Linux-arm64.AppImage",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-Linux-arm64.AppImage",
+            "size": 9546248
+          },
+          {
+            "name": "OpenCMR2-Linux-arm64.AppImage.sha256",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-Linux-arm64.AppImage.sha256",
+            "size": 96
+          },
+          {
+            "name": "OpenCMR2-Linux-arm64.tar.gz",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-Linux-arm64.tar.gz",
+            "size": 9420262
+          },
+          {
+            "name": "OpenCMR2-Linux-arm64.tar.gz.sha256",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-Linux-arm64.tar.gz.sha256",
+            "size": 94
+          },
+          {
+            "name": "OpenCMR2-Linux-i686.tar.gz",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-Linux-i686.tar.gz",
+            "size": 9831142
+          },
+          {
+            "name": "OpenCMR2-Linux-i686.tar.gz.sha256",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-Linux-i686.tar.gz.sha256",
+            "size": 93
+          },
+          {
+            "name": "OpenCMR2-Linux-x86_64.AppImage",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-Linux-x86_64.AppImage",
+            "size": 9902584
+          },
+          {
+            "name": "OpenCMR2-Linux-x86_64.AppImage.sha256",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-Linux-x86_64.AppImage.sha256",
+            "size": 97
+          },
+          {
+            "name": "OpenCMR2-Linux-x86_64.tar.gz",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-Linux-x86_64.tar.gz",
+            "size": 9759511
+          },
+          {
+            "name": "OpenCMR2-Linux-x86_64.tar.gz.sha256",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-Linux-x86_64.tar.gz.sha256",
+            "size": 95
+          },
+          {
+            "name": "OpenCMR2-macOS-arm64.zip",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-macOS-arm64.zip",
+            "size": 2591561
+          },
+          {
+            "name": "OpenCMR2-macOS-arm64.zip.sha256",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-macOS-arm64.zip.sha256",
+            "size": 91
+          },
+          {
+            "name": "OpenCMR2-Windows-x64.zip",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-Windows-x64.zip",
+            "size": 2982690
+          },
+          {
+            "name": "OpenCMR2-Windows-x64.zip.sha256",
+            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-Windows-x64.zip.sha256",
+            "size": 92
+          }
+        ]
+      },
+      {
         "tag": "v1.9.1",
         "name": "v1.9.1",
         "date": "2026-11-24T06:47:22Z",
@@ -23073,70 +23157,6 @@
           {
             "name": "OpenCMR2-Windows-x64.zip.sha256",
             "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.8.5/OpenCMR2-Windows-x64.zip.sha256",
-            "size": 92
-          }
-        ]
-      },
-      {
-        "tag": "v1.8.4",
-        "name": "v1.8.4",
-        "date": "2026-11-02T22:03:26Z",
-        "page": "https://github.com/pablocpas/OpenCMR2/releases/tag/v1.8.4",
-        "notes": "**Full Changelog**: https://github.com/pablocpas/OpenCMR2/compare/v1.8.3...v1.8.4",
-        "assets": [
-          {
-            "name": "OpenCMR2-Android.apk",
-            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.8.4/OpenCMR2-Android.apk",
-            "size": 15213196
-          },
-          {
-            "name": "OpenCMR2-Linux-arm64.tar.gz",
-            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.8.4/OpenCMR2-Linux-arm64.tar.gz",
-            "size": 9353093
-          },
-          {
-            "name": "OpenCMR2-Linux-arm64.tar.gz.sha256",
-            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.8.4/OpenCMR2-Linux-arm64.tar.gz.sha256",
-            "size": 94
-          },
-          {
-            "name": "OpenCMR2-Linux-i686.tar.gz",
-            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.8.4/OpenCMR2-Linux-i686.tar.gz",
-            "size": 9770373
-          },
-          {
-            "name": "OpenCMR2-Linux-i686.tar.gz.sha256",
-            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.8.4/OpenCMR2-Linux-i686.tar.gz.sha256",
-            "size": 93
-          },
-          {
-            "name": "OpenCMR2-Linux-x86_64.tar.gz",
-            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.8.4/OpenCMR2-Linux-x86_64.tar.gz",
-            "size": 9696846
-          },
-          {
-            "name": "OpenCMR2-Linux-x86_64.tar.gz.sha256",
-            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.8.4/OpenCMR2-Linux-x86_64.tar.gz.sha256",
-            "size": 95
-          },
-          {
-            "name": "OpenCMR2-macOS-arm64.zip",
-            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.8.4/OpenCMR2-macOS-arm64.zip",
-            "size": 2575197
-          },
-          {
-            "name": "OpenCMR2-macOS-arm64.zip.sha256",
-            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.8.4/OpenCMR2-macOS-arm64.zip.sha256",
-            "size": 91
-          },
-          {
-            "name": "OpenCMR2-Windows-x64.zip",
-            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.8.4/OpenCMR2-Windows-x64.zip",
-            "size": 2969699
-          },
-          {
-            "name": "OpenCMR2-Windows-x64.zip.sha256",
-            "url": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.8.4/OpenCMR2-Windows-x64.zip.sha256",
             "size": 92
           }
         ]
@@ -28913,152 +28933,152 @@
         "tag": "v0.15.0",
         "name": "openQ4 0.15.0",
         "date": "2026-11-22T14:00:08Z",
-        "page": "https://github.com/SLOPGATE/openQ4/releases/tag/v0.15.0",
+        "page": "https://github.com/openQ4/openQ4/releases/tag/v0.15.0",
         "notes": "## openQ4 0.15.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.15.0` |\n| Release tag | `v0.15.0` |\n| Commit | [`0fc858e6`](https://github.com/themuffinator/openQ4/commit/0fc858e6e7ea771859c122249a255a402f9c6363) |\n| Generated | `2026-11-22 13:55 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [45026305611](https://github.com/themuffinator/openQ4/actions/runs/45026305611) |\n| Since | [`v0.14.1`](https://github.com/themuffinator/openQ4/releases/tag/v0.14.1) ([compare](https://github.com/themuffinator/openQ4/compare/v0.14.1...0fc858e6e7ea771859c122249a255a402f9c6363)) |\n\n# openQ4 0.15.0: Multiplayer Edition\n\n**openQ4 0.15.0 is the Multiplayer Edition.** Shape Quake 4's online game your way: a Quake 2-style Classic ruleset with a grappling hook, Instagib and four more modifiers, one-word presets, buying, real spectating, and netcode that keeps your shots where you aimed. **VR players, we need you:** your own body is now in the headset, and your reports from real hardware decide what gets fixed next.\n\n## Highlights\n\n- 🎯 **Play multiplayer your way.** The **Classic** ruleset plays like Quake 2 deathmatch and Threewave CTF, with a grappling hook. **Instagib**, **Quad Hog**, **Vampiric Damage**, **Weapons Frenzy** and **weapon arenas** work over any game type, and presets such as `rocketarena` or `instactf` set up a whole match in one step.\n- 🛒 **Buy your gear** by Quake 4's retail rules or The Awakening's, with the Dark Matter Gun and weapon mods such as bouncing hyperblaster bolts, from a new buy menu.\n- 📡 **Netcode you can feel.** Your own shots draw the moment you fire, every hit you land is confirmed, a slow frame no longer sends shots where you aimed a moment before, and play is smoother above 60 fps.\n- 🎥 **Spectate and cast.** Follow players by name, let the camera find the action, watch from a chase camera, and feed a live event stream to a broadcast overlay.\n- 🗺️ **Servers that run themselves.** A map rotation that fits the player count, map requests, an end-of-match pick, the votes Quake players expect, team timeouts, and every server setting in Create Server's menus.\n- 🥽 **Your own body in VR**, with real hands on the gun in either hand, every controller's buttons mapped, and steadier sessions. **Tell us how it runs on your headset.**\n- ☀️ **Sharp shadows outdoors.** Quality and Ultra give sunlight cascaded shadow maps, so characters and nearby objects cast shadows outside. Gunfire and explosions cast shadows too.\n- ⬇️ **Update from the game.** The Updates button now finds openQ4 releases, and from this release on Windows and Linux can download and install the next one for you.\n\n## Multiplayer\n\n### Change how a match plays\n- **Classic ruleset, inspired by Quake 2.** Spawn with the blaster and 100 health. Every weapon plays its Quake 2 counterpart (the shotgun is the super shotgun, the Dark Matter Gun the BFG), armour comes in jacket, combat and body tiers, mega health drains, items respawn on Quake 2 times, and a quick second jump off stairs launches you higher. Capture the Flag scores like Threewave, and a **grappling hook** that bots use too swings you across the map. See the [Classic ruleset guide](https://github.com/themuffinator/openQ4/blob/v0.15.0/docs/user/classic-ruleset.md).\n- **Modifiers for any game type.** **Instagib** (a railgun that kills in one hit, and nothing to pick up), **Quad Hog** (one Quad Damage, and only frags by or on its holder score), **Vampiric Damage** (hurting enemies heals you), **Weapons Frenzy** (fast respawns and regenerating ammo) and a **Weapon Arena** of one weapon with unlimited ammo. The server browser, loading screen and scoreboard name what is on, such as \"Quad Hog Deathmatch\".\n- **Presets.** Pick one on Create Server's **Modifiers** tab, or type `preset rocketarena`, `railarena`, `nadefest`, `instagib`, `instactf`, `quadhog`, `vampiric`, `frenzy`, `classic` or `classicctf`; `preset standard` puts everything back....",
         "assets": [
           {
             "name": "openq4-0.15.0-android-arm64-experimental.apk",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-android-arm64-experimental.apk",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-android-arm64-experimental.apk",
             "size": 782228646
           },
           {
             "name": "openq4-0.15.0-android-dependency-sources.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-android-dependency-sources.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-android-dependency-sources.tar.xz",
             "size": 14656952
           },
           {
             "name": "openq4-0.15.0-content-packs.json",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-content-packs.json",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-content-packs.json",
             "size": 1418
           },
           {
             "name": "openq4-0.15.0-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 117909840
           },
           {
             "name": "openq4-0.15.0-linux-arm64-preview-update.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-arm64-preview-update.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-arm64-preview-update.tar.xz",
             "size": 80701292
           },
           {
             "name": "openq4-0.15.0-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-arm64-preview.tar.xz",
             "size": 818816380
           },
           {
             "name": "openq4-0.15.0-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-x64-debugsymbols.tar.xz",
             "size": 121065480
           },
           {
             "name": "openq4-0.15.0-linux-x64-update.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-x64-update.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-x64-update.tar.xz",
             "size": 83570376
           },
           {
             "name": "openq4-0.15.0-linux-x64.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-x64.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-linux-x64.tar.xz",
             "size": 821697712
           },
           {
             "name": "openq4-0.15.0-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 85768480
           },
           {
             "name": "openq4-0.15.0-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-metal-unsigned.tar.gz",
             "size": 808125029
           },
           {
             "name": "openq4-0.15.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 85750000
           },
           {
             "name": "openq4-0.15.0-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-macos-arm64-opengl-unsigned.tar.gz",
             "size": 808123836
           },
           {
             "name": "openq4-0.15.0-preview-aarch64.AppImage",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-preview-aarch64.AppImage",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-preview-aarch64.AppImage",
             "size": 847620616
           },
           {
             "name": "openq4-0.15.0-preview-aarch64.AppImage.zsync",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-preview-aarch64.AppImage.zsync",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-preview-aarch64.AppImage.zsync",
             "size": 1655760
           },
           {
             "name": "openq4-0.15.0-windows-arm64-setup.exe",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64-setup.exe",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64-setup.exe",
             "size": 49954599
           },
           {
             "name": "openq4-0.15.0-windows-arm64-symbols.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64-symbols.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64-symbols.zip",
             "size": 83088350
           },
           {
             "name": "openq4-0.15.0-windows-arm64-update.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64-update.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64-update.zip",
             "size": 64758996
           },
           {
             "name": "openq4-0.15.0-windows-arm64.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-arm64.zip",
             "size": 803554729
           },
           {
             "name": "openq4-0.15.0-windows-x64-setup.exe",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64-setup.exe",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64-setup.exe",
             "size": 51595414
           },
           {
             "name": "openq4-0.15.0-windows-x64-symbols.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64-symbols.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64-symbols.zip",
             "size": 88374983
           },
           {
             "name": "openq4-0.15.0-windows-x64-update.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64-update.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64-update.zip",
             "size": 67129914
           },
           {
             "name": "openq4-0.15.0-windows-x64.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-windows-x64.zip",
             "size": 805923907
           },
           {
             "name": "openq4-0.15.0-x86_64.AppImage",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-x86_64.AppImage",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-x86_64.AppImage",
             "size": 849463800
           },
           {
             "name": "openq4-0.15.0-x86_64.AppImage.zsync",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-0.15.0-x86_64.AppImage.zsync",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-0.15.0-x86_64.AppImage.zsync",
             "size": 1659342
           },
           {
             "name": "openq4-update.json",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-update.json",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-update.json",
             "size": 1550
           },
           {
             "name": "openq4-update.json.sig",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/openq4-update.json.sig",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/openq4-update.json.sig",
             "size": 129
           },
           {
             "name": "pak1.pk4",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/pak1.pk4",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/pak1.pk4",
             "size": 96376779
           },
           {
             "name": "pak2.pk4",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.15.0/pak2.pk4",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.15.0/pak2.pk4",
             "size": 652599109
           }
         ]
@@ -29067,142 +29087,142 @@
         "tag": "v0.14.1",
         "name": "openQ4 0.14.1",
         "date": "2026-11-11T22:51:06Z",
-        "page": "https://github.com/SLOPGATE/openQ4/releases/tag/v0.14.1",
+        "page": "https://github.com/openQ4/openQ4/releases/tag/v0.14.1",
         "notes": "## openQ4 0.14.1\n\n| Field | Value |\n| --- | --- |\n| Version | `0.14.1` |\n| Release tag | `v0.14.1` |\n| Commit | [`0abaa5c4`](https://github.com/themuffinator/openQ4/commit/0abaa5c4c28625461cabf8935c35a162feca309b) |\n| Generated | `2026-11-11 22:46 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [43108547033](https://github.com/themuffinator/openQ4/actions/runs/43108547033) |\n| Since | [`v0.13.2`](https://github.com/themuffinator/openQ4/releases/tag/v0.13.2) ([compare](https://github.com/themuffinator/openQ4/compare/v0.13.2...0abaa5c4c28625461cabf8935c35a162feca309b)) |\n\n**openQ4 0.14.1 replaces the withdrawn 0.14.0 and is the biggest update since 0.13.2.** It delivers everything 0.14.0 introduced, from The Awakening and stable shadow mapping to the new interface and Android, then refines, fixes and optimizes all of it toward production quality. It is a big step on the road to 1.0.\n\n## Highlights\n\n- 🪐 **The Awakening.** Play the recovered Quake 4 expansion beside the original campaign from **Single Player → Campaign**. It is rebuilt on openQ4's own game code and keeps its own saves. You supply the expansion files.\n- 🌗 **Shadow mapping you can leave on.** Quality and Ultra cast soft, stable shadow maps on OpenGL and Vulkan, now cached, steady while you move and cheaper to draw.\n- 🖥️ **A new interface.** Rebuilt menus and settings, the Remastered HUD, weapon wheels, scopes and animated crosshairs, ready for controllers, touch, tall screens and text up to 200 %. Classic is one setting away.\n- ⚡ **Faster, and instant.** Re-tiered presets with smarter Auto-Detect and quicker loading. V-Sync, MSAA, texture quality and most presets now apply without a restart.\n- 🔺 **Vulkan on Windows** is now a supported renderer and the automatic choice for new installs, with OpenGL as the fallback.\n- 📱 **Android (experimental).** A signed ARM64 APK with touch controls, portrait play and a touch layout editor, built on Emile Belanger's port.\n- 🎯 **Multiplayer.** Bots that take orders, quick chat and voice chat, objective markers, demo markers with fast seeking, and inputs that reach the server on time again.\n- 🔊 **And more.** Room reverb as the level designers set it, subtitles and dialogue volume, six new languages, experimental VR and an experimental level editor.\n\n## Coming from 0.13.2? Here is what 0.14 brings\n\n0.14.0 was withdrawn soon after release, so most players meet these features for the first time in 0.14.1.\n\n**Campaigns**\n- **The Awakening**, the expansion Raven Software and Ritual Entertainment never released, which Justin Marshall recovered and published. All 13 maps run on openQ4's own engine and game code; its monsters, weapons and vehicles are rebuilt there, and it never loads the alpha's game DLL. Where the alpha's own code or content stopped something working as designed, openQ4 fixes it: the Valkaryne finale, the beach's death-ray turret, the Pain Lord's weak spot and Retches that could never move are the biggest examples. See the [Awakening guide](https://github.com/themuffinator/openQ4/blob/v0.14.1/docs/user/awakening.md).\n- **Separate campaigns.** Quake 4 and The Awakening keep their own saves and settings; returning to Quake 4, Arena or multiplayer removes the expansion's overrides.\n\n**Rendering**\n- **Stable shadow mapping**, turned on by the Quality and Ultra presets, with sharp contact shadows that soften with distance. Lower presets keep Quake 4's original shadows. See [Shadow Mapping](https://github.com/themuffinator/openQ4/blob/v0.14.1/docs/user/shadow-mapping.md).\n- **A supported Vulkan renderer on Windows**, tested across every stock single-player map and 20 multiplayer maps on NVIDIA and Intel graphics, recovering from driver resets on its own.\n- **Temporal anti-aliasing** that rebuilds a full-resolution image when the scene renders below native resolution, and **motion blur** that works with it.\n- **Physically based materials for mods**, with reflec...",
         "assets": [
           {
             "name": "openq4-0.14.1-android-arm64-experimental.apk",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-android-arm64-experimental.apk",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-android-arm64-experimental.apk",
             "size": 656833702
           },
           {
             "name": "openq4-0.14.1-android-dependency-sources.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-android-dependency-sources.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-android-dependency-sources.tar.xz",
             "size": 14649912
           },
           {
             "name": "openq4-0.14.1-content-packs.json",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-content-packs.json",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-content-packs.json",
             "size": 1418
           },
           {
             "name": "openq4-0.14.1-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 112553532
           },
           {
             "name": "openq4-0.14.1-linux-arm64-preview-update.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-arm64-preview-update.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-arm64-preview-update.tar.xz",
             "size": 76079928
           },
           {
             "name": "openq4-0.14.1-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-arm64-preview.tar.xz",
             "size": 693556792
           },
           {
             "name": "openq4-0.14.1-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-x64-debugsymbols.tar.xz",
             "size": 115525092
           },
           {
             "name": "openq4-0.14.1-linux-x64-update.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-x64-update.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-x64-update.tar.xz",
             "size": 78994064
           },
           {
             "name": "openq4-0.14.1-linux-x64.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-x64.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-linux-x64.tar.xz",
             "size": 696470076
           },
           {
             "name": "openq4-0.14.1-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 82043928
           },
           {
             "name": "openq4-0.14.1-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-metal-unsigned.tar.gz",
             "size": 682989836
           },
           {
             "name": "openq4-0.14.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 82044104
           },
           {
             "name": "openq4-0.14.1-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-macos-arm64-opengl-unsigned.tar.gz",
             "size": 682989257
           },
           {
             "name": "openq4-0.14.1-preview-aarch64.AppImage",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-preview-aarch64.AppImage",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-preview-aarch64.AppImage",
             "size": 720763400
           },
           {
             "name": "openq4-0.14.1-preview-aarch64.AppImage.zsync",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-preview-aarch64.AppImage.zsync",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-preview-aarch64.AppImage.zsync",
             "size": 1407992
           },
           {
             "name": "openq4-0.14.1-windows-arm64-setup.exe",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64-setup.exe",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64-setup.exe",
             "size": 46858685
           },
           {
             "name": "openq4-0.14.1-windows-arm64-symbols.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64-symbols.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64-symbols.zip",
             "size": 80083360
           },
           {
             "name": "openq4-0.14.1-windows-arm64-update.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64-update.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64-update.zip",
             "size": 60253253
           },
           {
             "name": "openq4-0.14.1-windows-arm64.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-arm64.zip",
             "size": 678257431
           },
           {
             "name": "openq4-0.14.1-windows-x64-setup.exe",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64-setup.exe",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64-setup.exe",
             "size": 48443920
           },
           {
             "name": "openq4-0.14.1-windows-x64-symbols.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64-symbols.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64-symbols.zip",
             "size": 84293201
           },
           {
             "name": "openq4-0.14.1-windows-x64-update.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64-update.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64-update.zip",
             "size": 62371819
           },
           {
             "name": "openq4-0.14.1-windows-x64.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-windows-x64.zip",
             "size": 680374349
           },
           {
             "name": "openq4-0.14.1-x86_64.AppImage",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-x86_64.AppImage",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-x86_64.AppImage",
             "size": 722561528
           },
           {
             "name": "openq4-0.14.1-x86_64.AppImage.zsync",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/openq4-0.14.1-x86_64.AppImage.zsync",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/openq4-0.14.1-x86_64.AppImage.zsync",
             "size": 1411486
           },
           {
             "name": "pak1.pk4",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/pak1.pk4",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/pak1.pk4",
             "size": 96376779
           },
           {
             "name": "pak2.pk4",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.14.1/pak2.pk4",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.14.1/pak2.pk4",
             "size": 530223980
           }
         ]
@@ -29211,77 +29231,77 @@
         "tag": "v0.13.2",
         "name": "openQ4 0.13.2",
         "date": "2026-09-14T20:18:39Z",
-        "page": "https://github.com/SLOPGATE/openQ4/releases/tag/v0.13.2",
+        "page": "https://github.com/openQ4/openQ4/releases/tag/v0.13.2",
         "notes": "## openQ4 0.13.2\n\n| Field | Value |\n| --- | --- |\n| Version | `0.13.2` |\n| Release tag | `v0.13.2` |\n| Commit | [`fcdd5696`](https://github.com/themuffinator/openQ4/commit/fcdd56967135fbbdfb1688e2d25533f8f123b1c6) |\n| Generated | `2026-09-14 20:14 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [34889058765](https://github.com/themuffinator/openQ4/actions/runs/34889058765) |\n| Since | [`v0.13.1`](https://github.com/themuffinator/openQ4/releases/tag/v0.13.1) ([compare](https://github.com/themuffinator/openQ4/compare/v0.13.1...fcdd56967135fbbdfb1688e2d25533f8f123b1c6)) |\n\n### Highlights\n\n- Stop a gui var transition aborting the save that catches it\n- Stop the mods menu corrupting the heap on a second mod\n- Give the renderer validation matrix room to finish\n- Stop the multiplayer smokes qualifying a stale runtime\n- Keep headless runs off the user's mouse\n- Point CI at the game tree that declares g\\_weaponMuzzleKick\n\n### Change Log\n\n- Stop a gui var transition aborting the save that catches it ([`fcdd5696`](https://github.com/themuffinator/openQ4/commit/fcdd56967135fbbdfb1688e2d25533f8f123b1c6), 2026-09-14)\n- Stop the mods menu corrupting the heap on a second mod ([`15fa8d14`](https://github.com/themuffinator/openQ4/commit/15fa8d14363586495ea91278c956700670ec56ba), 2026-09-14)\n- Give the renderer validation matrix room to finish ([`ec7cc5ff`](https://github.com/themuffinator/openQ4/commit/ec7cc5ff417a8d9178ab5437f8e98aaa61e697c8), 2026-09-14)\n- Stop the multiplayer smokes qualifying a stale runtime ([`3e79a4e3`](https://github.com/themuffinator/openQ4/commit/3e79a4e3a5faa02b6f30a50d1f69ad82390e52c0), 2026-09-14)\n- Keep headless runs off the user's mouse ([`8fb3606d`](https://github.com/themuffinator/openQ4/commit/8fb3606d3ff981d700239102965f6d315dbfacc5), 2026-09-14)\n- Point CI at the game tree that declares g\\_weaponMuzzleKick ([`38a646ad`](https://github.com/themuffinator/openQ4/commit/38a646add73f1f6da98948dd8fd7b36ddb33c873), 2026-09-13)\n- Ignore hyphenated build directories ([`ae87499e`](https://github.com/themuffinator/openQ4/commit/ae87499edbbc07ffe42bbc0d4b222623d29caa8c), 2026-09-13)\n- Add a Weapon Kick row to Game Options ([`526cb339`](https://github.com/themuffinator/openQ4/commit/526cb3397cdbceeb0a167729e439e4092580c09f), 2026-09-13)\n- Remove the stray root compile probe ([`4202847a`](https://github.com/themuffinator/openQ4/commit/4202847af9157ce6c4fe8a40371f1ec5e526dde8), 2026-09-13)\n- Record GLEW provenance and resync the mirrored source ([`36f7e80c`](https://github.com/themuffinator/openQ4/commit/36f7e80cc121dfa3756d4d89ceb253d57e00c68d), 2026-09-13)\n- Move CI onto the current GitHub Actions majors ([`bddffc88`](https://github.com/themuffinator/openQ4/commit/bddffc883354e5bb8535b5a6b68f41152511b028), 2026-09-13)\n- Update the pinned OpenAL Soft runtime to 1.25.2 ([`30f2e7e1`](https://github.com/themuffinator/openQ4/commit/30f2e7e16965f75f6d4335f9898c4a9a9930845d), 2026-09-13)\n- Track SDL3 3.4.16 in the bundled wrap ([`6ff97e1e`](https://github.com/themuffinator/openQ4/commit/6ff97e1ecfdc3f88660e4efa51719a1585d429ec), 2026-09-13)\n- Update the vendored Vulkan SDK to 1.4.357.0 ([`eb1c0b81`](https://github.com/themuffinator/openQ4/commit/eb1c0b8151c86ce76832afce2575c411987b6848), 2026-09-13)\n- Ignore all meson-extracted subprojects, not just SDL3 ([`9651c3ae`](https://github.com/themuffinator/openQ4/commit/9651c3ae554d014f92de3c7303f3d7423f9b9fa2), 2026-09-13)\n- Anchor multiplayer chat to the left edge of the whole screen ([`e35fe69e`](https://github.com/themuffinator/openQ4/commit/e35fe69e18b0338952dd66d290fd1afea08e46b6), 2026-09-12)\n- Record hangar2 AAS parity evidence for the reported map ([`cad0aa31`](https://github.com/themuffinator/openQ4/commit/cad0aa31882e4e126071d5bf1f059be074ab3699), 2026-09-11)\n- Compile Quake 4 AAS navigation in the engine ([`d2765041`](https://github.com/themuffinator/openQ4/commit/d2765041f3c343a619c904fe404fe4d3bd11d9bf)...",
         "assets": [
           {
             "name": "openq4-0.13.2-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 62478328
           },
           {
             "name": "openq4-0.13.2-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-arm64-preview.tar.xz",
             "size": 672428748
           },
           {
             "name": "openq4-0.13.2-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-x64-debugsymbols.tar.xz",
             "size": 63965840
           },
           {
             "name": "openq4-0.13.2-linux-x64.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-x64.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.2/openq4-0.13.2-linux-x64.tar.xz",
             "size": 673943760
           },
           {
             "name": "openq4-0.13.2-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 36928896
           },
           {
             "name": "openq4-0.13.2-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-metal-unsigned.tar.gz",
             "size": 671790866
           },
           {
             "name": "openq4-0.13.2-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 36927600
           },
           {
             "name": "openq4-0.13.2-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.2/openq4-0.13.2-macos-arm64-opengl-unsigned.tar.gz",
             "size": 671793736
           },
           {
             "name": "openq4-0.13.2-preview-aarch64.AppImage",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-preview-aarch64.AppImage",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.2/openq4-0.13.2-preview-aarch64.AppImage",
             "size": 691730952
           },
           {
             "name": "openq4-0.13.2-windows-arm64-setup.exe",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-arm64-setup.exe",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-arm64-setup.exe",
             "size": 690820841
           },
           {
             "name": "openq4-0.13.2-windows-arm64.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-arm64.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-arm64.zip",
             "size": 715411577
           },
           {
             "name": "openq4-0.13.2-windows-x64-setup.exe",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-x64-setup.exe",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-x64-setup.exe",
             "size": 695180472
           },
           {
             "name": "openq4-0.13.2-windows-x64.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-x64.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.2/openq4-0.13.2-windows-x64.zip",
             "size": 721798501
           },
           {
             "name": "openq4-0.13.2-x86_64.AppImage",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.2/openq4-0.13.2-x86_64.AppImage",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.2/openq4-0.13.2-x86_64.AppImage",
             "size": 692582904
           }
         ]
@@ -29290,77 +29310,77 @@
         "tag": "v0.13.1",
         "name": "openQ4 0.13.1",
         "date": "2026-09-08T07:16:42Z",
-        "page": "https://github.com/SLOPGATE/openQ4/releases/tag/v0.13.1",
+        "page": "https://github.com/openQ4/openQ4/releases/tag/v0.13.1",
         "notes": "## openQ4 0.13.1\n\n| Field | Value |\n| --- | --- |\n| Version | `0.13.1` |\n| Release tag | `v0.13.1` |\n| Commit | [`e74ae236`](https://github.com/themuffinator/openQ4/commit/e74ae236920ee274cdfaeb8ad09686c6db16b749) |\n| Generated | `2026-09-08 07:09 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [34196053568](https://github.com/themuffinator/openQ4/actions/runs/34196053568) |\n| Since | [`v0.13.0`](https://github.com/themuffinator/openQ4/releases/tag/v0.13.0) ([compare](https://github.com/themuffinator/openQ4/compare/v0.13.0...e74ae236920ee274cdfaeb8ad09686c6db16b749)) |\n\n## Highlights\n\n- **Saving works again in release packages.** New saves no longer fail validation because the release was incorrectly identified as build 1.\n- **Release downloads are checked end to end.** Archives must decompress completely, and uploaded file sizes and SHA-256 digests must match the validated originals before a new release is published.\n- **Compiled maps carry the correct geometry checksum.** A newly generated `.proc` is no longer immediately reported as out of date.\n\n## Upgrade Notes\n\n- Replace the complete package, keeping the engine, renderer modules, game modules, and bundled data together. Retail Quake 4 assets are still required.\n- Failed save attempts in 0.13.0 did not produce a usable new save. This patch does not recover those attempts or add compatibility with unsupported older saves stamped as build 1; keep backups and use the version that wrote an older campaign save when necessary.\n- Map authors: openQ4 rebuilds render geometry and collision, but does not yet include the Quake 4 AAS compiler. Rebuild navigation with the Quake 4 SDK tools after changing map geometry. The compiler now reports this limitation explicitly; remaining navigation work is tracked in [#158](https://github.com/themuffinator/openQ4/issues/158).\n- The experimental macOS packages target Apple Silicon/arm64. Intel Mac packages are not published, and Rosetta is not a supported substitute. Linux ARM64 remains a preview.\n- The `macos_graphics_bridge=metal` package is a Metal bridge around the OpenGL renderer, not a native Metal renderer; `platform_backend=native` is comparison-only diagnostic infrastructure, not a release backend. Existing macOS visual-parity limitations remain tracked in [issue #98](https://github.com/themuffinator/openQ4/issues/98), and support promotion remains gated by `docs/dev/macos-signoff-evidence.md`.\n\n## Change Log\n\n- Corrected release build numbering and rejected stable builds made without complete Git history, preventing freshly written saves from being mistaken for unsupported development saves ([#159](https://github.com/themuffinator/openQ4/issues/159)).\n- Added full archive integrity checks and verification of the exact bytes stored by GitHub; new releases stay in draft until those checks pass ([#160](https://github.com/themuffinator/openQ4/issues/160)).\n- Replaced the map compiler's placeholder checksum with the compiled map's geometry checksum, and added a clear warning when navigation cannot be rebuilt ([#158](https://github.com/themuffinator/openQ4/issues/158)).\n\n## Linux ARM64 Support\n\nLinux ARM64 preview artifacts enabled. First-class publication remains gated on accepted real-hardware native-Wayland SP/MP, dedicated-server, audio, input, display, and package evidence.",
         "assets": [
           {
             "name": "openq4-0.13.1-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 61540404
           },
           {
             "name": "openq4-0.13.1-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-arm64-preview.tar.xz",
             "size": 672229256
           },
           {
             "name": "openq4-0.13.1-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-x64-debugsymbols.tar.xz",
             "size": 62984584
           },
           {
             "name": "openq4-0.13.1-linux-x64.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-x64.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.1/openq4-0.13.1-linux-x64.tar.xz",
             "size": 673740456
           },
           {
             "name": "openq4-0.13.1-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 36479672
           },
           {
             "name": "openq4-0.13.1-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-metal-unsigned.tar.gz",
             "size": 671522703
           },
           {
             "name": "openq4-0.13.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 36472524
           },
           {
             "name": "openq4-0.13.1-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.1/openq4-0.13.1-macos-arm64-opengl-unsigned.tar.gz",
             "size": 671528029
           },
           {
             "name": "openq4-0.13.1-preview-aarch64.AppImage",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-preview-aarch64.AppImage",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.1/openq4-0.13.1-preview-aarch64.AppImage",
             "size": 691477000
           },
           {
             "name": "openq4-0.13.1-windows-arm64-setup.exe",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-arm64-setup.exe",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-arm64-setup.exe",
             "size": 690526074
           },
           {
             "name": "openq4-0.13.1-windows-arm64.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-arm64.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-arm64.zip",
             "size": 714883549
           },
           {
             "name": "openq4-0.13.1-windows-x64-setup.exe",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-x64-setup.exe",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-x64-setup.exe",
             "size": 694780444
           },
           {
             "name": "openq4-0.13.1-windows-x64.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-x64.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.1/openq4-0.13.1-windows-x64.zip",
             "size": 721278568
           },
           {
             "name": "openq4-0.13.1-x86_64.AppImage",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.1/openq4-0.13.1-x86_64.AppImage",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.1/openq4-0.13.1-x86_64.AppImage",
             "size": 692304376
           }
         ]
@@ -29369,77 +29389,77 @@
         "tag": "v0.13.0",
         "name": "openQ4 0.13.0",
         "date": "2026-09-07T22:14:21Z",
-        "page": "https://github.com/SLOPGATE/openQ4/releases/tag/v0.13.0",
+        "page": "https://github.com/openQ4/openQ4/releases/tag/v0.13.0",
         "notes": "> **Save-game fix:** Upgrade to [0.13.1](https://github.com/themuffinator/openQ4/releases/tag/v0.13.1) to fix saving in release packages. The download repairs below restore the original 0.13.0 files and do not change that build.\n\n> **Download repair — 8 September 2026:** The macOS Metal archive, Linux x64 archive, Linux x64 AppImage and Windows x64 installer were restored from their intact original CI artifacts. If an earlier download failed to unpack or install, discard that partial file and download it again. The restored files contain the original 0.13.0 build.\n\n## openQ4 0.13.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.13.0` |\n| Release tag | `v0.13.0` |\n| Commit | [`b639d265`](https://github.com/themuffinator/openQ4/commit/b639d265321e550b876ae44d6a49c1012df0bf6c) |\n| Generated | `2026-09-07 22:12 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [34164437153](https://github.com/themuffinator/openQ4/actions/runs/34164437153) |\n| Since | [`v0.12.0`](https://github.com/themuffinator/openQ4/releases/tag/v0.12.0) ([compare](https://github.com/themuffinator/openQ4/compare/v0.12.0...b639d265321e550b876ae44d6a49c1012df0bf6c)) |\n\n## Highlights\n\n- **Multiplayer matches are easier to organize, follow and replay.** Managed series support map vetoes, selected-map handoffs, persistent results and recovery between maps. Spectators can switch player cameras from Match Control, replays preserve their selected player, and the configurable chat panel retains conversations and channel drafts.\n- **High-refresh gameplay is much smoother while game logic stays at its original rate.** The camera, first-person weapon, skeletal animation, projectiles, moving world objects, lights, and effects can now present an interpolated pose between authoritative game ticks. Zoom markings and joint-bound effects follow the pose actually shown.\n- **Experimental rendering has a broader, safer foundation.** OpenGL and Vulkan now share sealed contracts for classic materials, GUIs, interactions, fog, subviews, deforms, and post effects. Optional temporal AA/upscaling, dynamic resolution, GPU skinning, PBR materials, reflections, volumetrics, and indirect-light previews remain default-off and retain complete fallback paths.\n- **Vulkan shadows are more complete and easier to diagnose.** Shadow-mapped lights can replace eligible stencil work, combine cached static and dynamic casters, reuse fitted cascades, expose receiver/debug views, and report non-blocking GPU timings without losing direct lighting when a shadow allocation fails.\n- **Complex levels load and settle faster.** The `airdefense1` opening avoids presentation work for cinematic frames that are never displayed and skips bake-only light-grid setup during ordinary play. A guarded repeat-load cache can be enabled for evaluation, while the classic source path remains the default.\n- **Saving and restoring fail safely.** Unset or invalid GUI animation values can no longer abort an otherwise valid save, malformed GUI and auxiliary data is rejected before partial state reaches the renderer, and incompatible old saves are refused before the active level is unloaded.\n- **Internet multiplayer is safer and easier to enter.** Network parsers now reject truncated state at explicit boundaries, remote administration avoids plaintext passwords by default, pure play keeps asset checks without accepting executable code from servers, and connecting opens a compact Quake 4-styled join card over the live map.\n- **Liquids and effects feel more complete.** Projectiles and hitscan shots cross liquid surfaces with matching splashes, sounds, and underwater trails; water jumping is reliable; slime, lava, and drowning have distinct feedback; and soft particles now reduce hard intersections between smoke and solid geometry.\n- **Everyday controls and presentation received focused polish.** Controller menu traversal no longer fights stale mouse focus, scalable menu...",
         "assets": [
           {
             "name": "openq4-0.13.0-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 61534648
           },
           {
             "name": "openq4-0.13.0-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-arm64-preview.tar.xz",
             "size": 672218276
           },
           {
             "name": "openq4-0.13.0-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-x64-debugsymbols.tar.xz",
             "size": 62991948
           },
           {
             "name": "openq4-0.13.0-linux-x64.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-x64.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-linux-x64.tar.xz",
             "size": 673726320
           },
           {
             "name": "openq4-0.13.0-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 36472704
           },
           {
             "name": "openq4-0.13.0-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-metal-unsigned.tar.gz",
             "size": 671512342
           },
           {
             "name": "openq4-0.13.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 36476152
           },
           {
             "name": "openq4-0.13.0-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-macos-arm64-opengl-unsigned.tar.gz",
             "size": 671521592
           },
           {
             "name": "openq4-0.13.0-preview-aarch64.AppImage",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-preview-aarch64.AppImage",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-preview-aarch64.AppImage",
             "size": 691472904
           },
           {
             "name": "openq4-0.13.0-windows-arm64-setup.exe",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-arm64-setup.exe",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-arm64-setup.exe",
             "size": 690459497
           },
           {
             "name": "openq4-0.13.0-windows-arm64.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-arm64.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-arm64.zip",
             "size": 714897463
           },
           {
             "name": "openq4-0.13.0-windows-x64-setup.exe",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-x64-setup.exe",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-x64-setup.exe",
             "size": 694783649
           },
           {
             "name": "openq4-0.13.0-windows-x64.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-x64.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-windows-x64.zip",
             "size": 721144875
           },
           {
             "name": "openq4-0.13.0-x86_64.AppImage",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.13.0/openq4-0.13.0-x86_64.AppImage",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-x86_64.AppImage",
             "size": 692308472
           }
         ]
@@ -29448,77 +29468,77 @@
         "tag": "v0.12.0",
         "name": "openQ4 0.12.0",
         "date": "2026-08-18T22:02:09Z",
-        "page": "https://github.com/SLOPGATE/openQ4/releases/tag/v0.12.0",
+        "page": "https://github.com/openQ4/openQ4/releases/tag/v0.12.0",
         "notes": "## openQ4 0.12.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.12.0` |\n| Release tag | `v0.12.0` |\n| Commit | [`eab43b99`](https://github.com/themuffinator/openQ4/commit/eab43b9947e0777c19fbba189271e79fe5d423fe) |\n| Generated | `2026-08-18 22:01 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [32188915868](https://github.com/themuffinator/openQ4/actions/runs/32188915868) |\n| Since | [`v0.11.0`](https://github.com/themuffinator/openQ4/releases/tag/v0.11.0) ([compare](https://github.com/themuffinator/openQ4/compare/v0.11.0...eab43b9947e0777c19fbba189271e79fe5d423fe)) |\n\n## Highlights\n\n- **High-refresh gameplay looks smoother without changing game logic.** Players, weapons, projectiles, lights, client effects, and moving-world attachments now sample a presentation transform between authoritative game ticks. View-model effects stay anchored to the pose actually drawn, including the lightning gun beam, while simulation, networking, collision, demos, and savegames retain their original timing.\n- **Polish and Russian are now built in.** Text rendering works by Unicode code point, the Polish tables use the correct Central European encoding path, and generated font data is checksum-validated so translated menus and HUD text remain reproducible across packages.\n- **The marine hovertank has its vehicle audio back.** Single-player once again creates and updates the engine and hover-pad loops used throughout the vehicle sequence, with safe cleanup during map or engine shutdown.\n- **Arena Campaign scoring starts reliably.** Disabling ready-up now also clears the ready threshold, preventing deathmatch-backed Arena cards from remaining forever in a non-scoring warmup.\n- **Multiplayer setup is easier to control.** The server menu exposes guarded bot controls, and competitive free-for-all disclosure now accepts the active recipients intended by the match policy.\n- **Developer map compilation is more reliable.** `dmap` and other engine-side geometry tools initialize their triangle-surface allocator before generating light volumes, fixing the Windows crash seen while compiling `game/airdefense1`.\n\n## Upgrade Notes\n\n- Replace the complete openQ4 package for your platform so the engine, renderer modules, `game_sp`, `game_mp`, and bundled openQ4 data all come from 0.12.0. Do not mix modules from older releases.\n- Existing settings and compatible saves do not need to be reset. As a precaution, retain a copy of important saves before replacing an older installation.\n- Retail Quake 4 assets are still required. Point openQ4 at a complete retail installation, including the unsuffixed base dialogue archive such as `zpak_english.pk4`.\n- OpenGL remains the default and recommended renderer. Vulkan is experimental and opt-in with `r_renderApi vulkan`, applied after an engine restart. The modern OpenGL visible path also remains guarded and experimental.\n- Linux ARM64 downloads remain preview packages. The experimental macOS packages target Apple Silicon/arm64 and may be unsigned when Apple signing and notarization credentials are unavailable. Intel Mac packages are not published or supported, and Rosetta is not a supported substitute. OpenGL remains the recommended renderer; the Vulkan option runs through MoltenVK, a Vulkan-on-Metal translation layer. The `macos_graphics_bridge=metal` package is a Metal bridge around the OpenGL renderer, not a native Metal renderer, while `platform_backend=native` is comparison-only diagnostic infrastructure, not a release backend. Visual parity remains tracked by issue #98, and support promotion remains gated by `docs/dev/macos-signoff-evidence.md`.\n\n## Change Log\n\n- Added presentation-only interpolation for high-refresh rendering of actors, movers, first-person weapons, projectiles, lights, and client effects while preserving authoritative tick behavior.\n- Kept view-model client entities and the lightning gun beam attached to the exact rendered weapon pos...",
         "assets": [
           {
             "name": "openq4-0.12.0-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-arm64-preview-debugsymbols.tar.xz",
             "size": 55010144
           },
           {
             "name": "openq4-0.12.0-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-arm64-preview.tar.xz",
             "size": 667944844
           },
           {
             "name": "openq4-0.12.0-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-x64-debugsymbols.tar.xz",
             "size": 56397180
           },
           {
             "name": "openq4-0.12.0-linux-x64.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-x64.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-x64.tar.xz",
             "size": 669246760
           },
           {
             "name": "openq4-0.12.0-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-metal-unsigned-symbols.tar.xz",
             "size": 31695584
           },
           {
             "name": "openq4-0.12.0-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-metal-unsigned.tar.gz",
             "size": 667010615
           },
           {
             "name": "openq4-0.12.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
             "size": 31691484
           },
           {
             "name": "openq4-0.12.0-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-opengl-unsigned.tar.gz",
             "size": 667009895
           },
           {
             "name": "openq4-0.12.0-preview-aarch64.AppImage",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-preview-aarch64.AppImage",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-preview-aarch64.AppImage",
             "size": 684694024
           },
           {
             "name": "openq4-0.12.0-windows-arm64-setup.exe",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-arm64-setup.exe",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-arm64-setup.exe",
             "size": 685830765
           },
           {
             "name": "openq4-0.12.0-windows-arm64.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-arm64.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-arm64.zip",
             "size": 706867921
           },
           {
             "name": "openq4-0.12.0-windows-x64-setup.exe",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-x64-setup.exe",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-x64-setup.exe",
             "size": 688922745
           },
           {
             "name": "openq4-0.12.0-windows-x64.zip",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-x64.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-x64.zip",
             "size": 711342581
           },
           {
             "name": "openq4-0.12.0-x86_64.AppImage",
-            "url": "https://github.com/SLOPGATE/openQ4/releases/download/v0.12.0/openq4-0.12.0-x86_64.AppImage",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-x86_64.AppImage",
             "size": 685484536
           }
         ]
@@ -33753,10 +33773,10 @@
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
         "tag": "devel-build",
-        "name": "Development build (devel @ f9e6374, 2026-12-21)",
-        "date": "2026-12-21T22:34:58Z",
+        "name": "Development build (devel @ c351358, 2026-12-24)",
+        "date": "2026-12-24T20:51:22Z",
         "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ f9e6374: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(f9e6374) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Save states can sync with your save folder** (#1124, thanks keton). With a folder chosen under **Settings › Saves ›\n  Save folder**, the new **Save states sync** keeps your save states in it too, under `states/`, so a cloud app carries\n  them to your other computers: **Manual save slots only** (slots 1-5), or **Manual and autosaved states** (also Last\n  session and Auto save 1-3). Off by default, desktop only, and it takes effect at the next start. Full save states,\n  crash recovery, screenshots and settings stay on the computer. Local states are copied, not moved; if the cloud app\n  kept two copies of a state, you are asked which to use, and the others are kept in `state-backups`.\n- **Audio: Music, Sound effects, Voices and Ambience volumes** (#1102). **Settings › Audio** has a slider for each, under Master\n  volume, to turn the music down without the sounds or the other way round. They act inside the game's own sound\n  engines, on top of its own fades and ducking, so they work in the original and the HD sound alike: Music is the\n  islands', dungeons' and battles' music and the cutscene and boss streams; Voices are Link's, the characters' and the\n  creatures' voices; Ambience is the sea, wind, rain, rivers, waterfalls and lava; Sound effects are everything else.\n  A sound that is already playing keeps its volume; loops and music change right away. Each is remembered; Master volume still applies\n  on top. `WWHD_AUDIO_MIX_TRACE=1` logs which kind each sound is the first time it plays.\n- **Anti-aliasing: Original, and Off is really off** (#1056). The game has an FXAA pass of its own, and it ran whatever\n  **Graphics › Anti-aliasing** said: Off still showed it, and the port's FXAA, SMAA and Temporal ran on top of it. The\n  setting now has a fifth choice, **Original**: only the game's own FXAA, as on the Wii U, and the default. ...",
+        "notes": "**Development build of devel @ c351358: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(c351358) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Android touch controls: stick clicks, pinned buttons and Show HUD** (#1129). There is now an **R3** button (first\n  person); hold the controller button to edit the layout, where you can also add **L3** and a **HUD** button that brings\n  the faded HUD back for 5 seconds, remove any of the three, and set a button to **Always visible** so it stays in\n  Flexible while the others follow the context. Saved layouts load as before.\n- **RecompLauncher support** (#1126). Releases include `recomplauncher.json`, so RecompLauncher can set the game up from\n  your own copy (asking for the disc keys a `.wux` or `.wud` needs), start it, choose full screen or a window, and back\n  up your save. The game also takes `--fullscreen` and `--windowed` for one start (docs/recomplauncher.md). Not tried in\n  RecompLauncher yet.\n- **Skip cutscenes.** With **Mods › Built-in › Skip cutscenes** on, hold **+** during a cutscene to skip the rest of it.\n  Every step of the scene still runs, undrawn and silent, so items, flags and Link's place end up as if it had been\n  watched; a long scene takes a few seconds, with the scene racing by on the Vulkan renderer. Questions and parts you\n  play stop the skip, and a scene that cannot be skipped says so. Off by default (docs/cutscene-skip.md).\n- **Save states can sync with your save folder** (#1124, thanks keton). With a folder chosen under **Settings › Saves ›\n  Save folder**, the new **Save states sync** keeps your save states in it too, under `states/`, so a cloud app carries\n  them to your other computers: **Manual save slots only** (slots 1-5), or **Manual and autosaved states** (also Last\n  session and Auto save 1-3). Off by default, desktop only, and it takes effect at the next start. Full save states,\n  crash recovery, screenshots and settings stay on the computer. Local states are copied, not moved; if the ...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -33764,49 +33784,49 @@
             "size": 1070
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.f9e63741-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.f9e63741-android-arm64.apk",
-            "size": 179303324
+            "name": "WindWakerHD-v0.6.2-devel.c3513584-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-android-arm64.apk",
+            "size": 179374656
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.f9e63741-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.f9e63741-android-x86_64.apk",
-            "size": 182732769
+            "name": "WindWakerHD-v0.6.2-devel.c3513584-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-android-x86_64.apk",
+            "size": 182806325
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.f9e63741-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.f9e63741-linux-aarch64.AppImage",
-            "size": 381225480
+            "name": "WindWakerHD-v0.6.2-devel.c3513584-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-linux-aarch64.AppImage",
+            "size": 382204424
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.f9e63741-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.f9e63741-linux-aarch64.zip",
-            "size": 449110939
+            "name": "WindWakerHD-v0.6.2-devel.c3513584-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-linux-aarch64.zip",
+            "size": 450234135
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.f9e63741-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.f9e63741-linux-x86_64.AppImage",
-            "size": 376265208
+            "name": "WindWakerHD-v0.6.2-devel.c3513584-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-linux-x86_64.AppImage",
+            "size": 377223672
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.f9e63741-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.f9e63741-linux-x86_64.zip",
-            "size": 438734018
+            "name": "WindWakerHD-v0.6.2-devel.c3513584-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-linux-x86_64.zip",
+            "size": 439847960
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.f9e63741-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.f9e63741-macos-arm64.zip",
-            "size": 40887205
+            "name": "WindWakerHD-v0.6.2-devel.c3513584-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-macos-arm64.zip",
+            "size": 40942838
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.f9e63741-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.f9e63741-windows-arm64.zip",
-            "size": 66179842
+            "name": "WindWakerHD-v0.6.2-devel.c3513584-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-windows-arm64.zip",
+            "size": 66283661
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.f9e63741-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.f9e63741-windows-x86_64.zip",
-            "size": 90749378
+            "name": "WindWakerHD-v0.6.2-devel.c3513584-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-windows-x86_64.zip",
+            "size": 90912008
           }
         ]
       },
