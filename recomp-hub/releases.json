@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:55:45Z",
+  "updatedAt": "2026-12-24T06:01:55Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -2761,6 +2761,60 @@
     ],
     "cheviman/outrunners-port": [
       {
+        "tag": "v2.0.7",
+        "name": "OutRunners v2.0.7",
+        "date": "2026-12-24T03:21:21Z",
+        "page": "https://github.com/cheviman/outrunners-port/releases/tag/v2.0.7",
+        "notes": "OutRunners 2.0.7: what earlier versions had broken, put right. The Switch keeps your settings, CRT is even at 720p, and\nthe menus with CRT ask far less of a Raspberry Pi 4. As before, nothing of the game comes in these packages: keep your\nown `orunners.zip` (MAME's ROM set, World) beside the game, and it takes its assets out of it the first time it starts.\nThe packages, each platform and device in its own: `outrunners-v2.0.7-windows-x64.zip`,\n`outrunners-v2.0.7-linux-x64.tar.gz`, `outrunners-v2.0.7-macos-universal.zip`,\n`outrunners-v2.0.7-raspberrypi-arm64.tar.gz`, `outrunners-v2.0.7-switch.zip`, `outrunners-v2.0.7-android.zip`,\n`outrunners-v2.0.7-ios.zip`, `outrunners-v2.0.7-anbernic.zip`, `outrunners-v2.0.7-r36s.zip`.\n\n**Fixed**\n\n- **The Switch did not keep the settings, DIFFICULTY and TIME, nor the records** (#90, since 1.3.0): the game wrote them\n  only as it ended, and closing it from HOME ends it with no warning. Each is written now as it changes, on every\n  platform, so a game that is killed or a machine turned off does not lose them either.\n- **CRT and CRT SOFT's scanlines** (#93): no lighter or darker bands across the picture at 720p, nor at any other size.\n- **CRT on a Raspberry Pi 4** (#86): the menus, OPTIONS and the car select ask the GPU for about half the work, and\n  nothing waits for it between one layer and the next. The picture is the same.\n- **Android and iOS**: leaving for another app saves the game and pauses the race again (since 1.4.0).\n- **Windows, a folder the game cannot write in** (Program Files): it starts again, where it closed at once (since 1.3.2).\n- **Windows, a scaled screen** (125 %, 150 %...): the windows are their size again, the package tools' too (since 1.4.0).\n\nYour saves and settings stay as they are, and so do the assets: on computers, iOS and the Raspberry Pi the game keeps the\npack 2.0.0 made. On the Switch, Android, Anbernic's handhelds and the R36S, make your game with this release's tool.\n\nChecked with new tools, in the repository from now on: one plays the game as a player does, kills it and starts it\nagain; one measures the scanlines as an eye adds them up; one has a made-up Raspberry Pi 4. Not checked: a real Switch,\nRaspberry Pi 4, phone or iPhone. The Switch's game kept its settings in an emulator, closed without warning, and the\nRaspberry Pi's pace is the model's: if either is not so on yours, tell it in its issue.\n\n`README.txt` in each package says what its tools need. What a tool makes is yours alone: never share it.\nOutRunners is a trademark of SEGA; this project is not affiliated with or endorsed by SEGA, Nintendo, Google,\nApple, Raspberry Pi or Anbernic.",
+        "assets": [
+          {
+            "name": "outrunners-v2.0.7-anbernic.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.7/outrunners-v2.0.7-anbernic.zip",
+            "size": 8610786
+          },
+          {
+            "name": "outrunners-v2.0.7-android.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.7/outrunners-v2.0.7-android.zip",
+            "size": 8445216
+          },
+          {
+            "name": "outrunners-v2.0.7-ios.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.7/outrunners-v2.0.7-ios.zip",
+            "size": 1357414
+          },
+          {
+            "name": "outrunners-v2.0.7-linux-x64.tar.gz",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.7/outrunners-v2.0.7-linux-x64.tar.gz",
+            "size": 4658927
+          },
+          {
+            "name": "outrunners-v2.0.7-macos-universal.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.7/outrunners-v2.0.7-macos-universal.zip",
+            "size": 7256800
+          },
+          {
+            "name": "outrunners-v2.0.7-r36s.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.7/outrunners-v2.0.7-r36s.zip",
+            "size": 8669120
+          },
+          {
+            "name": "outrunners-v2.0.7-raspberrypi-arm64.tar.gz",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.7/outrunners-v2.0.7-raspberrypi-arm64.tar.gz",
+            "size": 4102369
+          },
+          {
+            "name": "outrunners-v2.0.7-switch.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.7/outrunners-v2.0.7-switch.zip",
+            "size": 10464762
+          },
+          {
+            "name": "outrunners-v2.0.7-windows-x64.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.7/outrunners-v2.0.7-windows-x64.zip",
+            "size": 3327928
+          }
+        ]
+      },
+      {
         "tag": "v2.0.6",
         "name": "OutRunners v2.0.6",
         "date": "2026-12-23T21:52:18Z",
@@ -3027,60 +3081,6 @@
             "name": "outrunners-v2.0.2-windows-x64.zip",
             "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-windows-x64.zip",
             "size": 3303577
-          }
-        ]
-      },
-      {
-        "tag": "v2.0.1",
-        "name": "OutRunners v2.0.1",
-        "date": "2026-12-20T15:19:56Z",
-        "page": "https://github.com/cheviman/outrunners-port/releases/tag/v2.0.1",
-        "notes": "OutRunners 2.0.1: the tools that make the devices' games work again, OPTIONS > CONTROLS quick again with the\npicture on the GPU, and neither the picture on the GPU with OpenGL ES nor a network game's START able to end the\ngame any more. As before, nothing of the game comes in these packages: keep your own `orunners.zip` (MAME's ROM\nset, World) beside the game, and it takes its assets out of it the first time it starts. The packages, each\nplatform and device in its own: `outrunners-v2.0.1-windows-x64.zip`, `outrunners-v2.0.1-linux-x64.tar.gz`,\n`outrunners-v2.0.1-macos-universal.zip`, `outrunners-v2.0.1-raspberrypi-arm64.tar.gz`,\n`outrunners-v2.0.1-switch.zip`, `outrunners-v2.0.1-android.zip`, `outrunners-v2.0.1-ios.zip`,\n`outrunners-v2.0.1-anbernic.zip`, `outrunners-v2.0.1-r36s.zip`.\n\n**Fixed**\n\n- **The devices' tools made nothing**: in 2.0.0, OutRunners NSP (the Switch), OutRunners APK (Android),\n  OutRunners Anbernic and OutRunners R36S all stopped at the ROM set with \"The ROM set cannot be used:\n  ...assets.folder/data/names.txt cannot be read\", so 2.0.0 made no game for a device. They make it again, with\n  the same assets the computer's game makes for itself from the same `orunners.zip`.\n- **OPTIONS > CONTROLS slow with the picture on the GPU** (#78): to put the keys' and buttons' pictures over the\n  page, the game read the frame back from the graphics chip every frame, which on a Raspberry Pi 4 made the page\n  crawl and freeze. The graphics chip now draws the pictures over its own frame, and nothing is read back. The\n  page looks the same, pixel for pixel.\n- **The game could end at once with the picture on the GPU, with OpenGL ES** (what Android, the Switch, Anbernic's\n  handhelds, the R36S and the Raspberry Pi draw with): while the graphics chip drew the sprites, its driver also\n  read two lists of SDL's own, the colours and the texture's corners of its last drawing, left on and a few\n  points long, for each of the sprites' thousands of points, past their end. On a computer with NVIDIA's driver\n  for OpenGL ES the game sometimes ended in its first seconds (1 run in 5 to 24). Those lists are off now while\n  the game draws, and put back after.\n- **A network game could end at its START** (#43): a car's frame that came from another device past its\n  animation's frames made the game read on past them and stop (on 1.3.2 with \"Game data read at ..., where no\n  asset has data\", as #43 reports at the host's START). Each car's frame from the network is now kept within its\n  animation's, as its other numbers already were.\n\nYour saves and settings stay as they are, and so do the assets: on computers, iOS and the Raspberry Pi the game\nkeeps the pack 2.0.0 made. On the Switch, Android, Anbernic's handhelds and the R36S, make your game with this\nrelease's tool (a 1.x game's assets are not taken by 2.0, as 2.0.0's notes say).\n\nNot checked: the games the tools make on the devices themselves (the tools were run on Windows with a ROM set: each\nmade its game, the Switch's `.nsp` with a console's keys, and the assets inside are the computer's game's own, byte\nfor byte); OPTIONS > CONTROLS on a Raspberry Pi 4 (on a computer, with OpenGL and with OpenGL ES, the page is the\nsame as the processor's in every frame, and a run that stays on it took a quarter less time); whether a device's\ngraphics chip ever stopped on SDL's lists (on the computer the game did not end in 150 runs with OpenGL ES after\nthe change, and its frames are the processor's, with OpenGL and with OpenGL ES); what sent #43's frame (two games\non one computer raced 60 times, 30 of them losing 60% of their datagrams, and none ended; given a frame past its\nanimation's, both games ended, and after the change raced on).\n\n`README.txt` in each package says what its tools need. What a tool makes is yours alone: never share it.\nOutRunners is a trademark of SEGA; this project is not affiliated with or endorsed by SEGA, Nintendo, Google,\nApple, Raspberry Pi or Anbernic.",
-        "assets": [
-          {
-            "name": "outrunners-v2.0.1-anbernic.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.1/outrunners-v2.0.1-anbernic.zip",
-            "size": 8548684
-          },
-          {
-            "name": "outrunners-v2.0.1-android.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.1/outrunners-v2.0.1-android.zip",
-            "size": 8382903
-          },
-          {
-            "name": "outrunners-v2.0.1-ios.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.1/outrunners-v2.0.1-ios.zip",
-            "size": 1315665
-          },
-          {
-            "name": "outrunners-v2.0.1-linux-x64.tar.gz",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.1/outrunners-v2.0.1-linux-x64.tar.gz",
-            "size": 4624331
-          },
-          {
-            "name": "outrunners-v2.0.1-macos-universal.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.1/outrunners-v2.0.1-macos-universal.zip",
-            "size": 7187256
-          },
-          {
-            "name": "outrunners-v2.0.1-r36s.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.1/outrunners-v2.0.1-r36s.zip",
-            "size": 8601085
-          },
-          {
-            "name": "outrunners-v2.0.1-raspberrypi-arm64.tar.gz",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.1/outrunners-v2.0.1-raspberrypi-arm64.tar.gz",
-            "size": 4066560
-          },
-          {
-            "name": "outrunners-v2.0.1-switch.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.1/outrunners-v2.0.1-switch.zip",
-            "size": 10188140
-          },
-          {
-            "name": "outrunners-v2.0.1-windows-x64.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.1/outrunners-v2.0.1-windows-x64.zip",
-            "size": 3303103
           }
         ]
       }
@@ -6238,6 +6238,45 @@
     ],
     "duislingr/cr1-u": [
       {
+        "tag": "v0.8.1",
+        "name": "CR1-U v0.8.1",
+        "date": "2026-12-24T05:23:44Z",
+        "page": "https://github.com/DuIslingr/CR1-U/releases/tag/v0.8.1",
+        "notes": "# CR1-U v0.8.1\n\nAnimation and battle fixes from players' reports. Everything in the v0.7.0 to v0.8.0 notes still applies.\n\n## What's new\n\n- **Animations:** limbs, heads, hands and wings no longer twitch or flick round for a moment between\n  frames, for every character and monster (the Manta's wing, Escher's victory pose). This only showed on\n  screens drawing faster than the game's 20 frames a second\n  ([#24](https://github.com/DuIslingr/CR1-U/issues/24), [#27](https://github.com/DuIslingr/CR1-U/issues/27)).\n- **The Break badge:** when the Break changes sides, its label pops in as \"Player\" / \"Enemy\" instead of a\n  piece of the item icons ([#25](https://github.com/DuIslingr/CR1-U/issues/25)).\n- **Setup on Windows:** a setup no longer fails when another program (an antivirus scan, the search\n  indexer, a backup) holds a just-copied file open for a moment. It waits briefly, and if it still can't\n  go on, `chaosrings.log` says why.\n\nAll three were this port's own bugs; the original game has none of them.\n\n**Every fix:** [docs/FIXES_0.8.1.md](https://github.com/DuIslingr/CR1-U/blob/platforms/docs/FIXES_0.8.1.md).\n\n### Thanks\n\n[2playerwins](https://github.com/2playerwins) and [Ayreos](https://github.com/Ayreos) for the reports and\nvideos (#24, #25, #27).\n\n### Known gap\n\nA black screen on Android with all three copies (iOS, Android and Vita) still hasn't been reproduced.\nAndroid writes `chaosrings.log` to `Android/data/local.preservation.chaosrings/files/`. If you get a black\nscreen, please attach that log to [#10](https://github.com/DuIslingr/CR1-U/issues/10).\n\n## Before you go back to an older version\n\n- **A Vita setup cut short:** start this version once before going back to v0.7.5 or older. It puts the\n  shared `vita/PCSG00457/` right; an older version could delete the other ports' copies kept there.\n- **`vita/PCSG00457.old`** is now the setups' own name for the copy they set aside. Don't keep a folder of\n  your own by that name: a start may put it back or remove it.\n- **Archives already unpacked:** move the archives and bundles this version has unpacked out of\n  `translation/`, `android/`, `vita/` and `ios/` before going back to an older build. An older build doesn't\n  read this version's record of them and would unpack them again.\n- **Reserved names:** folders under `ios/`, `vita/` and `translation/` whose names end in `.part`, `.old`\n  or `.cr1` belong to the setups. Don't use those endings for your own folders.\n- **Vita save import:** it recovers from the game being closed, crashing or being killed, not from a power\n  loss.\n- **Where phones keep your settings and saves:** on Android, the app's private storage,\n  `/data/user/0/local.preservation.chaosrings/files/` (not reachable by a file manager or USB; uninstalling\n  removes it). `Android/data/local.preservation.chaosrings/files/` is the game folder, not the save folder.\n  On iOS, the app's private `Library/Application Support/preservation/ChaosRingsHD/` (not in the Files\n  app). The README's \"Where things are stored\" has the rest.\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR1-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR1-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR1-U-x86_64.AppImage` / `CR1-U-linux-x86_64.tar.gz` | Linux x86-64 |\n| `CR1-U-android.apk` | Android 7+ |\n| `CR1-U-ios-unsigned.ipa` | iPhone / iPad, iOS 15+ (sideload) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `chaosrings`. If it can't find your copy of the game, it asks you for one and sets it up\n   (on Android and iOS too).\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `chaosrings.app` and choose *Open* (it isn't signed).\n- **Linux:** `chmod +x` the AppImage, then run it.\n- **Android:** install the APK and start it to pick your files, or copy them over USB into\n  `Android/data/local.preservation.chaosrings/files/`, in an `ios/`, `android/` or `vita/` fold...",
+        "assets": [
+          {
+            "name": "CR1-U-android.apk",
+            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.1/CR1-U-android.apk",
+            "size": 16096725
+          },
+          {
+            "name": "CR1-U-ios-unsigned.ipa",
+            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.1/CR1-U-ios-unsigned.ipa",
+            "size": 4516102
+          },
+          {
+            "name": "CR1-U-linux-x86_64.tar.gz",
+            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.1/CR1-U-linux-x86_64.tar.gz",
+            "size": 6411560
+          },
+          {
+            "name": "CR1-U-macos-universal.zip",
+            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.1/CR1-U-macos-universal.zip",
+            "size": 15038725
+          },
+          {
+            "name": "CR1-U-windows-x64.zip",
+            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.1/CR1-U-windows-x64.zip",
+            "size": 16922710
+          },
+          {
+            "name": "CR1-U-x86_64.AppImage",
+            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.1/CR1-U-x86_64.AppImage",
+            "size": 4852216
+          }
+        ]
+      },
+      {
         "tag": "v0.8.0",
         "name": "CR1-U v0.8.0",
         "date": "2026-12-19T02:14:26Z",
@@ -6431,48 +6470,48 @@
             "size": 4553208
           }
         ]
-      },
-      {
-        "tag": "v0.7.1",
-        "name": "CR1-U v0.7.1",
-        "date": "2026-11-15T16:52:56Z",
-        "page": "https://github.com/DuIslingr/CR1-U/releases/tag/v0.7.1",
-        "notes": "# CR1-U v0.7.1\n\nA fix release for [v0.7.0](https://github.com/DuIslingr/CR1-U/releases/tag/v0.7.0): missing text on\nsome Android phones, and a controller Windows stopped finding. Everything in v0.7.0's notes still\napplies.\n\n## Fixed\n\n- **No text on some Android phones:** phones whose maker ships its own fonts, without Android's usual\n  Noto fonts where CR1-U looked, showed no text at all. CR1-U now reads the phone's own font list and\n  uses the fonts it names for Japanese, Chinese and Korean, then the phone's default font.\n- **Flydigi controllers on Windows:** a Vader 4 Pro, wired or through its receiver, wasn't found\n  since v0.7.0's SDL update. SDL 3.4 added its own Flydigi driver, which takes the controller and then\n  gets no input from it. CR1-U now leaves that driver off on Windows, so the controller is read\n  through XInput as before. Setting the environment variable `SDL_JOYSTICK_HIDAPI_FLYDIGI=1` turns\n  SDL's driver back on. Every controller SDL finds is now written to `chaosrings.log`, so if one still\n  isn't picked up, the log shows why.\n\n### Thanks to metastigma\n\n[metastigma](https://github.com/metastigma) reported the Flydigi problem and investigated it in their\nfork ([CRO-U-metastigma#42](https://github.com/metastigma/CRO-U-metastigma/pull/42),\n[#43](https://github.com/metastigma/CRO-U-metastigma/pull/43)). This release takes a narrower fix\nthan their development build of SDL.\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR1-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR1-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR1-U-x86_64.AppImage` / `CR1-U-linux-x86_64.tar.gz` | Linux x86-64 |\n| `CR1-U-android.apk` | Android 7+ |\n| `CR1-U-ios-unsigned.ipa` | iPhone / iPad, iOS 15+ (sideload) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `chaosrings`. If it can't find your copy of the game, it asks you for one and sets it up\n   (on Android and iOS too).\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `chaosrings.app` and choose *Open* (it isn't signed).\n- **Linux:** `chmod +x` the AppImage, then run it.\n- **Android:** install the APK and start it to pick your files, or copy them over USB into\n  `Android/data/local.preservation.chaosrings/files/`, in an `ios/`, `android/` or `vita/` folder.\n- **iPhone / iPad:** sideload the `.ipa` and start it to pick your files. Or copy them into the\n  app's folder in the Files app (or Finder's Files tab), in an `ios/`, `android/` or `vita/` folder,\n  then tap *Look again*.\n\nThe README's \"What you need\" lists which releases of the game work and what each one needs.\n\n## Good to know\n\n- **No game data is included.** You need your own copy; the port reads it at run time.\n- **Cheats** are saved in `settings.ini` with your other options, not in your saves.\n- **Tested on:**\n  - Linux: played.\n  - Windows: under Wine.\n  - iOS: an iPhone Duo (setup, Vita dump unpacking and decryption, both screens).\n  - macOS and Android: built by CI, not yet run on real hardware. Reports are welcome.\n- **DLSS** isn't in these builds (NVIDIA's library can't ship with GPL code); you can build it\n  yourself (README, Building from source).\n- Licence GPL-2.0-or-later (the macOS and iOS apps are GPL-3.0 because of MoltenVK). A fan\n  preservation project, not affiliated with Square Enix or Media.Vision.",
-        "assets": [
-          {
-            "name": "CR1-U-android.apk",
-            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.1/CR1-U-android.apk",
-            "size": 14492685
-          },
-          {
-            "name": "CR1-U-ios-unsigned.ipa",
-            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.1/CR1-U-ios-unsigned.ipa",
-            "size": 4243476
-          },
-          {
-            "name": "CR1-U-linux-x86_64.tar.gz",
-            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.1/CR1-U-linux-x86_64.tar.gz",
-            "size": 5950779
-          },
-          {
-            "name": "CR1-U-macos-universal.zip",
-            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.1/CR1-U-macos-universal.zip",
-            "size": 14335804
-          },
-          {
-            "name": "CR1-U-windows-x64.zip",
-            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.1/CR1-U-windows-x64.zip",
-            "size": 12341568
-          },
-          {
-            "name": "CR1-U-x86_64.AppImage",
-            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.1/CR1-U-x86_64.AppImage",
-            "size": 4545016
-          }
-        ]
       }
     ],
     "duislingr/cr3-u": [
+      {
+        "tag": "v0.8.1",
+        "name": "CR3-U v0.8.1",
+        "date": "2026-12-24T04:11:59Z",
+        "page": "https://github.com/DuIslingr/CR3-U/releases/tag/v0.8.1",
+        "notes": "# CR3-U v0.8.1\n\nVita3K texture packs now convert inside the game: no Python and no command line, on desktops and\nphones alike, and battles follow more of the game's damage rules. Since [v0.8.0](https://github.com/DuIslingr/CR3-U/releases/tag/v0.8.0); everything in its\nnotes still applies.\n\n## New\n\n- **Vita3K texture packs, in the game:** put a pack for the Vita release (PCSG00500) into\n  `textures/vita3k/` in the game folder, as the `.zip`, `.7z` or `.rar` you downloaded or its `.dds`\n  files, and start the game. The first start converts it before the title, with a progress bar and a\n  Cancel button (a few minutes for a pack of 4,000 files), then turns HD Textures on. A start after\n  that doesn't convert it again unless the pack changes\n  ([#14](https://github.com/DuIslingr/CR3-U/issues/14)).\n- **Picking a pack on a phone:** Android 11 and later have no folder you can put the pack in, so\n  **Options > Graphics > Vita3K Texture Pack** opens the system's file picker instead. The pack is\n  copied into the game and converted while you play; the row shows how far it is, and pressing it\n  again cancels. It needs room for the pack's copy and the pictures (about 6 GB for a 2.3 GB pack).\n  The same row works on desktops and iPhones.\n- **`cr3view --convert-vita3k [<pack>]`** does the same without a window, for launchers.\n- **English pictures on Android and iOS:** a pack's pictures are matched to the English pictures those\n  releases show in an English game too.\n\n## Fixed\n\n- **Conversions you can cut short safely:** a conversion cancelled, closed or killed partway (a phone\n  freeing memory, the power going) is finished at the next start. Pictures of your own in\n  `textures/hd/` are never overwritten or removed, even ones under a name a match would take or ones\n  you changed in between.\n- **A pack the game can't read right now** (low memory, a file it may not open) is tried again at the\n  next start rather than counted as converted.\n- **Battle damage follows more of the game's rules**\n  ([#20](https://github.com/DuIslingr/CR3-U/pull/20)):\n  - Element boosts from status effects now count.\n  - Skills that pierce or ignore resistances now work.\n  - The physical-damage cut that about a hundred monsters have now applies.\n  - So does the one skill that cuts damage from a single element.\n  - Absorbing an element now works: an absorbed hit heals and shows in the heal colour.\n- **Staying up at 0 HP:** a skill that keeps a fighter from falling at 0 HP works now. The Mimics have\n  it, and two story battles give it.\n\n`tools/vita3k_pack.py` stays for developers trying other matching limits; the game makes the same\ndecisions with its defaults. docs/HD_ASSETS.md (\"Vita3K texture packs\") has the details.\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR3-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR3-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR3-U-linux-x86_64.tar.gz` | Linux x86-64: portable, the main download |\n| `CR3-U-x86_64.AppImage` | Linux x86-64: one file (saves in the per-user folder) |\n| `CR3-U-android.apk` | Android 7+ (64-bit) |\n| `CR3-U-ios-unsigned.ipa` | iOS 15+ (sideload; not signed) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `cr3view`. If it can't find your copy of the game, it asks you for one and sets it up.\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `cr3view.app` and choose *Open* (it isn't signed).\n- **Linux:** unpack the `.tar.gz` anywhere you can write and run `cr3view`; your saves go in `user/` beside\n  it. Or `chmod +x` the AppImage and run it.\n- **Android:** install the APK and start it; the setup asks for your game files. Or copy them over\n  USB into `Android/data/local.preservation.chaosrings3/files/`, in an `ios/`, `android/` or `vita/`\n  folder. An Android copy needs its asset packs: give the whole `.apks`, not the `base.apk` alone.\n- **iOS:** sideload the `.ipa` (AltStor...",
+        "assets": [
+          {
+            "name": "CR3-U-android.apk",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.1/CR3-U-android.apk",
+            "size": 27399869
+          },
+          {
+            "name": "CR3-U-ios-unsigned.ipa",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.1/CR3-U-ios-unsigned.ipa",
+            "size": 6442617
+          },
+          {
+            "name": "CR3-U-linux-x86_64.tar.gz",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.1/CR3-U-linux-x86_64.tar.gz",
+            "size": 9734083
+          },
+          {
+            "name": "CR3-U-macos-universal.zip",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.1/CR3-U-macos-universal.zip",
+            "size": 21304988
+          },
+          {
+            "name": "CR3-U-windows-x64.zip",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.1/CR3-U-windows-x64.zip",
+            "size": 23014787
+          },
+          {
+            "name": "CR3-U-x86_64.AppImage",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.1/CR3-U-x86_64.AppImage",
+            "size": 7006712
+          }
+        ]
+      },
       {
         "tag": "v0.8.0",
         "name": "CR3-U v0.8.0",
@@ -6665,45 +6704,6 @@
             "name": "CR3-U-x86_64.AppImage",
             "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.2/CR3-U-x86_64.AppImage",
             "size": 6339064
-          }
-        ]
-      },
-      {
-        "tag": "v0.7.1",
-        "name": "CR3-U v0.7.1",
-        "date": "2026-11-15T21:23:13Z",
-        "page": "https://github.com/DuIslingr/CR3-U/releases/tag/v0.7.1",
-        "notes": "# CR3-U v0.7.1\n\nA fix release for [v0.7.0](https://github.com/DuIslingr/CR3-U/releases/tag/v0.7.0): a controller Windows\nstopped finding, and missing text on some Android phones. Everything in v0.7.0's notes still applies.\n\n## Fixed\n\n- **Flydigi controllers on Windows:** a Vader 4 Pro, wired or through its receiver, wasn't found\n  since v0.7.0's SDL update. The Windows build now uses SDL's development version from 2026-11-14,\n  which has SDL's later Flydigi fixes - the setup metastigma's fork uses and its user confirmed works\n  with this controller. Other platforms keep SDL 3.4.20. Every controller SDL finds is now written to\n  `cr3view.log`, so if one still isn't picked up, the log shows why.\n- **No text on some Android phones:** on phones whose maker ships its own fonts, without Android's\n  usual font files where CR3-U looked, text the game's own font doesn't cover - and all text, when the\n  game's font couldn't be read - went missing. CR3-U now reads the phone's own font list and uses the\n  fonts it names (Japanese first, then Chinese and Korean), then the phone's default font.\n- **Cheats in story battles you're meant to lose:** Infinite HP no longer leaves you stuck in a battle\n  you can't win - once no foe can fall, it lets the party fall and the story goes on - and winnable\n  story battles can still be won with the cheats on, for their rewards.\n- **Menus on phones wider than 16:9:** on a 20:9 phone the menus' help line, title bar and footer\n  stopped short of the screen's right edge (VS mode's header and footer short of both). They now reach\n  the edges; with Camera Cutout set to Avoid, the bars still run to the edges while their buttons stay\n  inside the safe area.\n- **Options on 4:3 screens:** the Reset button covered the last row's arrow, and Back covered the\n  Other tab's Copyright Notice. Reset now sits immediately left of Back, and every tab's list stops\n  above them - the rows below a scroll away (▼, the wheel, a swipe or the pad). The empty Download\n  panel is gone from the Options footer.\n\n### Thanks to metastigma\n\n[metastigma](https://github.com/metastigma) reported the Flydigi problem and investigated it in their\nfork of the sister port ([CRO-U-metastigma#42](https://github.com/metastigma/CRO-U-metastigma/pull/42),\n[#43](https://github.com/metastigma/CRO-U-metastigma/pull/43),\n[#45](https://github.com/metastigma/CRO-U-metastigma/pull/45)); the Windows build takes the SDL\nversion their fork showed works.\n\n## Changed\n\n- Cheats moved to its own tab in Options (it was under Graphics in v0.7.0).\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR3-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR3-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR3-U-x86_64.AppImage` / `CR3-U-linux-x86_64.tar.gz` | Linux x86-64 |\n| `CR3-U-android.apk` | Android 7+ (64-bit) |\n| `CR3-U-ios-unsigned.ipa` | iOS 15+ (sideload; not signed) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `cr3view`. If it can't find your copy of the game, it asks you for one and sets it up.\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `cr3view.app` and choose *Open* (it isn't signed).\n- **Linux:** `chmod +x` the AppImage, then run it.\n- **Android:** install the APK and start it; the setup asks for your game files. Or copy them over\n  USB into `Android/data/local.preservation.chaosrings3/files/`, in an `ios/`, `android/` or `vita/`\n  folder. An Android copy needs its asset packs: give the whole `.apks`, not the `base.apk` alone.\n- **iOS:** sideload the `.ipa` (AltStore, Sideloadly or similar) and start it; the setup asks for your\n  files. Or copy them into *On My iPhone > CR3-U* in the Files app (or the device's Files in Finder),\n  in an `ios/`, `android/` or `vita/` folder, and choose *Look again*.\n\nThe README's \"What you need\" section lists which releases of the game work and what each needs.\n\n## Good to know\n\n- **The fi...",
-        "assets": [
-          {
-            "name": "CR3-U-android.apk",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.1/CR3-U-android.apk",
-            "size": 24217813
-          },
-          {
-            "name": "CR3-U-ios-unsigned.ipa",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.1/CR3-U-ios-unsigned.ipa",
-            "size": 5963440
-          },
-          {
-            "name": "CR3-U-linux-x86_64.tar.gz",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.1/CR3-U-linux-x86_64.tar.gz",
-            "size": 7267374
-          },
-          {
-            "name": "CR3-U-macos-universal.zip",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.1/CR3-U-macos-universal.zip",
-            "size": 17465390
-          },
-          {
-            "name": "CR3-U-windows-x64.zip",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.1/CR3-U-windows-x64.zip",
-            "size": 15408253
-          },
-          {
-            "name": "CR3-U-x86_64.AppImage",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.1/CR3-U-x86_64.AppImage",
-            "size": 6334968
           }
         ]
       }
@@ -12507,79 +12507,79 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-22T23:41:54Z",
+        "date": "2026-12-24T02:34:46Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/51183331858",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/51490225554",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 13995865
+            "size": 13991968
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12907396
+            "size": 12903289
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23715099
+            "size": 23717419
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24231204
+            "size": 24229628
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2464909
+            "size": 2463329
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1070642
+            "size": 1070853
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3572046
+            "size": 3570597
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2490226
+            "size": 2490078
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4305714
+            "size": 4302178
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2280781
+            "size": 2281114
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20219315
+            "size": 20220673
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21446215
+            "size": 21446342
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1441697
+            "size": 1441835
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2340229
+            "size": 2344486
           },
           {
             "name": "isle-assets.zip",
@@ -12594,12 +12594,12 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3129016
+            "size": 3117376
           },
           {
             "name": "isle.cia",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-            "size": 2240448
+            "size": 2233792
           },
           {
             "name": "isle.nro",
@@ -12609,22 +12609,22 @@
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7262680
+            "size": 7251391
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/Isle_Portable-x86_64.AppImage",
-            "size": 31271416
+            "size": 31275512
           },
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2521480
+            "size": 2507400
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2737552
+            "size": 2733832
           }
         ]
       }
@@ -13338,36 +13338,70 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-23-03655bcdfe903f575efc6b9f38a0f5260850ab93",
-        "name": "Pre-release-GR2port-2026-12-23-03655bcdf",
-        "date": "2026-12-23T20:59:16Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-23-03655bcdfe903f575efc6b9f38a0f5260850ab93",
-        "notes": "Commit: [03655bcdfe903f575efc6b9f38a0f5260850ab93](https://github.com/junminlee2004/GR2port/commit/03655bcdfe903f575efc6b9f38a0f5260850ab93)",
+        "tag": "v1.25",
+        "name": "GR2port v1.25: official mali GPU support, ARM64 optimizations, new features, crash fixes, bug fixes",
+        "date": "2026-12-24T04:59:57Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/v1.25",
+        "notes": "- mali GPUs are now officially supported (consult readme for specs)\r\n- optimized ARM64 builds for CPU and GPU cost (Snapdragon 865 720p SGSR2 quality locked 30fps is now possible on low settings) \r\n- fixed several high fps issues\r\n- fixed crashing issues at high FOV\r\n- added setting for steering gravity sliding with motion controls\r\n- added ability to remove certain buttons from on screen controls\r\n- fixed broken UI with certain aspect ratios\r\n- added 7:5 aspect ratio support\r\n- fixed multiple particle effect bugs\r\n- fixed multiple issues with 15fps and 20fps cap settings\r\n- on screen controls on android can be used to show built in FPS counter\r\n- verify game files now opens a progress bar to show verification progress\r\n- added contrast and saturation options to graphics settings\r\n- added multiple fixes for motion warp frame generation\r\n- vegetation no longer pops in with higher LOD/draw distance settings",
         "assets": [
           {
-            "name": "GR2port.build.03655bcd.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-03655bcdfe903f575efc6b9f38a0f5260850ab93/GR2port.build.03655bcd.Android.zip",
-            "size": 106397566
+            "name": "GR2port.build.dee3d8ba.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.25/GR2port.build.dee3d8ba.Android.zip",
+            "size": 106689420
           },
           {
-            "name": "GR2port.build.03655bcd.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-03655bcdfe903f575efc6b9f38a0f5260850ab93/GR2port.build.03655bcd.Linux.ARM64.zip",
-            "size": 70343047
+            "name": "GR2port.build.dee3d8ba.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.25/GR2port.build.dee3d8ba.Linux.ARM64.zip",
+            "size": 70584871
           },
           {
-            "name": "GR2port.build.03655bcd.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-03655bcdfe903f575efc6b9f38a0f5260850ab93/GR2port.build.03655bcd.Linux.zip",
-            "size": 101909471
+            "name": "GR2port.build.dee3d8ba.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.25/GR2port.build.dee3d8ba.Linux.zip",
+            "size": 102145438
           },
           {
-            "name": "GR2port.build.03655bcd.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-03655bcdfe903f575efc6b9f38a0f5260850ab93/GR2port.build.03655bcd.macOS.zip",
-            "size": 74986749
+            "name": "GR2port.build.dee3d8ba.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.25/GR2port.build.dee3d8ba.macOS.zip",
+            "size": 75273883
           },
           {
-            "name": "GR2port.build.03655bcd.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-23-03655bcdfe903f575efc6b9f38a0f5260850ab93/GR2port.build.03655bcd.Windows.zip",
-            "size": 141447164
+            "name": "GR2port.build.dee3d8ba.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.25/GR2port.build.dee3d8ba.Windows.zip",
+            "size": 141727237
+          }
+        ]
+      },
+      {
+        "tag": "Pre-release-GR2port-2026-12-24-dee3d8ba797bc76a8066579c6e25d59362ac4fe6",
+        "name": "Pre-release-GR2port-2026-12-24-dee3d8ba7",
+        "date": "2026-12-24T04:10:45Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-24-dee3d8ba797bc76a8066579c6e25d59362ac4fe6",
+        "notes": "Commit: [dee3d8ba797bc76a8066579c6e25d59362ac4fe6](https://github.com/junminlee2004/GR2port/commit/dee3d8ba797bc76a8066579c6e25d59362ac4fe6)",
+        "assets": [
+          {
+            "name": "GR2port.build.dee3d8ba.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dee3d8ba797bc76a8066579c6e25d59362ac4fe6/GR2port.build.dee3d8ba.Android.zip",
+            "size": 106689420
+          },
+          {
+            "name": "GR2port.build.dee3d8ba.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dee3d8ba797bc76a8066579c6e25d59362ac4fe6/GR2port.build.dee3d8ba.Linux.ARM64.zip",
+            "size": 70584871
+          },
+          {
+            "name": "GR2port.build.dee3d8ba.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dee3d8ba797bc76a8066579c6e25d59362ac4fe6/GR2port.build.dee3d8ba.Linux.zip",
+            "size": 102145438
+          },
+          {
+            "name": "GR2port.build.dee3d8ba.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dee3d8ba797bc76a8066579c6e25d59362ac4fe6/GR2port.build.dee3d8ba.macOS.zip",
+            "size": 75273883
+          },
+          {
+            "name": "GR2port.build.dee3d8ba.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dee3d8ba797bc76a8066579c6e25d59362ac4fe6/GR2port.build.dee3d8ba.Windows.zip",
+            "size": 141727237
           }
         ]
       },
@@ -13499,35 +13533,6 @@
             "name": "GR2port.build.ae695738.Windows.zip",
             "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.21/GR2port.build.ae695738.Windows.zip",
             "size": 140494632
-          }
-        ]
-      },
-      {
-        "tag": "v1.20",
-        "name": "GR2port v1.20: android release, new features, bug fixes",
-        "date": "2026-12-07T02:49:07Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/v1.20",
-        "notes": "- added Android Release\r\n- added \"comic\" option in the outlines setting that recreates the stronger outlines in the alpha release of Gravity Rush 2\r\n- fixed graphical issues with intel UHD and iris Xe graphics\r\n- fixed crashing issues on intel UHD graphics\r\n- added dialog boxes prompting intel users to downgrade or upgrade drivers\r\n- implemented device lost recovery (wait 3-10 seconds after the game freezes/hangs and the game will recover from the hang)\r\n- added SGSR2 upscaling\r\n- fixed some crashing issues with higher distance settings\r\n- added a tool to import save from shadps4 or gr2fork in the paths tab of the launcher\r\n- added 18:9, 19:9, 19.5:9, 20:9 aspect ratios\r\n- added 360p, 408p, 480p resolutions\r\n- font now renders at 720p for resolutions 544p and below to improve readability\r\n- fixed mouth animation issues at higher fps with certain outfits such as Tenebria\r\n- fixed issue where the pause menu would not show up when hide UI was enabled in photo mode\r\n- added shifter 1.0 -> Permet Jellyfish Special Forces recolor costume swap toggle\r\n- controller layout is renamed Mouse & Keyboard when mouse and keyboard is the active input and the layout shows a mouse and keyboard instead of a DS4\r\n- added logic that forces -region Free if the user selects a language their game region does not cover\r\n- fixed LOD z fighting issues at higher LOD distance settings",
-        "assets": [
-          {
-            "name": "GR2port.build.c166f82a.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.20/GR2port.build.c166f82a.Android.zip",
-            "size": 103996367
-          },
-          {
-            "name": "GR2port.build.c166f82a.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.20/GR2port.build.c166f82a.Linux.zip",
-            "size": 101636253
-          },
-          {
-            "name": "GR2port.build.c166f82a.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.20/GR2port.build.c166f82a.macOS.zip",
-            "size": 74409709
-          },
-          {
-            "name": "GR2port.build.c166f82a.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.20/GR2port.build.c166f82a.Windows.zip",
-            "size": 140495158
           }
         ]
       }
@@ -13847,6 +13852,80 @@
       }
     ],
     "khasinski/parasite-eve-pc": [
+      {
+        "tag": "0.18",
+        "name": "Parasite Eve 0.18-beta",
+        "date": "2026-12-24T02:07:21Z",
+        "page": "https://github.com/khasinski/parasite-eve-pc/releases/tag/0.18",
+        "notes": "**What’s changed**\n\n- **Final Fantasy costumes and weapons.** Import Final Fantasy VII and VIII characters from your own discs as costumes for Aya, and their weapons as looks for her own weapon. Your own `.glb` model can be a costume too. (F1 → Import)\n- **Add-ons and native mods.** A `.pemod` add-on in the `mods` folder brings more games to F1 → Import. On desktop, larger game mods can be loaded as native mods. They run with your own rights and are not sandboxed, so they stay off until you turn on **F1 → Manage mods → Allow native mods**. Only use mods you trust.\n- **Cut NYPD rooms.** An optional restoration of the precinct rooms that were cut from the game, with a shooting drill and an officer ranking. Off by default.\n- **Chrysler Building.** Optional Left / Right jumps of 10 floors in the elevator. The minimap shows the floor, important places and nearby corridors.\n- **Start faster.** Options to skip the intro and start at the title screen (#384). The mouse cursor hides while you play with a controller (#386), and the Android Settings button can hide too (#397).\n- **Mod Catalog.** It can learn a mod when you move it with a Tool, and can work without the Junk economy (#366).\n- **Fixes.** Scrambled rooms with imported enemies, missing textures after a scene ends, Tune-Up with stacked tools, field weapons that disappeared after menus and room changes, and missing storeroom sparkles.\n- **Smoother picture.** Replacement movie frames are read ahead (#398), and HD backgrounds shimmer less when the camera scrolls (#348).\n- **Android.** The game should now start on phones whose graphics chip lacks some optional Vulkan features (#352). If you had sound but no picture, please tell us in #352 whether it works.\n\nThanks to @sirebacon for much of this release: the mod kit, the Final Fantasy import, the precinct rooms, the Chrysler and Mod Catalog work, and to the PsyZ contributors.\n\n**Upgrading**\n\nKeep your existing settings and saves. Back up your saves first if you try native mods.\n\n**Downloads**\n\n- [macOS — Apple Silicon](https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-0.18-macos-arm64.zip) · macOS 15+, signed and notarized; includes the Save Editor\n- [Windows — 64-bit, experimental](https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-0.18-windows-x86_64-experimental.zip)\n- [Linux — Intel / AMD 64-bit](https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-0.18-linux-x86_64.tar.gz)\n- [Linux — ARM64](https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-0.18-linux-arm64.tar.gz)\n- [Android — ARM64, experimental](https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-0.18-android-arm64-experimental.apk)\n\nSelect your own North American or Japanese disc images (CUE/BIN or CHD), keeping each CUE beside its BIN. Game data is not included. Linux requires libcurl. Windows and Android remain experimental. The Save Editor is available separately for Windows and Linux; edit a backup with the game closed. Translator downloads include no game text or translations.\n\n[Full changelog](https://github.com/khasinski/parasite-eve-pc/blob/0.18/CHANGELOG.md) · [All changes since 0.17.3](https://github.com/khasinski/parasite-eve-pc/compare/0.17.3...0.18)",
+        "assets": [
+          {
+            "name": "Parasite-Eve-0.18-android-arm64-experimental.apk",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-0.18-android-arm64-experimental.apk",
+            "size": 10623269
+          },
+          {
+            "name": "Parasite-Eve-0.18-linux-arm64.tar.gz",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-0.18-linux-arm64.tar.gz",
+            "size": 18451580
+          },
+          {
+            "name": "Parasite-Eve-0.18-linux-x86_64.tar.gz",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-0.18-linux-x86_64.tar.gz",
+            "size": 19169859
+          },
+          {
+            "name": "Parasite-Eve-0.18-macos-arm64.zip",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-0.18-macos-arm64.zip",
+            "size": 18279201
+          },
+          {
+            "name": "Parasite-Eve-0.18-windows-x86_64-experimental.zip",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-0.18-windows-x86_64-experimental.zip",
+            "size": 22750113
+          },
+          {
+            "name": "Parasite-Eve-Save-Editor-0.18-linux-arm64.tar.gz",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-Save-Editor-0.18-linux-arm64.tar.gz",
+            "size": 7739589
+          },
+          {
+            "name": "Parasite-Eve-Save-Editor-0.18-linux-x86_64.tar.gz",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-Save-Editor-0.18-linux-x86_64.tar.gz",
+            "size": 7740038
+          },
+          {
+            "name": "Parasite-Eve-Save-Editor-0.18-windows-x86_64.zip",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-Save-Editor-0.18-windows-x86_64.zip",
+            "size": 4087674
+          },
+          {
+            "name": "Parasite-Eve-Translator-0.18-linux-x86_64.tar.gz",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-Translator-0.18-linux-x86_64.tar.gz",
+            "size": 38396904
+          },
+          {
+            "name": "Parasite-Eve-Translator-0.18-macos-arm64.zip",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-Translator-0.18-macos-arm64.zip",
+            "size": 18695072
+          },
+          {
+            "name": "Parasite-Eve-Translator-0.18-macos-x86_64.zip",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-Translator-0.18-macos-x86_64.zip",
+            "size": 19767874
+          },
+          {
+            "name": "Parasite-Eve-Translator-0.18-windows-x86_64.exe",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/Parasite-Eve-Translator-0.18-windows-x86_64.exe",
+            "size": 22111094
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.18/SHA256SUMS",
+            "size": 1336
+          }
+        ]
+      },
       {
         "tag": "0.17.3",
         "name": "Parasite Eve 0.17.3-beta",
@@ -14214,75 +14293,6 @@
             "name": "SHA256SUMS",
             "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.16/SHA256SUMS",
             "size": 1336
-          }
-        ]
-      },
-      {
-        "tag": "0.15",
-        "name": "Parasite Eve 0.15-alpha",
-        "date": "2026-11-20T18:02:55Z",
-        "page": "https://github.com/khasinski/parasite-eve-pc/releases/tag/0.15",
-        "notes": "### What’s changed\n\n- **Hold to skip dialogue** (F1 → Movement): hold Square, R1 or L1 to turn dialogue pages quickly. Questions still wait for you.\n- **Auto Medicine order** (F1 → Combat): the Auto Medicine armor effect can use the weakest medicine first.\n- Two more fonts in **F1 → Font**: **Departure Mono** and **Plain Sans**.\n- Fixed the warehouse Crab’s bubbles and eye beams doing no damage.\n- Fixed saves whose mod data was partly overwritten by another build being refused; they now load.\n- The **HD background pack** update fixes the Chinatown restaurant and hanging signs (misplaced artwork and black dots). Update the pack through **Escape → Mods**.\n\n### Download\n\n- [macOS — Apple Silicon](https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-0.15-macos-arm64.zip) · macOS 15+, signed and notarized\n- [Windows — 64-bit, experimental](https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-0.15-windows-x86_64-experimental.zip)\n- [Linux — Intel / AMD 64-bit](https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-0.15-linux-x86_64.tar.gz)\n- [Linux — ARM64](https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-0.15-linux-arm64.tar.gz)\n\nExtract the download and select your own **North American or Japanese disc images** (CUE/BIN or CHD). Keep each CUE beside its BIN. Select both discs for automatic switching, or add the other later in settings. Game data is not included. Linux requires libcurl.\n\n**Enter** is Start. **Escape** opens settings. Install or update **HD backgrounds** through **Escape → Mods** and use **2x or higher** in Graphics. Gameplay mods remain off by default.\n\nThe **Translator** is available as a separate download below. It ships no translations; add your own English pack to begin.\n\nThe save editor is included in the Mac download and available separately below for Windows and both Linux architectures. This remains an early version; Windows is experimental.\n\n[Full changelog](https://github.com/khasinski/parasite-eve-pc/blob/0.15/CHANGELOG.md) · [Lighting Lab downloads](https://github.com/khasinski/parasite-eve-pc/releases/tag/0.8)",
-        "assets": [
-          {
-            "name": "Parasite-Eve-0.15-linux-arm64.tar.gz",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-0.15-linux-arm64.tar.gz",
-            "size": 14511756
-          },
-          {
-            "name": "Parasite-Eve-0.15-linux-x86_64.tar.gz",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-0.15-linux-x86_64.tar.gz",
-            "size": 15182256
-          },
-          {
-            "name": "Parasite-Eve-0.15-macos-arm64.zip",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-0.15-macos-arm64.zip",
-            "size": 15341150
-          },
-          {
-            "name": "Parasite-Eve-0.15-windows-x86_64-experimental.zip",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-0.15-windows-x86_64-experimental.zip",
-            "size": 18360507
-          },
-          {
-            "name": "Parasite-Eve-Save-Editor-0.15-linux-arm64.tar.gz",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-Save-Editor-0.15-linux-arm64.tar.gz",
-            "size": 7710733
-          },
-          {
-            "name": "Parasite-Eve-Save-Editor-0.15-linux-x86_64.tar.gz",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-Save-Editor-0.15-linux-x86_64.tar.gz",
-            "size": 7716534
-          },
-          {
-            "name": "Parasite-Eve-Save-Editor-0.15-windows-x86_64.zip",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-Save-Editor-0.15-windows-x86_64.zip",
-            "size": 4059780
-          },
-          {
-            "name": "Parasite-Eve-Translator-0.15-linux-x86_64.tar.gz",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-Translator-0.15-linux-x86_64.tar.gz",
-            "size": 38298996
-          },
-          {
-            "name": "Parasite-Eve-Translator-0.15-macos-arm64.zip",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-Translator-0.15-macos-arm64.zip",
-            "size": 18676192
-          },
-          {
-            "name": "Parasite-Eve-Translator-0.15-macos-x86_64.zip",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-Translator-0.15-macos-x86_64.zip",
-            "size": 19742246
-          },
-          {
-            "name": "Parasite-Eve-Translator-0.15-windows-x86_64.exe",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/Parasite-Eve-Translator-0.15-windows-x86_64.exe",
-            "size": 22060767
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.15/SHA256SUMS",
-            "size": 1221
           }
         ]
       }
@@ -15336,27 +15346,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **cd73c6aeae96ea5187b56ba62bd24a0e28b4bb69** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
+        "notes": "**Unreleased** – **eb4a69a1edf3fe777f87593a83eab8de25329ef2** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.12...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Lara's movement**\n- Fixed Lara using the ladder-to-crouch animation instead of pulling up onto a ledge from a ladder in some cases (regression from 1.3)\n- Fixed a pulley rope repeating part of its animation on its own while Lara is still walking towards it (TRX2138, regression from 1.11)\n- Fixed Lara not moving to the item when she picks it up while crawling in a low crawlspace (#7252 / TRX2160)\n- Fixed Lara falling through the boat she starts a level on when \"Remember guns between levels\" is on and her guns are drawn (TRX2170)\n\n**UI**\n- Added an option to change how the end-of-level statistics are presented when fade effects are enabled (Graphics → UI → Stats transition style) (#4260)\n- Fixed a Lua error in the TR4 save and load lists (#7083 / TRX1973)\n- Fixed the game closing at start on some computers that are slow to open the game window (TRX2120, regression from 1.12)\n- Fixed the total kills counting allies before Lara turns them hostile (TRX2128, regression from 1.10)\n- Fixed saves made at the end of a level listing the level just finished instead of the one they load (TRX2184)\n- Fixed menu hints showing \"??\" instead of the D-pad icons for the arrow keys with a controller, such as the ammo choice in the inventory (TRX2166)\n\n**Camera**\n- Fixed Lara's position not resetting in photo mode if her weapons are drawn (TRX2000, regression from 1.11)\n- Fixed the camera briefly showing Lara when a flyby sequence ends the level (TRX1975)\n- Fixed the camera sometimes getting stuck when a flyby sequence returns to Lara (TRX1684)\n- Fixed the look camera clipping into the ceiling or out of the level in the TR3 and TR4 camera modes (TRX2019, regression from 1.2)\n- Fixed Lara not being able to look as far to the left and right while hanging from monkey bars in the TR3 camera mode (TRX41)\n- Fixed flyby cameras not running smoothly at high frame rates (TRX2142)\n- Fixed a flyby sequence not advancing while stepping through it in photo mode (TRX2142)\n\n**Rendering**\n- Added water ripples and small splashes when flares and torches hit a water surface (#7249 / TRX2186)\n- Changed pickup aids to hide during cutscenes (TRX2115)\n- Fixed small water ripples briefly blinking at high frame rates (TRX2187, regression from 1.4)\n- Fixed droplets still being produced at Lara's last position if she explodes while wet (OG bug)\n- Fixed Lara, statics and inventory models not being drawn on some AMD graphics drivers (TRX2024, regression from 1.12)\n- Fixed certain sparks, such as smoke and gas, not being drawn during fixed or cinematic camera sequences when Lara is far from the spawn position (OG bug) (TRX1966)\n- Fixed Lara's legs remaining invisible if the fly cheat is entered when she is in a kayak (#7085 / TRX1974)\n- Fixed a fire briefly appearing between two nearby fires when one of them starts to burn (TRX2070, regression from 1.12)\n- Fixed dropped flares disappearing near the edges of the screen (TRX2158, regression from 1.10)\n- Fixed shadows and footprints staying dark in the distance instead of fading out with the fog (OG bug) (TRX2125)\n- Fixed bats not moving smoothly while flying or falling (TRX2134)\n- Fixed objects briefly showing a half-turned pose when their animation flips them around, such as the eye buttons in Guardian of Semerkhet (TRX2183)\n\n**Developer console**\n- Added an `/electric` command to toggle electricity effects on Lara\n- Fixed `/play` showing the wrong level number on the stats screen, such as \"1 of 18\" in Venice (regression from 1.9)\n- Fixed `/play` making the TR3 globe offer the areas before the played level again\n- Fixed Lara refusing to get into a jeep spawned with `/spawn`, even when she carries the ignition key (TRX2005, regression from 1.12)\n- Fixed `/tp jeep` putting Lara on the passenger side of the jeep (TRX2005, regr...",
         "assets": [
           {
-            "name": "TRX-1.12-310-gcd73c6a-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-310-gcd73c6a-Windows_32-bit.zip",
-            "size": 82739039
-          },
-          {
-            "name": "TRX-1.12-310-gcd73c6a-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-310-gcd73c6a-Windows.zip",
+            "name": "TRX-1.12-311-geb4a69a-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-311-geb4a69a-Windows.zip",
             "size": 88025613
           },
           {
-            "name": "TRX-1.12-310-gcd73c6a-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-310-gcd73c6a-Linux.zip",
-            "size": 67144667
+            "name": "TRX-1.12-311-geb4a69a-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-311-geb4a69a-Windows_32-bit.zip",
+            "size": 82739039
           },
           {
-            "name": "TRX-1.12-310-gcd73c6a-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-310-gcd73c6a-TombEditor.zip",
-            "size": 80835124
+            "name": "TRX-1.12-311-geb4a69a-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-311-geb4a69a-Linux.zip",
+            "size": 67144675
+          },
+          {
+            "name": "TRX-1.12-311-geb4a69a-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.12-311-geb4a69a-TombEditor.zip",
+            "size": 80834848
           }
         ]
       },
@@ -17505,10 +17515,10 @@
     "misteralex95/xrecomp": [
       {
         "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (73da4123)",
-        "date": "2026-12-23T22:02:46Z",
+        "name": "XRecomp, latest main (1d40b786)",
+        "date": "2026-12-24T00:52:52Z",
         "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at 73da4123: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-73da4123.apk on the device, or adb install -r xrecomp-73da4123.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.\n\n\n### Desktop\n\n- `*-macos-arm64.zip`: the XRecomp app for Macs with Apple silicon (macOS 14+) in the toolkit folder it drives.\n  Keep `XRecomp.app` inside that folder. It is not notarized: before the first launch, run\n  `xattr -dr com.apple.quarantine <the XRecomp folder>` in Terminal (otherwise macOS blocks the app, or\n  runs it from a copy that cannot see its toolkit). Setup lists the Homebrew packages and Python it needs.\n- `*-linux-x86_64.tar.gz`, `*-linux-arm64.tar.gz`: the toolkit for Linux, with its prebuilt runtime and the\n  GBA / PS1 / N64 players: `bash tools/linux/install_deps.sh`, then `./xrecomp prepare /path/to/game.iso`,\n  `./xrecomp play <game>` (docs/desktop/cli.md « Install »).\n- `*-windows-x86_64.zip` (experimental, Xbox games only): the toolkit for Windows 10/11 x86-64. Python 3 and\n  Visual Studio's Build Tools (C++), then `xrecomp.cmd prepare C:\\path\\to\\game.iso` and\n  `xrecomp.cmd play <game>` (docs/desktop/windows.md).\n\nNo game inside: you prepare your own games on your computer.",
+        "notes": "XRecomp for Android built by CI from main at 1d40b786: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-1d40b786.apk on the device, or adb install -r xrecomp-1d40b786.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
         "assets": [
           {
             "name": "ffmpeg-7.0.2.tar.xz",
@@ -17516,49 +17526,9 @@
             "size": 10795332
           },
           {
-            "name": "xrecomp-73da4123-linux-arm64.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-linux-arm64.tar.gz",
-            "size": 28756032
-          },
-          {
-            "name": "xrecomp-73da4123-linux-arm64.tar.gz.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-linux-arm64.tar.gz.sha256",
-            "size": 102
-          },
-          {
-            "name": "xrecomp-73da4123-linux-x86_64.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-linux-x86_64.tar.gz",
-            "size": 28873592
-          },
-          {
-            "name": "xrecomp-73da4123-linux-x86_64.tar.gz.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-linux-x86_64.tar.gz.sha256",
-            "size": 103
-          },
-          {
-            "name": "xrecomp-73da4123-macos-arm64.zip",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-macos-arm64.zip",
-            "size": 31429706
-          },
-          {
-            "name": "xrecomp-73da4123-macos-arm64.zip.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-macos-arm64.zip.sha256",
-            "size": 99
-          },
-          {
-            "name": "xrecomp-73da4123-windows-x86_64.zip",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-windows-x86_64.zip",
-            "size": 27214985
-          },
-          {
-            "name": "xrecomp-73da4123-windows-x86_64.zip.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123-windows-x86_64.zip.sha256",
-            "size": 102
-          },
-          {
-            "name": "xrecomp-73da4123.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-73da4123.apk",
-            "size": 63523403
+            "name": "xrecomp-1d40b786.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-1d40b786.apk",
+            "size": 63531579
           }
         ]
       },
@@ -19449,6 +19419,85 @@
     ],
     "open-annihilation/open-annihilation": [
       {
+        "tag": "v0.9.11",
+        "name": "Open Annihilation v0.9.11",
+        "date": "2026-12-24T04:49:00Z",
+        "page": "https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.11",
+        "notes": "Open Annihilation v0.9.11, an open-source engine for playing Total Annihilation on macOS, Windows, Linux, iPhone and iPad, and, experimentally, the Steam Deck, with the game data from your own copy of the game.\n\n**You need an installed copy of Total Annihilation with the 3.1 update** (for example the GOG edition), **or the free 1997 Total Annihilation demo** (see [Playing the demo](https://github.com/open-annihilation/open-annihilation#playing-the-demo)). No game data is included.\n\n## What's new in 0.9.11\n\n### New\n\n- **Brain Lab pauses where a brain stops.** When a brain's script raises an error, or runs fifteen seconds without finishing a turn, Brain Lab now pauses the match at that tick, before the built-in computer player takes the seat. The editor opens at the line of the error and the status line says which seat stopped and why. **Resume** plays on as before, and **Ignore pauses** runs past it.\n\n### Fixed\n\n- **Multiplayer battles with many units start.** The battle room stayed on \"Synching\" for good when a player had more than 1024 units installed, or the same unit file under two names. The unit sync now finishes. It keeps 1024 units of each machine in step: a machine with more writes how many to its log, and its other units can't be built in that battle. The same unit file under two names counts as one unit.\n- **The cursor over the F1 unit information window is the arrow.** It used to show the order for whatever lay behind the window, such as reclaim over a tree.\n- **Holding Escape binds Escape.** In the key editor, holding Escape for a second to bind it, or to look it up in Find by key, also closed the prompt, the editor and the menus under it as the key kept repeating. The prompt now stays open with Escape in it, as it does for any other key. A tap still cancels.\n\n## Downloads\n\n| System | File | Notes |\n|---|---|---|\n| macOS 11 or later (Intel and Apple silicon) | `open-annihilation-v0.9.11-macos-universal.pkg` | Installs **Open Annihilation.app** in Applications. Signed with a Developer ID and notarized by Apple |\n| | `open-annihilation-v0.9.11-macos-universal.zip` | The same app in a zip |\n| Windows 64-bit | `open-annihilation-v0.9.11-windows-x64-setup.exe` | Installer; `open-annihilation-v0.9.11-windows-x64.zip` holds the same files |\n| Windows 32-bit, including XP SP3 | `open-annihilation-v0.9.11-windows-x86-setup.exe` | Installer, or the `.zip`. Needs a Pentium III, Athlon XP or newer |\n| Windows 11 on ARM | `open-annihilation-v0.9.11-windows-arm64-setup.exe` | Installer, or the `.zip` |\n| Windows 95, 98 or Me | `open-annihilation-v0.9.11-windows-95-setup.exe` | Installer, or the `.zip`. Needs a Pentium II or newer |\n| Linux x86-64 | `open-annihilation-v0.9.11-linux-x86_64.zip` | glibc 2.28 or later; an X11 or Wayland desktop |\n| Steam Deck (LCD and OLED) | `open-annihilation-v0.9.11-steam-deck.zip` | Experimental. The Linux x86-64 package with the Steam Input templates and library artwork |\n| Linux ARM64, including Raspberry Pi OS 64-bit | `open-annihilation-v0.9.11-linux-arm64.zip` | glibc 2.28 or later |\n| Linux 32-bit ARM (ARMv7), including Raspberry Pi OS 32-bit Bookworm | `open-annihilation-v0.9.11-linux-armhf.zip` | glibc 2.36 or later (Debian 12) |\n\nStart **Open Annihilation.app** on macOS, `open-annihilation.exe` on Windows or `open-annihilation` on Linux. On first start the setup asks for your language and your Total Annihilation folder or installer, and copies the game once.\n\nLicensed under the GNU GPL v3; bundled third-party libraries and fonts are listed in [ATTRIBUTIONS.md](https://github.com/open-annihilation/open-annihilation/blob/main/ATTRIBUTIONS.md). The Open Annihilation name, logo and icons are not covered by the GPL; see [COPYRIGHT](https://github.com/open-annihilation/open-annihilation/blob/main/COPYRIGHT).\n\n**SHA-256**\n\n```\n4a14192b54c47b67c0de64a3950969e0baff07218388f114c2d8c00d4026a8f0  open-annihilation-v0.9.11-macos-universal.zip\nfe868b2b538b67f315b4525ea438c7ba38a6cddeb057d1459255c4...",
+        "assets": [
+          {
+            "name": "open-annihilation-v0.9.11-linux-arm64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-linux-arm64.zip",
+            "size": 31312381
+          },
+          {
+            "name": "open-annihilation-v0.9.11-linux-armhf.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-linux-armhf.zip",
+            "size": 27702904
+          },
+          {
+            "name": "open-annihilation-v0.9.11-linux-x86_64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-linux-x86_64.zip",
+            "size": 32550586
+          },
+          {
+            "name": "open-annihilation-v0.9.11-macos-universal.pkg",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-macos-universal.pkg",
+            "size": 47472541
+          },
+          {
+            "name": "open-annihilation-v0.9.11-macos-universal.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-macos-universal.zip",
+            "size": 47635060
+          },
+          {
+            "name": "open-annihilation-v0.9.11-steam-deck.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-steam-deck.zip",
+            "size": 33704254
+          },
+          {
+            "name": "open-annihilation-v0.9.11-windows-95-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-windows-95-setup.exe",
+            "size": 34630820
+          },
+          {
+            "name": "open-annihilation-v0.9.11-windows-95.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-windows-95.zip",
+            "size": 46793297
+          },
+          {
+            "name": "open-annihilation-v0.9.11-windows-arm64-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-windows-arm64-setup.exe",
+            "size": 20715658
+          },
+          {
+            "name": "open-annihilation-v0.9.11-windows-arm64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-windows-arm64.zip",
+            "size": 30091772
+          },
+          {
+            "name": "open-annihilation-v0.9.11-windows-x64-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-windows-x64-setup.exe",
+            "size": 23202500
+          },
+          {
+            "name": "open-annihilation-v0.9.11-windows-x64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-windows-x64.zip",
+            "size": 32137275
+          },
+          {
+            "name": "open-annihilation-v0.9.11-windows-x86-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-windows-x86-setup.exe",
+            "size": 25140202
+          },
+          {
+            "name": "open-annihilation-v0.9.11-windows-x86.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-windows-x86.zip",
+            "size": 34247526
+          }
+        ]
+      },
+      {
         "tag": "v0.9.10",
         "name": "Open Annihilation v0.9.10",
         "date": "2026-12-23T12:37:26Z",
@@ -19840,85 +19889,6 @@
             "name": "open-annihilation-v0.9.6-windows-x86.zip",
             "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-windows-x86.zip",
             "size": 33650205
-          }
-        ]
-      },
-      {
-        "tag": "v0.9.5",
-        "name": "Open Annihilation v0.9.5",
-        "date": "2026-12-03T20:34:00Z",
-        "page": "https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.5",
-        "notes": "Open Annihilation v0.9.5, an open-source engine for playing Total Annihilation on macOS, Windows, Linux, iPhone and iPad, and, experimentally, the Steam Deck, with the game data from your own copy of the game.\n\n**You need an installed copy of Total Annihilation with the 3.1 update** (for example the GOG edition), **or the free 1997 Total Annihilation demo** (see [Playing the demo](https://github.com/open-annihilation/open-annihilation#playing-the-demo)). No game data is included.\n\n## What's new in 0.9.5\n\n### Units\n\n- **Every unit takes its default mission, as in 3.1c.** Defences, mines and builders that cannot move were left without one. A flak cannon that had locked onto an aircraft which flew away kept that target for good and never turned or fired again; defences now give up a target out of reach and take another. Mines go off beside an enemy ground unit.\n- **Mods' repair and nano towers repair and help build on their own,** among them TA: Escalation's repair pad tower upgrades. A unit that cannot move now leaves its factory's Park at once, so a tower its pad builds starts its work as soon as it is finished.\n- **Aircraft without weapons waiting for a busy repair pad no longer hover over it in a stack.** The first waits over the pad, ready to land as soon as it is free, and the others circle it and keep apart. Armed aircraft wait as in 3.1c. This differs from 3.1c on purpose.\n\n### Graphics\n\n- **New unit shadows fall over metal patches** and other features lying on the ground in Full 3D, so an Arm Metal Extractor casts its shadow again.\n- **A queued building's outline stays solid at every zoom,** its two lines as thick as the outline of a building being placed, and Full 3D draws both of them. At normal zoom it is 3.1c's outline, pixel for pixel.\n- **On Linux, Settings › Graphics › Graphics card now chooses the card the window is drawn on,** through the drivers' own selection variables, before any of them loads. Variables you set yourself are left as they are, and where the window still lands on another card, the row says which.\n- **The interface's pictures keep each pixel the same width** at a scale that is not a whole number, such as 1280x720's.\n\n### Interface\n\n- **Cursor size,** under Settings › User Interface, draws the cursor at 150%, 200%, 300% or 400%, in menus and in battle. It is 100% until you choose.\n- **The skirmish setup has an Enhanced Mode switch,** as the battle room has, beside SKIRMISH SETUP. It is Settings › Engine Limits › Enhanced Mode.\n\n### For developers\n\n- **New preference:** `open-annihilation.cursor-size`.\n- **`--bench-shot FILE`** keeps the frame a bench run presents after its measured span, and `--benchmark-shots DIR` keeps one from every scene of the Benchmark Suite.\n- **iOS builds made with Xcode** copy the fonts, languages, registries and game data into the app they sign. Thanks to itconor.\n\n### Language packs and words\n\n- The new words are in German, French, Spanish and Italian, and in the language packs' new revisions: Bengali 5, Japanese 11, Korean 13, Polish 5, Brazilian Portuguese 6, European Portuguese 6, Russian 11, Turkish 5, Ukrainian 14, Simplified Chinese 18 and Traditional Chinese 6.\n\n## Downloads\n\n| System | File | Notes |\n|---|---|---|\n| macOS 11 or later (Intel and Apple silicon) | `open-annihilation-v0.9.5-macos-universal.pkg` | Installs **Open Annihilation.app** in Applications. Signed with a Developer ID and notarized by Apple |\n| | `open-annihilation-v0.9.5-macos-universal.zip` | The same app in a zip |\n| Windows 64-bit | `open-annihilation-v0.9.5-windows-x64-setup.exe` | Installer; `open-annihilation-v0.9.5-windows-x64.zip` holds the same files |\n| Windows 32-bit, including XP SP3 | `open-annihilation-v0.9.5-windows-x86-setup.exe` | Installer, or the `.zip`. Needs a Pentium III, Athlon XP or newer |\n| Windows 11 on ARM | `open-annihilation-v0.9.5-windows-arm64-setup.exe` | Installer, or the `.zip` |\n| Windows 95, 98 or Me | `open-annihilation-v0.9.5-windows-95-setup.exe` | ...",
-        "assets": [
-          {
-            "name": "open-annihilation-v0.9.5-linux-arm64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-linux-arm64.zip",
-            "size": 30674340
-          },
-          {
-            "name": "open-annihilation-v0.9.5-linux-armhf.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-linux-armhf.zip",
-            "size": 27174915
-          },
-          {
-            "name": "open-annihilation-v0.9.5-linux-x86_64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-linux-x86_64.zip",
-            "size": 31889283
-          },
-          {
-            "name": "open-annihilation-v0.9.5-macos-universal.pkg",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-macos-universal.pkg",
-            "size": 46552958
-          },
-          {
-            "name": "open-annihilation-v0.9.5-macos-universal.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-macos-universal.zip",
-            "size": 46710072
-          },
-          {
-            "name": "open-annihilation-v0.9.5-steam-deck.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-steam-deck.zip",
-            "size": 33042931
-          },
-          {
-            "name": "open-annihilation-v0.9.5-windows-95-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-windows-95-setup.exe",
-            "size": 33957375
-          },
-          {
-            "name": "open-annihilation-v0.9.5-windows-95.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-windows-95.zip",
-            "size": 45971448
-          },
-          {
-            "name": "open-annihilation-v0.9.5-windows-arm64-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-windows-arm64-setup.exe",
-            "size": 20276024
-          },
-          {
-            "name": "open-annihilation-v0.9.5-windows-arm64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-windows-arm64.zip",
-            "size": 29583410
-          },
-          {
-            "name": "open-annihilation-v0.9.5-windows-x64-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-windows-x64-setup.exe",
-            "size": 22747115
-          },
-          {
-            "name": "open-annihilation-v0.9.5-windows-x64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-windows-x64.zip",
-            "size": 31605088
-          },
-          {
-            "name": "open-annihilation-v0.9.5-windows-x86-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-windows-x86-setup.exe",
-            "size": 24636102
-          },
-          {
-            "name": "open-annihilation-v0.9.5-windows-x86.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.5/open-annihilation-v0.9.5-windows-x86.zip",
-            "size": 33644840
           }
         ]
       }
@@ -26266,6 +26236,40 @@
     ],
     "sonicdcer/mariokart64recomp": [
       {
+        "tag": "1.0.0",
+        "name": "MarioKart 64: Recompiled v1.0.0",
+        "date": "2026-12-24T00:44:39Z",
+        "page": "https://github.com/sonicdcer/MarioKart64Recomp/releases/tag/1.0.0",
+        "notes": "> [!WARNING]\r\n> If your antivirus software flags the game, it is a false positive. Builds downloaded from this page are always going to be safe.\r\n\r\n### Changelog\r\n- Local Multiplayer fully working.\r\n- Updated the port runtime libraries (RecompFrontend & N64ModernRuntime).\r\n- Fixed function hookup on Mac OS (modding).\r\n- Fixed glitches related to Matrix Interpolation and Widescreen HUD positioning for multiplayer.\r\n- Many draw distance fixes.\r\n- High polygon models at any distance.\r\n- Add Romhack support (coming soon as mods).\r\n- Restored music for 3P/4P modes\r\n- Full train in Kalimari Desert for Multiplayer modes.\r\n- Jumbotron rendering to for multiplayer.\r\n\r\nThanks to @SlaveOfIDO for the help!\r\n\r\n### Modding & HD Texture Pack support\r\n- Mod support! Check out the [modding template](https://github.com/sonicdcer/MK64RecompModTemplate). A mods list can be found at the [Website](https://mk64recomp.com/mods.html)\r\n- Compatible with [MK Reloaded](https://evilgames.eu/texture-packs/mk64-reloaded.htm#rt64) (HD Texture Pack). Thanks to @GhostlyDark for the help!\r\n  - To install the texture pack, go [here](https://evilgames.eu/texture-packs/mk64-reloaded.htm#rt64) and click the **RTZ** button under **Recomp** (the golden cup) to download it. \r\n  - Install the texture pack by launching the game, going into the mods menu and dropping the file on top of the game window or using the **Install Mods** button.\r\n\r\n> [!NOTE]  \r\n> **Intel GPU users:** Using outdated Intel drivers may cause the game to crash or cause graphical glitches. Please make sure your drivers are up-to-date before playing.\r\n>\r\n> [Intel HD 11th+ Gen/Intel Arc/Iris Xe](https://www.intel.com/content/www/us/en/download/785597/intel-arc-iris-xe-graphics-windows.html)\r\n> [Intel HD 7th-10th Gen](https://www.intel.com/content/www/us/en/download/776137/intel-7th-10th-gen-processor-graphics-windows.html)\r\n> [Intel HD 6th Gen](https://www.intel.com/content/www/us/en/download/762755/intel-6th-10th-gen-processor-graphics-windows.html)\r\n>\r\n> Do not use your operating system or driver suite to check for driver updates, sometimes these updates are not distributed by vendors. Always check Intel's website for the latest drivers.",
+        "assets": [
+          {
+            "name": "MarioKart64Recompiled-Flatpak-X64-Release.zip",
+            "url": "https://github.com/sonicdcer/MarioKart64Recomp/releases/download/1.0.0/MarioKart64Recompiled-Flatpak-X64-Release.zip",
+            "size": 9847912
+          },
+          {
+            "name": "MarioKart64Recompiled-Linux-ARM64-Release.zip",
+            "url": "https://github.com/sonicdcer/MarioKart64Recomp/releases/download/1.0.0/MarioKart64Recompiled-Linux-ARM64-Release.zip",
+            "size": 13784694
+          },
+          {
+            "name": "MarioKart64Recompiled-Linux-X64-Release.zip",
+            "url": "https://github.com/sonicdcer/MarioKart64Recomp/releases/download/1.0.0/MarioKart64Recompiled-Linux-X64-Release.zip",
+            "size": 13907840
+          },
+          {
+            "name": "MarioKart64Recompiled-macOS-Release.zip",
+            "url": "https://github.com/sonicdcer/MarioKart64Recomp/releases/download/1.0.0/MarioKart64Recompiled-macOS-Release.zip",
+            "size": 22855002
+          },
+          {
+            "name": "MarioKart64Recompiled-Windows-RelWithDebInfo.zip",
+            "url": "https://github.com/sonicdcer/MarioKart64Recomp/releases/download/1.0.0/MarioKart64Recompiled-Windows-RelWithDebInfo.zip",
+            "size": 24396906
+          }
+        ]
+      },
+      {
         "tag": "v0.9.2",
         "name": "MarioKart 64: Recompiled 0.9.2",
         "date": "2026-02-13T17:30:04Z",
@@ -28570,6 +28574,105 @@
     ],
     "themuffinator/openpr06": [
       {
+        "tag": "v0.16.1",
+        "name": "openPR06 0.16.1",
+        "date": "2026-12-24T00:04:25Z",
+        "page": "https://github.com/DarkMatter-Productions/openPR06/releases/tag/v0.16.1",
+        "notes": "**If you play MultiPrey or run a server, update before your next match.** Server overrides no longer replace your saved preferences, and the game won't reuse your join password on another server. You can also browse matches by arena and vote on where to play next.\n\n**Playing the campaign?** Finish your current chapter before you upgrade. Version 0.16.1 can't load saves from 0.16.0. Keep your old installation and saves until you're ready to switch.\n\n## MultiPrey\n\n- The server browser opens in **Tiled** view, with a picture of each arena. Choose **Compound** for wide banners or **Table** to fit more servers on screen. Hover over a game type icon to see its name.\n- Hosts can set up a map rotation and let players pick the next arena at the end of a match. A slow map change no longer causes the server to skip ahead in the rotation.\n- Use the **Minimum Players** slider to have bots fill empty spots and make room as people join. Only people get a vote.\n- Chat, the scoreboard and spectator notices are easier to read. Opening the multiplayer menu softens the action behind it and hides the chat overlay.\n- Empty dedicated servers pause the match simulation while they wait for players. They still answer server browser queries. Servers with active bots keep running.\n\n## Security and stability\n\n- Server changes to your player settings stay out of your configuration file. The game also checks map votes and rejects malformed multiplayer updates.\n- A join password works for one connection and its retries. Expect a fresh prompt when you reconnect to a protected server.\n- The game checks player and weapon data as it arrives. Servers now finish handling a player's action before dropping them if the network queue fills up.\n- Unverified add-on packs can no longer supply scripts for `exec` or run console commands through a menu's `consolecmd` action. You can still use your own configuration files outside those packs.\n- Starting a mod directly now loads your usual settings. A broken mod menu no longer crashes the game on reload.\n\n## Sound and video\n\n- Repeated shots sound less alike, including the Leech Gun's plasma fire. Set `s_weaponSoundVariants 0` to use the original samples alone.\n- Windows uses the system OpenGL loader. The old `r_glDriver` setting has been retired.\n- If you record video with FFmpeg, put it beside the game or on your system's `PATH`. To use a specific copy, supply its full local path at launch with `+set com_videoFFmpeg`. The game ignores paths saved in configuration files.\n\n## Installing the update\n\nInstall the complete package in its own folder and use the same version on clients and servers. Leave your copy of **PREY (2006)** where it is. openPR06 needs the original game data and doesn't include it.\n\nWindows and Linux downloads are available for x64 and ARM64. Linux ARM64 and the two Apple silicon builds are previews. On Apple silicon, choose OpenGL or the Metal bridge.\n\n[Getting started](https://github.com/DarkMatter-Productions/openPR06/blob/v0.16.1/docs/user/getting-started.md) · [Report a problem](https://github.com/DarkMatter-Productions/openPR06/issues) · [Changes since 0.16.0](https://github.com/DarkMatter-Productions/openPR06/compare/v0.16.0...v0.16.1)",
+        "assets": [
+          {
+            "name": "openpr06-0.16.1-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-linux-arm64-preview-debugsymbols.tar.xz",
+            "size": 145000188
+          },
+          {
+            "name": "openpr06-0.16.1-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-linux-arm64-preview.tar.xz",
+            "size": 335135364
+          },
+          {
+            "name": "openpr06-0.16.1-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-linux-x64-debugsymbols.tar.xz",
+            "size": 149534064
+          },
+          {
+            "name": "openpr06-0.16.1-linux-x64.tar.xz",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-linux-x64.tar.xz",
+            "size": 337141816
+          },
+          {
+            "name": "openpr06-0.16.1-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "size": 89042600
+          },
+          {
+            "name": "openpr06-0.16.1-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-macos-arm64-metal-unsigned.tar.gz",
+            "size": 357816345
+          },
+          {
+            "name": "openpr06-0.16.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "size": 89023684
+          },
+          {
+            "name": "openpr06-0.16.1-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-macos-arm64-opengl-unsigned.tar.gz",
+            "size": 357816881
+          },
+          {
+            "name": "openpr06-0.16.1-preview-aarch64.AppImage",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-preview-aarch64.AppImage",
+            "size": 349088264
+          },
+          {
+            "name": "openpr06-0.16.1-preview-aarch64.AppImage.zsync",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-preview-aarch64.AppImage.zsync",
+            "size": 596841
+          },
+          {
+            "name": "openpr06-0.16.1-windows-arm64-setup.exe",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-arm64-setup.exe",
+            "size": 339824522
+          },
+          {
+            "name": "openpr06-0.16.1-windows-arm64-symbols.zip",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-arm64-symbols.zip",
+            "size": 119588656
+          },
+          {
+            "name": "openpr06-0.16.1-windows-arm64.zip",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-arm64.zip",
+            "size": 355337319
+          },
+          {
+            "name": "openpr06-0.16.1-windows-x64-setup.exe",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-x64-setup.exe",
+            "size": 341696939
+          },
+          {
+            "name": "openpr06-0.16.1-windows-x64-symbols.zip",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-x64-symbols.zip",
+            "size": 127156576
+          },
+          {
+            "name": "openpr06-0.16.1-windows-x64.zip",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-windows-x64.zip",
+            "size": 357740335
+          },
+          {
+            "name": "openpr06-0.16.1-x86_64.AppImage",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-x86_64.AppImage",
+            "size": 350128632
+          },
+          {
+            "name": "openpr06-0.16.1-x86_64.AppImage.zsync",
+            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/v0.16.1/openpr06-0.16.1-x86_64.AppImage.zsync",
+            "size": 598601
+          }
+        ]
+      },
+      {
         "tag": "v0.16.0",
         "name": "openPR06 0.16.0: Talon Edition",
         "date": "2026-12-15T19:55:02Z",
@@ -28836,30 +28939,6 @@
             "name": "openprey-0.0.1-nightly.20260424.79.1-5f2a030b-windows.zip",
             "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/nightly-0.0.1-nightly.20260424.79.1-5f2a030b/openprey-0.0.1-nightly.20260424.79.1-5f2a030b-windows.zip",
             "size": 40035652
-          }
-        ]
-      },
-      {
-        "tag": "nightly-0.0.1-nightly.20260423.78.1-5f2a030b",
-        "name": "OpenPrey Nightly 0.0.1-nightly.20260423.78.1-5f2a030b",
-        "date": "2026-04-23T07:26:24Z",
-        "page": "https://github.com/DarkMatter-Productions/openPR06/releases/tag/nightly-0.0.1-nightly.20260423.78.1-5f2a030b",
-        "notes": "## OpenPrey Nightly 0.0.1-nightly.20260423.78.1-5f2a030b\n\n| Field | Value |\n| --- | --- |\n| Version | `0.0.1-nightly.20260423.78.1+5f2a030b` |\n| Commit | [`5f2a030b`](https://github.com/themuffinator/OpenPREY/commit/5f2a030be8ad2504ec8714649ec57913338cc443) |\n| Generated | `2026-04-23 07:26 UTC` |\n| Workflow | [24822352078](https://github.com/themuffinator/OpenPREY/actions/runs/24822352078) |\n| Since | [`nightly-0.0.1-nightly.20260331.55.1-5f2a030b`](https://github.com/themuffinator/OpenPREY/releases/tag/nightly-0.0.1-nightly.20260331.55.1-5f2a030b) ([compare](https://github.com/themuffinator/OpenPREY/compare/nightly-0.0.1-nightly.20260331.55.1-5f2a030b...5f2a030be8ad2504ec8714649ec57913338cc443)) |\n\n### Highlights\n\n- Standardize 'PREY' formatting in README\n- `openprey` to `basepy` rename for base game\n- rename base game folder from openprey to basepy\n- Initial plan\n- Restructure OpenPrey docs to match OpenQ4 style: new BUILDING.md, TECHNICAL.md, rewrite README.md\n- Use static MSVC CRT policy for Windows builds\n\n### Change Log\n\n- Standardize 'PREY' formatting in README ([`5f2a030`](https://github.com/themuffinator/OpenPREY/commit/5f2a030be8ad2504ec8714649ec57913338cc443), 2026-03-30)\n- `openprey` to `basepy` rename for base game ([`968ac51`](https://github.com/themuffinator/OpenPREY/commit/968ac51b9f4dd4977f00626c61eede62862a3acb), 2026-03-30)\n- rename base game folder from openprey to basepy ([`c0aa046`](https://github.com/themuffinator/OpenPREY/commit/c0aa046aaf35b41f6d9382907c804d80f5e8b10b), 2026-03-30)\n- Initial plan ([`ecbf175`](https://github.com/themuffinator/OpenPREY/commit/ecbf175163eea4145ae73f06d586aefabf2f2ca6), 2026-03-30)\n- Restructure OpenPrey docs to match OpenQ4 style: new BUILDING.md, TECHNICAL.md, rewrite README.md ([`81d9c57`](https://github.com/themuffinator/OpenPREY/commit/81d9c575ca05b833b0edeab8a0a95b315fc23c7f), 2026-03-30)\n- Initial plan ([`73d922d`](https://github.com/themuffinator/OpenPREY/commit/73d922d0ff971fd034d82a8289b79335db4c20ea), 2026-03-30)\n- Use static MSVC CRT policy for Windows builds ([`2a3fd05`](https://github.com/themuffinator/OpenPREY/commit/2a3fd05318ee1f3d42668c8a16b3e8ccc72602af), 2026-03-30)\n- Add Sys_IsGameWindowFocused() for macOS to fix linker error ([`983079e`](https://github.com/themuffinator/OpenPREY/commit/983079ed28697a4d674014c342e1a048505ee687), 2026-03-30)\n- Initial plan ([`774b44c`](https://github.com/themuffinator/OpenPREY/commit/774b44c9fa6d3d7bb89fb45b7474077539cf739a), 2026-03-30)\n- Add map & native-fullscreen docs; engine fixes ([`d3bab3d`](https://github.com/themuffinator/OpenPREY/commit/d3bab3d643d351f683813a1c2b99be970e3c3ad7), 2026-03-09)\n- Add SSAO postprocess, shaders and UI ([`98e3a30`](https://github.com/themuffinator/OpenPREY/commit/98e3a3035979e1f02d5106de606717417615ffbd), 2026-03-08)\n- Add CRT option to graphics options ([`5f73fbe`](https://github.com/themuffinator/OpenPREY/commit/5f73fbe800aa985a2eac281376e57a4559efa8ef), 2026-03-08)\n- Add CRT post-process effect and integration ([`07857b2`](https://github.com/themuffinator/OpenPREY/commit/07857b2148a7645da1a73d5ee1393bb52616afed), 2026-03-08)\n- Support focus-based audio muting ([`b4ad72b`](https://github.com/themuffinator/OpenPREY/commit/b4ad72b6741cac7067bad6c05ee351e0b64cb92b), 2026-03-08)\n- Add advanced HDR tonemapping & color controls ([`823c6c8`](https://github.com/themuffinator/OpenPREY/commit/823c6c8e60c9dd35240858a0852907572449c2c0), 2026-03-08)\n- Skip bloom on fullscreen GUI/menu views ([`884e8a0`](https://github.com/themuffinator/OpenPREY/commit/884e8a05e40e7561086f6f89dbaf031fe420bec2), 2026-03-08)\n- Add aspect-correct GUI background expansion ([`332e516`](https://github.com/themuffinator/OpenPREY/commit/332e5166dcb1ff6c7fc3d284d6e7f184d3a1a1eb), 2026-03-08)\n- Guard clipboard stubs and Sys_Error for macOS ([`0b2e6f1`](https://github.com/themuffinator/OpenPREY/commit/0b2e6f186ab714d66853d58e7f66fa26f48ce3fd), 2026-03-08)\n- Rename OpenQ4 to OpenPrey and fix includes ([`a7ad659`](https:...",
-        "assets": [
-          {
-            "name": "openprey-0.0.1-nightly.20260423.78.1-5f2a030b-linux.tar.xz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/nightly-0.0.1-nightly.20260423.78.1-5f2a030b/openprey-0.0.1-nightly.20260423.78.1-5f2a030b-linux.tar.xz",
-            "size": 29844580
-          },
-          {
-            "name": "openprey-0.0.1-nightly.20260423.78.1-5f2a030b-macos.tar.gz",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/nightly-0.0.1-nightly.20260423.78.1-5f2a030b/openprey-0.0.1-nightly.20260423.78.1-5f2a030b-macos.tar.gz",
-            "size": 38795284
-          },
-          {
-            "name": "openprey-0.0.1-nightly.20260423.78.1-5f2a030b-windows.zip",
-            "url": "https://github.com/DarkMatter-Productions/openPR06/releases/download/nightly-0.0.1-nightly.20260423.78.1-5f2a030b/openprey-0.0.1-nightly.20260423.78.1-5f2a030b-windows.zip",
-            "size": 40035661
           }
         ]
       }
@@ -32241,6 +32320,60 @@
     ],
     "wszqkzqk/pvz-portable": [
       {
+        "tag": "0.3.3",
+        "name": "0.3.3",
+        "date": "2026-12-24T02:00:28Z",
+        "page": "https://github.com/wszqkzqk/PvZ-Portable/releases/tag/0.3.3",
+        "notes": "## What's Changed\n* Feat: rework LOW_MEMORY resource lifecycle and reduce memory footprint by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/562\n* Refactor: remove dead VSync-updates and unused demo commands by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/568\n* Feat: support adjustable and uncapped demo playback speed by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/566\n* Refactor: use the Windows CRT LCG for particle shake by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/567\n* Feat: support demo recording and playback on Web by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/570\n* Feat: add demo replay transport controls and own the window title by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/571\n* Fix: remove unused font alpha-correction field and redundant map copy by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/561\n* Refactor: make remaining private member fields public per framework style by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/577\n* Fix: restore pool wave phase to 2 * PI by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/579\n* Refactor: rework GL backend with indexed multi-texture batching in GLRenderer by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/576\n* Refactor: evaluate FilterEffect in the fragment shader by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/580\n* Feat: make the Web build an offline-capable PWA without CDN dependencies by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/574\n\n\n**Full Changelog**: https://github.com/wszqkzqk/PvZ-Portable/compare/0.3.2...0.3.3",
+        "assets": [
+          {
+            "name": "pvz-portable-android-arm64-v8a.apk",
+            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.3/pvz-portable-android-arm64-v8a.apk",
+            "size": 14156428
+          },
+          {
+            "name": "pvz-portable-archlinux-x86_64",
+            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.3/pvz-portable-archlinux-x86_64",
+            "size": 3290328
+          },
+          {
+            "name": "pvz-portable-ios-arm64.ipa",
+            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.3/pvz-portable-ios-arm64.ipa",
+            "size": 4333791
+          },
+          {
+            "name": "pvz-portable-linux-static-x86_64",
+            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.3/pvz-portable-linux-static-x86_64",
+            "size": 11149000
+          },
+          {
+            "name": "pvz-portable-macos-aarch64.zip",
+            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.3/pvz-portable-macos-aarch64.zip",
+            "size": 4945818
+          },
+          {
+            "name": "pvz-portable-wasm.zip",
+            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.3/pvz-portable-wasm.zip",
+            "size": 2820356
+          },
+          {
+            "name": "pvz-portable-windows-msvc-x64-static.exe",
+            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.3/pvz-portable-windows-msvc-x64-static.exe",
+            "size": 9019904
+          },
+          {
+            "name": "pvz-portable-windows-msvc-x86-static.exe",
+            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.3/pvz-portable-windows-msvc-x86-static.exe",
+            "size": 7614976
+          },
+          {
+            "name": "pvz-portable-windows-ucrt64-static.exe",
+            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.3/pvz-portable-windows-ucrt64-static.exe",
+            "size": 14633984
+          }
+        ]
+      },
+      {
         "tag": "0.3.2",
         "name": "0.3.2",
         "date": "2026-12-10T10:31:01Z",
@@ -32507,60 +32640,6 @@
             "name": "pvz-portable-windows-ucrt64-static.exe",
             "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.2.6/pvz-portable-windows-ucrt64-static.exe",
             "size": 12528640
-          }
-        ]
-      },
-      {
-        "tag": "0.2.5",
-        "name": "0.2.5",
-        "date": "2026-10-10T06:25:37Z",
-        "page": "https://github.com/wszqkzqk/PvZ-Portable/releases/tag/0.2.5",
-        "notes": "## What's Changed\n* Refactor: type mRenderData and make Challenge level tables constexpr by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/484\n* Fix: use PottedPlantGlow for standard pots in ZenGarden::AddHappyEffect by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/486\n* Feat: allow moving the Android app to external or adoptable storage by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/488\n* Feat: add optional custom properties overrides by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/493\n* Fix: use Tall-nuts in Another Chain Reaction by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/496\n* Refactor: batch triangles with mixed blend modes by @wszqkzqk in https://github.com/wszqkzqk/PvZ-Portable/pull/497\n\n\n**Full Changelog**: https://github.com/wszqkzqk/PvZ-Portable/compare/0.2.4...0.2.5",
-        "assets": [
-          {
-            "name": "pvz-portable-android-arm64-v8a.apk",
-            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.2.5/pvz-portable-android-arm64-v8a.apk",
-            "size": 12963074
-          },
-          {
-            "name": "pvz-portable-archlinux-x86_64",
-            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.2.5/pvz-portable-archlinux-x86_64",
-            "size": 4479296
-          },
-          {
-            "name": "pvz-portable-ios-arm64.ipa",
-            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.2.5/pvz-portable-ios-arm64.ipa",
-            "size": 4326134
-          },
-          {
-            "name": "pvz-portable-linux-static-x86_64",
-            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.2.5/pvz-portable-linux-static-x86_64",
-            "size": 12082976
-          },
-          {
-            "name": "pvz-portable-macos-aarch64.zip",
-            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.2.5/pvz-portable-macos-aarch64.zip",
-            "size": 3691141
-          },
-          {
-            "name": "pvz-portable-wasm.zip",
-            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.2.5/pvz-portable-wasm.zip",
-            "size": 2294222
-          },
-          {
-            "name": "pvz-portable-windows-msvc-x64-static.exe",
-            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.2.5/pvz-portable-windows-msvc-x64-static.exe",
-            "size": 7988224
-          },
-          {
-            "name": "pvz-portable-windows-msvc-x86-static.exe",
-            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.2.5/pvz-portable-windows-msvc-x86-static.exe",
-            "size": 6991360
-          },
-          {
-            "name": "pvz-portable-windows-ucrt64-static.exe",
-            "url": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.2.5/pvz-portable-windows-ucrt64-static.exe",
-            "size": 12523008
           }
         ]
       }
