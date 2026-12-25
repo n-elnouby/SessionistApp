@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:58:05Z",
+  "updatedAt": "2026-12-25T13:44:59Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -812,6 +812,104 @@
     ],
     "artemnikonov/hpengine": [
       {
+        "tag": "v1.5.1",
+        "name": "HPEngine 1.5.1",
+        "date": "2026-12-25T12:51:47Z",
+        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.5.1",
+        "notes": "# HPEngine 1.5.1\n\nA quick fix for a freeze in Philosopher's Stone.\n\n- Philosopher's Stone: picking up a chocolate frog or fire seeds, or killing a pixie, could freeze the game, from a moment to many seconds (#34). The original's pickup script asks for a move of millions of units on its last step when the logic runs at an even 60 steps a second; the collision check now takes the same time whatever the length of the move. Found and fixed by Jeroen Evens (#33).\n\nEverything else is as in 1.5.0. Known: moving the data folder to a FAT/exFAT USB stick from a Mac may not finish; nothing is lost when that happens, and the fix comes in the next update.\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
+        "assets": [
+          {
+            "name": "HPEngine-Launcher-macOS.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-Launcher-macOS.zip",
+            "size": 128514415
+          },
+          {
+            "name": "HPEngine-Launcher-macOS.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-Launcher-macOS.zip.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-linux-x64.tar.gz",
+            "size": 114147320
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-linux-x64.tar.gz.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-osx-arm64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-osx-arm64.tar.gz",
+            "size": 53632079
+          },
+          {
+            "name": "HPEngine-osx-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-osx-x64.tar.gz",
+            "size": 58243325
+          },
+          {
+            "name": "HPEngine-win-x64.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-win-x64.zip",
+            "size": 117108281
+          },
+          {
+            "name": "HPEngine-win-x64.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-win-x64.zip.sig",
+            "size": 88
+          }
+        ]
+      },
+      {
+        "tag": "v1.5.0",
+        "name": "HPEngine 1.5.0",
+        "date": "2026-12-25T10:17:15Z",
+        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.5.0",
+        "notes": "# HPEngine 1.5.0\n\nA new place for your data, and smoother play in all three games.\n\nNew:\n\n- Launcher: you can choose the folder that holds the installed games, saves and settings (Settings → Data Folder), for example on another drive. The launcher moves what is there, checks the copy and only then removes the old one.\n- Launcher: portable mode — everything is kept in a folder next to the launcher, so the whole thing can live on a USB drive.\n\nSmoother play:\n\n- All three games: the picture is always built between two logic steps, on 60 Hz displays too, so a late logic step no longer holds a frame back. On a 60 Hz display the picture answers the controls about 20 ms later than before; `SmoothMotion=False` under `[HPEngine]` in the game's settings file gives the old behaviour (see settings.md).\n- All three games: much less is created for the first time while playing (textures, sounds, shader states, compiled code): a level prepares what it can need while it loads. Levels take a little longer to load and the games use more memory.\n- Prisoner of Azkaban on the Steam Deck: no more stalls in the middle of play (about one a minute before), no wait at the start of a cutscene, and a character's line heard for the first time no longer waits for a drive that had gone idle.\n- Philosopher's Stone and Chamber of Secrets: fewer and shorter pauses of the memory collector.\n\nFixed:\n\n- Philosopher's Stone and Chamber of Secrets, displays faster than 60 Hz: turning the camera next to a wall or a pillar could show a wall from behind for a single frame.\n- Prisoner of Azkaban: a save made in the Hogwarts grounds could stop loading (\"runaway loop\") after a student that the game itself removes (#27). Such saves load again.\n- Prisoner of Azkaban: memory kept growing through a long session because levels that had been left stayed in memory (5.4 GB after 33 levels, now 2.6 GB).\n- Philosopher's Stone: movement bound to the d-pad of a gamepad (#24).\n- Windows: the game did not start from a folder whose path is longer than 260 characters.\n\nKnown: moving the data folder to a FAT/exFAT USB stick from a Mac may not finish. Nothing is lost when that happens — the old folder stays in use — and the fix comes in the next update.\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
+        "assets": [
+          {
+            "name": "HPEngine-Launcher-macOS.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-Launcher-macOS.zip",
+            "size": 128509310
+          },
+          {
+            "name": "HPEngine-Launcher-macOS.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-Launcher-macOS.zip.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-linux-x64.tar.gz",
+            "size": 114147141
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-linux-x64.tar.gz.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-osx-arm64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-osx-arm64.tar.gz",
+            "size": 53629415
+          },
+          {
+            "name": "HPEngine-osx-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-osx-x64.tar.gz",
+            "size": 58243566
+          },
+          {
+            "name": "HPEngine-win-x64.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-win-x64.zip",
+            "size": 117109043
+          },
+          {
+            "name": "HPEngine-win-x64.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-win-x64.zip.sig",
+            "size": 88
+          }
+        ]
+      },
+      {
         "tag": "v1.4.5",
         "name": "HPEngine 1.4.5",
         "date": "2026-12-22T19:38:20Z",
@@ -1003,104 +1101,6 @@
           {
             "name": "HPEngine-win-x64.zip.sig",
             "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-win-x64.zip.sig",
-            "size": 88
-          }
-        ]
-      },
-      {
-        "tag": "v1.4.0",
-        "name": "HPEngine 1.4.0",
-        "date": "2026-12-19T15:02:05Z",
-        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.4.0",
-        "notes": "# HPEngine 1.4.0\n\n**A new launcher, and all three games run noticeably faster.**\n\n- New launcher on macOS, Windows and Linux: a tab per game with framed pictures from the game, a Settings page, an interface in eight languages (English, Russian, German, Spanish, French, Italian, Polish, Portuguese), and the Language row on every game's tab (multi-language discs of Chamber of Secrets and Prisoner of Azkaban keep all their languages).\n- Faster: measured on the Steam Deck against 1.3.2, the game logic per tick is 18 to 20 % cheaper in Chamber of Secrets, 11 % in Philosopher's Stone and 14 to 25 % in Prisoner of Azkaban. The games play exactly as before.\n- Smoother: Philosopher's Stone and Chamber of Secrets hold exactly 60 ticks per second; Prisoner of Azkaban paces its frames more evenly with smooth motion; memory clean-up stutters are rarer.\n- Chamber of Secrets: the HUD follows Interface Size and fits wide screens.\n- Fixed: zone fog no longer disappears after dying or returning to a level; moving objects in fog are fogged as in the original; Chamber of Secrets keeps each level's secrets, beans and cards across save moves and reinstalls.\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
-        "assets": [
-          {
-            "name": "HPEngine-Launcher-macOS.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-Launcher-macOS.zip",
-            "size": 119652668
-          },
-          {
-            "name": "HPEngine-Launcher-macOS.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-Launcher-macOS.zip.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-linux-x64.tar.gz",
-            "size": 109512535
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-linux-x64.tar.gz.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-osx-arm64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-osx-arm64.tar.gz",
-            "size": 49580956
-          },
-          {
-            "name": "HPEngine-osx-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-osx-x64.tar.gz",
-            "size": 53658787
-          },
-          {
-            "name": "HPEngine-win-x64.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-win-x64.zip",
-            "size": 112682042
-          },
-          {
-            "name": "HPEngine-win-x64.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.0/HPEngine-win-x64.zip.sig",
-            "size": 88
-          }
-        ]
-      },
-      {
-        "tag": "v1.3.2",
-        "name": "HPEngine 1.3.2",
-        "date": "2026-12-17T18:44:00Z",
-        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.3.2",
-        "notes": "# HPEngine 1.3.2\n\n**All three games run lighter.**\n\n- All three games: the game's own work per logic tick is cheaper (measured on the Steam Deck: Prisoner of Azkaban about 15 % in the hubs, Chamber of Secrets and Philosopher's Stone about 5 to 10 %).\n- Prisoner of Azkaban: with smooth motion on, the game logic no longer drops to half rate when drawing is slow (#21).\n- Prisoner of Azkaban: character shadows cost less to draw and empty render passes are skipped (a small GPU saving).\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
-        "assets": [
-          {
-            "name": "HPEngine-Launcher-macOS.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-Launcher-macOS.zip",
-            "size": 108596767
-          },
-          {
-            "name": "HPEngine-Launcher-macOS.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-Launcher-macOS.zip.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-linux-x64.tar.gz",
-            "size": 99959248
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-linux-x64.tar.gz.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-osx-arm64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-osx-arm64.tar.gz",
-            "size": 45202210
-          },
-          {
-            "name": "HPEngine-osx-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-osx-x64.tar.gz",
-            "size": 48469428
-          },
-          {
-            "name": "HPEngine-win-x64.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-win-x64.zip",
-            "size": 100767617
-          },
-          {
-            "name": "HPEngine-win-x64.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.3.2/HPEngine-win-x64.zip.sig",
             "size": 88
           }
         ]
@@ -4362,105 +4362,105 @@
       },
       {
         "tag": "nightly",
-        "name": "Chupathingy 0.9.3-nightly.202612191821",
-        "date": "2026-12-19T19:01:11Z",
+        "name": "Chupathingy 0.9.3a-nightly.202612250619",
+        "date": "2026-12-25T06:57:36Z",
         "page": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/nightly",
-        "notes": "ChupathingyCE 0.9.3-nightly.202612191821: a nightly build of main (7f159867952862017b227aea2581a8fb7e9f8f3a), for testing. It updates itself from the nightly channel (Settings, Updates); releases are the stable builds.\n\nupdates.json lists every file with its SHA-256, and updates.json.sig signs it; SHA256SUMS lists the same, unsigned.\n\nChupathingy is free software under the GNU GPL, version 3 or later, and comes with no warranty. The source of this build: https://github.com/ChupathingyCE/chupathingyce/tree/7f159867952862017b227aea2581a8fb7e9f8f3a",
+        "notes": "ChupathingyCE 0.9.3a-nightly.202612250619: a nightly build of main (0b53ca82180a897d584881acdf241f2add0f3d03), for testing. It updates itself from the nightly channel (Settings, Updates); releases are the stable builds.\n\nupdates.json lists every file with its SHA-256, and updates.json.sig signs it; SHA256SUMS lists the same, unsigned.\n\nChupathingy is free software under the GNU GPL, version 3 or later, and comes with no warranty. The source of this build: https://github.com/ChupathingyCE/chupathingyce/tree/0b53ca82180a897d584881acdf241f2add0f3d03",
         "assets": [
           {
             "name": "chupathingyce-android64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-android64-debug.zip",
-            "size": 48557241
+            "size": 68524155
           },
           {
             "name": "chupathingyce-android64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-android64-release.zip",
-            "size": 47008584
+            "size": 66770698
           },
           {
             "name": "chupathingyce-freebsd64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-freebsd64-debug.zip",
-            "size": 107087191
+            "size": 108427873
           },
           {
             "name": "chupathingyce-freebsd64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-freebsd64-release.zip",
-            "size": 109757887
+            "size": 110976577
           },
           {
             "name": "chupathingyce-linux-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux-debug.zip",
-            "size": 81554075
+            "size": 82629785
           },
           {
             "name": "chupathingyce-linux-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux-release.zip",
-            "size": 86801315
+            "size": 87784761
           },
           {
             "name": "chupathingyce-linux64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-debug.zip",
-            "size": 96417024
+            "size": 120957538
           },
           {
             "name": "chupathingyce-linux64-release.AppImage",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-release.AppImage",
-            "size": 43977208
+            "size": 55446008
           },
           {
             "name": "chupathingyce-linux64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-release.zip",
-            "size": 95073416
+            "size": 121138546
           },
           {
             "name": "chupathingyce-macos-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-macos-debug.zip",
-            "size": 49393582
+            "size": 57762565
           },
           {
             "name": "chupathingyce-macos-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-macos-release.zip",
-            "size": 49320467
+            "size": 57390628
           },
           {
             "name": "chupathingyce-server-linux-arm64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-arm64.zip",
-            "size": 24814341
+            "size": 25162231
           },
           {
             "name": "chupathingyce-server-linux-x64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-x64.zip",
-            "size": 25074485
+            "size": 25441295
           },
           {
             "name": "chupathingyce-server-linux-x86.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-x86.zip",
-            "size": 24864065
+            "size": 25228839
           },
           {
             "name": "chupathingyce-server-windows-x64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-windows-x64.zip",
-            "size": 24470631
+            "size": 24812605
           },
           {
             "name": "chupathingyce-windows-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows-debug.zip",
-            "size": 36030043
+            "size": 36461085
           },
           {
             "name": "chupathingyce-windows-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows-release.zip",
-            "size": 37787227
+            "size": 38027805
           },
           {
             "name": "chupathingyce-windows64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows64-debug.zip",
-            "size": 45167554
+            "size": 53962628
           },
           {
             "name": "chupathingyce-windows64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows64-release.zip",
-            "size": 45126594
+            "size": 54387588
           },
           {
             "name": "SHA256SUMS",
@@ -4470,7 +4470,7 @@
           {
             "name": "updates.json",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/updates.json",
-            "size": 5223
+            "size": 5226
           },
           {
             "name": "updates.json.sig",
@@ -8030,6 +8030,70 @@
     ],
     "fizl0/openmx": [
       {
+        "tag": "v0.34.0",
+        "name": "openMX 0.34.0",
+        "date": "2026-12-25T07:22:33Z",
+        "page": "https://github.com/FIZL0/openmx/releases/tag/v0.34.0",
+        "notes": "openMX is *MX Unleashed* (PS2, 2004) rewritten from scratch: the original's physics, tricks and timing, proved\ntick for tick, on today's screens at any resolution, with split screen, online play and mods.\n\n## Download\n\n| Platform | File | How to play |\n|---|---|---|\n| **Windows** 10/11 | [`openmx-windows-x86_64.zip`](https://github.com/FIZL0/openmx/releases/download/v0.34.0/openmx-windows-x86_64.zip) | Unzip, then drop your ISO on `openmx.exe` once; start `openmx.exe` after |\n| **Mac** (Apple Silicon: M1 and later, macOS 11+) | [`openmx-macos-arm64.dmg`](https://github.com/FIZL0/openmx/releases/download/v0.34.0/openmx-macos-arm64.dmg) | Open it and drag openMX onto Applications. It isn't notarized, so the first time: right-click it → Open; on macOS 15 and later, open it once, then System Settings → Privacy & Security → Open Anyway. It asks for your ISO on first start; the game's update notice opens the release page |\n| **Linux** / **Steam Deck** | [`openmx-linux-x86_64.tar.gz`](https://github.com/FIZL0/openmx/releases/download/v0.34.0/openmx-linux-x86_64.tar.gz) | Unpack, run `./openmx your.iso` (or drop the ISO on it) once; `./openmx` after. For Steam (with artwork): run `add-to-steam.sh` |\n| **iPhone** / **iPad** (iOS 15+) | [add the source in one tap](https://openmx.dev/ios.html) | Easiest: add the source in one tap (Feather, AltStore, SideStore), or add `https://fizl0.github.io/apps/source.json` under Sources by hand; install openMX from it and updates arrive there. Then put your ISO in Files → On My iPhone → openMX. Touch controls or a controller. Signing it yourself instead: [`openmx-ios.ipa`](https://github.com/FIZL0/openmx/releases/download/v0.34.0/openmx-ios.ipa) (unsigned; Sideloadly, AltStore…) |\n| **Android** 8+ | [`openmx-android.apk`](https://github.com/FIZL0/openmx/releases/download/v0.34.0/openmx-android.apk) | Install it (allow unknown apps), then pick your ISO on first start. Touch controls or a controller; the game offers its updates |\n| **Browser** | [openmx.dev](https://openmx.dev/) | Nothing to install |\n\nEvery download above runs the **native sim**: the original's physics on your machine's plain floats, faster\nthan the PS2's arithmetic and not bit-for-bit with it;\nonline, it meets every other native build of 0.34.0. (The exact, PS2-arithmetic build is `tools/build.sh --exact-sim`.)\n\n## What you need\n\nYour own disc image of *MX Unleashed* (USA, SLUS-20767). **No game data is included**, and the game reads\nyour ISO on your own machine: nothing is uploaded.\n\n## New in 0.34.0\n\n- Races on a slow PC no longer drop to about 2 fps. Races with AI riders need much less processor time, and the picture keeps moving when the PC can't keep up; the race runs slower instead.\n- Online races on a slow PC keep drawing too, and that PC catches up with the others again after a slow stretch.\n- On a PC with no working graphics card or driver, Auto graphics starts on the cheapest settings, and a notice tells you that the game is running without your graphics card.\n- Windows: the arrow keys work in the menus and in the game, as do Home, End, Page Up, Page Down, Insert, Delete, right Ctrl, right Alt and the numpad's Enter and /.\n- Windows: the game window has the keyboard right after you pick your disc on the first start.\n- Windows: the game now writes a log, `openmx-log.txt`, in `%APPDATA%\\openmx`. Send it along when you report a problem.\n- The log shows your home folder as `~` or `%APPDATA%`, so your user name stays out of those paths.\n\n## Verify the download\n\n`SHA256SUMS` is signed with the project's [minisign](https://jedisct1.github.io/minisign/) key:\n\n```\nminisign -Vm SHA256SUMS -x SHA256SUMS.sig -P RWR5k+YX2ExPu+K20wH/sYFDvspA24up2ppnqRox43r5olE12STps2Xe && sha256sum -c --ignore-missing SHA256SUMS\n```",
+        "assets": [
+          {
+            "name": "altstore-source.json",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.34.0/altstore-source.json",
+            "size": 54717
+          },
+          {
+            "name": "openmx-android.apk",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.34.0/openmx-android.apk",
+            "size": 37313004
+          },
+          {
+            "name": "openmx-ios.ipa",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.34.0/openmx-ios.ipa",
+            "size": 14785062
+          },
+          {
+            "name": "openmx-linux-x86_64",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.34.0/openmx-linux-x86_64",
+            "size": 47119240
+          },
+          {
+            "name": "openmx-linux-x86_64.tar.gz",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.34.0/openmx-linux-x86_64.tar.gz",
+            "size": 21286514
+          },
+          {
+            "name": "openmx-macos-arm64.dmg",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.34.0/openmx-macos-arm64.dmg",
+            "size": 15905578
+          },
+          {
+            "name": "openmx-windows-x86_64.exe",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.34.0/openmx-windows-x86_64.exe",
+            "size": 50765312
+          },
+          {
+            "name": "openmx-windows-x86_64.zip",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.34.0/openmx-windows-x86_64.zip",
+            "size": 21291893
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.34.0/SHA256SUMS",
+            "size": 695
+          },
+          {
+            "name": "SHA256SUMS.sig",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.34.0/SHA256SUMS.sig",
+            "size": 276
+          },
+          {
+            "name": "web.tar.gz",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.34.0/web.tar.gz",
+            "size": 8594057
+          }
+        ]
+      },
+      {
         "tag": "v0.33.0",
         "name": "openMX 0.33.0",
         "date": "2026-12-22T04:18:44Z",
@@ -8346,70 +8410,6 @@
             "name": "web.tar.gz",
             "url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/web.tar.gz",
             "size": 8555162
-          }
-        ]
-      },
-      {
-        "tag": "v0.28.0",
-        "name": "openMX 0.28.0",
-        "date": "2026-12-08T18:26:11Z",
-        "page": "https://github.com/FIZL0/openmx/releases/tag/v0.28.0",
-        "notes": "openMX is *MX Unleashed* (PS2, 2004) rewritten from scratch: the original's physics, tricks and timing, proved\ntick for tick, on today's screens at any resolution, with split screen, online play and mods.\n\n## Download\n\n| Platform | File | How to play |\n|---|---|---|\n| **Windows** 10/11 | [`openmx-windows-x86_64.zip`](https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-windows-x86_64.zip) | Unzip, then drop your ISO on `openmx.exe` once; start `openmx.exe` after |\n| **Mac** (Apple Silicon: M1 and later, macOS 11+) | [`openmx-macos-arm64.dmg`](https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-macos-arm64.dmg) | Open it and drag openMX onto Applications. It isn't notarized, so the first time: right-click it → Open; on macOS 15 and later, open it once, then System Settings → Privacy & Security → Open Anyway. It asks for your ISO on first start; the game's update notice opens the release page |\n| **Linux** / **Steam Deck** | [`openmx-linux-x86_64.tar.gz`](https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-linux-x86_64.tar.gz) | Unpack, run `./openmx your.iso` (or drop the ISO on it) once; `./openmx` after. For Steam (with artwork): run `add-to-steam.sh` |\n| **iPhone** / **iPad** (iOS 15+) | [add the source in one tap](https://openmx.dev/ios.html) | Easiest: add the source in one tap (Feather, AltStore, SideStore), or add `https://fizl0.github.io/apps/source.json` under Sources by hand; install openMX from it and updates arrive there. Then put your ISO in Files → On My iPhone → openMX. Touch controls or a controller. Signing it yourself instead: [`openmx-ios.ipa`](https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-ios.ipa) (unsigned; Sideloadly, AltStore…) |\n| **Android** 8+ | [`openmx-android.apk`](https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-android.apk) | Install it (allow unknown apps), then pick your ISO on first start. Touch controls or a controller; the game offers its updates |\n| **Browser** | [openmx.dev](https://openmx.dev/) | Nothing to install |\n\nEvery download above runs the **native sim**: the original's physics on your machine's plain floats, faster\nthan the PS2's arithmetic and not bit-for-bit with it;\nonline, it meets every other native build of 0.28.0. (The exact, PS2-arithmetic build is `tools/build.sh --exact-sim`.)\n\n## What you need\n\nYour own disc image of *MX Unleashed* (USA, SLUS-20767). **No game data is included**, and the game reads\nyour ISO on your own machine: nothing is uploaded.\n\n## New in 0.28.0\n\n- On the freeride tracks the ground's grass, sand and rock patterns now lie at the same angle as on the PS2. Their angle was read wrong, which left bright and dark patches where the original has none.\n- On the freeride tracks the ground looks closer to the PS2: its textures are blended and rounded as the PS2 draws them, and near the rider the ground now gets the original's fine detail texture.\n- The front tire's dirt spray now comes from the middle of the tire, like the rear's.\n- On iPhone, the game no longer crashes when you lock the phone mid-ride and come back, and a car taken from the pause menu no longer looks sunk into the ground.\n\n## Verify the download\n\n`SHA256SUMS` is signed with the project's [minisign](https://jedisct1.github.io/minisign/) key:\n\n```\nminisign -Vm SHA256SUMS -x SHA256SUMS.sig -P RWR5k+YX2ExPu+K20wH/sYFDvspA24up2ppnqRox43r5olE12STps2Xe && sha256sum -c --ignore-missing SHA256SUMS\n```",
-        "assets": [
-          {
-            "name": "altstore-source.json",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/altstore-source.json",
-            "size": 49717
-          },
-          {
-            "name": "openmx-android.apk",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-android.apk",
-            "size": 37063148
-          },
-          {
-            "name": "openmx-ios.ipa",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-ios.ipa",
-            "size": 14675011
-          },
-          {
-            "name": "openmx-linux-x86_64",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-linux-x86_64",
-            "size": 47207256
-          },
-          {
-            "name": "openmx-linux-x86_64.tar.gz",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-linux-x86_64.tar.gz",
-            "size": 21254341
-          },
-          {
-            "name": "openmx-macos-arm64.dmg",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-macos-arm64.dmg",
-            "size": 15830460
-          },
-          {
-            "name": "openmx-windows-x86_64.exe",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-windows-x86_64.exe",
-            "size": 50505728
-          },
-          {
-            "name": "openmx-windows-x86_64.zip",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-windows-x86_64.zip",
-            "size": 21153088
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/SHA256SUMS",
-            "size": 695
-          },
-          {
-            "name": "SHA256SUMS.sig",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/SHA256SUMS.sig",
-            "size": 276
-          },
-          {
-            "name": "web.tar.gz",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/web.tar.gz",
-            "size": 8553589
           }
         ]
       }
@@ -17564,11 +17564,40 @@
     ],
     "misteralex95/xrecomp": [
       {
+        "tag": "xrecomp-v0.19.12",
+        "name": "XRecomp v0.19.12",
+        "date": "2026-12-25T08:24:35Z",
+        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-v0.19.12",
+        "notes": "# XRecomp 0.19.12\n\nA new interface, a second screen that is part of the game, and Vulkan as a choice for the original Xbox. **Android\nonly from this version on**: there are no more macOS, Linux or Windows downloads.\n\n- **New interface, on by default**: a library in rows with large covers, a page for each game, settings by profile with\n  a before and after picture, and an in-game menu as a band along the bottom. It works with a controller, by touch and\n  with the device held upright, light or dark. The old one is still there: Settings › General › « New interface », No.\n- **The bottom screen, on two-screen devices**: in the launcher it follows what the top screen shows. In a game it has\n  the tools (save, load, sound, speed, menu) and a gallery of panels, up to three at a time, chosen in the settings:\n  - Ambience: the colours of the picture carry on below it, with the time and the battery.\n  - Disc: the game's disc turns; touch it to pause.\n  - Controller: what you press lights up.\n  - Filters: the picture through each filter, one touch to put it on.\n  - Detached parts: circle parts of the picture, up to four, and see them large and live; above they can be blurred or\n    covered.\n  - Touch surface: aim with a finger, and four more buttons you choose for each game.\n  - A panel rests by itself when the game slows down or the device gets hot. With one screen nothing changes.\n- **Three picture filters**: Old film, Neon and Pocket console. Off by default.\n- **Vulkan for the original Xbox, experimental**: Settings › Graphics › Renderer. OpenGL ES stays the default. The\n  Compare tool can play the same scene with both.\n- **Only original Xbox games are shown** for now. Games of other consoles are hidden, not deleted: their files,\n  prepared data and saves stay on the device.\n- **Less work for the processor** in the Xbox's picture: textures, geometry and repeated settings.\n\nYour settings, prepared games and saves are kept: install it over the version you have.\n\n## Known problems\n\n- **The panels of the bottom screen have only been tried in an emulator**, on a small demo, never on a real two-screen\n  device. Their effect on speed and heat is not measured there; Detached parts and Ambience, which copy the game's\n  picture, are the ones to watch.\n- The three new filters were tried in the same emulator, with OpenGL ES and Vulkan.\n- Vulkan is new: a game may draw wrongly or stop with it. Go back to OpenGL ES if so.\n\n## En français\n\nUne nouvelle interface, un second écran qui fait partie du jeu, et Vulkan au choix pour la première Xbox. **Android\nseulement à partir de cette version** : il n'y a plus de téléchargement pour macOS, Linux ou Windows.\n\n- **Nouvelle interface, par défaut** : une bibliothèque en rayons avec de grandes images, une page par jeu, des réglages\n  par profil avec une image avant et après, et un menu en jeu en bande au bas de l'écran. Elle marche à la manette, au\n  doigt et avec l'appareil debout, en clair ou en sombre. L'ancienne est toujours là : Réglages › Général › « Nouvelle\n  interface », Non.\n- **L'écran du bas, sur les appareils à deux écrans** : dans le lanceur, il suit ce que montre l'écran du haut. En jeu,\n  il a les outils (sauver, charger, son, vitesse, menu) et une galerie de panneaux, trois au plus à la fois, à choisir\n  dans les réglages :\n  - Ambiance : les couleurs de l'image se prolongent en bas, avec l'heure et la batterie.\n  - Disque : le disque du jeu tourne ; touchez-le pour faire une pause.\n  - Manette : vos appuis s'allument.\n  - Filtres : l'image à travers chaque filtre, un appui pour le mettre.\n  - Pièces détachées : entourez des morceaux de l'image, jusqu'à quatre, pour les voir en grand et en direct ; en haut,\n    ils peuvent être floutés ou masqués.\n  - Surface de jeu : visez au doigt, avec quatre boutons de plus que vous choisissez pour chaque jeu.\n  - Un panneau se met au repos tout seul quand le jeu ralentit ou que l'appareil chauffe. Avec un seul écran, rien ne\n    change.\n- **Trois filt...",
+        "assets": [
+          {
+            "name": "ffmpeg-7.0.2.tar.xz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.12/ffmpeg-7.0.2.tar.xz",
+            "size": 10795332
+          },
+          {
+            "name": "xrecomp-v0.19.12-symbols.tar.gz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.12/xrecomp-v0.19.12-symbols.tar.gz",
+            "size": 47781495
+          },
+          {
+            "name": "xrecomp-v0.19.12.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.12/xrecomp-v0.19.12.apk",
+            "size": 60276645
+          },
+          {
+            "name": "xrecomp-v0.19.12.apk.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.12/xrecomp-v0.19.12.apk.sha256",
+            "size": 87
+          }
+        ]
+      },
+      {
         "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (b5cc7084)",
-        "date": "2026-12-25T05:43:07Z",
+        "name": "XRecomp, latest main (78855f4a)",
+        "date": "2026-12-25T12:02:16Z",
         "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at b5cc7084: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-b5cc7084.apk on the device, or adb install -r xrecomp-b5cc7084.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "notes": "XRecomp for Android built by CI from main at 78855f4a: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-78855f4a.apk on the device, or adb install -r xrecomp-78855f4a.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
         "assets": [
           {
             "name": "ffmpeg-7.0.2.tar.xz",
@@ -17576,9 +17605,9 @@
             "size": 10795332
           },
           {
-            "name": "xrecomp-b5cc7084.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-b5cc7084.apk",
-            "size": 64697985
+            "name": "xrecomp-78855f4a.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-78855f4a.apk",
+            "size": 64742293
           }
         ]
       },
@@ -17814,75 +17843,6 @@
           {
             "name": "xrecomp-v0.19.8.apk.sha256",
             "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8.apk.sha256",
-            "size": 86
-          }
-        ]
-      },
-      {
-        "tag": "xrecomp-v0.19.7",
-        "name": "XRecomp v0.19.7",
-        "date": "2026-12-14T18:54:42Z",
-        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-v0.19.7",
-        "notes": "# XRecomp 0.19.7\n\n<!-- Highlights: what changed, what works, known problems. Written by hand, kept across updates. -->\n\nOne fix, from a failure report sent from the app (XRECOMP-14: an Xbox game whose Prepare stopped at the analysis).\n\n- **An Xbox game with a lot of code no longer stops its Prepare by running out of memory mappings** (« ANALYSE_FAILED:\n  tools.disasm failed (exit -11) », or exit -6): the analysis decoded a whole code section at once, which on Android can use up what one process may\n  map. It now decodes in small batches. What it finds is the same, and it needs less memory on such games.\n\nKnown: the crash was reproduced with the app's own tools on Android 13's and Android 17's system libraries, in an\nemulator and with a test program of ours, not on the phone or with the game of the report. If a Prepare still stops\nthere, please send its log (« Share log »). Games already prepared keep working: Home\nsays « Prepared by an older version of the app », and there is no need to prepare them again for this.\n\n## Changes\n\n<!-- release:changes start (generated from the commits; rewritten on every push to main) -->\n\n### disasm\n\n- decode in bounded batches; a large title no longer kills it on Android (4902bf6b)\n\n<!-- release:changes end -->\n\n---\n\nBuilt by CI from 86e47e5a. arm64-v8a, Android 11+. No game inside.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\n\n### Desktop\n\n- `*-macos-arm64.zip`: the XRecomp app for Macs with Apple silicon (macOS 14+) in the toolkit folder it drives.\n  Keep `XRecomp.app` inside that folder. It is not notarized: before the first launch, run\n  `xattr -dr com.apple.quarantine <the XRecomp folder>` in Terminal (otherwise macOS blocks the app, or\n  runs it from a copy that cannot see its toolkit). Setup lists the Homebrew packages and Python it needs.\n- `*-linux-x86_64.tar.gz`, `*-linux-arm64.tar.gz`: the toolkit for Linux, with its prebuilt runtime and the\n  GBA / PS1 / N64 players: `bash tools/linux/install_deps.sh`, then `./xrecomp prepare /path/to/game.iso`,\n  `./xrecomp play <game>` (docs/desktop/cli.md « Install »).\n- `*-windows-x86_64.zip` (experimental, Xbox games only): the toolkit for Windows 10/11 x86-64. Python 3 and\n  Visual Studio's Build Tools (C++), then `xrecomp.cmd prepare C:\\path\\to\\game.iso` and\n  `xrecomp.cmd play <game>` (docs/desktop/windows.md).\n\nNo game inside: you prepare your own games on your computer.",
-        "assets": [
-          {
-            "name": "ffmpeg-7.0.2.tar.xz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.7/ffmpeg-7.0.2.tar.xz",
-            "size": 10795332
-          },
-          {
-            "name": "xrecomp-v0.19.7-linux-arm64.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.7/xrecomp-v0.19.7-linux-arm64.tar.gz",
-            "size": 28701031
-          },
-          {
-            "name": "xrecomp-v0.19.7-linux-arm64.tar.gz.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.7/xrecomp-v0.19.7-linux-arm64.tar.gz.sha256",
-            "size": 101
-          },
-          {
-            "name": "xrecomp-v0.19.7-linux-x86_64.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.7/xrecomp-v0.19.7-linux-x86_64.tar.gz",
-            "size": 28813892
-          },
-          {
-            "name": "xrecomp-v0.19.7-linux-x86_64.tar.gz.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.7/xrecomp-v0.19.7-linux-x86_64.tar.gz.sha256",
-            "size": 102
-          },
-          {
-            "name": "xrecomp-v0.19.7-macos-arm64.zip",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.7/xrecomp-v0.19.7-macos-arm64.zip",
-            "size": 31333503
-          },
-          {
-            "name": "xrecomp-v0.19.7-macos-arm64.zip.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.7/xrecomp-v0.19.7-macos-arm64.zip.sha256",
-            "size": 98
-          },
-          {
-            "name": "xrecomp-v0.19.7-symbols.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.7/xrecomp-v0.19.7-symbols.tar.gz",
-            "size": 46936392
-          },
-          {
-            "name": "xrecomp-v0.19.7-windows-x86_64.zip",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.7/xrecomp-v0.19.7-windows-x86_64.zip",
-            "size": 27144793
-          },
-          {
-            "name": "xrecomp-v0.19.7-windows-x86_64.zip.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.7/xrecomp-v0.19.7-windows-x86_64.zip.sha256",
-            "size": 101
-          },
-          {
-            "name": "xrecomp-v0.19.7.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.7/xrecomp-v0.19.7.apk",
-            "size": 59178491
-          },
-          {
-            "name": "xrecomp-v0.19.7.apk.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.7/xrecomp-v0.19.7.apk.sha256",
             "size": 86
           }
         ]
@@ -18977,6 +18937,30 @@
     ],
     "norain211/doa3-re": [
       {
+        "tag": "v0.9.0",
+        "name": "0.9.0",
+        "date": "2026-12-25T12:10:01Z",
+        "page": "https://github.com/NoRain211/Shizzo3/releases/tag/v0.9.0",
+        "notes": "## 0.9.0\n\n**Download:** [DOA3-0.9.0.zip](https://github.com/NoRain211/Shizzo3/releases/download/v0.9.0/DOA3-0.9.0.zip) for Windows, [DOA3-0.9.0-macOS.tar.gz](https://github.com/NoRain211/Shizzo3/releases/download/v0.9.0/DOA3-0.9.0-macOS.tar.gz) for macOS and [DOA3-0.9.0-Linux.tar.gz](https://github.com/NoRain211/Shizzo3/releases/download/v0.9.0/DOA3-0.9.0-Linux.tar.gz) for Linux and SteamOS. Each package holds the source and setup tools. It has no game files and no prebuilt game: the build makes the game from your own disc.\n\nTo update, choose UPDATE > Install in the launcher, then Build again. Your saves and settings stay.\n\n> [!IMPORTANT]\n> 0.9.0 can't play online against 0.8.x. Both players need 0.9.0, and both need to Build again after updating.\n\n### New in 0.9.0\n\n- **Settings inside the game** ([#188](https://github.com/NoRain211/Shizzo3/issues/188)). Choose **PC SETTINGS** in Options, or **QUICK SETTINGS** in the pause menu or Sparring's menu. F4, or Start with Back held, opens the same page. Most changes apply at once, and a yellow value applies the next time you start the game. Thanks to Mahim2000 for the request.\n- **A new launcher.** The Windows, Linux and macOS launchers now have DOA2U's design, with the pages and Play in a sidebar. You pick a setting with one click, and you can watch or cancel a build in the window. F5 plays from any page.\n- **HUD: 4:3 or Stretched** ([#181](https://github.com/NoRain211/Shizzo3/issues/181)). Stretched makes the HUD and menus fill a wide screen, as on an Xbox set to 16:9. 4:3 is still the default. Thanks to GEO9875 for the request.\n- **Versus against the CPU** on Japan 3.1, Europe 3.2 and DOA3++ ([#189](https://github.com/NoRain211/Shizzo3/issues/189)). USA 3.0 already had it. Thanks to Mahim2000 for this one too.\n- **Water: Original or Enhanced** ([#207](https://github.com/NoRain211/Shizzo3/issues/207)). Original is the Xbox game's water. Enhanced now keeps the Beach's own reflections and foam and adds its waves on top. Thanks to iwantkill for the report.\n\n### Fixed in 0.9.0\n\n- **Online play between Windows and Linux or macOS.** These matches desynced before character select. So did matches between a player with Movies on and one with Movies off.\n- **Black screen at the start with Movies off.** The game stopped after the TECMO logo until you pressed START. It now goes on to the title screen.\n- **MSAA with Vulkan or Metal** no longer makes see-through effects too thin.\n\n### Known issues\n\n- With the HUD on 4:3, the character select icons still look squeezed at 16:9. Stretched shows them as the Xbox does.\n- PC SETTINGS and QUICK SETTINGS are in English in every language.\n\n### Verification notes\n\n- All four versions (USA 3.0, Japan 3.1, Europe 3.2 and DOA3++ 1.49) were built from the Windows ZIP. On each one, PC Settings opened, changed a setting and saved it, and existing saves loaded. On Japan, Europe and DOA3++, a full Versus match against the CPU was played.\n- The Linux package was unpacked, built from an ISO and started from its new launcher.\n- A Linux and a Windows player, both on these packages, played an online fight on Japan 3.1 and stayed in sync.\n- The new macOS launcher and game have not been run on a Mac. Automated checks compile the code and run the tests there. If you have a Mac, please say how it goes.\n\n[Support me on Ko-fi](https://ko-fi.com/norainsrecomps)",
+        "assets": [
+          {
+            "name": "DOA3-0.9.0-Linux.tar.gz",
+            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.9.0/DOA3-0.9.0-Linux.tar.gz",
+            "size": 13881822
+          },
+          {
+            "name": "DOA3-0.9.0-macOS.tar.gz",
+            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.9.0/DOA3-0.9.0-macOS.tar.gz",
+            "size": 11520801
+          },
+          {
+            "name": "DOA3-0.9.0.zip",
+            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.9.0/DOA3-0.9.0.zip",
+            "size": 25665746
+          }
+        ]
+      },
+      {
         "tag": "v0.8.7",
         "name": "0.8.7",
         "date": "2026-12-24T19:04:17Z",
@@ -19093,30 +19077,6 @@
             "name": "DOA3-0.8.2.zip",
             "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.2/DOA3-0.8.2.zip",
             "size": 28004141
-          }
-        ]
-      },
-      {
-        "tag": "v0.8.1",
-        "name": "0.8.1",
-        "date": "2026-11-24T18:57:56Z",
-        "page": "https://github.com/NoRain211/Shizzo3/releases/tag/v0.8.1",
-        "notes": "## 0.8.1\n\n**Download:** [DOA3-0.8.1.zip](https://github.com/NoRain211/doa3-re/releases/download/v0.8.1/DOA3-0.8.1.zip) for Windows, [DOA3-0.8.1-macOS.tar.gz](https://github.com/NoRain211/doa3-re/releases/download/v0.8.1/DOA3-0.8.1-macOS.tar.gz) for macOS and [DOA3-0.8.1-Linux.tar.gz](https://github.com/NoRain211/doa3-re/releases/download/v0.8.1/DOA3-0.8.1-Linux.tar.gz) for Linux and SteamOS. Each package holds the source and setup tools. It has no game files and no prebuilt game: the build makes the game from your own disc.\n\nTo update, choose UPDATE > Install in the launcher, then Build again.\n\n### New in 0.8.1\n\n- **Mod costumes** ([#147](https://github.com/NoRain211/doa3-re/pull/147), [#149](https://github.com/NoRain211/doa3-re/pull/149); USA and Japan). The build downloads Gultigargar's and usagiZ's costume packs once and adds costumes up to the game's limit of 128, shared across the characters: about 103 beside the Booster Disc set. Your own costume files are never replaced, and a costume you delete stays deleted. `build_game.py --no-costumes` skips the download. Thanks to Gultigargar and usagiZ for the packs.\n\n### Fixed in 0.8.1\n\n- **Mod costumes went missing** ([#131](https://github.com/NoRain211/doa3-re/issues/131), [#146](https://github.com/NoRain211/doa3-re/pull/146)). Only the first 64 files of a folder were listed, so with the Booster Disc costumes installed, Kasumi through Zack lost their extras. A folder now lists up to 4096 files. Thanks to @TheACR2024 for the report.\n- **Costumes past about 115 went missing** ([#148](https://github.com/NoRain211/doa3-re/pull/148)). The game keeps every costume file open, and only 256 files could be open at once, so the characters last by name lost theirs. Now 1024 can.\n\nThe costume menu with the full mod set has not been played through yet, and these changes were tested on Windows only.\n\n0.8.0 players cannot join 0.8.1 rooms, so update both sides before playing online.",
-        "assets": [
-          {
-            "name": "DOA3-0.8.1-Linux.tar.gz",
-            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.1/DOA3-0.8.1-Linux.tar.gz",
-            "size": 12966411
-          },
-          {
-            "name": "DOA3-0.8.1-macOS.tar.gz",
-            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.1/DOA3-0.8.1-macOS.tar.gz",
-            "size": 11074029
-          },
-          {
-            "name": "DOA3-0.8.1.zip",
-            "url": "https://github.com/NoRain211/Shizzo3/releases/download/v0.8.1/DOA3-0.8.1.zip",
-            "size": 27981584
           }
         ]
       }
@@ -33908,10 +33868,10 @@
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
         "tag": "devel-build",
-        "name": "Development build (devel @ c351358, 2026-12-24)",
-        "date": "2026-12-24T20:51:22Z",
+        "name": "Development build (devel @ 65eb160, 2026-12-25)",
+        "date": "2026-12-25T10:53:07Z",
         "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ c351358: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(c351358) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Android touch controls: stick clicks, pinned buttons and Show HUD** (#1129). There is now an **R3** button (first\n  person); hold the controller button to edit the layout, where you can also add **L3** and a **HUD** button that brings\n  the faded HUD back for 5 seconds, remove any of the three, and set a button to **Always visible** so it stays in\n  Flexible while the others follow the context. Saved layouts load as before.\n- **RecompLauncher support** (#1126). Releases include `recomplauncher.json`, so RecompLauncher can set the game up from\n  your own copy (asking for the disc keys a `.wux` or `.wud` needs), start it, choose full screen or a window, and back\n  up your save. The game also takes `--fullscreen` and `--windowed` for one start (docs/recomplauncher.md). Not tried in\n  RecompLauncher yet.\n- **Skip cutscenes.** With **Mods › Built-in › Skip cutscenes** on, hold **+** during a cutscene to skip the rest of it.\n  Every step of the scene still runs, undrawn and silent, so items, flags and Link's place end up as if it had been\n  watched; a long scene takes a few seconds, with the scene racing by on the Vulkan renderer. Questions and parts you\n  play stop the skip, and a scene that cannot be skipped says so. Off by default (docs/cutscene-skip.md).\n- **Save states can sync with your save folder** (#1124, thanks keton). With a folder chosen under **Settings › Saves ›\n  Save folder**, the new **Save states sync** keeps your save states in it too, under `states/`, so a cloud app carries\n  them to your other computers: **Manual save slots only** (slots 1-5), or **Manual and autosaved states** (also Last\n  session and Auto save 1-3). Off by default, desktop only, and it takes effect at the next start. Full save states,\n  crash recovery, screenshots and settings stay on the computer. Local states are copied, not moved; if the ...",
+        "notes": "**Development build of devel @ 65eb160: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(65eb160) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Names for save state slots** (#1097, thanks wazerxo). **Rename** in **Settings › Saves** gives slot 1-5 a name of\n  up to 32 characters. The name stays with the slot when you save over it, and is not copied by Save states sync.\n- **Android touch controls: stick clicks, pinned buttons and Show HUD** (#1129). There is now an **R3** button (first\n  person); hold the controller button to edit the layout, where you can also add **L3** and a **HUD** button that brings\n  the faded HUD back for 5 seconds, remove any of the three, and set a button to **Always visible** so it stays in\n  Flexible while the others follow the context. Saved layouts load as before.\n- **RecompLauncher support** (#1126). Releases include `recomplauncher.json`, so RecompLauncher can set the game up from\n  your own copy (asking for the disc keys a `.wux` or `.wud` needs), start it, choose full screen or a window, and back\n  up your save. The game also takes `--fullscreen` and `--windowed` for one start (docs/recomplauncher.md). Not tried in\n  RecompLauncher yet.\n- **Skip cutscenes.** With **Mods › Built-in › Skip cutscenes** on, hold **+** during a cutscene to skip the rest of it.\n  Every step of the scene still runs, undrawn and silent, so items, flags and Link's place end up as if it had been\n  watched; a long scene takes a few seconds, with the scene racing by on the Vulkan renderer. Questions and parts you\n  play stop the skip, and a scene that cannot be skipped says so. Off by default (docs/cutscene-skip.md).\n- **Save states can sync with your save folder** (#1124, thanks keton). With a folder chosen under **Settings › Saves ›\n  Save folder**, the new **Save states sync** keeps your save states in it too, under `states/`, so a cloud app carries\n  them to your other computers: **Manual save slots only** (slots 1-5), or **Manual and autosaved states** (als...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -33919,49 +33879,49 @@
             "size": 1070
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.c3513584-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-android-arm64.apk",
-            "size": 179374656
+            "name": "WindWakerHD-v0.6.2-devel.65eb160e-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-android-arm64.apk",
+            "size": 179412844
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.c3513584-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-android-x86_64.apk",
-            "size": 182806325
+            "name": "WindWakerHD-v0.6.2-devel.65eb160e-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-android-x86_64.apk",
+            "size": 182842241
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.c3513584-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-linux-aarch64.AppImage",
-            "size": 382204424
+            "name": "WindWakerHD-v0.6.2-devel.65eb160e-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-linux-aarch64.AppImage",
+            "size": 382401032
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.c3513584-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-linux-aarch64.zip",
-            "size": 450234135
+            "name": "WindWakerHD-v0.6.2-devel.65eb160e-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-linux-aarch64.zip",
+            "size": 450402368
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.c3513584-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-linux-x86_64.AppImage",
-            "size": 377223672
+            "name": "WindWakerHD-v0.6.2-devel.65eb160e-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-linux-x86_64.AppImage",
+            "size": 377383416
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.c3513584-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-linux-x86_64.zip",
-            "size": 439847960
+            "name": "WindWakerHD-v0.6.2-devel.65eb160e-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-linux-x86_64.zip",
+            "size": 440012541
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.c3513584-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-macos-arm64.zip",
-            "size": 40942838
+            "name": "WindWakerHD-v0.6.2-devel.65eb160e-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-macos-arm64.zip",
+            "size": 40974510
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.c3513584-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-windows-arm64.zip",
-            "size": 66283661
+            "name": "WindWakerHD-v0.6.2-devel.65eb160e-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-windows-arm64.zip",
+            "size": 66309276
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.c3513584-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.c3513584-windows-x86_64.zip",
-            "size": 90912008
+            "name": "WindWakerHD-v0.6.2-devel.65eb160e-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-windows-x86_64.zip",
+            "size": 90949241
           }
         ]
       },
