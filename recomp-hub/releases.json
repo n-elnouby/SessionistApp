@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:52:57Z",
+  "updatedAt": "2026-12-25T05:58:05Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -4068,6 +4068,299 @@
     ],
     "chupathingyce/chupathingyce": [
       {
+        "tag": "v0.9.3",
+        "name": "Chupathingy v0.9.3",
+        "date": "2026-12-25T04:31:45Z",
+        "page": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.3",
+        "notes": "Halo CE: Ported for Everyone. Bring your own copy of the game.\n\n## Download\n\n[Windows](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-windows64-release.zip) · [Mac](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-macos-release.zip) · [Linux](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-linux64-release.AppImage) · [FreeBSD](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-freebsd64-release.zip) · [Android](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-android64-release.zip)\n\nThe Mac build is signed and notarized by Apple now, so it opens like any other app.\n\nAlso: [Linux 64-bit zip](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-linux64-release.zip) · 32-bit builds: [Windows 32-bit](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-windows-release.zip) (needs 64-bit Windows) · [Linux 32-bit](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-linux-release.zip)\n\nOn a 32-bit Windows PC, use [Chupathingy32](https://github.com/ChupathingyCE/chupathingy32/releases).\n\n**Chupathingy 0.9.3: Halo 2 (Beta) and Halo 3 (Beta) online, on the computers and Android, Headhunter, matchmaking (beta), Shadowrun, bots that fight, a new renderer by default, and a lot of fixes.**\n\nUpdating asks you once about the new defaults. Pick \"Keep mine\" and nothing you set changes.\n\n### Upgrading from 0.9.2\n\nThe first start of 0.9.3 moves your map folders. Each game gets one folder in the data folder, and each kind of map a folder inside it:\n\n- `maps` goes to `assets_halo/maps`, and `bink` to `assets_halo/bink`.\n- `maps_ce`, `maps_pc`, `maps_md`, `maps_os`, `maps_spv3` and `maps_mcc` go to `assets_halo/ce`, `pc`, `md`, `os`, `spv3` and `mcc`.\n- A map pack's folder goes in `assets_halo` too: `maps_cex` to `assets_halo/cex`.\n- `maps_stubbs` goes to `assets_stubbs/maps`.\n- `maps_halo2` goes to `maps_halo2_mcc` or `maps_halo2_xbox`, and `maps_halo3` to `maps_halo3_mcc` or `maps_halo3_xbox360`, by the files in it. These stay beside `assets_halo`.\n\nEach folder is moved whole. Nothing is copied or deleted. Each old name is left as a link to the new place, so 0.9.2c and OpenCE still find your maps. The moves are listed in `data/assets_moved.txt`.\n\nWhere the data folder is:\n\n- **Windows:** the folder with `chupathingy.exe`.\n- **Mac:** `~/Library/Application Support/ChupathingyCE`.\n- **Linux:** the folder with the `chupathingy` program. For the AppImage, `~/.local/share/chupathingyce`.\n\nSome folders stay where they are, and still play from there:\n\n- On Windows, links need Developer Mode. Without it, nothing moves.\n- A Halo PC or Custom Edition install is never moved.\n- In a folder OpenCE uses too, `maps` and `bink` stay put. Only our own folders move.\n- A dedicated server never moves anything.\n\nWhile old folders are left, the setup screen's MAPS page has MOVE TO THE NEW FOLDERS. More in [Maps](https://github.com/ChupathingyCE/chupathingyce/blob/v0.9.3/docs/maps.md).\n\n### Halo 2 and Halo 3 (Beta)\n\nChupathingy now plays Halo 2 and Halo 3 multiplayer. Both play with Project Ark, Chupathingy's layer for Halo 2 and Halo 3, which started as Lord BirchWood's work to play them on our engine. Things in the world move on Rukus, our own physics module, built on Jolt Physics.\n\nBring your own copy: Halo: The Master Chief Collection on Steam, or your Halo 2 Xbox maps and Halo 3 Xbox 360 maps. None of their files ship with Chupathingy. Both are in PLAY once your files are found, and Halo plays as it did.\n\n**Halo 2 (Beta)**\n\n- **Its own menus.** Halo 2's title, main menu, lobby and pause menu, read from your files. Mouse, keyboard and controller all work.\n- **Online.** XBOX LIVE on Halo 2's main menu lists the Halo 2 games in the game list. Join one, or join a friend from FRIENDS. T...",
+        "assets": [
+          {
+            "name": "chupathingyce-android64-release.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-android64-release.zip",
+            "size": 66717389
+          },
+          {
+            "name": "chupathingyce-android64-release.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-android64-release.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-freebsd64-release.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-freebsd64-release.zip",
+            "size": 110968276
+          },
+          {
+            "name": "chupathingyce-freebsd64-release.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-freebsd64-release.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-linux-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-linux-release-symbols.zip",
+            "size": 42325713
+          },
+          {
+            "name": "chupathingyce-linux-release.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-linux-release.zip",
+            "size": 87778340
+          },
+          {
+            "name": "chupathingyce-linux-release.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-linux-release.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-linux64-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-linux64-release-symbols.zip",
+            "size": 56820001
+          },
+          {
+            "name": "chupathingyce-linux64-release.AppImage",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-linux64-release.AppImage",
+            "size": 55364088
+          },
+          {
+            "name": "chupathingyce-linux64-release.AppImage.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-linux64-release.AppImage.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-linux64-release.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-linux64-release.zip",
+            "size": 121045077
+          },
+          {
+            "name": "chupathingyce-linux64-release.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-linux64-release.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-macos-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-macos-release-symbols.zip",
+            "size": 62231456
+          },
+          {
+            "name": "chupathingyce-macos-release.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-macos-release.zip",
+            "size": 57352419
+          },
+          {
+            "name": "chupathingyce-macos-release.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-macos-release.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-server-linux-arm64-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-server-linux-arm64-release-symbols.zip",
+            "size": 28312329
+          },
+          {
+            "name": "chupathingyce-server-linux-arm64.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-server-linux-arm64.zip",
+            "size": 25162333
+          },
+          {
+            "name": "chupathingyce-server-linux-arm64.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-server-linux-arm64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-server-linux-x64-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-server-linux-x64-release-symbols.zip",
+            "size": 28429999
+          },
+          {
+            "name": "chupathingyce-server-linux-x64.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-server-linux-x64.zip",
+            "size": 25441397
+          },
+          {
+            "name": "chupathingyce-server-linux-x64.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-server-linux-x64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-server-linux-x86-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-server-linux-x86-release-symbols.zip",
+            "size": 28546638
+          },
+          {
+            "name": "chupathingyce-server-linux-x86.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-server-linux-x86.zip",
+            "size": 25228941
+          },
+          {
+            "name": "chupathingyce-server-linux-x86.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-server-linux-x86.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-server-windows-x64-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-server-windows-x64-release-symbols.zip",
+            "size": 26879483
+          },
+          {
+            "name": "chupathingyce-server-windows-x64.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-server-windows-x64.zip",
+            "size": 24811555
+          },
+          {
+            "name": "chupathingyce-server-windows-x64.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-server-windows-x64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-windows-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-windows-release-symbols.zip",
+            "size": 41909508
+          },
+          {
+            "name": "chupathingyce-windows-release.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-windows-release.zip",
+            "size": 38024160
+          },
+          {
+            "name": "chupathingyce-windows-release.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-windows-release.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-windows64-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-windows64-release-symbols.zip",
+            "size": 59309382
+          },
+          {
+            "name": "chupathingyce-windows64-release.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-windows64-release.zip",
+            "size": 54343495
+          },
+          {
+            "name": "chupathingyce-windows64-release.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/chupathingyce-windows64-release.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/SHA256SUMS",
+            "size": 1903
+          },
+          {
+            "name": "SHA256SUMS.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/SHA256SUMS.sig",
+            "size": 129
+          },
+          {
+            "name": "updates.json",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/updates.json",
+            "size": 5235
+          },
+          {
+            "name": "updates.json.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3/updates.json.sig",
+            "size": 129
+          }
+        ]
+      },
+      {
+        "tag": "v0.9.3-debug",
+        "name": "Chupathingy v0.9.3 (debug builds)",
+        "date": "2026-12-25T04:32:48Z",
+        "page": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.3-debug",
+        "notes": "Debug builds of Chupathingy 0.9.3, for testing and bug reports: they stop at the first failed assertion and log it. Players want the release: https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.3\n\nSHA256SUMS and its signature cover these and the release's files. Commit: eda04080632c17419182b03c2bf9c475c4c02fd0",
+        "assets": [
+          {
+            "name": "chupathingyce-android64-debug.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/chupathingyce-android64-debug.zip",
+            "size": 68474942
+          },
+          {
+            "name": "chupathingyce-android64-debug.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/chupathingyce-android64-debug.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-freebsd64-debug.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/chupathingyce-freebsd64-debug.zip",
+            "size": 108433748
+          },
+          {
+            "name": "chupathingyce-freebsd64-debug.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/chupathingyce-freebsd64-debug.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-linux-debug.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/chupathingyce-linux-debug.zip",
+            "size": 82635312
+          },
+          {
+            "name": "chupathingyce-linux-debug.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/chupathingyce-linux-debug.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-linux64-debug.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/chupathingyce-linux64-debug.zip",
+            "size": 120870581
+          },
+          {
+            "name": "chupathingyce-linux64-debug.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/chupathingyce-linux64-debug.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-macos-debug.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/chupathingyce-macos-debug.zip",
+            "size": 57722686
+          },
+          {
+            "name": "chupathingyce-macos-debug.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/chupathingyce-macos-debug.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-windows-debug.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/chupathingyce-windows-debug.zip",
+            "size": 36460000
+          },
+          {
+            "name": "chupathingyce-windows-debug.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/chupathingyce-windows-debug.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-windows64-debug.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/chupathingyce-windows64-debug.zip",
+            "size": 53921607
+          },
+          {
+            "name": "chupathingyce-windows64-debug.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/chupathingyce-windows64-debug.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/SHA256SUMS",
+            "size": 1903
+          },
+          {
+            "name": "SHA256SUMS.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/SHA256SUMS.sig",
+            "size": 129
+          },
+          {
+            "name": "updates.json",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/updates.json",
+            "size": 5235
+          },
+          {
+            "name": "updates.json.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3-debug/updates.json.sig",
+            "size": 129
+          }
+        ]
+      },
+      {
         "tag": "nightly",
         "name": "Chupathingy 0.9.3-nightly.202612191821",
         "date": "2026-12-19T19:01:11Z",
@@ -4579,254 +4872,6 @@
           {
             "name": "updates.json.sig",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/updates.json.sig",
-            "size": 129
-          }
-        ]
-      },
-      {
-        "tag": "v0.9.2b-debug",
-        "name": "Chupathingy v0.9.2b (debug builds)",
-        "date": "2026-11-28T01:59:28Z",
-        "page": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.2b-debug",
-        "notes": "Debug builds of Chupathingy 0.9.2b, for testing and bug reports: they stop at the first failed assertion and log it. Players want the release: https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.2b\n\nSHA256SUMS and its signature cover these and the release's files. Commit: 5b0049528004eb22343f5b64bf77e3266d2523ec",
-        "assets": [
-          {
-            "name": "chupathingyce-android64-debug.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/chupathingyce-android64-debug.zip",
-            "size": 39758961
-          },
-          {
-            "name": "chupathingyce-android64-debug.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/chupathingyce-android64-debug.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-freebsd64-debug.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/chupathingyce-freebsd64-debug.zip",
-            "size": 88699446
-          },
-          {
-            "name": "chupathingyce-freebsd64-debug.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/chupathingyce-freebsd64-debug.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-linux-debug.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/chupathingyce-linux-debug.zip",
-            "size": 76568750
-          },
-          {
-            "name": "chupathingyce-linux-debug.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/chupathingyce-linux-debug.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-linux64-debug.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/chupathingyce-linux64-debug.zip",
-            "size": 89839079
-          },
-          {
-            "name": "chupathingyce-linux64-debug.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/chupathingyce-linux64-debug.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-macos-debug.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/chupathingyce-macos-debug.zip",
-            "size": 46687980
-          },
-          {
-            "name": "chupathingyce-macos-debug.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/chupathingyce-macos-debug.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-windows-debug.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/chupathingyce-windows-debug.zip",
-            "size": 34589143
-          },
-          {
-            "name": "chupathingyce-windows-debug.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/chupathingyce-windows-debug.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-windows64-debug.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/chupathingyce-windows64-debug.zip",
-            "size": 42847410
-          },
-          {
-            "name": "chupathingyce-windows64-debug.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/chupathingyce-windows64-debug.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/SHA256SUMS",
-            "size": 1903
-          },
-          {
-            "name": "SHA256SUMS.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/SHA256SUMS.sig",
-            "size": 129
-          },
-          {
-            "name": "updates.json",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/updates.json",
-            "size": 5249
-          },
-          {
-            "name": "updates.json.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b-debug/updates.json.sig",
-            "size": 129
-          }
-        ]
-      },
-      {
-        "tag": "v0.9.2a",
-        "name": "Chupathingy v0.9.2a",
-        "date": "2026-11-27T21:19:04Z",
-        "page": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.2a",
-        "notes": "Halo CE: Ported for Everyone. Bring your own copy of the game.\n\n## Download\n\n[Windows](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-windows64-release.zip) · [Mac](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-macos-release.zip) · [Linux](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-linux64-release.AppImage) · [FreeBSD](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-freebsd64-release.zip) · [Android](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-android64-release.zip)\n\nAlso: [Linux 64-bit zip](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-linux64-release.zip) · 32-bit builds: [Windows 32-bit](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-windows-release.zip) (needs 64-bit Windows) · [Linux 32-bit](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-linux-release.zip)\n\nOn a 32-bit Windows PC, use [Chupathingy32](https://github.com/ChupathingyCE/chupathingy32/releases).\n\n**Chupathingy 0.9.2a: SPV3 and OpenSauce are in open testing, plus fixes.**\n\n### SPV3 and OpenSauce\n\nBoth are early, and only on the 64-bit Windows, Mac and Linux builds.\n\n- **Install SPV3 from the setup screen.** Go to MAPS and pick ADD SPV3. Point it at SPV3 3.3.0's release zip or the folder it unpacked to. Bring your own copy. If it stops partway, run it again and it carries on.\n- **SPV3 plays from its own menus.** Pick a level and a difficulty and it starts. A new profile's first campaign starts too.\n- **SPV3's own scripts run out of the box.** No setting needed.\n- **Post-processing** on OpenGL and bgfx.\n- **Skies and lighting** change when SPV3's scripts ask.\n- **Movies** play at start and in the credits.\n- **All four grenade types,** cluster and anti-matter too.\n- **OpenSauce maps outside SPV3.** Put them in `maps_os`. A mod with its own menus goes in its own `maps_<name>` folder and shows up in Play.\n- Maps that need OpenSauce's extras play offline and on System Link for now.\n\nThanks to the SPV3 team for making SPV3.\n\n### Fixes\n\n- Workshop pages show an item's whole description.\n- DIRECT IP is a row in System Link's list now, not only the X button.\n- Make the folders also makes `maps_cex`, `maps_spv3` and `maps_mcc`.\n- Video Setup's labels and help text are back on their own rows.\n- The vehicle seat view no longer judders at 144 Hz or uncapped. The third-person camera doesn't pop.\n- Big Custom Edition and OpenSauce mods no longer lose sounds when the decoded sound file fills up.\n- Closing the game during a hung load no longer sends the next start back to OpenGL from Vulkan.\n- Nightlies stop asking to update to the release they already have.\n- An unknown command in init.txt no longer crashes the game at start.\n- A script that uses an object after it's gone no longer crashes the game. By BirchWood.\n- Custom HUDs on Custom Edition maps like Shipment no longer draw black.\n- Custom Edition map pictures show in Select Map with MCC's or Halo PC's bitmaps.map. By BirchWood.\n- MCC maps: long objectives wrap, the settings pictures are right, and the vehicle health panel and counter outlines are MCC's own. Mostly by BirchWood.\n- The sniper scope's ticks and the HD HUD's counters sit right. By BirchWood.\n- Stubbs: armed humans carry their weapons again. His hit reactions, animation effects and extra surface types are back.\n- CE+ Xbox's Museum no longer draws its frame twice.\n- Lens flares clear on a BSP switch, and muzzle flashes and rockets light what's around them. From chestahh's GulchCE work.\n- On a 32-bit Windows PC, the game says where to get Chupathingy32.\n\n### Under the hood\n\n- CI runs in tiers with a merge queue. Code nothing used is gone.\n- FFmpeg's license is in THIRD-PARTY-NOTICES.txt now.\n\n### Known issues\n\n- SPV3 and OpenSauce are ear...",
-        "assets": [
-          {
-            "name": "chupathingyce-android64-release.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-android64-release.zip",
-            "size": 38570752
-          },
-          {
-            "name": "chupathingyce-android64-release.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-android64-release.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-freebsd64-release.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-freebsd64-release.zip",
-            "size": 90485358
-          },
-          {
-            "name": "chupathingyce-freebsd64-release.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-freebsd64-release.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-linux-release.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-linux-release.zip",
-            "size": 80727770
-          },
-          {
-            "name": "chupathingyce-linux-release.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-linux-release.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-linux64-release.AppImage",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-linux64-release.AppImage",
-            "size": 40626680
-          },
-          {
-            "name": "chupathingyce-linux64-release.AppImage.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-linux64-release.AppImage.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-linux64-release.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-linux64-release.zip",
-            "size": 88457637
-          },
-          {
-            "name": "chupathingyce-linux64-release.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-linux64-release.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-macos-release.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-macos-release.zip",
-            "size": 46615649
-          },
-          {
-            "name": "chupathingyce-macos-release.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-macos-release.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-server-linux-arm64.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-server-linux-arm64.zip",
-            "size": 22829263
-          },
-          {
-            "name": "chupathingyce-server-linux-arm64.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-server-linux-arm64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-server-linux-x64.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-server-linux-x64.zip",
-            "size": 23049559
-          },
-          {
-            "name": "chupathingyce-server-linux-x64.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-server-linux-x64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-server-linux-x86.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-server-linux-x86.zip",
-            "size": 22847295
-          },
-          {
-            "name": "chupathingyce-server-linux-x86.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-server-linux-x86.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-server-windows-x64.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-server-windows-x64.zip",
-            "size": 22562421
-          },
-          {
-            "name": "chupathingyce-server-windows-x64.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-server-windows-x64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-windows-release.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-windows-release.zip",
-            "size": 35948503
-          },
-          {
-            "name": "chupathingyce-windows-release.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-windows-release.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-windows64-release.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-windows64-release.zip",
-            "size": 42759345
-          },
-          {
-            "name": "chupathingyce-windows64-release.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/chupathingyce-windows64-release.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/SHA256SUMS",
-            "size": 1903
-          },
-          {
-            "name": "SHA256SUMS.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/SHA256SUMS.sig",
-            "size": 129
-          },
-          {
-            "name": "updates.json",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/updates.json",
-            "size": 5249
-          },
-          {
-            "name": "updates.json.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2a/updates.json.sig",
             "size": 129
           }
         ]
@@ -9571,6 +9616,105 @@
     ],
     "fridinator1/safehouse": [
       {
+        "tag": "v0.5.469",
+        "name": "SafeHouse 0.5.469",
+        "date": "2026-12-24T23:26:56Z",
+        "page": "https://github.com/FridiNaTor1/SafeHouse/releases/tag/v0.5.469",
+        "notes": "SafeHouse 0.5.469, built 2026-12-24 from 41f2b459.\n\n**Sly 3: Honor Among Thieves is here.** SafeHouse 0.5 brings the third game, from the prologue to the ending. You still need your own copy of the games.\n\n## Highlights\n- **Sly 3, the whole campaign:** all six episodes, the bosses and the multiplayer games\n- **USA, Europe and Korea:** the game installs from all three discs\n- **Any language on any disc**, as in Sly 2: install the languages of one disc and use them on another, with their speech and cutscenes\n- **Mods for Sly 3** with SlyForge: import a mod, read what it may do, and switch it on in the launcher\n- **A big update for the Nintendo Switch**\n\n## Sly 3\n- **Multiplayer:** Hackathon for up to four players, Biplane Duel, Galleon Duel, and Cops & Robbers with extra maps\n- Native Vulkan and OpenGL, high frame rates and super ultrawide, like the other games\n- **PlayStation controllers:** dialogue from the controller's speaker (Windows, off by default) and a light bar in the character's colour\n- Fixed since the 0.4 preview: cane and stealth attacks, trampolines, soft-locks after retries, hit protection, disguises, text line breaks and much more\n- Saves from 0.4 keep working\n- Mods with program code run on Windows (x64) for now; other mods work everywhere\n\n## Nintendo Switch\n- Bentley's Hackpack no longer crashes and runs much faster\n- Sly 2 installs again, also from split disc images and CHDs\n- Sly 1's cutscenes play from the SD card\n- Screen, controllers and rumble come back after sleep and HOME\n- Sly 2 and Sly 3 need less work per frame\n\n## Also fixed\n- **Sly 2:** a crash at the end of the prologue with some language choices\n- **Sly 2 and Sly 3:** the inverted camera no longer flips the view while crawling\n- **Mac:** no more black square under Sly\n- **Launcher:** Bentley's Hackpack installs into the folder you choose, and the settings pages no longer turn by themselves with some controllers\n\n## Thanks\n- **Mr Shakos**, co-developer, who finished Sly 3 and made SlyForge\n- **NaGaa95** for the Switch update, and everyone behind the Sly 3 decompilation\n- **borjavelez** and **hchalin** for their fixes\n- Everyone who tested and reported bugs\n\n## The full list of changes since 0.4\n\n658 commits, 1,372 files changed.\n\n### Sly 3: discs and languages\n- Installs and plays the USA (`SCUS-97464`), European (`SCES-53409`) and Korean (`SCKA-20063`) discs\n- Missions, fog, animations, menus, gadgets, movie tracks and multiplayer read each disc's own tables, so the European and Korean versions play like the USA one\n- Any installed language works on any disc, with its text, speech, movie sound and letters\n- Languages can be shared, imported, chosen and removed in the launcher, as in Sly 2\n- The European title screen has its language menu back, and the other discs get one too\n- Korean: proper Hangul letters and spacing, Circle confirms, and SafeHouse's own texts are translated\n- Text breaks its lines as on the PS2, and text boxes centre their lines\n- Installs as separate game files, with the European disc's speech and movie sound compressed to save space\n\n### Sly 3: Sly, Bentley and Murray\n- Sly's Triangle attack in the open, the sneak attack, the takedown from the air and the ground combos\n- Bouncy pads send you exactly as high as on the PS2\n- Wall hooks, swing hooks and cane rings: grabbing, letting go, poses, sparkles and moving hooks\n- Jumps onto moving targets, jumps between hooks and landings on spires\n- Hit protection after damage lasts as long as in the original\n- Changing costume in mid-air, and every disguise has its own idle and walk\n- Bentley: darts, bombs, fishing pole, Grapple-Cam, extra boosts, pushing, and no more sliding by himself\n- Murray: ball form, launch pads, carrying and aimed throws, shaking guards down, and recovering after a hit\n- Pickpocketing shows and collects the prize, with the original pocket and treasure rewards\n\n### Sly 3: guest characters and vehicles\n- Carmelita: aiming, strafing, jumping, ammo and shots\n-...",
+        "assets": [
+          {
+            "name": "SafeHouse-Android-arm64-v8a.apk",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-Android-arm64-v8a.apk",
+            "size": 38627590
+          },
+          {
+            "name": "SafeHouse-iOS.ipa",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-iOS.ipa",
+            "size": 57112143
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-aarch64.AppImage",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-Launcher-Linux-aarch64.AppImage",
+            "size": 51505672
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-aarch64.tar.gz",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-Launcher-Linux-aarch64.tar.gz",
+            "size": 54016828
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-x86_64.AppImage",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-Launcher-Linux-x86_64.AppImage",
+            "size": 52115960
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-x86_64.tar.gz",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-Launcher-Linux-x86_64.tar.gz",
+            "size": 54833329
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-arm64.dmg",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-Launcher-macOS-arm64.dmg",
+            "size": 40816609
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-arm64.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-Launcher-macOS-arm64.zip",
+            "size": 37014037
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-x86_64.dmg",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-Launcher-macOS-x86_64.dmg",
+            "size": 43849163
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-x86_64.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-Launcher-macOS-x86_64.zip",
+            "size": 39478197
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-arm64-Portable.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-Launcher-Windows-arm64-Portable.zip",
+            "size": 50660549
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-arm64-Setup.exe",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-Launcher-Windows-arm64-Setup.exe",
+            "size": 28618775
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-x86_64-Portable.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-Launcher-Windows-x86_64-Portable.zip",
+            "size": 116432244
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-x86_64-Setup.exe",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-Launcher-Windows-x86_64-Setup.exe",
+            "size": 76604619
+          },
+          {
+            "name": "SafeHouse-NX2.nro",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-NX2.nro",
+            "size": 59261983
+          },
+          {
+            "name": "SafeHouse-update.json",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse-update.json",
+            "size": 3652
+          },
+          {
+            "name": "SafeHouse.nro",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SafeHouse.nro",
+            "size": 58754079
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SHA256SUMS",
+            "size": 1710
+          }
+        ]
+      },
+      {
         "tag": "v0.4.189",
         "name": "SafeHouse 0.4.189",
         "date": "2026-12-03T00:23:07Z",
@@ -10061,105 +10205,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SHA256SUMS",
-            "size": 1710
-          }
-        ]
-      },
-      {
-        "tag": "v0.2.146",
-        "name": "SafeHouse 0.2.146",
-        "date": "2026-11-24T10:07:25Z",
-        "page": "https://github.com/FridiNaTor1/SafeHouse/releases/tag/v0.2.146",
-        "notes": "SafeHouse 0.2.146, built 2026-11-24 from 28e06398.\n\n## Changes\n\n- Sly 1: fix USA installs loading the wrong sound banks\n\n## Downloads\n\n| For | File |\n|---|---|\n| Windows, installer | `SafeHouse-Launcher-Windows-x86_64-Setup.exe` |\n| Windows, portable (unzip and open `SafeHouse.exe`) | `SafeHouse-Launcher-Windows-x86_64-Portable.zip` |\n| Windows on ARM, installer | `SafeHouse-Launcher-Windows-arm64-Setup.exe` |\n| Windows on ARM, portable | `SafeHouse-Launcher-Windows-arm64-Portable.zip` |\n| Linux and Steam Deck, AppImage | `SafeHouse-Launcher-Linux-x86_64.AppImage` |\n| Linux, archive | `SafeHouse-Launcher-Linux-x86_64.tar.gz` |\n| Linux on ARM (Steam Frame), AppImage | `SafeHouse-Launcher-Linux-aarch64.AppImage` |\n| Linux on ARM, archive | `SafeHouse-Launcher-Linux-aarch64.tar.gz` |\n| macOS, Apple silicon | `SafeHouse-Launcher-macOS-arm64.dmg` |\n| macOS, Intel | `SafeHouse-Launcher-macOS-x86_64.dmg` |\n| Nintendo Switch (homebrew, copy to `sdmc:/switch/SafeHouse/`) | `SafeHouse.nro` |\n| Nintendo Switch 2 (kaiHEN homebrew, copy to `sdmc:/switch/SafeHouse/`) | `SafeHouse-NX2.nro` |\n| Android and Meta Quest (preview) | `SafeHouse-Android-arm64-v8a.apk` |\n| iPhone and iPad (sideload with AltStore, SideStore or Sideloadly; in testing) | `SafeHouse-iOS.ipa` |\n\nThe launcher updates itself (Settings > Launcher > Check for updates). SHA-256 checksums are in `SHA256SUMS`.\nOn macOS, open the app with right-click > Open the first time. The packages contain no game data.",
-        "assets": [
-          {
-            "name": "SafeHouse-Android-arm64-v8a.apk",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-Android-arm64-v8a.apk",
-            "size": 27717330
-          },
-          {
-            "name": "SafeHouse-iOS.ipa",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-iOS.ipa",
-            "size": 35841660
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-aarch64.AppImage",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-Launcher-Linux-aarch64.AppImage",
-            "size": 44505608
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-aarch64.tar.gz",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-Launcher-Linux-aarch64.tar.gz",
-            "size": 46532489
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-x86_64.AppImage",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-Launcher-Linux-x86_64.AppImage",
-            "size": 44829176
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-x86_64.tar.gz",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-Launcher-Linux-x86_64.tar.gz",
-            "size": 47064259
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-arm64.dmg",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-Launcher-macOS-arm64.dmg",
-            "size": 28257493
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-arm64.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-Launcher-macOS-arm64.zip",
-            "size": 25983646
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-x86_64.dmg",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-Launcher-macOS-x86_64.dmg",
-            "size": 30355216
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-x86_64.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-Launcher-macOS-x86_64.zip",
-            "size": 27746665
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-arm64-Portable.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-Launcher-Windows-arm64-Portable.zip",
-            "size": 43438978
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-arm64-Setup.exe",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-Launcher-Windows-arm64-Setup.exe",
-            "size": 24977395
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-x86_64-Portable.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-Launcher-Windows-x86_64-Portable.zip",
-            "size": 45755295
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-x86_64-Setup.exe",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-Launcher-Windows-x86_64-Setup.exe",
-            "size": 27118040
-          },
-          {
-            "name": "SafeHouse-NX2.nro",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-NX2.nro",
-            "size": 51852319
-          },
-          {
-            "name": "SafeHouse-update.json",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse-update.json",
-            "size": 3651
-          },
-          {
-            "name": "SafeHouse.nro",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SafeHouse.nro",
-            "size": 51504159
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.2.146/SHA256SUMS",
             "size": 1710
           }
         ]
@@ -12512,79 +12557,79 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-24T21:06:18Z",
+        "date": "2026-12-25T05:29:40Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/51652242723",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/51727306090",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 13997483
+            "size": 14001476
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12909027
+            "size": 12912737
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23719079
+            "size": 23720553
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24230504
+            "size": 24236874
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2464076
+            "size": 2464543
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1072086
+            "size": 1072616
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3572223
+            "size": 3573347
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2492014
+            "size": 2492544
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4304516
+            "size": 4305698
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2282103
+            "size": 2282631
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20221459
+            "size": 20221469
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21447653
+            "size": 21448478
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1443054
+            "size": 1443305
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2345378
+            "size": 2341167
           },
           {
             "name": "isle-assets.zip",
@@ -12599,12 +12644,12 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3118892
+            "size": 3120164
           },
           {
             "name": "isle.cia",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-            "size": 2235328
+            "size": 2236352
           },
           {
             "name": "isle.nro",
@@ -12614,22 +12659,22 @@
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7252122
+            "size": 7252659
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/Isle_Portable-x86_64.AppImage",
-            "size": 31275512
+            "size": 31279608
           },
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2507912
+            "size": 2517744
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2740456
+            "size": 2738168
           }
         ]
       }
@@ -13377,36 +13422,36 @@
         ]
       },
       {
-        "tag": "Pre-release-GR2port-2026-12-24-6d0a82bbefc007507bd032991d4ba2b784b99ad5",
-        "name": "Pre-release-GR2port-2026-12-24-6d0a82bbe",
-        "date": "2026-12-24T11:13:34Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-24-6d0a82bbefc007507bd032991d4ba2b784b99ad5",
-        "notes": "Commit: [6d0a82bbefc007507bd032991d4ba2b784b99ad5](https://github.com/junminlee2004/GR2port/commit/6d0a82bbefc007507bd032991d4ba2b784b99ad5)",
+        "tag": "Pre-release-GR2port-2026-12-24-dc8187a584352be6f6eabb4125127fa30b2afcd0",
+        "name": "Pre-release-GR2port-2026-12-24-dc8187a58",
+        "date": "2026-12-24T23:23:10Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-24-dc8187a584352be6f6eabb4125127fa30b2afcd0",
+        "notes": "Commit: [dc8187a584352be6f6eabb4125127fa30b2afcd0](https://github.com/junminlee2004/GR2port/commit/dc8187a584352be6f6eabb4125127fa30b2afcd0)",
         "assets": [
           {
-            "name": "GR2port.build.6d0a82bb.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-6d0a82bbefc007507bd032991d4ba2b784b99ad5/GR2port.build.6d0a82bb.Android.zip",
-            "size": 106705482
+            "name": "GR2port.build.dc8187a5.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dc8187a584352be6f6eabb4125127fa30b2afcd0/GR2port.build.dc8187a5.Android.zip",
+            "size": 106690562
           },
           {
-            "name": "GR2port.build.6d0a82bb.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-6d0a82bbefc007507bd032991d4ba2b784b99ad5/GR2port.build.6d0a82bb.Linux.ARM64.zip",
-            "size": 70564732
+            "name": "GR2port.build.dc8187a5.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dc8187a584352be6f6eabb4125127fa30b2afcd0/GR2port.build.dc8187a5.Linux.ARM64.zip",
+            "size": 70583562
           },
           {
-            "name": "GR2port.build.6d0a82bb.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-6d0a82bbefc007507bd032991d4ba2b784b99ad5/GR2port.build.6d0a82bb.Linux.zip",
-            "size": 102133922
+            "name": "GR2port.build.dc8187a5.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dc8187a584352be6f6eabb4125127fa30b2afcd0/GR2port.build.dc8187a5.Linux.zip",
+            "size": 102155740
           },
           {
-            "name": "GR2port.build.6d0a82bb.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-6d0a82bbefc007507bd032991d4ba2b784b99ad5/GR2port.build.6d0a82bb.macOS.zip",
-            "size": 75282785
+            "name": "GR2port.build.dc8187a5.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dc8187a584352be6f6eabb4125127fa30b2afcd0/GR2port.build.dc8187a5.macOS.zip",
+            "size": 75290584
           },
           {
-            "name": "GR2port.build.6d0a82bb.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-6d0a82bbefc007507bd032991d4ba2b784b99ad5/GR2port.build.6d0a82bb.Windows.zip",
-            "size": 141737211
+            "name": "GR2port.build.dc8187a5.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dc8187a584352be6f6eabb4125127fa30b2afcd0/GR2port.build.dc8187a5.Windows.zip",
+            "size": 141742084
           }
         ]
       },
@@ -17519,6 +17564,25 @@
     ],
     "misteralex95/xrecomp": [
       {
+        "tag": "xrecomp-latest",
+        "name": "XRecomp, latest main (b5cc7084)",
+        "date": "2026-12-25T05:43:07Z",
+        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
+        "notes": "XRecomp for Android built by CI from main at b5cc7084: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-b5cc7084.apk on the device, or adb install -r xrecomp-b5cc7084.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "assets": [
+          {
+            "name": "ffmpeg-7.0.2.tar.xz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/ffmpeg-7.0.2.tar.xz",
+            "size": 10795332
+          },
+          {
+            "name": "xrecomp-b5cc7084.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-b5cc7084.apk",
+            "size": 64697985
+          }
+        ]
+      },
+      {
         "tag": "xrecomp-v0.19.11",
         "name": "XRecomp v0.19.11",
         "date": "2026-12-24T09:49:28Z",
@@ -17544,25 +17608,6 @@
             "name": "xrecomp-v0.19.11.apk.sha256",
             "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.11/xrecomp-v0.19.11.apk.sha256",
             "size": 87
-          }
-        ]
-      },
-      {
-        "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (fec14d6b)",
-        "date": "2026-12-24T22:28:13Z",
-        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at fec14d6b: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-fec14d6b.apk on the device, or adb install -r xrecomp-fec14d6b.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
-        "assets": [
-          {
-            "name": "ffmpeg-7.0.2.tar.xz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/ffmpeg-7.0.2.tar.xz",
-            "size": 10795332
-          },
-          {
-            "name": "xrecomp-fec14d6b.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-fec14d6b.apk",
-            "size": 64626401
           }
         ]
       },
@@ -28563,7 +28608,7 @@
         "name": "openPR06 0.16.1",
         "date": "2026-12-24T00:04:25Z",
         "page": "https://github.com/SLOPGATE/openPR06/releases/tag/v0.16.1",
-        "notes": "**If you play MultiPrey or run a server, update before your next match.** Server overrides no longer replace your saved preferences, and the game won't reuse your join password on another server. You can also browse matches by arena and vote on where to play next.\n\n**Playing the campaign?** Finish your current chapter before you upgrade. Version 0.16.1 can't load saves from 0.16.0. Keep your old installation and saves until you're ready to switch.\n\n## MultiPrey\n\n- The server browser opens in **Tiled** view, with a picture of each arena. Choose **Compound** for wide banners or **Table** to fit more servers on screen. Hover over a game type icon to see its name.\n- Hosts can set up a map rotation and let players pick the next arena at the end of a match. A slow map change no longer causes the server to skip ahead in the rotation.\n- Use the **Minimum Players** slider to have bots fill empty spots and make room as people join. Only people get a vote.\n- Chat, the scoreboard and spectator notices are easier to read. Opening the multiplayer menu softens the action behind it and hides the chat overlay.\n- Empty dedicated servers pause the match simulation while they wait for players. They still answer server browser queries. Servers with active bots keep running.\n\n## Security and stability\n\n- Server changes to your player settings stay out of your configuration file. The game also checks map votes and rejects malformed multiplayer updates.\n- A join password works for one connection and its retries. Expect a fresh prompt when you reconnect to a protected server.\n- The game checks player and weapon data as it arrives. Servers now finish handling a player's action before dropping them if the network queue fills up.\n- Unverified add-on packs can no longer supply scripts for `exec` or run console commands through a menu's `consolecmd` action. You can still use your own configuration files outside those packs.\n- Starting a mod directly now loads your usual settings. A broken mod menu no longer crashes the game on reload.\n\n## Sound and video\n\n- Repeated shots sound less alike, including the Leech Gun's plasma fire. Set `s_weaponSoundVariants 0` to use the original samples alone.\n- Windows uses the system OpenGL loader. The old `r_glDriver` setting has been retired.\n- If you record video with FFmpeg, put it beside the game or on your system's `PATH`. To use a specific copy, supply its full local path at launch with `+set com_videoFFmpeg`. The game ignores paths saved in configuration files.\n\n## Installing the update\n\nInstall the complete package in its own folder and use the same version on clients and servers. Leave your copy of **PREY (2006)** where it is. openPR06 needs the original game data and doesn't include it.\n\nWindows and Linux downloads are available for x64 and ARM64. Linux ARM64 and the two Apple silicon builds are previews. On Apple silicon, choose OpenGL or the Metal bridge.\n\n[Getting started](https://github.com/DarkMatter-Productions/openPR06/blob/v0.16.1/docs/user/getting-started.md) · [Report a problem](https://github.com/DarkMatter-Productions/openPR06/issues) · [Changes since 0.16.0](https://github.com/DarkMatter-Productions/openPR06/compare/v0.16.0...v0.16.1)",
+        "notes": "> [!IMPORTANT]\n> **Security update for all openPR06 players and server operators.** Install the full 0.16.1 package in its own folder before you play or host MultiPrey. **Campaign saves from 0.16.0 are incompatible.** Keep your old installation and saves.\n\n**If you play MultiPrey or run a server, update before your next match.** Server overrides no longer replace your saved preferences, and the game won't reuse your join password on another server. You can also browse matches by arena and vote on where to play next.\n\n**Playing the campaign?** Finish your current chapter before you upgrade. Version 0.16.1 can't load saves from 0.16.0. Keep your old installation and saves until you're ready to switch.\n\n## MultiPrey\n\n- The server browser opens in **Tiled** view, with a picture of each arena. Choose **Compound** for wide banners or **Table** to fit more servers on screen. Hover over a game type icon to see its name.\n- Hosts can set up a map rotation and let players pick the next arena at the end of a match. A slow map change no longer causes the server to skip ahead in the rotation.\n- Use the **Minimum Players** slider to have bots fill empty spots and make room as people join. Only people get a vote.\n- Chat, the scoreboard and spectator notices are easier to read. Opening the multiplayer menu softens the action behind it and hides the chat overlay.\n- Empty dedicated servers pause the match simulation while they wait for players. They still answer server browser queries. Servers with active bots keep running.\n\n## Security and stability\n\n- Server changes to your player settings stay out of your configuration file. The game also checks map votes and rejects malformed multiplayer updates.\n- A join password works for one connection and its retries. Expect a fresh prompt when you reconnect to a protected server.\n- The game checks player and weapon data as it arrives. Servers now finish handling a player's action before dropping them if the network queue fills up.\n- Unverified add-on packs can no longer supply scripts for `exec` or run console commands through a menu's `consolecmd` action. You can still use your own configuration files outside those packs.\n- Starting a mod directly now loads your usual settings. A broken mod menu no longer crashes the game on reload.\n\n## Sound and video\n\n- Repeated shots sound less alike, including the Leech Gun's plasma fire. Set `s_weaponSoundVariants 0` to use the original samples alone.\n- Windows uses the system OpenGL loader. The old `r_glDriver` setting has been retired.\n- If you record video with FFmpeg, put it beside the game or on your system's `PATH`. To use a specific copy, supply its full local path at launch with `+set com_videoFFmpeg`. The game ignores paths saved in configuration files.\n\n## Installing the update\n\nInstall the complete package in its own folder and use the same version on clients and servers. Leave your copy of **PREY (2006)** where it is. openPR06 needs the original game data and doesn't include it.\n\nWindows and Linux downloads are available for x64 and ARM64. Linux ARM64 and the two Apple silicon builds are previews. On Apple silicon, choose OpenGL or the Metal bridge.\n\n[Getting started](https://github.com/DarkMatter-Productions/openPR06/blob/v0.16.1/docs/user/getting-started.md) · [Report a problem](https://github.com/DarkMatter-Productions/openPR06/issues) · [Changes since 0.16.0](https://github.com/DarkMatter-Productions/openPR06/compare/v0.16.0...v0.16.1)",
         "assets": [
           {
             "name": "openpr06-0.16.1-linux-arm64-preview-debugsymbols.tar.xz",
@@ -28579,6 +28624,11 @@
             "name": "openpr06-0.16.1-linux-x64-debugsymbols.tar.xz",
             "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-linux-x64-debugsymbols.tar.xz",
             "size": 149534064
+          },
+          {
+            "name": "openpr06-0.16.1-linux-x64.tar.gz",
+            "url": "https://github.com/SLOPGATE/openPR06/releases/download/v0.16.1/openpr06-0.16.1-linux-x64.tar.gz",
+            "size": 350582187
           },
           {
             "name": "openpr06-0.16.1-linux-x64.tar.xz",
@@ -28659,10 +28709,10 @@
       },
       {
         "tag": "v0.16.0",
-        "name": "openPR06 0.16.0: Talon Edition",
+        "name": "[Archived] openPR06 0.16.0: Talon Edition",
         "date": "2026-12-15T19:55:02Z",
         "page": "https://github.com/SLOPGATE/openPR06/releases/tag/v0.16.0",
-        "notes": "## openPR06 0.16.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.16.0` |\n| Release tag | `v0.16.0` |\n| Commit | [`26e63b18`](https://github.com/themuffinator/openPR06/commit/26e63b188c8c2d96d51963b13a4cb67c73f00d41) |\n| Generated | `2026-12-15 19:51 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [49626944895](https://github.com/themuffinator/openPR06/actions/runs/49626944895) |\n| Since | [`v0.15.0`](https://github.com/themuffinator/openPR06/releases/tag/v0.15.0) ([compare](https://github.com/themuffinator/openPR06/compare/v0.15.0...26e63b188c8c2d96d51963b13a4cb67c73f00d41)) |\n\n# openPR06 0.16.0: Talon Edition\n\n**openPR06 0.16.0 is the Talon Edition, named for Tommy's spirit-hawk guide, whose crest now opens the game.** Dying sends you on PREY's deathwalk again, a new Single Player page lets you replay any chapter you've reached, 2,570 silent speakers play again and every room has its own reverb, portals hold up from every angle, and Vulkan runs PREY's own shaders. Bring your own copy of PREY, follow Talon, and tell us what breaks.\n\n## Highlights\n\n- 🦅 **Talon leads the way.** A new startup splash sets Talon's steel crest over the PREY wordmark in deep space, with a teal sweep along its foot while the engine loads, and the mouse stays free while levels load.\n- 💀 **Death is a journey again.** From Feeding Tower C on, dying starts PREY's deathwalk instead of the death menu: fight your way back as in retail PREY.\n- 📖 **Chapter Selection.** The title's New Game opens a Single Player page: Normal, and Cherokee and Casino once you've unlocked them, with a Campaign Progress card, and a Chapters tab that lists all 22 campaign chapters and starts any you've reached.\n- 🔊 **PREY sounds like PREY.** 2,570 map speakers that played nothing are heard again (Art Bell's radio among them), each room plays its own reverb, spirit walk muffles the world, sound carries through open portals, and PREY's 22 kHz sounds keep their treble.\n- 🌀 **Portals and effects as in retail.** Portals no longer go black from the side, show a second view edge-on or cut away what stands at their exit; the Land of the Ancients sky no longer washes out; smoke stops flickering above 60 fps; and beam arcs, fires, membranes and holograms look as they were authored.\n- 🎨 **Vulkan runs PREY's own shaders.** Skin, cloth, hair and the organic walls draw with PREY's own per-light programs on Vulkan too, so Shader Detail works on both renderers, and Vulkan's glow now matches OpenGL's. Post anti-aliasing works on both.\n- 🎯 **A weapon wheel.** Hold Q (or LB) to pick from Tommy's weapons on a ring, and a newly acquired weapon pulls the focus onto itself while he examines it.\n- 🏆 **Multiplayer for 32.** The scoreboard makes room for 32 players, kills show as a graphical feed with an icon for every weapon, and Create Server's bots keep a server at a minimum number of players.\n- 🧭 **Sharper, friendlier menus.** The new interface now draws PREY's own menu art, traced at four times its size for 1440p and 4K, every menu names its keys for the device in use, Options rows explain themselves in tooltips, and there are new pages for files and storage, VR, HDR calibration, demos and controller testing.\n- 🛠️ **Steadier.** Loading a save from the main menu, loading a mod and long sessions no longer crash, a fatal error on Windows leaves a log, and the Windows installer no longer installs over openQ4.\n\n## What openPR06 is\n\nopenPR06 replaces PREY's engine and game binaries with its own: a GPLv3 engine built on [openQ4](https://github.com/themuffinator/openQ4), and a source-available game module built from Human Head Studios' PREY SDK. It runs the official retail PREY (2006) assets and ships none of them. You need your own copy of PREY, from the original discs or another legitimate source.\n\n0.16.0 follows [0.15.0, the First Contact Edition](https://github.com/themuffinator/openPR06/releases/tag/v0.15.0), and carries openQ4's engin...",
+        "notes": "> [!WARNING]\n> **Archived build. [Update to openPR06 0.16.1](https://github.com/SLOPGATE/openPR06/releases/tag/v0.16.1) for MultiPrey security fixes.**\n> Please update both players and servers before your next match. If you're playing the campaign on 0.16.0, finish your chapter offline and keep your old installation and saves. Version 0.16.1 can't load 0.16.0 saves.\n\n## openPR06 0.16.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.16.0` |\n| Release tag | `v0.16.0` |\n| Commit | [`26e63b18`](https://github.com/themuffinator/openPR06/commit/26e63b188c8c2d96d51963b13a4cb67c73f00d41) |\n| Generated | `2026-12-15 19:51 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [49626944895](https://github.com/themuffinator/openPR06/actions/runs/49626944895) |\n| Since | [`v0.15.0`](https://github.com/themuffinator/openPR06/releases/tag/v0.15.0) ([compare](https://github.com/themuffinator/openPR06/compare/v0.15.0...26e63b188c8c2d96d51963b13a4cb67c73f00d41)) |\n\n# openPR06 0.16.0: Talon Edition\n\n**openPR06 0.16.0 is the Talon Edition, named for Tommy's spirit-hawk guide, whose crest now opens the game.** Dying sends you on PREY's deathwalk again, a new Single Player page lets you replay any chapter you've reached, 2,570 silent speakers play again and every room has its own reverb, portals hold up from every angle, and Vulkan runs PREY's own shaders. Bring your own copy of PREY, follow Talon, and tell us what breaks.\n\n## Highlights\n\n- 🦅 **Talon leads the way.** A new startup splash sets Talon's steel crest over the PREY wordmark in deep space, with a teal sweep along its foot while the engine loads, and the mouse stays free while levels load.\n- 💀 **Death is a journey again.** From Feeding Tower C on, dying starts PREY's deathwalk instead of the death menu: fight your way back as in retail PREY.\n- 📖 **Chapter Selection.** The title's New Game opens a Single Player page: Normal, and Cherokee and Casino once you've unlocked them, with a Campaign Progress card, and a Chapters tab that lists all 22 campaign chapters and starts any you've reached.\n- 🔊 **PREY sounds like PREY.** 2,570 map speakers that played nothing are heard again (Art Bell's radio among them), each room plays its own reverb, spirit walk muffles the world, sound carries through open portals, and PREY's 22 kHz sounds keep their treble.\n- 🌀 **Portals and effects as in retail.** Portals no longer go black from the side, show a second view edge-on or cut away what stands at their exit; the Land of the Ancients sky no longer washes out; smoke stops flickering above 60 fps; and beam arcs, fires, membranes and holograms look as they were authored.\n- 🎨 **Vulkan runs PREY's own shaders.** Skin, cloth, hair and the organic walls draw with PREY's own per-light programs on Vulkan too, so Shader Detail works on both renderers, and Vulkan's glow now matches OpenGL's. Post anti-aliasing works on both.\n- 🎯 **A weapon wheel.** Hold Q (or LB) to pick from Tommy's weapons on a ring, and a newly acquired weapon pulls the focus onto itself while he examines it.\n- 🏆 **Multiplayer for 32.** The scoreboard makes room for 32 players, kills show as a graphical feed with an icon for every weapon, and Create Server's bots keep a server at a minimum number of players.\n- 🧭 **Sharper, friendlier menus.** The new interface now draws PREY's own menu art, traced at four times its size for 1440p and 4K, every menu names its keys for the device in use, Options rows explain themselves in tooltips, and there are new pages for files and storage, VR, HDR calibration, demos and controller testing.\n- 🛠️ **Steadier.** Loading a save from the main menu, loading a mod and long sessions no longer crash, a fatal error on Windows leaves a log, and the Windows installer no longer installs over openQ4.\n\n## What openPR06 is\n\nopenPR06 replaces PREY's engine and game binaries with its own: a GPLv3 engine built on [openQ4](https://github.com/themuffinator/openQ4), and a ...",
         "assets": [
           {
             "name": "openpr06-0.16.0-linux-arm64-preview-debugsymbols.tar.xz",
@@ -28758,10 +28808,10 @@
       },
       {
         "tag": "v0.15.0",
-        "name": "openPR06 0.15.0",
+        "name": "[Archived] openPR06 0.15.0",
         "date": "2026-11-22T16:55:22Z",
         "page": "https://github.com/SLOPGATE/openPR06/releases/tag/v0.15.0",
-        "notes": "## openPR06 0.15.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.15.0` |\n| Release tag | `v0.15.0` |\n| Commit | [`77b95170`](https://github.com/themuffinator/openPR06/commit/77b95170c6ad788cf5938a55f3f3e1a7b26200da) |\n| Generated | `2026-11-22 16:52 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [45043495407](https://github.com/themuffinator/openPR06/actions/runs/45043495407) |\n\n# openPR06 0.15.0: First Contact Edition\n\n**openPR06 0.15.0 is the First Contact Edition, openPR06's first real release.** Play the original PREY (2006) on today's Windows, Linux and Mac computers with a modern open-source engine: OpenGL or Vulkan, shadow maps on every light, sun shadows across the Land of the Ancients, every loading screen recaptured at wide aspect, and a new interface for PREY's menus. Bring your own copy of PREY, play, and tell us what breaks.\n\n## Highlights\n\n- 🛸 **PREY on a modern engine.** openPR06 replaces PREY's engine with the open-source [openQ4](https://github.com/themuffinator/openQ4) engine, the same one behind openQ4 0.15.0, and its game code with one 64-bit module built from the PREY SDK for single-player and multiplayer. Your retail game files load as they are.\n- 💻 **Packages for every platform openQ4 ships on:** Windows x64 and ARM64 (installer or zip), Linux x64 and ARM64 (`.tar.xz` or AppImage; ARM64 is a preview), and macOS on Apple silicon in OpenGL and Metal-bridge variants (preview).\n- 💿 **Finds your copy of PREY.** CD-era and other retail installs are found through the registry, App Paths, uninstall entries and the usual install folders, with no Steam or GOG assumptions, and the game files are checked against their official checksums, CD layout included.\n- 🌗 **Shadow maps on every light.** Shadows are now shadow-mapped by default on every preset that draws them, the sun casts cascaded shadows across the Land of the Ancients, and PREY's own skin, hair and organic-wall shaders take soft shadows like everything else.\n- 🖼️ **Every loading screen, recaptured.** All 33 in-game loading screens were re-rendered at retail's own cameras with shadow-mapped lighting, and extended to fill widescreen and tall windows, so a level loads over its own art again.\n- ✨ **PREY's effects, restored.** The glow overlay matches retail, forcefield and energy beams are visible again, mirrors and portals clip correctly, and heat haze holds up at any aspect.\n- 🌍 **A 3D title screen.** The main menu opens on a hollow, lit Sphere and an Earth built from the game's own map, after a new start-up screen of portal energy.\n- 🧭 **A new interface for PREY's menus.** The menus, loading screen and system check are now drawn as sharp, resolution-independent vectors at PREY's own layout, with full keyboard and controller navigation and a reorganised Options page with dozens of new settings.\n- 🖥️ **Modern windows and displays** through SDL3: windowed, borderless and exclusive fullscreen, monitor selection, any aspect ratio, and native Wayland or X11 on Linux.\n- 🤖 **Multiplayer bots (experimental):** nineteen named characters on PREY's own artificial player, each with a fighting style and chat. They walk PREY's walkways, take its portals and land their shots, and Create Server can fill a match with them.\n\n## What openPR06 is\n\nopenPR06 replaces PREY's engine and game binaries with its own: a GPLv3 engine built on openQ4, and a source-available game module built from Human Head Studios' PREY SDK. It runs the official retail PREY (2006) assets and ships none of them. You need your own copy of PREY, from the original discs or another legitimate source.\n\nThis is the first release built on the openQ4 engine. The nightly builds from April 2026 on the Releases page predate that move and are superseded by this one.\n\n## Getting started\n\n- **Finds CD-era installs on its own.** openPR06 checks the folder it starts in, the Windows registry (install keys, App Paths and uninstall entries) and the usua...",
+        "notes": "> [!WARNING]\n> **Archived build. [Update to openPR06 0.16.1](https://github.com/SLOPGATE/openPR06/releases/tag/v0.16.1) for MultiPrey security fixes.**\n> Please update both players and servers before your next match. If you're playing the campaign on 0.16.0, finish your chapter offline and keep your old installation and saves. Version 0.16.1 can't load 0.16.0 saves.\n\n## openPR06 0.15.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.15.0` |\n| Release tag | `v0.15.0` |\n| Commit | [`77b95170`](https://github.com/themuffinator/openPR06/commit/77b95170c6ad788cf5938a55f3f3e1a7b26200da) |\n| Generated | `2026-11-22 16:52 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [45043495407](https://github.com/themuffinator/openPR06/actions/runs/45043495407) |\n\n# openPR06 0.15.0: First Contact Edition\n\n**openPR06 0.15.0 is the First Contact Edition, openPR06's first real release.** Play the original PREY (2006) on today's Windows, Linux and Mac computers with a modern open-source engine: OpenGL or Vulkan, shadow maps on every light, sun shadows across the Land of the Ancients, every loading screen recaptured at wide aspect, and a new interface for PREY's menus. Bring your own copy of PREY, play, and tell us what breaks.\n\n## Highlights\n\n- 🛸 **PREY on a modern engine.** openPR06 replaces PREY's engine with the open-source [openQ4](https://github.com/themuffinator/openQ4) engine, the same one behind openQ4 0.15.0, and its game code with one 64-bit module built from the PREY SDK for single-player and multiplayer. Your retail game files load as they are.\n- 💻 **Packages for every platform openQ4 ships on:** Windows x64 and ARM64 (installer or zip), Linux x64 and ARM64 (`.tar.xz` or AppImage; ARM64 is a preview), and macOS on Apple silicon in OpenGL and Metal-bridge variants (preview).\n- 💿 **Finds your copy of PREY.** CD-era and other retail installs are found through the registry, App Paths, uninstall entries and the usual install folders, with no Steam or GOG assumptions, and the game files are checked against their official checksums, CD layout included.\n- 🌗 **Shadow maps on every light.** Shadows are now shadow-mapped by default on every preset that draws them, the sun casts cascaded shadows across the Land of the Ancients, and PREY's own skin, hair and organic-wall shaders take soft shadows like everything else.\n- 🖼️ **Every loading screen, recaptured.** All 33 in-game loading screens were re-rendered at retail's own cameras with shadow-mapped lighting, and extended to fill widescreen and tall windows, so a level loads over its own art again.\n- ✨ **PREY's effects, restored.** The glow overlay matches retail, forcefield and energy beams are visible again, mirrors and portals clip correctly, and heat haze holds up at any aspect.\n- 🌍 **A 3D title screen.** The main menu opens on a hollow, lit Sphere and an Earth built from the game's own map, after a new start-up screen of portal energy.\n- 🧭 **A new interface for PREY's menus.** The menus, loading screen and system check are now drawn as sharp, resolution-independent vectors at PREY's own layout, with full keyboard and controller navigation and a reorganised Options page with dozens of new settings.\n- 🖥️ **Modern windows and displays** through SDL3: windowed, borderless and exclusive fullscreen, monitor selection, any aspect ratio, and native Wayland or X11 on Linux.\n- 🤖 **Multiplayer bots (experimental):** nineteen named characters on PREY's own artificial player, each with a fighting style and chat. They walk PREY's walkways, take its portals and land their shots, and Create Server can fill a match with them.\n\n## What openPR06 is\n\nopenPR06 replaces PREY's engine and game binaries with its own: a GPLv3 engine built on openQ4, and a source-available game module built from Human Head Studios' PREY SDK. It runs the official retail PREY (2006) assets and ships none of them. You need your own copy of PREY, from the original discs or a...",
         "assets": [
           {
             "name": "openpr06-0.15.0-linux-arm64-preview-debugsymbols.tar.xz",
@@ -28857,10 +28907,10 @@
       },
       {
         "tag": "nightly-0.0.1-nightly.20260426.81.1-c9601e08",
-        "name": "OpenPrey Nightly 0.0.1-nightly.20260426.81.1-c9601e08",
+        "name": "[Archived] OpenPrey Nightly 0.0.1-nightly.20260426.81.1-c9601e08",
         "date": "2026-04-26T07:20:49Z",
         "page": "https://github.com/SLOPGATE/openPR06/releases/tag/nightly-0.0.1-nightly.20260426.81.1-c9601e08",
-        "notes": "## OpenPrey Nightly 0.0.1-nightly.20260426.81.1-c9601e08\n\n| Field | Value |\n| --- | --- |\n| Version | `0.0.1-nightly.20260426.81.1+c9601e08` |\n| Commit | [`c9601e08`](https://github.com/themuffinator/OpenPREY/commit/c9601e08c08f5fe66b2e96095d4b201ea8391126) |\n| Generated | `2026-04-26 07:20 UTC` |\n| Workflow | [24950938016](https://github.com/themuffinator/OpenPREY/actions/runs/24950938016) |\n| Since | [`nightly-0.0.1-nightly.20260331.55.1-5f2a030b`](https://github.com/themuffinator/OpenPREY/releases/tag/nightly-0.0.1-nightly.20260331.55.1-5f2a030b) ([compare](https://github.com/themuffinator/OpenPREY/compare/nightly-0.0.1-nightly.20260331.55.1-5f2a030b...c9601e08c08f5fe66b2e96095d4b201ea8391126)) |\n\n### Curated Release Notes\n\n_Maintained in [`docs-dev/release-completion.md`](https://github.com/themuffinator/OpenPREY/blob/HEAD/docs-dev/release-completion.md)._\n\n- Repository rebranded from OpenQ4 to OpenPrey at Meson/project tooling level.\n- Companion game-library repo wiring switched to `OpenPrey-GameLibs` defaults.\n- Legacy external companion-repo build references removed from active build/docs/tooling paths.\n- VS Code tasks/launch settings refreshed for OpenPrey naming.\n- Documentation set refreshed for OpenPrey migration scope.\n- `fs_basepath` auto-discovery switched from Quake 4 Steam/GOG assumptions to Prey CD-era registry + legacy-path discovery.\n- ... plus 6 more queued release notes.\n\n### Commit Highlights\n\n- Gate nightly releases on code changes\n\n### Change Log\n\n- Gate nightly releases on code changes ([`c8e20f3`](https://github.com/themuffinator/OpenPREY/commit/c8e20f3ae58859a5b4e9526ade7375950e9475a8), 2026-04-25)",
+        "notes": "> [!WARNING]\n> **Archived build. [Update to openPR06 0.16.1](https://github.com/SLOPGATE/openPR06/releases/tag/v0.16.1) for MultiPrey security fixes.**\n> Please update both players and servers before your next match. If you're playing the campaign on 0.16.0, finish your chapter offline and keep your old installation and saves. Version 0.16.1 can't load 0.16.0 saves.\n\n## OpenPrey Nightly 0.0.1-nightly.20260426.81.1-c9601e08\n\n| Field | Value |\n| --- | --- |\n| Version | `0.0.1-nightly.20260426.81.1+c9601e08` |\n| Commit | [`c9601e08`](https://github.com/themuffinator/OpenPREY/commit/c9601e08c08f5fe66b2e96095d4b201ea8391126) |\n| Generated | `2026-04-26 07:20 UTC` |\n| Workflow | [24950938016](https://github.com/themuffinator/OpenPREY/actions/runs/24950938016) |\n| Since | [`nightly-0.0.1-nightly.20260331.55.1-5f2a030b`](https://github.com/themuffinator/OpenPREY/releases/tag/nightly-0.0.1-nightly.20260331.55.1-5f2a030b) ([compare](https://github.com/themuffinator/OpenPREY/compare/nightly-0.0.1-nightly.20260331.55.1-5f2a030b...c9601e08c08f5fe66b2e96095d4b201ea8391126)) |\n\n### Curated Release Notes\n\n_Maintained in [`docs-dev/release-completion.md`](https://github.com/themuffinator/OpenPREY/blob/HEAD/docs-dev/release-completion.md)._\n\n- Repository rebranded from OpenQ4 to OpenPrey at Meson/project tooling level.\n- Companion game-library repo wiring switched to `OpenPrey-GameLibs` defaults.\n- Legacy external companion-repo build references removed from active build/docs/tooling paths.\n- VS Code tasks/launch settings refreshed for OpenPrey naming.\n- Documentation set refreshed for OpenPrey migration scope.\n- `fs_basepath` auto-discovery switched from Quake 4 Steam/GOG assumptions to Prey CD-era registry + legacy-path discovery.\n- ... plus 6 more queued release notes.\n\n### Commit Highlights\n\n- Gate nightly releases on code changes\n\n### Change Log\n\n- Gate nightly releases on code changes ([`c8e20f3`](https://github.com/themuffinator/OpenPREY/commit/c8e20f3ae58859a5b4e9526ade7375950e9475a8), 2026-04-25)",
         "assets": [
           {
             "name": "openprey-0.0.1-nightly.20260426.81.1-c9601e08-linux.tar.xz",
@@ -28881,10 +28931,10 @@
       },
       {
         "tag": "nightly-0.0.1-nightly.20260425.80.1-5f2a030b",
-        "name": "OpenPrey Nightly 0.0.1-nightly.20260425.80.1-5f2a030b",
+        "name": "[Archived] OpenPrey Nightly 0.0.1-nightly.20260425.80.1-5f2a030b",
         "date": "2026-04-25T07:05:58Z",
         "page": "https://github.com/SLOPGATE/openPR06/releases/tag/nightly-0.0.1-nightly.20260425.80.1-5f2a030b",
-        "notes": "## OpenPrey Nightly 0.0.1-nightly.20260425.80.1-5f2a030b\n\n| Field | Value |\n| --- | --- |\n| Version | `0.0.1-nightly.20260425.80.1+5f2a030b` |\n| Commit | [`5f2a030b`](https://github.com/themuffinator/OpenPREY/commit/5f2a030be8ad2504ec8714649ec57913338cc443) |\n| Generated | `2026-04-25 07:05 UTC` |\n| Workflow | [24925223505](https://github.com/themuffinator/OpenPREY/actions/runs/24925223505) |\n| Since | [`nightly-0.0.1-nightly.20260331.55.1-5f2a030b`](https://github.com/themuffinator/OpenPREY/releases/tag/nightly-0.0.1-nightly.20260331.55.1-5f2a030b) ([compare](https://github.com/themuffinator/OpenPREY/compare/nightly-0.0.1-nightly.20260331.55.1-5f2a030b...5f2a030be8ad2504ec8714649ec57913338cc443)) |\n\n### Highlights\n\n- Standardize 'PREY' formatting in README\n- `openprey` to `basepy` rename for base game\n- rename base game folder from openprey to basepy\n- Initial plan\n- Restructure OpenPrey docs to match OpenQ4 style: new BUILDING.md, TECHNICAL.md, rewrite README.md\n- Use static MSVC CRT policy for Windows builds\n\n### Change Log\n\n- Standardize 'PREY' formatting in README ([`5f2a030`](https://github.com/themuffinator/OpenPREY/commit/5f2a030be8ad2504ec8714649ec57913338cc443), 2026-03-30)\n- `openprey` to `basepy` rename for base game ([`968ac51`](https://github.com/themuffinator/OpenPREY/commit/968ac51b9f4dd4977f00626c61eede62862a3acb), 2026-03-30)\n- rename base game folder from openprey to basepy ([`c0aa046`](https://github.com/themuffinator/OpenPREY/commit/c0aa046aaf35b41f6d9382907c804d80f5e8b10b), 2026-03-30)\n- Initial plan ([`ecbf175`](https://github.com/themuffinator/OpenPREY/commit/ecbf175163eea4145ae73f06d586aefabf2f2ca6), 2026-03-30)\n- Restructure OpenPrey docs to match OpenQ4 style: new BUILDING.md, TECHNICAL.md, rewrite README.md ([`81d9c57`](https://github.com/themuffinator/OpenPREY/commit/81d9c575ca05b833b0edeab8a0a95b315fc23c7f), 2026-03-30)\n- Initial plan ([`73d922d`](https://github.com/themuffinator/OpenPREY/commit/73d922d0ff971fd034d82a8289b79335db4c20ea), 2026-03-30)\n- Use static MSVC CRT policy for Windows builds ([`2a3fd05`](https://github.com/themuffinator/OpenPREY/commit/2a3fd05318ee1f3d42668c8a16b3e8ccc72602af), 2026-03-30)\n- Add Sys_IsGameWindowFocused() for macOS to fix linker error ([`983079e`](https://github.com/themuffinator/OpenPREY/commit/983079ed28697a4d674014c342e1a048505ee687), 2026-03-30)\n- Initial plan ([`774b44c`](https://github.com/themuffinator/OpenPREY/commit/774b44c9fa6d3d7bb89fb45b7474077539cf739a), 2026-03-30)\n- Add map & native-fullscreen docs; engine fixes ([`d3bab3d`](https://github.com/themuffinator/OpenPREY/commit/d3bab3d643d351f683813a1c2b99be970e3c3ad7), 2026-03-09)\n- Add SSAO postprocess, shaders and UI ([`98e3a30`](https://github.com/themuffinator/OpenPREY/commit/98e3a3035979e1f02d5106de606717417615ffbd), 2026-03-08)\n- Add CRT option to graphics options ([`5f73fbe`](https://github.com/themuffinator/OpenPREY/commit/5f73fbe800aa985a2eac281376e57a4559efa8ef), 2026-03-08)\n- Add CRT post-process effect and integration ([`07857b2`](https://github.com/themuffinator/OpenPREY/commit/07857b2148a7645da1a73d5ee1393bb52616afed), 2026-03-08)\n- Support focus-based audio muting ([`b4ad72b`](https://github.com/themuffinator/OpenPREY/commit/b4ad72b6741cac7067bad6c05ee351e0b64cb92b), 2026-03-08)\n- Add advanced HDR tonemapping & color controls ([`823c6c8`](https://github.com/themuffinator/OpenPREY/commit/823c6c8e60c9dd35240858a0852907572449c2c0), 2026-03-08)\n- Skip bloom on fullscreen GUI/menu views ([`884e8a0`](https://github.com/themuffinator/OpenPREY/commit/884e8a05e40e7561086f6f89dbaf031fe420bec2), 2026-03-08)\n- Add aspect-correct GUI background expansion ([`332e516`](https://github.com/themuffinator/OpenPREY/commit/332e5166dcb1ff6c7fc3d284d6e7f184d3a1a1eb), 2026-03-08)\n- Guard clipboard stubs and Sys_Error for macOS ([`0b2e6f1`](https://github.com/themuffinator/OpenPREY/commit/0b2e6f186ab714d66853d58e7f66fa26f48ce3fd), 2026-03-08)\n- Rename OpenQ4 to OpenPrey and fix includes ([`a7ad659`](https:...",
+        "notes": "> [!WARNING]\n> **Archived build. [Update to openPR06 0.16.1](https://github.com/SLOPGATE/openPR06/releases/tag/v0.16.1) for MultiPrey security fixes.**\n> Please update both players and servers before your next match. If you're playing the campaign on 0.16.0, finish your chapter offline and keep your old installation and saves. Version 0.16.1 can't load 0.16.0 saves.\n\n## OpenPrey Nightly 0.0.1-nightly.20260425.80.1-5f2a030b\n\n| Field | Value |\n| --- | --- |\n| Version | `0.0.1-nightly.20260425.80.1+5f2a030b` |\n| Commit | [`5f2a030b`](https://github.com/themuffinator/OpenPREY/commit/5f2a030be8ad2504ec8714649ec57913338cc443) |\n| Generated | `2026-04-25 07:05 UTC` |\n| Workflow | [24925223505](https://github.com/themuffinator/OpenPREY/actions/runs/24925223505) |\n| Since | [`nightly-0.0.1-nightly.20260331.55.1-5f2a030b`](https://github.com/themuffinator/OpenPREY/releases/tag/nightly-0.0.1-nightly.20260331.55.1-5f2a030b) ([compare](https://github.com/themuffinator/OpenPREY/compare/nightly-0.0.1-nightly.20260331.55.1-5f2a030b...5f2a030be8ad2504ec8714649ec57913338cc443)) |\n\n### Highlights\n\n- Standardize 'PREY' formatting in README\n- `openprey` to `basepy` rename for base game\n- rename base game folder from openprey to basepy\n- Initial plan\n- Restructure OpenPrey docs to match OpenQ4 style: new BUILDING.md, TECHNICAL.md, rewrite README.md\n- Use static MSVC CRT policy for Windows builds\n\n### Change Log\n\n- Standardize 'PREY' formatting in README ([`5f2a030`](https://github.com/themuffinator/OpenPREY/commit/5f2a030be8ad2504ec8714649ec57913338cc443), 2026-03-30)\n- `openprey` to `basepy` rename for base game ([`968ac51`](https://github.com/themuffinator/OpenPREY/commit/968ac51b9f4dd4977f00626c61eede62862a3acb), 2026-03-30)\n- rename base game folder from openprey to basepy ([`c0aa046`](https://github.com/themuffinator/OpenPREY/commit/c0aa046aaf35b41f6d9382907c804d80f5e8b10b), 2026-03-30)\n- Initial plan ([`ecbf175`](https://github.com/themuffinator/OpenPREY/commit/ecbf175163eea4145ae73f06d586aefabf2f2ca6), 2026-03-30)\n- Restructure OpenPrey docs to match OpenQ4 style: new BUILDING.md, TECHNICAL.md, rewrite README.md ([`81d9c57`](https://github.com/themuffinator/OpenPREY/commit/81d9c575ca05b833b0edeab8a0a95b315fc23c7f), 2026-03-30)\n- Initial plan ([`73d922d`](https://github.com/themuffinator/OpenPREY/commit/73d922d0ff971fd034d82a8289b79335db4c20ea), 2026-03-30)\n- Use static MSVC CRT policy for Windows builds ([`2a3fd05`](https://github.com/themuffinator/OpenPREY/commit/2a3fd05318ee1f3d42668c8a16b3e8ccc72602af), 2026-03-30)\n- Add Sys_IsGameWindowFocused() for macOS to fix linker error ([`983079e`](https://github.com/themuffinator/OpenPREY/commit/983079ed28697a4d674014c342e1a048505ee687), 2026-03-30)\n- Initial plan ([`774b44c`](https://github.com/themuffinator/OpenPREY/commit/774b44c9fa6d3d7bb89fb45b7474077539cf739a), 2026-03-30)\n- Add map & native-fullscreen docs; engine fixes ([`d3bab3d`](https://github.com/themuffinator/OpenPREY/commit/d3bab3d643d351f683813a1c2b99be970e3c3ad7), 2026-03-09)\n- Add SSAO postprocess, shaders and UI ([`98e3a30`](https://github.com/themuffinator/OpenPREY/commit/98e3a3035979e1f02d5106de606717417615ffbd), 2026-03-08)\n- Add CRT option to graphics options ([`5f73fbe`](https://github.com/themuffinator/OpenPREY/commit/5f73fbe800aa985a2eac281376e57a4559efa8ef), 2026-03-08)\n- Add CRT post-process effect and integration ([`07857b2`](https://github.com/themuffinator/OpenPREY/commit/07857b2148a7645da1a73d5ee1393bb52616afed), 2026-03-08)\n- Support focus-based audio muting ([`b4ad72b`](https://github.com/themuffinator/OpenPREY/commit/b4ad72b6741cac7067bad6c05ee351e0b64cb92b), 2026-03-08)\n- Add advanced HDR tonemapping & color controls ([`823c6c8`](https://github.com/themuffinator/OpenPREY/commit/823c6c8e60c9dd35240858a0852907572449c2c0), 2026-03-08)\n- Skip bloom on fullscreen GUI/menu views ([`884e8a0`](https://github.com/themuffinator/OpenPREY/commit/884e8a05e40e7561086f6f89dbaf031fe420bec2), 2026-03-08)\n- Add aspect-correct G...",
         "assets": [
           {
             "name": "openprey-0.0.1-nightly.20260425.80.1-5f2a030b-linux.tar.xz",
@@ -28905,10 +28955,10 @@
       },
       {
         "tag": "nightly-0.0.1-nightly.20260424.79.1-5f2a030b",
-        "name": "OpenPrey Nightly 0.0.1-nightly.20260424.79.1-5f2a030b",
+        "name": "[Archived] OpenPrey Nightly 0.0.1-nightly.20260424.79.1-5f2a030b",
         "date": "2026-04-24T07:52:59Z",
         "page": "https://github.com/SLOPGATE/openPR06/releases/tag/nightly-0.0.1-nightly.20260424.79.1-5f2a030b",
-        "notes": "## OpenPrey Nightly 0.0.1-nightly.20260424.79.1-5f2a030b\n\n| Field | Value |\n| --- | --- |\n| Version | `0.0.1-nightly.20260424.79.1+5f2a030b` |\n| Commit | [`5f2a030b`](https://github.com/themuffinator/OpenPREY/commit/5f2a030be8ad2504ec8714649ec57913338cc443) |\n| Generated | `2026-04-24 07:52 UTC` |\n| Workflow | [24878381193](https://github.com/themuffinator/OpenPREY/actions/runs/24878381193) |\n| Since | [`nightly-0.0.1-nightly.20260331.55.1-5f2a030b`](https://github.com/themuffinator/OpenPREY/releases/tag/nightly-0.0.1-nightly.20260331.55.1-5f2a030b) ([compare](https://github.com/themuffinator/OpenPREY/compare/nightly-0.0.1-nightly.20260331.55.1-5f2a030b...5f2a030be8ad2504ec8714649ec57913338cc443)) |\n\n### Highlights\n\n- Standardize 'PREY' formatting in README\n- `openprey` to `basepy` rename for base game\n- rename base game folder from openprey to basepy\n- Initial plan\n- Restructure OpenPrey docs to match OpenQ4 style: new BUILDING.md, TECHNICAL.md, rewrite README.md\n- Use static MSVC CRT policy for Windows builds\n\n### Change Log\n\n- Standardize 'PREY' formatting in README ([`5f2a030`](https://github.com/themuffinator/OpenPREY/commit/5f2a030be8ad2504ec8714649ec57913338cc443), 2026-03-30)\n- `openprey` to `basepy` rename for base game ([`968ac51`](https://github.com/themuffinator/OpenPREY/commit/968ac51b9f4dd4977f00626c61eede62862a3acb), 2026-03-30)\n- rename base game folder from openprey to basepy ([`c0aa046`](https://github.com/themuffinator/OpenPREY/commit/c0aa046aaf35b41f6d9382907c804d80f5e8b10b), 2026-03-30)\n- Initial plan ([`ecbf175`](https://github.com/themuffinator/OpenPREY/commit/ecbf175163eea4145ae73f06d586aefabf2f2ca6), 2026-03-30)\n- Restructure OpenPrey docs to match OpenQ4 style: new BUILDING.md, TECHNICAL.md, rewrite README.md ([`81d9c57`](https://github.com/themuffinator/OpenPREY/commit/81d9c575ca05b833b0edeab8a0a95b315fc23c7f), 2026-03-30)\n- Initial plan ([`73d922d`](https://github.com/themuffinator/OpenPREY/commit/73d922d0ff971fd034d82a8289b79335db4c20ea), 2026-03-30)\n- Use static MSVC CRT policy for Windows builds ([`2a3fd05`](https://github.com/themuffinator/OpenPREY/commit/2a3fd05318ee1f3d42668c8a16b3e8ccc72602af), 2026-03-30)\n- Add Sys_IsGameWindowFocused() for macOS to fix linker error ([`983079e`](https://github.com/themuffinator/OpenPREY/commit/983079ed28697a4d674014c342e1a048505ee687), 2026-03-30)\n- Initial plan ([`774b44c`](https://github.com/themuffinator/OpenPREY/commit/774b44c9fa6d3d7bb89fb45b7474077539cf739a), 2026-03-30)\n- Add map & native-fullscreen docs; engine fixes ([`d3bab3d`](https://github.com/themuffinator/OpenPREY/commit/d3bab3d643d351f683813a1c2b99be970e3c3ad7), 2026-03-09)\n- Add SSAO postprocess, shaders and UI ([`98e3a30`](https://github.com/themuffinator/OpenPREY/commit/98e3a3035979e1f02d5106de606717417615ffbd), 2026-03-08)\n- Add CRT option to graphics options ([`5f73fbe`](https://github.com/themuffinator/OpenPREY/commit/5f73fbe800aa985a2eac281376e57a4559efa8ef), 2026-03-08)\n- Add CRT post-process effect and integration ([`07857b2`](https://github.com/themuffinator/OpenPREY/commit/07857b2148a7645da1a73d5ee1393bb52616afed), 2026-03-08)\n- Support focus-based audio muting ([`b4ad72b`](https://github.com/themuffinator/OpenPREY/commit/b4ad72b6741cac7067bad6c05ee351e0b64cb92b), 2026-03-08)\n- Add advanced HDR tonemapping & color controls ([`823c6c8`](https://github.com/themuffinator/OpenPREY/commit/823c6c8e60c9dd35240858a0852907572449c2c0), 2026-03-08)\n- Skip bloom on fullscreen GUI/menu views ([`884e8a0`](https://github.com/themuffinator/OpenPREY/commit/884e8a05e40e7561086f6f89dbaf031fe420bec2), 2026-03-08)\n- Add aspect-correct GUI background expansion ([`332e516`](https://github.com/themuffinator/OpenPREY/commit/332e5166dcb1ff6c7fc3d284d6e7f184d3a1a1eb), 2026-03-08)\n- Guard clipboard stubs and Sys_Error for macOS ([`0b2e6f1`](https://github.com/themuffinator/OpenPREY/commit/0b2e6f186ab714d66853d58e7f66fa26f48ce3fd), 2026-03-08)\n- Rename OpenQ4 to OpenPrey and fix includes ([`a7ad659`](https:...",
+        "notes": "> [!WARNING]\n> **Archived build. [Update to openPR06 0.16.1](https://github.com/SLOPGATE/openPR06/releases/tag/v0.16.1) for MultiPrey security fixes.**\n> Please update both players and servers before your next match. If you're playing the campaign on 0.16.0, finish your chapter offline and keep your old installation and saves. Version 0.16.1 can't load 0.16.0 saves.\n\n## OpenPrey Nightly 0.0.1-nightly.20260424.79.1-5f2a030b\n\n| Field | Value |\n| --- | --- |\n| Version | `0.0.1-nightly.20260424.79.1+5f2a030b` |\n| Commit | [`5f2a030b`](https://github.com/themuffinator/OpenPREY/commit/5f2a030be8ad2504ec8714649ec57913338cc443) |\n| Generated | `2026-04-24 07:52 UTC` |\n| Workflow | [24878381193](https://github.com/themuffinator/OpenPREY/actions/runs/24878381193) |\n| Since | [`nightly-0.0.1-nightly.20260331.55.1-5f2a030b`](https://github.com/themuffinator/OpenPREY/releases/tag/nightly-0.0.1-nightly.20260331.55.1-5f2a030b) ([compare](https://github.com/themuffinator/OpenPREY/compare/nightly-0.0.1-nightly.20260331.55.1-5f2a030b...5f2a030be8ad2504ec8714649ec57913338cc443)) |\n\n### Highlights\n\n- Standardize 'PREY' formatting in README\n- `openprey` to `basepy` rename for base game\n- rename base game folder from openprey to basepy\n- Initial plan\n- Restructure OpenPrey docs to match OpenQ4 style: new BUILDING.md, TECHNICAL.md, rewrite README.md\n- Use static MSVC CRT policy for Windows builds\n\n### Change Log\n\n- Standardize 'PREY' formatting in README ([`5f2a030`](https://github.com/themuffinator/OpenPREY/commit/5f2a030be8ad2504ec8714649ec57913338cc443), 2026-03-30)\n- `openprey` to `basepy` rename for base game ([`968ac51`](https://github.com/themuffinator/OpenPREY/commit/968ac51b9f4dd4977f00626c61eede62862a3acb), 2026-03-30)\n- rename base game folder from openprey to basepy ([`c0aa046`](https://github.com/themuffinator/OpenPREY/commit/c0aa046aaf35b41f6d9382907c804d80f5e8b10b), 2026-03-30)\n- Initial plan ([`ecbf175`](https://github.com/themuffinator/OpenPREY/commit/ecbf175163eea4145ae73f06d586aefabf2f2ca6), 2026-03-30)\n- Restructure OpenPrey docs to match OpenQ4 style: new BUILDING.md, TECHNICAL.md, rewrite README.md ([`81d9c57`](https://github.com/themuffinator/OpenPREY/commit/81d9c575ca05b833b0edeab8a0a95b315fc23c7f), 2026-03-30)\n- Initial plan ([`73d922d`](https://github.com/themuffinator/OpenPREY/commit/73d922d0ff971fd034d82a8289b79335db4c20ea), 2026-03-30)\n- Use static MSVC CRT policy for Windows builds ([`2a3fd05`](https://github.com/themuffinator/OpenPREY/commit/2a3fd05318ee1f3d42668c8a16b3e8ccc72602af), 2026-03-30)\n- Add Sys_IsGameWindowFocused() for macOS to fix linker error ([`983079e`](https://github.com/themuffinator/OpenPREY/commit/983079ed28697a4d674014c342e1a048505ee687), 2026-03-30)\n- Initial plan ([`774b44c`](https://github.com/themuffinator/OpenPREY/commit/774b44c9fa6d3d7bb89fb45b7474077539cf739a), 2026-03-30)\n- Add map & native-fullscreen docs; engine fixes ([`d3bab3d`](https://github.com/themuffinator/OpenPREY/commit/d3bab3d643d351f683813a1c2b99be970e3c3ad7), 2026-03-09)\n- Add SSAO postprocess, shaders and UI ([`98e3a30`](https://github.com/themuffinator/OpenPREY/commit/98e3a3035979e1f02d5106de606717417615ffbd), 2026-03-08)\n- Add CRT option to graphics options ([`5f73fbe`](https://github.com/themuffinator/OpenPREY/commit/5f73fbe800aa985a2eac281376e57a4559efa8ef), 2026-03-08)\n- Add CRT post-process effect and integration ([`07857b2`](https://github.com/themuffinator/OpenPREY/commit/07857b2148a7645da1a73d5ee1393bb52616afed), 2026-03-08)\n- Support focus-based audio muting ([`b4ad72b`](https://github.com/themuffinator/OpenPREY/commit/b4ad72b6741cac7067bad6c05ee351e0b64cb92b), 2026-03-08)\n- Add advanced HDR tonemapping & color controls ([`823c6c8`](https://github.com/themuffinator/OpenPREY/commit/823c6c8e60c9dd35240858a0852907572449c2c0), 2026-03-08)\n- Skip bloom on fullscreen GUI/menu views ([`884e8a0`](https://github.com/themuffinator/OpenPREY/commit/884e8a05e40e7561086f6f89dbaf031fe420bec2), 2026-03-08)\n- Add aspect-correct G...",
         "assets": [
           {
             "name": "openprey-0.0.1-nightly.20260424.79.1-5f2a030b-linux.tar.xz",
@@ -28930,11 +28980,175 @@
     ],
     "themuffinator/openq4": [
       {
+        "tag": "v0.16.0",
+        "name": "openQ4 0.16.0",
+        "date": "2026-12-25T00:10:37Z",
+        "page": "https://github.com/openQ4/openQ4/releases/tag/v0.16.0",
+        "notes": "> [!IMPORTANT]\n> **Security update for all openQ4 players and server operators.** Please install 0.16.0 before your next match. It fixes multiplayer security issues in earlier builds. Update both clients and servers.\n\n## openQ4 0.16.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.16.0` |\n| Release tag | `v0.16.0` |\n| Commit | [`a7de5978`](https://github.com/openQ4/openQ4/commit/a7de5978281600b10821c805e38d9af1ff769cb9) |\n| Generated | `2026-12-25 00:04 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [51690237731](https://github.com/openQ4/openQ4/actions/runs/51690237731) |\n| Since | [`v0.15.0`](https://github.com/openQ4/openQ4/releases/tag/v0.15.0) ([compare](https://github.com/openQ4/openQ4/compare/v0.15.0...a7de5978281600b10821c805e38d9af1ff769cb9)) |\n\n# openQ4 0.16.0: Horde Edition\n\n**openQ4 0.16.0 is the Horde Edition.** Hold the line against waves of Strogg in Horde, on your own, with bots or with friends. This release also brings faster map loads, new voices for The Awakening and important multiplayer security fixes. Update both players and servers before your next match.\n\n## Highlights\n\n- 🛡️ **Update before your next match.** We recommend 0.16.0 for players and server operators. Match settings from a server no longer overwrite your saved preferences. We also fixed several multiplayer crashes.\n- ☣️ **Horde.** Survive 12 waves or an endless siege on Quake 4's multiplayer maps. The Strogg flank you in packs, your radar tracks them, and a boss arrives every sixth wave. Hosts can add monsters from The Awakening when everyone has the expansion.\n- 🎙️ **New voices.** Ten of The Awakening's characters speak with new voices, lip-synced and subtitled, and a new announcer calls Horde waves, rounds and overtime. Quake 4's own announcer is one setting away.\n- ⚡ **Faster battles and map loads.** Crowded fights cost far less to draw on both renderers, OpenGL beats our fastest earlier release in every scene we benchmark, the first launch is ready in about half the time, and a robustness round hardens the whole engine against crashes and leaks.\n- 🎯 **Multiplayer polish.** Preferences of their own, scores that pop up on kills, a \"FIGHT!\" countdown, an early end to the scoreboard, and bots that strafe-jump, dodge grenades and play the objective.\n- 🎬 **Videos and demos.** Record videos with sound in the game, record your own view on any server, and play demos from Quake 4 1.4.2.\n- 🕹️ **Console, controllers and VR.** A console with an on-screen keyboard, reworked controller aiming, and health and ammo on your wrists in VR. **VR still needs testers with real headsets.**\n- ⬇️ **Update from the title screen.** On Windows and Linux, 0.15.0's **Updates** button can download and install 0.16.0 for you.\n\n## Horde\n\n- **Survive together.** Choose **Horde** in **Create Server**, or type `preset horde` for a 12-wave run or `preset hordeendless` for a siege that never ends. Pick Easy, Normal, Hard or Nightmare and play alone with Marine bots or with friends; one player is enough to start. The Strogg teleport in as the waves build, from Strogg Marines and Failed Transfers up to Berserkers, Iron Maidens, Gladiators and tanks.\n- **Strogg that hunt as a pack.** Melee Strogg spread out to surround you instead of queueing down a corridor, gunners find their own angles and step out of each other's line of fire, and all of them take jump pads and teleporters to reach you.\n- **Ready on every stock map.** Quake 4's multiplayer maps were never built for monsters, so the first time a Horde server loads a map, openQ4 works out the monsters' routes and keeps them for next time; that first load takes about ten seconds longer. Mappers can place their own spawn points for monsters, flyers and bosses.\n- **See what's coming.** A radar shows your squad, the Strogg, Champions and bosses, with arrows for anything above or below you. The HUD counts the wave, points at the last stragglers and gives each bos...",
+        "assets": [
+          {
+            "name": "openq4-0.16.0-android-arm64-experimental.apk",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-android-arm64-experimental.apk",
+            "size": 840920377
+          },
+          {
+            "name": "openq4-0.16.0-android-dependency-sources.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-android-dependency-sources.tar.xz",
+            "size": 14606240
+          },
+          {
+            "name": "openq4-0.16.0-content-packs.json",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-content-packs.json",
+            "size": 2359
+          },
+          {
+            "name": "openq4-0.16.0-linux-arm64-preview-debugsymbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-linux-arm64-preview-debugsymbols.tar.xz",
+            "size": 117249184
+          },
+          {
+            "name": "openq4-0.16.0-linux-arm64-preview-update.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-linux-arm64-preview-update.tar.xz",
+            "size": 148731792
+          },
+          {
+            "name": "openq4-0.16.0-linux-arm64-preview.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-linux-arm64-preview.tar.gz",
+            "size": 923009247
+          },
+          {
+            "name": "openq4-0.16.0-linux-arm64-preview.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-linux-arm64-preview.tar.xz",
+            "size": 886937164
+          },
+          {
+            "name": "openq4-0.16.0-linux-x64-debugsymbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-linux-x64-debugsymbols.tar.xz",
+            "size": 120788672
+          },
+          {
+            "name": "openq4-0.16.0-linux-x64-update.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-linux-x64-update.tar.xz",
+            "size": 151869848
+          },
+          {
+            "name": "openq4-0.16.0-linux-x64.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-linux-x64.tar.gz",
+            "size": 925107093
+          },
+          {
+            "name": "openq4-0.16.0-linux-x64.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-linux-x64.tar.xz",
+            "size": 890141908
+          },
+          {
+            "name": "openq4-0.16.0-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-macos-arm64-metal-unsigned-symbols.tar.xz",
+            "size": 93414460
+          },
+          {
+            "name": "openq4-0.16.0-macos-arm64-metal-unsigned.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-macos-arm64-metal-unsigned.tar.gz",
+            "size": 872711946
+          },
+          {
+            "name": "openq4-0.16.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
+            "size": 93375664
+          },
+          {
+            "name": "openq4-0.16.0-macos-arm64-opengl-unsigned.tar.gz",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-macos-arm64-opengl-unsigned.tar.gz",
+            "size": 872709349
+          },
+          {
+            "name": "openq4-0.16.0-preview-aarch64.AppImage",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-preview-aarch64.AppImage",
+            "size": 917613064
+          },
+          {
+            "name": "openq4-0.16.0-preview-aarch64.AppImage.zsync",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-preview-aarch64.AppImage.zsync",
+            "size": 1792464
+          },
+          {
+            "name": "openq4-0.16.0-windows-arm64-setup.exe",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-windows-arm64-setup.exe",
+            "size": 112628332
+          },
+          {
+            "name": "openq4-0.16.0-windows-arm64-symbols.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-windows-arm64-symbols.zip",
+            "size": 124742659
+          },
+          {
+            "name": "openq4-0.16.0-windows-arm64-update.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-windows-arm64-update.zip",
+            "size": 129383330
+          },
+          {
+            "name": "openq4-0.16.0-windows-arm64.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-windows-arm64.zip",
+            "size": 868182838
+          },
+          {
+            "name": "openq4-0.16.0-windows-x64-setup.exe",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-windows-x64-setup.exe",
+            "size": 114566264
+          },
+          {
+            "name": "openq4-0.16.0-windows-x64-symbols.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-windows-x64-symbols.zip",
+            "size": 132662988
+          },
+          {
+            "name": "openq4-0.16.0-windows-x64-update.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-windows-x64-update.zip",
+            "size": 131825108
+          },
+          {
+            "name": "openq4-0.16.0-windows-x64.zip",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-windows-x64.zip",
+            "size": 870622664
+          },
+          {
+            "name": "openq4-0.16.0-x86_64.AppImage",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-x86_64.AppImage",
+            "size": 919804408
+          },
+          {
+            "name": "openq4-0.16.0-x86_64.AppImage.zsync",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-0.16.0-x86_64.AppImage.zsync",
+            "size": 1796726
+          },
+          {
+            "name": "openq4-update.json",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-update.json",
+            "size": 2030
+          },
+          {
+            "name": "openq4-update.json.sig",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/openq4-update.json.sig",
+            "size": 129
+          },
+          {
+            "name": "pak1.pk4",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/pak1.pk4",
+            "size": 96376779
+          },
+          {
+            "name": "pak2.pk4",
+            "url": "https://github.com/openQ4/openQ4/releases/download/v0.16.0/pak2.pk4",
+            "size": 652599109
+          }
+        ]
+      },
+      {
         "tag": "v0.15.0",
-        "name": "openQ4 0.15.0",
+        "name": "[Archived] openQ4 0.15.0",
         "date": "2026-11-22T14:00:08Z",
         "page": "https://github.com/openQ4/openQ4/releases/tag/v0.15.0",
-        "notes": "## openQ4 0.15.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.15.0` |\n| Release tag | `v0.15.0` |\n| Commit | [`0fc858e6`](https://github.com/themuffinator/openQ4/commit/0fc858e6e7ea771859c122249a255a402f9c6363) |\n| Generated | `2026-11-22 13:55 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [45026305611](https://github.com/themuffinator/openQ4/actions/runs/45026305611) |\n| Since | [`v0.14.1`](https://github.com/themuffinator/openQ4/releases/tag/v0.14.1) ([compare](https://github.com/themuffinator/openQ4/compare/v0.14.1...0fc858e6e7ea771859c122249a255a402f9c6363)) |\n\n# openQ4 0.15.0: Multiplayer Edition\n\n**openQ4 0.15.0 is the Multiplayer Edition.** Shape Quake 4's online game your way: a Quake 2-style Classic ruleset with a grappling hook, Instagib and four more modifiers, one-word presets, buying, real spectating, and netcode that keeps your shots where you aimed. **VR players, we need you:** your own body is now in the headset, and your reports from real hardware decide what gets fixed next.\n\n## Highlights\n\n- 🎯 **Play multiplayer your way.** The **Classic** ruleset plays like Quake 2 deathmatch and Threewave CTF, with a grappling hook. **Instagib**, **Quad Hog**, **Vampiric Damage**, **Weapons Frenzy** and **weapon arenas** work over any game type, and presets such as `rocketarena` or `instactf` set up a whole match in one step.\n- 🛒 **Buy your gear** by Quake 4's retail rules or The Awakening's, with the Dark Matter Gun and weapon mods such as bouncing hyperblaster bolts, from a new buy menu.\n- 📡 **Netcode you can feel.** Your own shots draw the moment you fire, every hit you land is confirmed, a slow frame no longer sends shots where you aimed a moment before, and play is smoother above 60 fps.\n- 🎥 **Spectate and cast.** Follow players by name, let the camera find the action, watch from a chase camera, and feed a live event stream to a broadcast overlay.\n- 🗺️ **Servers that run themselves.** A map rotation that fits the player count, map requests, an end-of-match pick, the votes Quake players expect, team timeouts, and every server setting in Create Server's menus.\n- 🥽 **Your own body in VR**, with real hands on the gun in either hand, every controller's buttons mapped, and steadier sessions. **Tell us how it runs on your headset.**\n- ☀️ **Sharp shadows outdoors.** Quality and Ultra give sunlight cascaded shadow maps, so characters and nearby objects cast shadows outside. Gunfire and explosions cast shadows too.\n- ⬇️ **Update from the game.** The Updates button now finds openQ4 releases, and from this release on Windows and Linux can download and install the next one for you.\n\n## Multiplayer\n\n### Change how a match plays\n- **Classic ruleset, inspired by Quake 2.** Spawn with the blaster and 100 health. Every weapon plays its Quake 2 counterpart (the shotgun is the super shotgun, the Dark Matter Gun the BFG), armour comes in jacket, combat and body tiers, mega health drains, items respawn on Quake 2 times, and a quick second jump off stairs launches you higher. Capture the Flag scores like Threewave, and a **grappling hook** that bots use too swings you across the map. See the [Classic ruleset guide](https://github.com/themuffinator/openQ4/blob/v0.15.0/docs/user/classic-ruleset.md).\n- **Modifiers for any game type.** **Instagib** (a railgun that kills in one hit, and nothing to pick up), **Quad Hog** (one Quad Damage, and only frags by or on its holder score), **Vampiric Damage** (hurting enemies heals you), **Weapons Frenzy** (fast respawns and regenerating ammo) and a **Weapon Arena** of one weapon with unlimited ammo. The server browser, loading screen and scoreboard name what is on, such as \"Quad Hog Deathmatch\".\n- **Presets.** Pick one on Create Server's **Modifiers** tab, or type `preset rocketarena`, `railarena`, `nadefest`, `instagib`, `instactf`, `quadhog`, `vampiric`, `frenzy`, `classic` or `classicctf`; `preset standard` puts everything back....",
+        "notes": "> [!WARNING]\n> **Archived build. Please [update to openQ4 0.16.0](https://github.com/openQ4/openQ4/releases/tag/v0.16.0) for multiplayer security fixes.**\n> If you play or host openQ4, update before joining or running a server. The files and notes below are kept for historical reference.\n\n## openQ4 0.15.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.15.0` |\n| Release tag | `v0.15.0` |\n| Commit | [`0fc858e6`](https://github.com/themuffinator/openQ4/commit/0fc858e6e7ea771859c122249a255a402f9c6363) |\n| Generated | `2026-11-22 13:55 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [45026305611](https://github.com/themuffinator/openQ4/actions/runs/45026305611) |\n| Since | [`v0.14.1`](https://github.com/themuffinator/openQ4/releases/tag/v0.14.1) ([compare](https://github.com/themuffinator/openQ4/compare/v0.14.1...0fc858e6e7ea771859c122249a255a402f9c6363)) |\n\n# openQ4 0.15.0: Multiplayer Edition\n\n**openQ4 0.15.0 is the Multiplayer Edition.** Shape Quake 4's online game your way: a Quake 2-style Classic ruleset with a grappling hook, Instagib and four more modifiers, one-word presets, buying, real spectating, and netcode that keeps your shots where you aimed. **VR players, we need you:** your own body is now in the headset, and your reports from real hardware decide what gets fixed next.\n\n## Highlights\n\n- 🎯 **Play multiplayer your way.** The **Classic** ruleset plays like Quake 2 deathmatch and Threewave CTF, with a grappling hook. **Instagib**, **Quad Hog**, **Vampiric Damage**, **Weapons Frenzy** and **weapon arenas** work over any game type, and presets such as `rocketarena` or `instactf` set up a whole match in one step.\n- 🛒 **Buy your gear** by Quake 4's retail rules or The Awakening's, with the Dark Matter Gun and weapon mods such as bouncing hyperblaster bolts, from a new buy menu.\n- 📡 **Netcode you can feel.** Your own shots draw the moment you fire, every hit you land is confirmed, a slow frame no longer sends shots where you aimed a moment before, and play is smoother above 60 fps.\n- 🎥 **Spectate and cast.** Follow players by name, let the camera find the action, watch from a chase camera, and feed a live event stream to a broadcast overlay.\n- 🗺️ **Servers that run themselves.** A map rotation that fits the player count, map requests, an end-of-match pick, the votes Quake players expect, team timeouts, and every server setting in Create Server's menus.\n- 🥽 **Your own body in VR**, with real hands on the gun in either hand, every controller's buttons mapped, and steadier sessions. **Tell us how it runs on your headset.**\n- ☀️ **Sharp shadows outdoors.** Quality and Ultra give sunlight cascaded shadow maps, so characters and nearby objects cast shadows outside. Gunfire and explosions cast shadows too.\n- ⬇️ **Update from the game.** The Updates button now finds openQ4 releases, and from this release on Windows and Linux can download and install the next one for you.\n\n## Multiplayer\n\n### Change how a match plays\n- **Classic ruleset, inspired by Quake 2.** Spawn with the blaster and 100 health. Every weapon plays its Quake 2 counterpart (the shotgun is the super shotgun, the Dark Matter Gun the BFG), armour comes in jacket, combat and body tiers, mega health drains, items respawn on Quake 2 times, and a quick second jump off stairs launches you higher. Capture the Flag scores like Threewave, and a **grappling hook** that bots use too swings you across the map. See the [Classic ruleset guide](https://github.com/themuffinator/openQ4/blob/v0.15.0/docs/user/classic-ruleset.md).\n- **Modifiers for any game type.** **Instagib** (a railgun that kills in one hit, and nothing to pick up), **Quad Hog** (one Quad Damage, and only frags by or on its holder score), **Vampiric Damage** (hurting enemies heals you), **Weapons Frenzy** (fast respawns and regenerating ammo) and a **Weapon Arena** of one weapon with unlimited ammo. The server browser, loading screen and scoreboar...",
         "assets": [
           {
             "name": "openq4-0.15.0-android-arm64-experimental.apk",
@@ -29085,10 +29299,10 @@
       },
       {
         "tag": "v0.14.1",
-        "name": "openQ4 0.14.1",
+        "name": "[Archived] openQ4 0.14.1",
         "date": "2026-11-11T22:51:06Z",
         "page": "https://github.com/openQ4/openQ4/releases/tag/v0.14.1",
-        "notes": "## openQ4 0.14.1\n\n| Field | Value |\n| --- | --- |\n| Version | `0.14.1` |\n| Release tag | `v0.14.1` |\n| Commit | [`0abaa5c4`](https://github.com/themuffinator/openQ4/commit/0abaa5c4c28625461cabf8935c35a162feca309b) |\n| Generated | `2026-11-11 22:46 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [43108547033](https://github.com/themuffinator/openQ4/actions/runs/43108547033) |\n| Since | [`v0.13.2`](https://github.com/themuffinator/openQ4/releases/tag/v0.13.2) ([compare](https://github.com/themuffinator/openQ4/compare/v0.13.2...0abaa5c4c28625461cabf8935c35a162feca309b)) |\n\n**openQ4 0.14.1 replaces the withdrawn 0.14.0 and is the biggest update since 0.13.2.** It delivers everything 0.14.0 introduced, from The Awakening and stable shadow mapping to the new interface and Android, then refines, fixes and optimizes all of it toward production quality. It is a big step on the road to 1.0.\n\n## Highlights\n\n- 🪐 **The Awakening.** Play the recovered Quake 4 expansion beside the original campaign from **Single Player → Campaign**. It is rebuilt on openQ4's own game code and keeps its own saves. You supply the expansion files.\n- 🌗 **Shadow mapping you can leave on.** Quality and Ultra cast soft, stable shadow maps on OpenGL and Vulkan, now cached, steady while you move and cheaper to draw.\n- 🖥️ **A new interface.** Rebuilt menus and settings, the Remastered HUD, weapon wheels, scopes and animated crosshairs, ready for controllers, touch, tall screens and text up to 200 %. Classic is one setting away.\n- ⚡ **Faster, and instant.** Re-tiered presets with smarter Auto-Detect and quicker loading. V-Sync, MSAA, texture quality and most presets now apply without a restart.\n- 🔺 **Vulkan on Windows** is now a supported renderer and the automatic choice for new installs, with OpenGL as the fallback.\n- 📱 **Android (experimental).** A signed ARM64 APK with touch controls, portrait play and a touch layout editor, built on Emile Belanger's port.\n- 🎯 **Multiplayer.** Bots that take orders, quick chat and voice chat, objective markers, demo markers with fast seeking, and inputs that reach the server on time again.\n- 🔊 **And more.** Room reverb as the level designers set it, subtitles and dialogue volume, six new languages, experimental VR and an experimental level editor.\n\n## Coming from 0.13.2? Here is what 0.14 brings\n\n0.14.0 was withdrawn soon after release, so most players meet these features for the first time in 0.14.1.\n\n**Campaigns**\n- **The Awakening**, the expansion Raven Software and Ritual Entertainment never released, which Justin Marshall recovered and published. All 13 maps run on openQ4's own engine and game code; its monsters, weapons and vehicles are rebuilt there, and it never loads the alpha's game DLL. Where the alpha's own code or content stopped something working as designed, openQ4 fixes it: the Valkaryne finale, the beach's death-ray turret, the Pain Lord's weak spot and Retches that could never move are the biggest examples. See the [Awakening guide](https://github.com/themuffinator/openQ4/blob/v0.14.1/docs/user/awakening.md).\n- **Separate campaigns.** Quake 4 and The Awakening keep their own saves and settings; returning to Quake 4, Arena or multiplayer removes the expansion's overrides.\n\n**Rendering**\n- **Stable shadow mapping**, turned on by the Quality and Ultra presets, with sharp contact shadows that soften with distance. Lower presets keep Quake 4's original shadows. See [Shadow Mapping](https://github.com/themuffinator/openQ4/blob/v0.14.1/docs/user/shadow-mapping.md).\n- **A supported Vulkan renderer on Windows**, tested across every stock single-player map and 20 multiplayer maps on NVIDIA and Intel graphics, recovering from driver resets on its own.\n- **Temporal anti-aliasing** that rebuilds a full-resolution image when the scene renders below native resolution, and **motion blur** that works with it.\n- **Physically based materials for mods**, with reflec...",
+        "notes": "> [!WARNING]\n> **Archived build. Please [update to openQ4 0.16.0](https://github.com/openQ4/openQ4/releases/tag/v0.16.0) for multiplayer security fixes.**\n> If you play or host openQ4, update before joining or running a server. The files and notes below are kept for historical reference.\n\n## openQ4 0.14.1\n\n| Field | Value |\n| --- | --- |\n| Version | `0.14.1` |\n| Release tag | `v0.14.1` |\n| Commit | [`0abaa5c4`](https://github.com/themuffinator/openQ4/commit/0abaa5c4c28625461cabf8935c35a162feca309b) |\n| Generated | `2026-11-11 22:46 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [43108547033](https://github.com/themuffinator/openQ4/actions/runs/43108547033) |\n| Since | [`v0.13.2`](https://github.com/themuffinator/openQ4/releases/tag/v0.13.2) ([compare](https://github.com/themuffinator/openQ4/compare/v0.13.2...0abaa5c4c28625461cabf8935c35a162feca309b)) |\n\n**openQ4 0.14.1 replaces the withdrawn 0.14.0 and is the biggest update since 0.13.2.** It delivers everything 0.14.0 introduced, from The Awakening and stable shadow mapping to the new interface and Android, then refines, fixes and optimizes all of it toward production quality. It is a big step on the road to 1.0.\n\n## Highlights\n\n- 🪐 **The Awakening.** Play the recovered Quake 4 expansion beside the original campaign from **Single Player → Campaign**. It is rebuilt on openQ4's own game code and keeps its own saves. You supply the expansion files.\n- 🌗 **Shadow mapping you can leave on.** Quality and Ultra cast soft, stable shadow maps on OpenGL and Vulkan, now cached, steady while you move and cheaper to draw.\n- 🖥️ **A new interface.** Rebuilt menus and settings, the Remastered HUD, weapon wheels, scopes and animated crosshairs, ready for controllers, touch, tall screens and text up to 200 %. Classic is one setting away.\n- ⚡ **Faster, and instant.** Re-tiered presets with smarter Auto-Detect and quicker loading. V-Sync, MSAA, texture quality and most presets now apply without a restart.\n- 🔺 **Vulkan on Windows** is now a supported renderer and the automatic choice for new installs, with OpenGL as the fallback.\n- 📱 **Android (experimental).** A signed ARM64 APK with touch controls, portrait play and a touch layout editor, built on Emile Belanger's port.\n- 🎯 **Multiplayer.** Bots that take orders, quick chat and voice chat, objective markers, demo markers with fast seeking, and inputs that reach the server on time again.\n- 🔊 **And more.** Room reverb as the level designers set it, subtitles and dialogue volume, six new languages, experimental VR and an experimental level editor.\n\n## Coming from 0.13.2? Here is what 0.14 brings\n\n0.14.0 was withdrawn soon after release, so most players meet these features for the first time in 0.14.1.\n\n**Campaigns**\n- **The Awakening**, the expansion Raven Software and Ritual Entertainment never released, which Justin Marshall recovered and published. All 13 maps run on openQ4's own engine and game code; its monsters, weapons and vehicles are rebuilt there, and it never loads the alpha's game DLL. Where the alpha's own code or content stopped something working as designed, openQ4 fixes it: the Valkaryne finale, the beach's death-ray turret, the Pain Lord's weak spot and Retches that could never move are the biggest examples. See the [Awakening guide](https://github.com/themuffinator/openQ4/blob/v0.14.1/docs/user/awakening.md).\n- **Separate campaigns.** Quake 4 and The Awakening keep their own saves and settings; returning to Quake 4, Arena or multiplayer removes the expansion's overrides.\n\n**Rendering**\n- **Stable shadow mapping**, turned on by the Quality and Ultra presets, with sharp contact shadows that soften with distance. Lower presets keep Quake 4's original shadows. See [Shadow Mapping](https://github.com/themuffinator/openQ4/blob/v0.14.1/docs/user/shadow-mapping.md).\n- **A supported Vulkan renderer on Windows**, tested across every stock single-player map and 20 multipla...",
         "assets": [
           {
             "name": "openq4-0.14.1-android-arm64-experimental.apk",
@@ -29229,10 +29443,10 @@
       },
       {
         "tag": "v0.13.2",
-        "name": "openQ4 0.13.2",
+        "name": "[Archived] openQ4 0.13.2",
         "date": "2026-09-14T20:18:39Z",
         "page": "https://github.com/openQ4/openQ4/releases/tag/v0.13.2",
-        "notes": "## openQ4 0.13.2\n\n| Field | Value |\n| --- | --- |\n| Version | `0.13.2` |\n| Release tag | `v0.13.2` |\n| Commit | [`fcdd5696`](https://github.com/themuffinator/openQ4/commit/fcdd56967135fbbdfb1688e2d25533f8f123b1c6) |\n| Generated | `2026-09-14 20:14 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [34889058765](https://github.com/themuffinator/openQ4/actions/runs/34889058765) |\n| Since | [`v0.13.1`](https://github.com/themuffinator/openQ4/releases/tag/v0.13.1) ([compare](https://github.com/themuffinator/openQ4/compare/v0.13.1...fcdd56967135fbbdfb1688e2d25533f8f123b1c6)) |\n\n### Highlights\n\n- Stop a gui var transition aborting the save that catches it\n- Stop the mods menu corrupting the heap on a second mod\n- Give the renderer validation matrix room to finish\n- Stop the multiplayer smokes qualifying a stale runtime\n- Keep headless runs off the user's mouse\n- Point CI at the game tree that declares g\\_weaponMuzzleKick\n\n### Change Log\n\n- Stop a gui var transition aborting the save that catches it ([`fcdd5696`](https://github.com/themuffinator/openQ4/commit/fcdd56967135fbbdfb1688e2d25533f8f123b1c6), 2026-09-14)\n- Stop the mods menu corrupting the heap on a second mod ([`15fa8d14`](https://github.com/themuffinator/openQ4/commit/15fa8d14363586495ea91278c956700670ec56ba), 2026-09-14)\n- Give the renderer validation matrix room to finish ([`ec7cc5ff`](https://github.com/themuffinator/openQ4/commit/ec7cc5ff417a8d9178ab5437f8e98aaa61e697c8), 2026-09-14)\n- Stop the multiplayer smokes qualifying a stale runtime ([`3e79a4e3`](https://github.com/themuffinator/openQ4/commit/3e79a4e3a5faa02b6f30a50d1f69ad82390e52c0), 2026-09-14)\n- Keep headless runs off the user's mouse ([`8fb3606d`](https://github.com/themuffinator/openQ4/commit/8fb3606d3ff981d700239102965f6d315dbfacc5), 2026-09-14)\n- Point CI at the game tree that declares g\\_weaponMuzzleKick ([`38a646ad`](https://github.com/themuffinator/openQ4/commit/38a646add73f1f6da98948dd8fd7b36ddb33c873), 2026-09-13)\n- Ignore hyphenated build directories ([`ae87499e`](https://github.com/themuffinator/openQ4/commit/ae87499edbbc07ffe42bbc0d4b222623d29caa8c), 2026-09-13)\n- Add a Weapon Kick row to Game Options ([`526cb339`](https://github.com/themuffinator/openQ4/commit/526cb3397cdbceeb0a167729e439e4092580c09f), 2026-09-13)\n- Remove the stray root compile probe ([`4202847a`](https://github.com/themuffinator/openQ4/commit/4202847af9157ce6c4fe8a40371f1ec5e526dde8), 2026-09-13)\n- Record GLEW provenance and resync the mirrored source ([`36f7e80c`](https://github.com/themuffinator/openQ4/commit/36f7e80cc121dfa3756d4d89ceb253d57e00c68d), 2026-09-13)\n- Move CI onto the current GitHub Actions majors ([`bddffc88`](https://github.com/themuffinator/openQ4/commit/bddffc883354e5bb8535b5a6b68f41152511b028), 2026-09-13)\n- Update the pinned OpenAL Soft runtime to 1.25.2 ([`30f2e7e1`](https://github.com/themuffinator/openQ4/commit/30f2e7e16965f75f6d4335f9898c4a9a9930845d), 2026-09-13)\n- Track SDL3 3.4.16 in the bundled wrap ([`6ff97e1e`](https://github.com/themuffinator/openQ4/commit/6ff97e1ecfdc3f88660e4efa51719a1585d429ec), 2026-09-13)\n- Update the vendored Vulkan SDK to 1.4.357.0 ([`eb1c0b81`](https://github.com/themuffinator/openQ4/commit/eb1c0b8151c86ce76832afce2575c411987b6848), 2026-09-13)\n- Ignore all meson-extracted subprojects, not just SDL3 ([`9651c3ae`](https://github.com/themuffinator/openQ4/commit/9651c3ae554d014f92de3c7303f3d7423f9b9fa2), 2026-09-13)\n- Anchor multiplayer chat to the left edge of the whole screen ([`e35fe69e`](https://github.com/themuffinator/openQ4/commit/e35fe69e18b0338952dd66d290fd1afea08e46b6), 2026-09-12)\n- Record hangar2 AAS parity evidence for the reported map ([`cad0aa31`](https://github.com/themuffinator/openQ4/commit/cad0aa31882e4e126071d5bf1f059be074ab3699), 2026-09-11)\n- Compile Quake 4 AAS navigation in the engine ([`d2765041`](https://github.com/themuffinator/openQ4/commit/d2765041f3c343a619c904fe404fe4d3bd11d9bf)...",
+        "notes": "> [!WARNING]\n> **Archived build. Please [update to openQ4 0.16.0](https://github.com/openQ4/openQ4/releases/tag/v0.16.0) for multiplayer security fixes.**\n> If you play or host openQ4, update before joining or running a server. The files and notes below are kept for historical reference.\n\n## openQ4 0.13.2\n\n| Field | Value |\n| --- | --- |\n| Version | `0.13.2` |\n| Release tag | `v0.13.2` |\n| Commit | [`fcdd5696`](https://github.com/themuffinator/openQ4/commit/fcdd56967135fbbdfb1688e2d25533f8f123b1c6) |\n| Generated | `2026-09-14 20:14 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [34889058765](https://github.com/themuffinator/openQ4/actions/runs/34889058765) |\n| Since | [`v0.13.1`](https://github.com/themuffinator/openQ4/releases/tag/v0.13.1) ([compare](https://github.com/themuffinator/openQ4/compare/v0.13.1...fcdd56967135fbbdfb1688e2d25533f8f123b1c6)) |\n\n### Highlights\n\n- Stop a gui var transition aborting the save that catches it\n- Stop the mods menu corrupting the heap on a second mod\n- Give the renderer validation matrix room to finish\n- Stop the multiplayer smokes qualifying a stale runtime\n- Keep headless runs off the user's mouse\n- Point CI at the game tree that declares g\\_weaponMuzzleKick\n\n### Change Log\n\n- Stop a gui var transition aborting the save that catches it ([`fcdd5696`](https://github.com/themuffinator/openQ4/commit/fcdd56967135fbbdfb1688e2d25533f8f123b1c6), 2026-09-14)\n- Stop the mods menu corrupting the heap on a second mod ([`15fa8d14`](https://github.com/themuffinator/openQ4/commit/15fa8d14363586495ea91278c956700670ec56ba), 2026-09-14)\n- Give the renderer validation matrix room to finish ([`ec7cc5ff`](https://github.com/themuffinator/openQ4/commit/ec7cc5ff417a8d9178ab5437f8e98aaa61e697c8), 2026-09-14)\n- Stop the multiplayer smokes qualifying a stale runtime ([`3e79a4e3`](https://github.com/themuffinator/openQ4/commit/3e79a4e3a5faa02b6f30a50d1f69ad82390e52c0), 2026-09-14)\n- Keep headless runs off the user's mouse ([`8fb3606d`](https://github.com/themuffinator/openQ4/commit/8fb3606d3ff981d700239102965f6d315dbfacc5), 2026-09-14)\n- Point CI at the game tree that declares g\\_weaponMuzzleKick ([`38a646ad`](https://github.com/themuffinator/openQ4/commit/38a646add73f1f6da98948dd8fd7b36ddb33c873), 2026-09-13)\n- Ignore hyphenated build directories ([`ae87499e`](https://github.com/themuffinator/openQ4/commit/ae87499edbbc07ffe42bbc0d4b222623d29caa8c), 2026-09-13)\n- Add a Weapon Kick row to Game Options ([`526cb339`](https://github.com/themuffinator/openQ4/commit/526cb3397cdbceeb0a167729e439e4092580c09f), 2026-09-13)\n- Remove the stray root compile probe ([`4202847a`](https://github.com/themuffinator/openQ4/commit/4202847af9157ce6c4fe8a40371f1ec5e526dde8), 2026-09-13)\n- Record GLEW provenance and resync the mirrored source ([`36f7e80c`](https://github.com/themuffinator/openQ4/commit/36f7e80cc121dfa3756d4d89ceb253d57e00c68d), 2026-09-13)\n- Move CI onto the current GitHub Actions majors ([`bddffc88`](https://github.com/themuffinator/openQ4/commit/bddffc883354e5bb8535b5a6b68f41152511b028), 2026-09-13)\n- Update the pinned OpenAL Soft runtime to 1.25.2 ([`30f2e7e1`](https://github.com/themuffinator/openQ4/commit/30f2e7e16965f75f6d4335f9898c4a9a9930845d), 2026-09-13)\n- Track SDL3 3.4.16 in the bundled wrap ([`6ff97e1e`](https://github.com/themuffinator/openQ4/commit/6ff97e1ecfdc3f88660e4efa51719a1585d429ec), 2026-09-13)\n- Update the vendored Vulkan SDK to 1.4.357.0 ([`eb1c0b81`](https://github.com/themuffinator/openQ4/commit/eb1c0b8151c86ce76832afce2575c411987b6848), 2026-09-13)\n- Ignore all meson-extracted subprojects, not just SDL3 ([`9651c3ae`](https://github.com/themuffinator/openQ4/commit/9651c3ae554d014f92de3c7303f3d7423f9b9fa2), 2026-09-13)\n- Anchor multiplayer chat to the left edge of the whole screen ([`e35fe69e`](https://github.com/themuffinator/openQ4/commit/e35fe69e18b0338952dd66d290fd1afea08e46b6), 2026-09-12)\n- Record hangar2 AAS parity evide...",
         "assets": [
           {
             "name": "openq4-0.13.2-linux-arm64-preview-debugsymbols.tar.xz",
@@ -29308,10 +29522,10 @@
       },
       {
         "tag": "v0.13.1",
-        "name": "openQ4 0.13.1",
+        "name": "[Archived] openQ4 0.13.1",
         "date": "2026-09-08T07:16:42Z",
         "page": "https://github.com/openQ4/openQ4/releases/tag/v0.13.1",
-        "notes": "## openQ4 0.13.1\n\n| Field | Value |\n| --- | --- |\n| Version | `0.13.1` |\n| Release tag | `v0.13.1` |\n| Commit | [`e74ae236`](https://github.com/themuffinator/openQ4/commit/e74ae236920ee274cdfaeb8ad09686c6db16b749) |\n| Generated | `2026-09-08 07:09 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [34196053568](https://github.com/themuffinator/openQ4/actions/runs/34196053568) |\n| Since | [`v0.13.0`](https://github.com/themuffinator/openQ4/releases/tag/v0.13.0) ([compare](https://github.com/themuffinator/openQ4/compare/v0.13.0...e74ae236920ee274cdfaeb8ad09686c6db16b749)) |\n\n## Highlights\n\n- **Saving works again in release packages.** New saves no longer fail validation because the release was incorrectly identified as build 1.\n- **Release downloads are checked end to end.** Archives must decompress completely, and uploaded file sizes and SHA-256 digests must match the validated originals before a new release is published.\n- **Compiled maps carry the correct geometry checksum.** A newly generated `.proc` is no longer immediately reported as out of date.\n\n## Upgrade Notes\n\n- Replace the complete package, keeping the engine, renderer modules, game modules, and bundled data together. Retail Quake 4 assets are still required.\n- Failed save attempts in 0.13.0 did not produce a usable new save. This patch does not recover those attempts or add compatibility with unsupported older saves stamped as build 1; keep backups and use the version that wrote an older campaign save when necessary.\n- Map authors: openQ4 rebuilds render geometry and collision, but does not yet include the Quake 4 AAS compiler. Rebuild navigation with the Quake 4 SDK tools after changing map geometry. The compiler now reports this limitation explicitly; remaining navigation work is tracked in [#158](https://github.com/themuffinator/openQ4/issues/158).\n- The experimental macOS packages target Apple Silicon/arm64. Intel Mac packages are not published, and Rosetta is not a supported substitute. Linux ARM64 remains a preview.\n- The `macos_graphics_bridge=metal` package is a Metal bridge around the OpenGL renderer, not a native Metal renderer; `platform_backend=native` is comparison-only diagnostic infrastructure, not a release backend. Existing macOS visual-parity limitations remain tracked in [issue #98](https://github.com/themuffinator/openQ4/issues/98), and support promotion remains gated by `docs/dev/macos-signoff-evidence.md`.\n\n## Change Log\n\n- Corrected release build numbering and rejected stable builds made without complete Git history, preventing freshly written saves from being mistaken for unsupported development saves ([#159](https://github.com/themuffinator/openQ4/issues/159)).\n- Added full archive integrity checks and verification of the exact bytes stored by GitHub; new releases stay in draft until those checks pass ([#160](https://github.com/themuffinator/openQ4/issues/160)).\n- Replaced the map compiler's placeholder checksum with the compiled map's geometry checksum, and added a clear warning when navigation cannot be rebuilt ([#158](https://github.com/themuffinator/openQ4/issues/158)).\n\n## Linux ARM64 Support\n\nLinux ARM64 preview artifacts enabled. First-class publication remains gated on accepted real-hardware native-Wayland SP/MP, dedicated-server, audio, input, display, and package evidence.",
+        "notes": "> [!WARNING]\n> **Archived build. Please [update to openQ4 0.16.0](https://github.com/openQ4/openQ4/releases/tag/v0.16.0) for multiplayer security fixes.**\n> If you play or host openQ4, update before joining or running a server. The files and notes below are kept for historical reference.\n\n## openQ4 0.13.1\n\n| Field | Value |\n| --- | --- |\n| Version | `0.13.1` |\n| Release tag | `v0.13.1` |\n| Commit | [`e74ae236`](https://github.com/themuffinator/openQ4/commit/e74ae236920ee274cdfaeb8ad09686c6db16b749) |\n| Generated | `2026-09-08 07:09 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [34196053568](https://github.com/themuffinator/openQ4/actions/runs/34196053568) |\n| Since | [`v0.13.0`](https://github.com/themuffinator/openQ4/releases/tag/v0.13.0) ([compare](https://github.com/themuffinator/openQ4/compare/v0.13.0...e74ae236920ee274cdfaeb8ad09686c6db16b749)) |\n\n## Highlights\n\n- **Saving works again in release packages.** New saves no longer fail validation because the release was incorrectly identified as build 1.\n- **Release downloads are checked end to end.** Archives must decompress completely, and uploaded file sizes and SHA-256 digests must match the validated originals before a new release is published.\n- **Compiled maps carry the correct geometry checksum.** A newly generated `.proc` is no longer immediately reported as out of date.\n\n## Upgrade Notes\n\n- Replace the complete package, keeping the engine, renderer modules, game modules, and bundled data together. Retail Quake 4 assets are still required.\n- Failed save attempts in 0.13.0 did not produce a usable new save. This patch does not recover those attempts or add compatibility with unsupported older saves stamped as build 1; keep backups and use the version that wrote an older campaign save when necessary.\n- Map authors: openQ4 rebuilds render geometry and collision, but does not yet include the Quake 4 AAS compiler. Rebuild navigation with the Quake 4 SDK tools after changing map geometry. The compiler now reports this limitation explicitly; remaining navigation work is tracked in [#158](https://github.com/themuffinator/openQ4/issues/158).\n- The experimental macOS packages target Apple Silicon/arm64. Intel Mac packages are not published, and Rosetta is not a supported substitute. Linux ARM64 remains a preview.\n- The `macos_graphics_bridge=metal` package is a Metal bridge around the OpenGL renderer, not a native Metal renderer; `platform_backend=native` is comparison-only diagnostic infrastructure, not a release backend. Existing macOS visual-parity limitations remain tracked in [issue #98](https://github.com/themuffinator/openQ4/issues/98), and support promotion remains gated by `docs/dev/macos-signoff-evidence.md`.\n\n## Change Log\n\n- Corrected release build numbering and rejected stable builds made without complete Git history, preventing freshly written saves from being mistaken for unsupported development saves ([#159](https://github.com/themuffinator/openQ4/issues/159)).\n- Added full archive integrity checks and verification of the exact bytes stored by GitHub; new releases stay in draft until those checks pass ([#160](https://github.com/themuffinator/openQ4/issues/160)).\n- Replaced the map compiler's placeholder checksum with the compiled map's geometry checksum, and added a clear warning when navigation cannot be rebuilt ([#158](https://github.com/themuffinator/openQ4/issues/158)).\n\n## Linux ARM64 Support\n\nLinux ARM64 preview artifacts enabled. First-class publication remains gated on accepted real-hardware native-Wayland SP/MP, dedicated-server, audio, input, display, and package evidence.",
         "assets": [
           {
             "name": "openq4-0.13.1-linux-arm64-preview-debugsymbols.tar.xz",
@@ -29387,10 +29601,10 @@
       },
       {
         "tag": "v0.13.0",
-        "name": "openQ4 0.13.0",
+        "name": "[Archived] openQ4 0.13.0",
         "date": "2026-09-07T22:14:21Z",
         "page": "https://github.com/openQ4/openQ4/releases/tag/v0.13.0",
-        "notes": "> **Save-game fix:** Upgrade to [0.13.1](https://github.com/themuffinator/openQ4/releases/tag/v0.13.1) to fix saving in release packages. The download repairs below restore the original 0.13.0 files and do not change that build.\n\n> **Download repair — 8 September 2026:** The macOS Metal archive, Linux x64 archive, Linux x64 AppImage and Windows x64 installer were restored from their intact original CI artifacts. If an earlier download failed to unpack or install, discard that partial file and download it again. The restored files contain the original 0.13.0 build.\n\n## openQ4 0.13.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.13.0` |\n| Release tag | `v0.13.0` |\n| Commit | [`b639d265`](https://github.com/themuffinator/openQ4/commit/b639d265321e550b876ae44d6a49c1012df0bf6c) |\n| Generated | `2026-09-07 22:12 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [34164437153](https://github.com/themuffinator/openQ4/actions/runs/34164437153) |\n| Since | [`v0.12.0`](https://github.com/themuffinator/openQ4/releases/tag/v0.12.0) ([compare](https://github.com/themuffinator/openQ4/compare/v0.12.0...b639d265321e550b876ae44d6a49c1012df0bf6c)) |\n\n## Highlights\n\n- **Multiplayer matches are easier to organize, follow and replay.** Managed series support map vetoes, selected-map handoffs, persistent results and recovery between maps. Spectators can switch player cameras from Match Control, replays preserve their selected player, and the configurable chat panel retains conversations and channel drafts.\n- **High-refresh gameplay is much smoother while game logic stays at its original rate.** The camera, first-person weapon, skeletal animation, projectiles, moving world objects, lights, and effects can now present an interpolated pose between authoritative game ticks. Zoom markings and joint-bound effects follow the pose actually shown.\n- **Experimental rendering has a broader, safer foundation.** OpenGL and Vulkan now share sealed contracts for classic materials, GUIs, interactions, fog, subviews, deforms, and post effects. Optional temporal AA/upscaling, dynamic resolution, GPU skinning, PBR materials, reflections, volumetrics, and indirect-light previews remain default-off and retain complete fallback paths.\n- **Vulkan shadows are more complete and easier to diagnose.** Shadow-mapped lights can replace eligible stencil work, combine cached static and dynamic casters, reuse fitted cascades, expose receiver/debug views, and report non-blocking GPU timings without losing direct lighting when a shadow allocation fails.\n- **Complex levels load and settle faster.** The `airdefense1` opening avoids presentation work for cinematic frames that are never displayed and skips bake-only light-grid setup during ordinary play. A guarded repeat-load cache can be enabled for evaluation, while the classic source path remains the default.\n- **Saving and restoring fail safely.** Unset or invalid GUI animation values can no longer abort an otherwise valid save, malformed GUI and auxiliary data is rejected before partial state reaches the renderer, and incompatible old saves are refused before the active level is unloaded.\n- **Internet multiplayer is safer and easier to enter.** Network parsers now reject truncated state at explicit boundaries, remote administration avoids plaintext passwords by default, pure play keeps asset checks without accepting executable code from servers, and connecting opens a compact Quake 4-styled join card over the live map.\n- **Liquids and effects feel more complete.** Projectiles and hitscan shots cross liquid surfaces with matching splashes, sounds, and underwater trails; water jumping is reliable; slime, lava, and drowning have distinct feedback; and soft particles now reduce hard intersections between smoke and solid geometry.\n- **Everyday controls and presentation received focused polish.** Controller menu traversal no longer fights stale mouse focus, scalable menu...",
+        "notes": "> [!WARNING]\n> **Archived build. Please [update to openQ4 0.16.0](https://github.com/openQ4/openQ4/releases/tag/v0.16.0) for multiplayer security fixes.**\n> If you play or host openQ4, update before joining or running a server. The files and notes below are kept for historical reference.\n\n> **Save-game fix:** Upgrade to [0.13.1](https://github.com/themuffinator/openQ4/releases/tag/v0.13.1) to fix saving in release packages. The download repairs below restore the original 0.13.0 files and do not change that build.\n\n> **Download repair — 8 September 2026:** The macOS Metal archive, Linux x64 archive, Linux x64 AppImage and Windows x64 installer were restored from their intact original CI artifacts. If an earlier download failed to unpack or install, discard that partial file and download it again. The restored files contain the original 0.13.0 build.\n\n## openQ4 0.13.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.13.0` |\n| Release tag | `v0.13.0` |\n| Commit | [`b639d265`](https://github.com/themuffinator/openQ4/commit/b639d265321e550b876ae44d6a49c1012df0bf6c) |\n| Generated | `2026-09-07 22:12 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [34164437153](https://github.com/themuffinator/openQ4/actions/runs/34164437153) |\n| Since | [`v0.12.0`](https://github.com/themuffinator/openQ4/releases/tag/v0.12.0) ([compare](https://github.com/themuffinator/openQ4/compare/v0.12.0...b639d265321e550b876ae44d6a49c1012df0bf6c)) |\n\n## Highlights\n\n- **Multiplayer matches are easier to organize, follow and replay.** Managed series support map vetoes, selected-map handoffs, persistent results and recovery between maps. Spectators can switch player cameras from Match Control, replays preserve their selected player, and the configurable chat panel retains conversations and channel drafts.\n- **High-refresh gameplay is much smoother while game logic stays at its original rate.** The camera, first-person weapon, skeletal animation, projectiles, moving world objects, lights, and effects can now present an interpolated pose between authoritative game ticks. Zoom markings and joint-bound effects follow the pose actually shown.\n- **Experimental rendering has a broader, safer foundation.** OpenGL and Vulkan now share sealed contracts for classic materials, GUIs, interactions, fog, subviews, deforms, and post effects. Optional temporal AA/upscaling, dynamic resolution, GPU skinning, PBR materials, reflections, volumetrics, and indirect-light previews remain default-off and retain complete fallback paths.\n- **Vulkan shadows are more complete and easier to diagnose.** Shadow-mapped lights can replace eligible stencil work, combine cached static and dynamic casters, reuse fitted cascades, expose receiver/debug views, and report non-blocking GPU timings without losing direct lighting when a shadow allocation fails.\n- **Complex levels load and settle faster.** The `airdefense1` opening avoids presentation work for cinematic frames that are never displayed and skips bake-only light-grid setup during ordinary play. A guarded repeat-load cache can be enabled for evaluation, while the classic source path remains the default.\n- **Saving and restoring fail safely.** Unset or invalid GUI animation values can no longer abort an otherwise valid save, malformed GUI and auxiliary data is rejected before partial state reaches the renderer, and incompatible old saves are refused before the active level is unloaded.\n- **Internet multiplayer is safer and easier to enter.** Network parsers now reject truncated state at explicit boundaries, remote administration avoids plaintext passwords by default, pure play keeps asset checks without accepting executable code from servers, and connecting opens a compact Quake 4-styled join card over the live map.\n- **Liquids and effects feel more complete.** Projectiles and hitscan shots cross liquid surfaces with matching splashes, sounds, and underwater trails; water jumpi...",
         "assets": [
           {
             "name": "openq4-0.13.0-linux-arm64-preview-debugsymbols.tar.xz",
@@ -29461,85 +29675,6 @@
             "name": "openq4-0.13.0-x86_64.AppImage",
             "url": "https://github.com/openQ4/openQ4/releases/download/v0.13.0/openq4-0.13.0-x86_64.AppImage",
             "size": 692308472
-          }
-        ]
-      },
-      {
-        "tag": "v0.12.0",
-        "name": "openQ4 0.12.0",
-        "date": "2026-08-18T22:02:09Z",
-        "page": "https://github.com/openQ4/openQ4/releases/tag/v0.12.0",
-        "notes": "## openQ4 0.12.0\n\n| Field | Value |\n| --- | --- |\n| Version | `0.12.0` |\n| Release tag | `v0.12.0` |\n| Commit | [`eab43b99`](https://github.com/themuffinator/openQ4/commit/eab43b9947e0777c19fbba189271e79fe5d423fe) |\n| Generated | `2026-08-18 22:01 UTC` |\n| Release scale | `override` |\n| Version decision | Version override was supplied manually. |\n| Workflow | [32188915868](https://github.com/themuffinator/openQ4/actions/runs/32188915868) |\n| Since | [`v0.11.0`](https://github.com/themuffinator/openQ4/releases/tag/v0.11.0) ([compare](https://github.com/themuffinator/openQ4/compare/v0.11.0...eab43b9947e0777c19fbba189271e79fe5d423fe)) |\n\n## Highlights\n\n- **High-refresh gameplay looks smoother without changing game logic.** Players, weapons, projectiles, lights, client effects, and moving-world attachments now sample a presentation transform between authoritative game ticks. View-model effects stay anchored to the pose actually drawn, including the lightning gun beam, while simulation, networking, collision, demos, and savegames retain their original timing.\n- **Polish and Russian are now built in.** Text rendering works by Unicode code point, the Polish tables use the correct Central European encoding path, and generated font data is checksum-validated so translated menus and HUD text remain reproducible across packages.\n- **The marine hovertank has its vehicle audio back.** Single-player once again creates and updates the engine and hover-pad loops used throughout the vehicle sequence, with safe cleanup during map or engine shutdown.\n- **Arena Campaign scoring starts reliably.** Disabling ready-up now also clears the ready threshold, preventing deathmatch-backed Arena cards from remaining forever in a non-scoring warmup.\n- **Multiplayer setup is easier to control.** The server menu exposes guarded bot controls, and competitive free-for-all disclosure now accepts the active recipients intended by the match policy.\n- **Developer map compilation is more reliable.** `dmap` and other engine-side geometry tools initialize their triangle-surface allocator before generating light volumes, fixing the Windows crash seen while compiling `game/airdefense1`.\n\n## Upgrade Notes\n\n- Replace the complete openQ4 package for your platform so the engine, renderer modules, `game_sp`, `game_mp`, and bundled openQ4 data all come from 0.12.0. Do not mix modules from older releases.\n- Existing settings and compatible saves do not need to be reset. As a precaution, retain a copy of important saves before replacing an older installation.\n- Retail Quake 4 assets are still required. Point openQ4 at a complete retail installation, including the unsuffixed base dialogue archive such as `zpak_english.pk4`.\n- OpenGL remains the default and recommended renderer. Vulkan is experimental and opt-in with `r_renderApi vulkan`, applied after an engine restart. The modern OpenGL visible path also remains guarded and experimental.\n- Linux ARM64 downloads remain preview packages. The experimental macOS packages target Apple Silicon/arm64 and may be unsigned when Apple signing and notarization credentials are unavailable. Intel Mac packages are not published or supported, and Rosetta is not a supported substitute. OpenGL remains the recommended renderer; the Vulkan option runs through MoltenVK, a Vulkan-on-Metal translation layer. The `macos_graphics_bridge=metal` package is a Metal bridge around the OpenGL renderer, not a native Metal renderer, while `platform_backend=native` is comparison-only diagnostic infrastructure, not a release backend. Visual parity remains tracked by issue #98, and support promotion remains gated by `docs/dev/macos-signoff-evidence.md`.\n\n## Change Log\n\n- Added presentation-only interpolation for high-refresh rendering of actors, movers, first-person weapons, projectiles, lights, and client effects while preserving authoritative tick behavior.\n- Kept view-model client entities and the lightning gun beam attached to the exact rendered weapon pos...",
-        "assets": [
-          {
-            "name": "openq4-0.12.0-linux-arm64-preview-debugsymbols.tar.xz",
-            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-arm64-preview-debugsymbols.tar.xz",
-            "size": 55010144
-          },
-          {
-            "name": "openq4-0.12.0-linux-arm64-preview.tar.xz",
-            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-arm64-preview.tar.xz",
-            "size": 667944844
-          },
-          {
-            "name": "openq4-0.12.0-linux-x64-debugsymbols.tar.xz",
-            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-x64-debugsymbols.tar.xz",
-            "size": 56397180
-          },
-          {
-            "name": "openq4-0.12.0-linux-x64.tar.xz",
-            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-linux-x64.tar.xz",
-            "size": 669246760
-          },
-          {
-            "name": "openq4-0.12.0-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-metal-unsigned-symbols.tar.xz",
-            "size": 31695584
-          },
-          {
-            "name": "openq4-0.12.0-macos-arm64-metal-unsigned.tar.gz",
-            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-metal-unsigned.tar.gz",
-            "size": 667010615
-          },
-          {
-            "name": "openq4-0.12.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-opengl-unsigned-symbols.tar.xz",
-            "size": 31691484
-          },
-          {
-            "name": "openq4-0.12.0-macos-arm64-opengl-unsigned.tar.gz",
-            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-macos-arm64-opengl-unsigned.tar.gz",
-            "size": 667009895
-          },
-          {
-            "name": "openq4-0.12.0-preview-aarch64.AppImage",
-            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-preview-aarch64.AppImage",
-            "size": 684694024
-          },
-          {
-            "name": "openq4-0.12.0-windows-arm64-setup.exe",
-            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-arm64-setup.exe",
-            "size": 685830765
-          },
-          {
-            "name": "openq4-0.12.0-windows-arm64.zip",
-            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-arm64.zip",
-            "size": 706867921
-          },
-          {
-            "name": "openq4-0.12.0-windows-x64-setup.exe",
-            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-x64-setup.exe",
-            "size": 688922745
-          },
-          {
-            "name": "openq4-0.12.0-windows-x64.zip",
-            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-windows-x64.zip",
-            "size": 711342581
-          },
-          {
-            "name": "openq4-0.12.0-x86_64.AppImage",
-            "url": "https://github.com/openQ4/openQ4/releases/download/v0.12.0/openq4-0.12.0-x86_64.AppImage",
-            "size": 685484536
           }
         ]
       }
@@ -32999,6 +33134,45 @@
     ],
     "yuutatsubasa/chaotixrecompiled": [
       {
+        "tag": "v0.22.0",
+        "name": "0.22.0",
+        "date": "2026-12-25T05:24:39Z",
+        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.22.0",
+        "notes": "![The level editor](https://raw.githubusercontent.com/YuutaTsubasa/ChaotixRecompiled/v0.22.0/docs/images/level-editor-objects.png)\n\nA level editor (issue #229): pause in a level and choose LEVEL EDITOR.\n- The game waits while you edit. Scroll over the whole level and zoom in\n  and out, with the keyboard and mouse or a controller.\n- OBJECTS: move, add and delete rings, monitors, enemies, springs and the\n  rest (the kinds this level already has).\n- PLANE A and PLANE B: paint the level with its own chunks.\n- LEVEL BOUNDS (in the editor's menu): where the camera can go.\n- TEST plays the edited level from its start straight away. SAVE keeps it\n  in Mods/LevelEditor as an ordinary level mod, so it is played every time\n  and its files can still be edited by hand.\n- Ctrl+Z undoes. Leaving with unsaved edits asks first.\n- It is in BOTANIC BASE, SPEED SLIDER, AMAZING ARENA, TECHNO TOWER, MARINA\n  MADNESS and TRAINING, not in TIME ATTACK, VS RACE, online play, WORLD\n  ENTRANCE, bonus or special stages. Achievements pause in edited levels.\n- Not yet: drawing new chunks, bigger levels, new music or backgrounds, and\n  editing by touch gestures. How it works: [docs/LEVEL_EDITOR.md](https://github.com/YuutaTsubasa/ChaotixRecompiled/blob/v0.22.0/docs/LEVEL_EDITOR.md).\n\nDownloads: Windows (zip), Android (APK; armeabi-v7a for older 32-bit phones), Linux (tar.gz), macOS (Apple Silicon zip), iOS (ipa, sideload). You need your own Knuckles' Chaotix (32X) ROM.",
+        "assets": [
+          {
+            "name": "ChaotixRecompiled-0.22.0-android-armeabi-v7a.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.22.0/ChaotixRecompiled-0.22.0-android-armeabi-v7a.apk",
+            "size": 13043985
+          },
+          {
+            "name": "ChaotixRecompiled-0.22.0-android.apk",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.22.0/ChaotixRecompiled-0.22.0-android.apk",
+            "size": 35801468
+          },
+          {
+            "name": "ChaotixRecompiled-0.22.0-ios-arm64.ipa",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.22.0/ChaotixRecompiled-0.22.0-ios-arm64.ipa",
+            "size": 6622346
+          },
+          {
+            "name": "ChaotixRecompiled-0.22.0-linux-x64.tar.gz",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.22.0/ChaotixRecompiled-0.22.0-linux-x64.tar.gz",
+            "size": 5881047
+          },
+          {
+            "name": "ChaotixRecompiled-0.22.0-macos-arm64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.22.0/ChaotixRecompiled-0.22.0-macos-arm64.zip",
+            "size": 5729644
+          },
+          {
+            "name": "ChaotixRecompiled-0.22.0-windows-x64.zip",
+            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.22.0/ChaotixRecompiled-0.22.0-windows-x64.zip",
+            "size": 10500551
+          }
+        ]
+      },
+      {
         "tag": "v0.21.0",
         "name": "0.21.0",
         "date": "2026-12-24T11:05:37Z",
@@ -33190,45 +33364,6 @@
             "name": "ChaotixRecompiled-0.18.2-windows-x64.zip",
             "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.2/ChaotixRecompiled-0.18.2-windows-x64.zip",
             "size": 10271577
-          }
-        ]
-      },
-      {
-        "tag": "v0.18.1",
-        "name": "0.18.1",
-        "date": "2026-12-17T15:08:29Z",
-        "page": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/tag/v0.18.1",
-        "notes": "- RetroAchievements pop-ups (issue #207) are about half their old size and\n  sit in the top-right corner, under the speedrun timer, SHOW FPS and the\n  touch award counter. OPTIONS > EXTRAS > RETROACHIEVEMENTS has POP-UP SIZE\n  (SMALL / NORMAL) and POP-UP CORNER (TOP RIGHT / BOTTOM LEFT).\n- VS RACE (issue #203): a bonus-stage ring no longer counts as leaving the\n  race; you go through the bonus stage and come back, and the clock keeps\n  running. The winner's time now shows on the result.\n- PARTNER SOLO (issues #206, #208): AMAZING ARENA's springs and floating\n  platforms that wait for two characters now take you alone. At BOTANIC\n  BASE 5's boss a notice says to hold CALL to bring your partner back.\n- Widescreen (issue #136): the camera no longer jumps at a level's start,\n  so the ball falling into ISOLATED ISLAND stays put, and level title cards\n  come in where they do in 4:3.\n- Rumble (issue #194): TECHNO TOWER's drilling machine rumbles while it\n  drills a wall and when it blows up.\n\n\nDownloads: Windows (zip), Android (APK; armeabi-v7a for older 32-bit phones), Linux (tar.gz), macOS (Apple Silicon zip), iOS (ipa, sideload). You need your own Knuckles' Chaotix (32X) ROM.",
-        "assets": [
-          {
-            "name": "ChaotixRecompiled-0.18.1-android-armeabi-v7a.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.1/ChaotixRecompiled-0.18.1-android-armeabi-v7a.apk",
-            "size": 12707769
-          },
-          {
-            "name": "ChaotixRecompiled-0.18.1-android.apk",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.1/ChaotixRecompiled-0.18.1-android.apk",
-            "size": 34734012
-          },
-          {
-            "name": "ChaotixRecompiled-0.18.1-ios-arm64.ipa",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.1/ChaotixRecompiled-0.18.1-ios-arm64.ipa",
-            "size": 6416464
-          },
-          {
-            "name": "ChaotixRecompiled-0.18.1-linux-x64.tar.gz",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.1/ChaotixRecompiled-0.18.1-linux-x64.tar.gz",
-            "size": 5671643
-          },
-          {
-            "name": "ChaotixRecompiled-0.18.1-macos-arm64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.1/ChaotixRecompiled-0.18.1-macos-arm64.zip",
-            "size": 5522587
-          },
-          {
-            "name": "ChaotixRecompiled-0.18.1-windows-x64.zip",
-            "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.18.1/ChaotixRecompiled-0.18.1-windows-x64.zip",
-            "size": 10271277
           }
         ]
       }
