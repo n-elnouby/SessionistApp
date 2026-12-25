@@ -26,7 +26,7 @@
       {
         "kind": "release",
         "repo": "Alyx-ML/F.E.A.R-MacOS",
-        "asset": "(?i)macos.*arm64.*\\.zip$",
+        "asset": "(?i)^FEAR\\-Native\\-macOS\\-ARM64\\.dmg$",
         "note": "Alyx-ML's preview release (no full screen; the pointer can leave the window). Apple silicon, macOS 26 or later. Not notarized: approve it once in System Settings > Privacy & Security."
       }
     ],
@@ -2137,6 +2137,374 @@
     "notes": "Chaos Rings III on iPhone and iPad with CR3-U, a from-scratch native engine. Playable through the first chapter and in progress; bring your own copy.",
     "input": {
       "label": "Original Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "lba2classiccommunity",
+    "name": "lba2 classic community",
+    "game": "Little Big Adventure 2",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "LBALab/lba2-classic-community",
+        "asset": "(?i)^lba2cc\\-v?[0-9][0-9.]*\\-macos\\-universal\\.dmg$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "LBALab/lba2-classic-community",
+        "asset": "(?i)^lba2cc\\-v?[0-9][0-9.]*\\-dev\\-ios\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Little Big Adventure 2 (Twinsen’s Odyssey) on iPhone and iPad with LBA2 Classic Community, the source port of the 1997 engine.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "redalert2modern",
+    "name": "redalert2 modern",
+    "game": "Command & Conquer: Red Alert 2",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "meastes/redalert2-modern",
+        "asset": "(?i)^RA2\\-mac\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "meastes/redalert2-modern",
+        "asset": "(?i)^RA2\\-ios\\-unsigned\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Command & Conquer: Red Alert 2 and Yuri's Revenge natively on iPhone and iPad, rebuilt in C++ from the original game.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "fnviosshim",
+    "name": "FNV iOS Shim",
+    "game": "Fallout: New Vegas",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "arjuk95-dot/FNV-iOS-Shim",
+        "asset": "(?i)^FNV\\-public\\-codecs\\-macos\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "arjuk95-dot/FNV-iOS-Shim",
+        "asset": "(?i)^FNV\\-iOS\\-build20\\-calltrace\\-comparison\\-unsigned\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Fallout: New Vegas on iPhone with a native ARM64 runtime, Metal graphics and touch controls built for the Mojave.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "ff7recompios",
+    "name": "ff7 recomp ios",
+    "game": "FF7Recomp",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "eepykith/ff7-recomp-ios",
+        "asset": "(?i)^FF7Recomp\\-Builder\\-Mac\\-v?[0-9][0-9.]*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "eepykith/ff7-recomp-ios",
+        "asset": "(?i)^FF7Recomp\\-v?[0-9][0-9.]*\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "FINAL FANTASY VII on iPhone, natively: an iOS port of FF7Recomp. Build it from your own Steam copy with FF7Recomp Builder. No game files included.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "cr2u",
+    "name": "CR2 U",
+    "game": "Chaos Rings II",
+    "console": "Other",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "DuIslingr/CR2-U",
+        "asset": "(?i)^CR2\\-U\\-macos\\-universal\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "DuIslingr/CR2-U",
+        "asset": "(?i)^CR2\\-U\\-ios\\-unsigned\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Chaos Rings II again on modern iPhone and iPad with CR2-U, a from-scratch native engine that plays the whole game. No emulator; bring your own copy.",
+    "input": {
+      "label": "Original Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "notbloodchosen",
+    "name": "Not Blood Chosen",
+    "game": "Blood",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "AdrianPol-projects/NotBlood-Chosen",
+        "asset": "(?i)^NotBlood\\-Chosen\\-v?[0-9][0-9.]*\\-macos\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "AdrianPol-projects/NotBlood-Chosen",
+        "asset": "(?i)^NotBlood\\-Chosen\\-v?[0-9][0-9.]*\\-ios\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Blood natively on iPhone and iPad with NotBlood Chosen, a native port of the PC game. Official IPA, no emulator, bring your own copy.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "infamousrebornapplesilicon",
+    "name": "in FAMOUSreborn Apple Silicon",
+    "game": "inFAMOUS",
+    "console": "PS3",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "username-promised-to-me-3000-years-ago/inFAMOUSreborn-AppleSilicon",
+        "asset": "(?i)^inFamous\\-v?[0-9][0-9.]*\\-mac\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "username-promised-to-me-3000-years-ago/inFAMOUSreborn-AppleSilicon",
+        "asset": "(?i)^inFamous\\-v?[0-9][0-9.]*\\-ios\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play inFAMOUS natively on iPad and iPhone: the PS3 code is recompiled ahead of time, about 50 fps on an M4 iPad Pro. Bring your own European copy.",
+    "input": {
+      "label": "PlayStation 3 Game Dump",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "clannadios",
+    "name": "Clannad iOS",
+    "game": "CLANNAD",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "galhack/Clannad_iOS",
+        "asset": "(?i)^Clannad\\-mac\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "galhack/Clannad_iOS",
+        "asset": "(?i)^Clannad\\-ios\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play CLANNAD natively on iPhone and iPad: an unofficial port on the open-source siglus_rs engine that runs your own Steam copy.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "visr",
+    "name": "visr",
+    "game": "Halo: Combat Evolved",
+    "console": "Xbox",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "VISR-CE/visr",
+        "asset": "(?i)^VISR\\-macOS\\-unsigned\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "VISR-CE/visr",
+        "asset": "(?i)^VISR\\-iOS\\-unsigned\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Halo: Combat Evolved natively on iPhone and iPad. Compare 5 iOS ports of the Xbox game, including Halo CE iOS, VISR, ChupathingyCE and OpenCE for Apple.",
+    "input": {
+      "label": "Original Xbox Disc / ISO",
+      "extensions": [
+        "iso",
+        "xbe"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "opencaptive",
+    "name": "Open Captive",
+    "game": "Captive and Liberation: Captive 2",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "yeager/OpenCaptive",
+        "asset": "(?i)^OpenCaptive\\-macos\\-arm64\\.dmg$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "yeager/OpenCaptive",
+        "asset": "(?i)^OpenCaptive\\-ios\\-arm64\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "OpenCaptive rebuilds the sci-fi dungeon crawlers Captive and Liberation for iPhone and iPad. Early work that needs your own game files. iOS 15+.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "opengroove",
+    "name": "Open Groove",
+    "game": "Bust a Groove",
+    "console": "PS1",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "Keyaku/OpenGroove",
+        "asset": "(?i)^OpenGroove\\-v?[0-9][0-9.]*\\-macos\\-arm64\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "Keyaku/OpenGroove",
+        "asset": "(?i)^OpenGroove\\-v?[0-9][0-9.]*\\-ios\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Bust a Groove natively on iPhone and iPad with OpenGroove, a native port of the PlayStation game. Official IPA, no emulator, bring your own copy.",
+    "input": {
+      "label": "PlayStation 1 Disc Image",
+      "extensions": [
+        "bin",
+        "cue",
+        "chd",
+        "iso"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "opengothic",
+    "name": "Open Gothic",
+    "game": "Gothic II: Night of the Raven",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "tryk016/OpenGothic",
+        "asset": "(?i)^opengothic_v?[0-9][0-9.]*_osx_arm64\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "tryk016/OpenGothic",
+        "asset": "(?i)^OpenGothic\\-iOS\\-v?[0-9][0-9.]*\\-MetalFX\\-Spatial\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Gothic II: Night of the Raven natively on iPhone and iPad with OpenGothic, the open-source engine rebuild.",
+    "input": {
+      "label": "Original PC Game Files",
       "extensions": [],
       "placement": "appAsks",
       "note": "Supply your own legally owned copy of the game."
