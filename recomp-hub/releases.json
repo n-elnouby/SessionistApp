@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:44:59Z",
+  "updatedAt": "2026-12-25T22:53:12Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -15705,50 +15705,50 @@
     "matt-pulsipher/gt3-revisited": [
       {
         "tag": "nightly",
-        "name": "GT3 Revisited nightly 0.10.1-nightly.20261224",
-        "date": "2026-12-24T16:02:04Z",
+        "name": "GT3 Revisited nightly 0.10.1-nightly.20261225",
+        "date": "2026-12-25T15:59:57Z",
         "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.10.1-nightly.20261224**, made automatically from master (2a80d9aafff3fe3e16092a3fec2a4c019cc84dd8) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.10.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.10.0\n- Input: add per-player rumble_strength setting and slider (#786) (b3d48c2)\n- Keep the outside replay speed and gear beside the pedal gauges (daa852d)\n- Android: a thermal governor that holds a frame rate a warm phone can keep (9ef13b8)\n- Match GT3's whole-unit widescreen shift for the replay meter and pedals (83812c4)\n- Merge pull request #794 from matt-pulsipher/fix/replay-tachometer-681 (16fccc3)\n- Android: pace thermal steps against the actual display (3722ec2)\n- Android: enable automatic thermal control in GT3 (071b351)\n- Reuse lighting and post-processing textures on supersampled views (c7ed943)\n- Fix Vulkan tire spray and synchronize compute sampling (e7b2996)\n- Preview shader mods on garage and showroom cars while preserving menu transparency (2fe7bb3)\n- Merge pull request #796 from matt-pulsipher/t3/gt4-755-renderer (53656fb)\n- Merge pull request #795 from Alexun78/pr/thermal-governor (89185d8)\n- Merge pull request #797 from matt-pulsipher/t3/garage-shader-preview-public (31db468)\n- Windows: suppress DLL loader dialogs in OpenGL ES probes (#799) (384189c)\n- Voice mixer: a voice at a time over the block, in straight passes (the same samples) (890b465)\n- Guard band: upload_clipped transforms vertices in runs, the planes once per item (the same output) (bb4b025)\n- Input: load rumble_strength as the slider sets it; not a number falls back to 1.00 (#786) (4b5e7f1)\n- Guard band: Geometry::positions starts empty in brace-initialized Geometry, and a mesh with no vertices returns early (fcee2d3)\n- Voice mixer: render_voice's work area as a typed struct (5a10d48)\n- Merge pull request #787 from aozerbe/rumble-strength (c1f7c21)\n- Merge pull request #801 from Alexun78/pr/mixer-straight-passes (6607931)\n- Apply the Vulkan compute sampling fix on Android and Quest (b7fe3a2)\n- Merge pull request #805 from matt-pulsipher/t3/android-compute-sampling (ef8b852)\n- Merge pull request #802 from Alexun78/pr/upload-clipped-batched (2a80d9a)",
+        "notes": "Nightly build **0.10.1-nightly.20261225**, made automatically from master (628077a7436842cdd10ccfb8b72550444542b4e6) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.10.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.10.0\n- Input: add per-player rumble_strength setting and slider (#786) (b3d48c2)\n- Keep the outside replay speed and gear beside the pedal gauges (daa852d)\n- Android: a thermal governor that holds a frame rate a warm phone can keep (9ef13b8)\n- Match GT3's whole-unit widescreen shift for the replay meter and pedals (83812c4)\n- Merge pull request #794 from matt-pulsipher/fix/replay-tachometer-681 (16fccc3)\n- Android: pace thermal steps against the actual display (3722ec2)\n- Android: enable automatic thermal control in GT3 (071b351)\n- Reuse lighting and post-processing textures on supersampled views (c7ed943)\n- Fix Vulkan tire spray and synchronize compute sampling (e7b2996)\n- Preview shader mods on garage and showroom cars while preserving menu transparency (2fe7bb3)\n- Merge pull request #796 from matt-pulsipher/t3/gt4-755-renderer (53656fb)\n- Merge pull request #795 from Alexun78/pr/thermal-governor (89185d8)\n- Merge pull request #797 from matt-pulsipher/t3/garage-shader-preview-public (31db468)\n- Windows: suppress DLL loader dialogs in OpenGL ES probes (#799) (384189c)\n- Voice mixer: a voice at a time over the block, in straight passes (the same samples) (890b465)\n- Guard band: upload_clipped transforms vertices in runs, the planes once per item (the same output) (bb4b025)\n- Input: load rumble_strength as the slider sets it; not a number falls back to 1.00 (#786) (4b5e7f1)\n- Guard band: Geometry::positions starts empty in brace-initialized Geometry, and a mesh with no vertices returns early (fcee2d3)\n- Voice mixer: render_voice's work area as a typed struct (5a10d48)\n- Merge pull request #787 from aozerbe/rumble-strength (c1f7c21)\n- Merge pull request #801 from Alexun78/pr/mixer-straight-passes (6607931)\n- Apply the Vulkan compute sampling fix on Android and Quest (b7fe3a2)\n- Merge pull request #805 from matt-pulsipher/t3/android-compute-sampling (ef8b852)\n- Merge pull request #802 from Alexun78/pr/upload-clipped-batched (2a80d9a)\n- Remember driving views and center the in-car gauges (issue 653) (63d5ab2)\n- Mods: a mod's textures listed when it is on, not at every start while it is off (fd7044e)\n- Mod cars: their own tire picture ([model] tire) (6601eed)\n- Cars: a larger depth bias for the pre-pass, so no triangle fails against it on Metal (feb338c)\n- Input: Xbox impulse triggers follow the trigger strength settings (ea0de29)\n- Races: a mod wheel's glTF rim spins sharp, not turned as a disc rim's image (68a4e75)\n- Merge pull request #810 from matt-pulsipher/fix/race-view-653 (fdb3da5)\n- Keep the car pre-pass and color pass aligned on Metal (8d5e5e9)\n- Input: use force feedback defaults for non-finite settings (1baae20)\n- Use the resolved race rim for spin blur and lighting (a43d11b)\n- Tune resolution before dropping car reflections and separate manual benchmarks (5233a37)\n- Merge pull request #809 from vlad-artyomov/xbox-trigger-strength (a59d195)\n- Merge pull request #811 from Alexun78/pr/mod-rim-blur (d3400fb)\n- Merge pull request #808 from vlad-artyomov/prepass-depth-bias (e1acf37)\n- Merge pull request #813 from matt-pulsipher/t3/car-reflection-settings (0f227a9)\n- Reload mod car tire pictures with the car database (cb288de)\n- Offer mod car downloads from online arcade classes (7381511)\n- Merge pull request #807 from Alexun78/pr/mod-car-tyre-texture (bb8d13c)\n- Wheel blur: the hub's movement on screen shared, the spinning image's turn a parameter (d8cfd32)\n- Merge pull request #814 from matt-pulsiphe...",
         "assets": [
           {
             "name": "gt3r-android.apk",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-android.apk",
-            "size": 51905523
+            "size": 52014643
           },
           {
             "name": "gt3r-linux-arm64-vr.AppImage",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-arm64-vr.AppImage",
-            "size": 20519432
+            "size": 20556296
           },
           {
             "name": "gt3r-linux-x86_64.tar.gz",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-x86_64.tar.gz",
-            "size": 22191064
+            "size": 22243326
           },
           {
             "name": "gt3r-macos-arm64.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-macos-arm64.zip",
-            "size": 16577189
+            "size": 16616545
           },
           {
             "name": "gt3r-quest.apk",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-quest.apk",
-            "size": 26631083
+            "size": 26697195
           },
           {
             "name": "gt3r-windows-x64-vr.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64-vr.zip",
-            "size": 14845171
+            "size": 14881272
           },
           {
             "name": "gt3r-windows-x64.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64.zip",
-            "size": 13936405
+            "size": 13970564
           },
           {
             "name": "gt3r-x86_64.AppImage",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-x86_64.AppImage",
-            "size": 21240312
+            "size": 21305848
           },
           {
             "name": "SHA256SUMS",
@@ -16001,50 +16001,50 @@
     "matt-pulsipher/gt4-revisited": [
       {
         "tag": "nightly",
-        "name": "GT4 Revisited nightly 0.3.1-nightly.20261224",
-        "date": "2026-12-24T18:15:34Z",
+        "name": "GT4 Revisited nightly 0.3.1-nightly.20261225",
+        "date": "2026-12-25T16:13:40Z",
         "page": "https://github.com/matt-pulsipher/GT4-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.3.1-nightly.20261224**, made automatically from master (88dc937611d751127073fc703d29329c9284e15b) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.3.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.3.0\n- Support up to four distinct wheels in a mod GLB rim (9c9569d)\n- Mod events: Gran Turismo 3's roulette for two to four prize cars (dcbe4b8)\n- Prize roulette: the car won goes on into the page's own presentation (af20ad3)\n- Prize roulette: timed to the page's music, the car revealed as its drum roll ends (9225a67)\n- Android: the thermal governor, never over the frame rate the game would draw (16516b9)\n- Android: the thermal governor asks for its first step's display mode too, and never takes the display's limit for a slow device (f63e287)\n- Refresh custom cameras and race settings when returning from pre-race Options (dcda1e7)\n- Fix additive brake lamps on mod car bodies under Full lighting (ef59c03)\n- Keep menu cars and prizes at the selected resolution during fades (f7de01c)\n- Android: let the system choose the initial refresh and keep benchmarks independent (c735286)\n- Show START at pit exit only for A-Spec (b21056a)\n- Restore race HUD shadows, anchor the course logo and fade race transitions (048db33)\n- Use the replay camera for B-spec standing starts (89f0034)\n- Merge pull request #763 from matt-pulsipher/t3/fix-race-entry-effect (ebccc37)\n- Merge pull request #765 from matt-pulsipher/fix/menu-model-resolution-759 (3488841)\n- Restore the race gap car's shadow and correct its framing (ad36dac)\n- Merge pull request #768 from matt-pulsipher/t3/bspec-start-camera-721 (861d9ad)\n- Merge upstream/master (0.3.0) into mod-event-random-prize (ccb913c)\n- Prize roulette: stands down for Spec II's prize car randomizer, which gives a car of its own (bba82e2)\n- Merge remote-tracking branch 'upstream/master' into mod-glb-four-wheels (8f0b4b3)\n- Mod GLB rims: tell the wheels apart before load_glb, which makes one mesh of all the nodes (4bbdcb6)\n- Spec II's dealer page: a mod maker's own brochure pictures, as many as its mod has (4dff00e)\n- Reuse supersampled lighting textures and fix Vulkan tire spray (dd124e9)\n- Show shader mods on garage and showroom cars with the shared renderer (f99133b)\n- Merge pull request #775 from matt-pulsipher/t3/issue-755-public (5cd677d)\n- Merge GT4 master and use GT3's thermal and renderer fixes (fc2f196)\n- Keep the renderer fixes and garage shaders together in the GT3 engine pin (494a848)\n- Merge pull request #778 from matt-pulsipher/t3/garage-shader-preview-public (6349aed)\n- Merge GT4 master and keep the newer GT3 garage shader fixes (cfa9506)\n- Merge pull request #770 from matt-pulsipher/t3/fix-render-resolution-accuracy (875e333)\n- Merge pull request #762 from Alexun78/pr/thermal-governor (6b0c252)\n- Merge pull request #767 from matt-pulsipher/t3/issue-651-public (e260d7c)\n- Show pit stops in race replays, including Dive Replay (4cd6304)\n- Merge pull request #782 from matt-pulsipher/t3/issue-718-public (0306d9f)\n- Merge public master and keep pit replay wheel visibility with body lighting (1769c4c)\n- Merge public master and keep pit replay cameras on the shared dissolve timing (a3ad4a1)\n- Merge pull request #764 from matt-pulsipher/t3/issue-758-public (2414c3e)\n- Merge pull request #766 from matt-pulsipher/fix/race-hud-fades-653 (367b8fb)\n- Honor Spec II cameras and driving assists in online races (07584ea)\n- Synchronize Vulkan compute sampling on Android and Quest (9ce27c0)\n- Controls: mouse steering in races, as GT3 Revisited has it (265413d)\n- Settings > Display: each 3D resolution size shows its picture's pixels (\"300% (11520x6480)\") (b89b07a)\n- Merge pull request #783 from ...",
+        "notes": "Nightly build **0.3.1-nightly.20261225**, made automatically from master (ecdaa204c370cc5b3143f90d9160aac38469082d) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.3.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.3.0\n- Support up to four distinct wheels in a mod GLB rim (9c9569d)\n- Mod events: Gran Turismo 3's roulette for two to four prize cars (dcbe4b8)\n- Prize roulette: the car won goes on into the page's own presentation (af20ad3)\n- Prize roulette: timed to the page's music, the car revealed as its drum roll ends (9225a67)\n- Android: the thermal governor, never over the frame rate the game would draw (16516b9)\n- Android: the thermal governor asks for its first step's display mode too, and never takes the display's limit for a slow device (f63e287)\n- Refresh custom cameras and race settings when returning from pre-race Options (dcda1e7)\n- Fix additive brake lamps on mod car bodies under Full lighting (ef59c03)\n- Keep menu cars and prizes at the selected resolution during fades (f7de01c)\n- Android: let the system choose the initial refresh and keep benchmarks independent (c735286)\n- Show START at pit exit only for A-Spec (b21056a)\n- Restore race HUD shadows, anchor the course logo and fade race transitions (048db33)\n- Use the replay camera for B-spec standing starts (89f0034)\n- Merge pull request #763 from matt-pulsipher/t3/fix-race-entry-effect (ebccc37)\n- Merge pull request #765 from matt-pulsipher/fix/menu-model-resolution-759 (3488841)\n- Restore the race gap car's shadow and correct its framing (ad36dac)\n- Merge pull request #768 from matt-pulsipher/t3/bspec-start-camera-721 (861d9ad)\n- Merge upstream/master (0.3.0) into mod-event-random-prize (ccb913c)\n- Prize roulette: stands down for Spec II's prize car randomizer, which gives a car of its own (bba82e2)\n- Merge remote-tracking branch 'upstream/master' into mod-glb-four-wheels (8f0b4b3)\n- Mod GLB rims: tell the wheels apart before load_glb, which makes one mesh of all the nodes (4bbdcb6)\n- Spec II's dealer page: a mod maker's own brochure pictures, as many as its mod has (4dff00e)\n- Reuse supersampled lighting textures and fix Vulkan tire spray (dd124e9)\n- Show shader mods on garage and showroom cars with the shared renderer (f99133b)\n- Merge pull request #775 from matt-pulsipher/t3/issue-755-public (5cd677d)\n- Merge GT4 master and use GT3's thermal and renderer fixes (fc2f196)\n- Keep the renderer fixes and garage shaders together in the GT3 engine pin (494a848)\n- Merge pull request #778 from matt-pulsipher/t3/garage-shader-preview-public (6349aed)\n- Merge GT4 master and keep the newer GT3 garage shader fixes (cfa9506)\n- Merge pull request #770 from matt-pulsipher/t3/fix-render-resolution-accuracy (875e333)\n- Merge pull request #762 from Alexun78/pr/thermal-governor (6b0c252)\n- Merge pull request #767 from matt-pulsipher/t3/issue-651-public (e260d7c)\n- Show pit stops in race replays, including Dive Replay (4cd6304)\n- Merge pull request #782 from matt-pulsipher/t3/issue-718-public (0306d9f)\n- Merge public master and keep pit replay wheel visibility with body lighting (1769c4c)\n- Merge public master and keep pit replay cameras on the shared dissolve timing (a3ad4a1)\n- Merge pull request #764 from matt-pulsipher/t3/issue-758-public (2414c3e)\n- Merge pull request #766 from matt-pulsipher/fix/race-hud-fades-653 (367b8fb)\n- Honor Spec II cameras and driving assists in online races (07584ea)\n- Synchronize Vulkan compute sampling on Android and Quest (9ce27c0)\n- Controls: mouse steering in races, as GT3 Revisited has it (265413d)\n- Settings > Display: each 3D resolution size shows its picture's pixels (\"300% (11520x6480)\") (b89b07a)\n- Merge pull request #783 from ...",
         "assets": [
           {
             "name": "gt4r-android.apk",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-android.apk",
-            "size": 73205115
+            "size": 73378679
           },
           {
             "name": "gt4r-linux-arm64-vr.AppImage",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-arm64-vr.AppImage",
-            "size": 29927944
+            "size": 30071304
           },
           {
             "name": "gt4r-linux-x86_64.AppImage",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.AppImage",
-            "size": 32434680
+            "size": 32578040
           },
           {
             "name": "gt4r-linux-x86_64.tar.gz",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.tar.gz",
-            "size": 34228216
+            "size": 34358306
           },
           {
             "name": "gt4r-macos-arm64.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-macos-arm64.zip",
-            "size": 24982161
+            "size": 25060937
           },
           {
             "name": "gt4r-quest.apk",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-quest.apk",
-            "size": 36728027
+            "size": 36826331
           },
           {
             "name": "gt4r-windows-x64-vr.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64-vr.zip",
-            "size": 19496195
+            "size": 19531774
           },
           {
             "name": "gt4r-windows-x64.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64.zip",
-            "size": 18584200
+            "size": 18618104
           },
           {
             "name": "SHA256SUMS",
@@ -16918,6 +16918,135 @@
     ],
     "mikesemicolond/roguesquadron64recomp": [
       {
+        "tag": "v1.0.6",
+        "name": "v1.0.6",
+        "date": "2026-12-25T15:56:37Z",
+        "page": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/tag/v1.0.6",
+        "notes": "## What's Changed\r\n\r\n### Menu Select and Menu Back:\r\n* New MENU SELECT and MENU BACK rows in CONTROLS > BINDINGS for every device\r\n* By default they're binded to what would be your fire blasters and fire secondary buttons: SPACE / ENTER and ALT / BACKSPACE on keyboard, left / right click, A / B on a gamepad or VR controller, and buttons 0 and 1 on a flight stick.\r\n* ESC always goes back, so you can't bind yourself out of the menus\r\n* Existing bindings get these defaults the first time you launch\r\n\r\nThe recomp would originally listen to inputs differently and switch automatically depending on if we were in gameplay or the in menus which worked for most devices but not joystick. Given that joysticks don't have one standard design it's better to provide these menu bindings to allow any user to customize what buttons they want for confirming buttons or exiting menus. Menu navigation should feel the exact same, just fixed for joysticks and option to rebind menu buttons.\r\n\r\n---\r\n\r\n### Less Sound Delay:\r\n* Sounds should now play sooner. Originally was delayed by ~200 ms which is due to how the audio pipeline is designed. Delay was less noticeable at sub 30 FPS so higher FPS made the delay more noticeable. Managed to reduce the delay by over half.\r\n* A device switch or a stall no longer leaves the sound lagging behind for the rest of the session\r\n\r\n---\r\n\r\n### Android Crash Logs:\r\n* If the game closes before reaching the menu, the next launch saves that run's log to `Downloads/RS64` and offers to share it, so android users can send it in a bug report with a log\r\n\r\n---\r\n\r\n### Other Fixes:\r\n\r\n* Fixed the Android version closing at startup on Huawei phones (HiSilicon Kirin) whenever mods were on (reported + fix verified by @alexanderzzx)\r\n\r\n* Fixed controls rebound in the F6 Controls window not being saved for the next launch, and the mouse cursor vanishing after a rebind (reported by @envyeleven22)\r\n\r\n* Leaving the SOUND TEST now goes back to the main menu right away, instead of walking itself back to SOUND SETTINGS while ignoring your input (reported by @envyeleven22)\r\n\r\n* Fixed turrets taking 2x to 8x as long to blow up above 30 FPS\r\n\r\n* Discord status now finds the Flatpak and Snap versions of Discord on Linux\r\n\r\n* RecompLauncher no longer shows a second Discord status next to the game's own by @Xarishark\r\n\r\n* Recording replays no longer drive rumble or trigger resistance on your controller\r\n\r\n---\r\n\r\n**Full Changelog**: https://github.com/MikeSemicolonD/RogueSquadron64Recomp/compare/v1.0.5...v1.0.6",
+        "assets": [
+          {
+            "name": "recomplauncher.json",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/recomplauncher.json",
+            "size": 17553
+          },
+          {
+            "name": "RecompModTool-linux-x64-v1.0.6.tar.xz",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RecompModTool-linux-x64-v1.0.6.tar.xz",
+            "size": 289632
+          },
+          {
+            "name": "RecompModTool-windows-x64-v1.0.6.zip",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RecompModTool-windows-x64-v1.0.6.zip",
+            "size": 312091
+          },
+          {
+            "name": "RogueSquadron64Recomp-android-arm64-v1.0.6.apk",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-android-arm64-v1.0.6.apk",
+            "size": 18749367
+          },
+          {
+            "name": "RogueSquadron64Recomp-linux-arm64-v1.0.6.tar.xz",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-linux-arm64-v1.0.6.tar.xz",
+            "size": 8126204
+          },
+          {
+            "name": "RogueSquadron64Recomp-linux-armhf-v1.0.6.tar.xz",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-linux-armhf-v1.0.6.tar.xz",
+            "size": 7981908
+          },
+          {
+            "name": "RogueSquadron64Recomp-linux-i386-v1.0.6.tar.xz",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-linux-i386-v1.0.6.tar.xz",
+            "size": 9499176
+          },
+          {
+            "name": "RogueSquadron64Recomp-linux-x64-v1.0.6.tar.xz",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-linux-x64-v1.0.6.tar.xz",
+            "size": 8945484
+          },
+          {
+            "name": "RogueSquadron64Recomp-macos-v1.0.6.zip",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-macos-v1.0.6.zip",
+            "size": 21346985
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.6-aarch64.AppImage",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-v1.0.6-aarch64.AppImage",
+            "size": 12732936
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.6-aarch64.AppImage.zsync",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-v1.0.6-aarch64.AppImage.zsync",
+            "size": 43787
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.6-aarch64.flatpak",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-v1.0.6-aarch64.flatpak",
+            "size": 6953736
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.6-armhf.AppImage",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-v1.0.6-armhf.AppImage",
+            "size": 12512644
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.6-armhf.AppImage.zsync",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-v1.0.6-armhf.AppImage.zsync",
+            "size": 43027
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.6-i686.AppImage",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-v1.0.6-i686.AppImage",
+            "size": 13966712
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.6-i686.AppImage.zsync",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-v1.0.6-i686.AppImage.zsync",
+            "size": 47995
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.6-x86_64.AppImage",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-v1.0.6-x86_64.AppImage",
+            "size": 13244920
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.6-x86_64.AppImage.zsync",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-v1.0.6-x86_64.AppImage.zsync",
+            "size": 45535
+          },
+          {
+            "name": "RogueSquadron64Recomp-v1.0.6-x86_64.flatpak",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-v1.0.6-x86_64.flatpak",
+            "size": 7746672
+          },
+          {
+            "name": "RogueSquadron64Recomp-windows-x64-v1.0.6.zip",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-windows-x64-v1.0.6.zip",
+            "size": 26818047
+          },
+          {
+            "name": "RogueSquadron64Recomp-windows-x86-v1.0.6.zip",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/RogueSquadron64Recomp-windows-x86-v1.0.6.zip",
+            "size": 24343378
+          },
+          {
+            "name": "rs64_relay-linux-x64-v1.0.6.tar.gz",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/rs64_relay-linux-x64-v1.0.6.tar.gz",
+            "size": 615810
+          },
+          {
+            "name": "rs64_relay-windows-x64-v1.0.6.zip",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/rs64_relay-windows-x64-v1.0.6.zip",
+            "size": 224676
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.6/SHA256SUMS.txt",
+            "size": 2539
+          }
+        ]
+      },
+      {
         "tag": "v1.0.5",
         "name": "v1.0.5",
         "date": "2026-12-19T13:25:42Z",
@@ -17461,105 +17590,6 @@
             "size": 1657
           }
         ]
-      },
-      {
-        "tag": "v1.0.0",
-        "name": "v1.0.0",
-        "date": "2026-11-28T11:09:23Z",
-        "page": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/tag/v1.0.0",
-        "notes": "## Details\r\n\r\nPlease view the [README](https://github.com/MikeSemicolonD/RogueSquadron64Recomp) for further details on features.\r\n\r\n---\r\n\r\nThe biggest draws here are *60+ FPS*, a *farther draw distance*, *Ray Tracing*, *Two Player Co-op Multiplayer* and *VR Support*.\r\n\r\n> [!NOTE]\r\n> **By design the game starts with its *basic settings*, and it's up to you to tweak them to your liking.**\r\n>\r\n> Frame Interpolation smooths the picture but the game still runs at its native ~30 FPS.\r\n>\r\n> For 60+ FPS, **turn off Frame Interpolation** and **raise the frame limit**.\r\n\r\n---\r\n\r\n### Draw distance\r\nCompromises had to be made because **the game was not designed for a far draw distance**:\r\n - Far-away NPCs and objects are drawn as lightweight stand-ins (impostors). Stand-ins keep their own state, so a shield that's been brought down stays down and a radar dish keeps rotating.\r\n - In many places enemies only spawn in when the player is close enough. In those spots NPCs may look stationary from far away and only start moving once you get close OR they could just pop into existence.\r\n - Moving away from an 'activated' NPC will NOT swap it back to a stand-in, so gameplay stays consistent.\r\n - A far draw distance replaces the game's old (CPU-heavy) terrain renderer with a new one that bakes the terrain on the fly and uses a shader for tile LODs, like a modern game.\r\n - Fog is still forced on for certain levels so they keep their look and feel:\r\n     - Search for the Nonnah\r\n     - Escape from Fest\r\n\r\n### Ray Tracing\r\nSome *creative liberties* were taken, especially with respect to draw distance:\r\n - On levels with water, a 'water plane' is placed just above the waterline so the water looks more accurate with Ray Tracing.\r\n - Certain levels have ray-traced fog and god rays:\r\n     - Search for the Nonnah\r\n     - Imperial Construction Yards\r\n     - Battle Above Taloraan\r\n     - Escape from Fest\r\n\r\n### Two Player Co-op Multiplayer\r\n - **LAN** and **Wi-Fi Direct** work out of the box. Wi-Fi Direct lets you skip your LAN or router entirely.\r\n - **Over the internet** you'll need to port forward, use UPnP (enable it *[temporarily](https://www.youtube.com/watch?v=3JqsEcgQQt8)* on your router), or run a relay server and expose that to the internet instead.\r\n - **Steam relay** isn't included because it requires `steamworks.dll`, which I chose not to ship. If you want it, you'll have to build it yourself.\r\n\r\n### VR Support\r\n> [!NOTE]\r\n> I've tested VR with a *Vive Pro* and a *Meta Quest 2*.\r\n\r\nIt can be toggled in the Game Settings menus then restarting or by launching with `--vr`.\r\n\r\nVR runs through OpenXR. Because VR is **very** dependent on performance, be mindful of your settings. \r\nVR is best when at 90+ FPS, and Ray Tracing can cut the frame rate in half or more unless you have a very beefy GPU. \r\n\r\nIf you're not sure where to start, launch with `--preset vr` to use the performance-friendly VR video preset.\r\n\r\n---\r\n\r\n> [!IMPORTANT]\r\n> I don't own a 'modern' Mac or a Steam Deck so I couldn't test with them, so your millage may vary.\r\n\r\n## New Contributors\r\n* @MikeSemicolonD made their first contribution in https://github.com/MikeSemicolonD/RogueSquadron64Recomp/pull/1\r\n* @terminalcommand made their first contribution in https://github.com/MikeSemicolonD/RogueSquadron64Recomp/pull/17\r\n* @nandologia made their first contribution in https://github.com/MikeSemicolonD/RogueSquadron64Recomp/pull/53\r\n\r\n# SHA256\r\n9536e440aca7a21a87fa3ae7c8b6f56eb146d35b3b7eb2d7b62fe8f6e34a5f79  RecompModTool-linux-x64-v1.0.0.tar.xz\r\n7b3f7f10fc764c72a7357e3092f5469f5e46f184adbe241a66fd56c1e5d373e3  RecompModTool-windows-x64-v1.0.0.zip\r\n740b5c30a9b15a297758bfb50288eaaa223276c7c933f249cea8ddae42c9e496  RogueSquadron64Recomp-android-arm64-v1.0.0.apk\r\n1ebcb872c87bd93f495c39413f29123b0597a21cd0e8befd3aa0e13124ffd829  RogueSquadron64Recomp-linux-arm64-v1.0.0.tar.xz\r\n33f181ba288a562a839516633160a33110b6fdb5fcec8941697628ee2d4f0924  RogueSquadron64Recomp-linux-armhf-v1.0.0.tar.xz\r\n...",
-        "assets": [
-          {
-            "name": "RecompModTool-linux-x64-v1.0.0.tar.xz",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RecompModTool-linux-x64-v1.0.0.tar.xz",
-            "size": 290552
-          },
-          {
-            "name": "RecompModTool-windows-x64-v1.0.0.zip",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RecompModTool-windows-x64-v1.0.0.zip",
-            "size": 312361
-          },
-          {
-            "name": "RogueSquadron64Recomp-android-arm64-v1.0.0.apk",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-android-arm64-v1.0.0.apk",
-            "size": 16633672
-          },
-          {
-            "name": "RogueSquadron64Recomp-linux-arm64-v1.0.0.tar.xz",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-linux-arm64-v1.0.0.tar.xz",
-            "size": 7334304
-          },
-          {
-            "name": "RogueSquadron64Recomp-linux-armhf-v1.0.0.tar.xz",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-linux-armhf-v1.0.0.tar.xz",
-            "size": 7212036
-          },
-          {
-            "name": "RogueSquadron64Recomp-linux-i386-v1.0.0.tar.xz",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-linux-i386-v1.0.0.tar.xz",
-            "size": 8597352
-          },
-          {
-            "name": "RogueSquadron64Recomp-linux-x64-v1.0.0.tar.xz",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-linux-x64-v1.0.0.tar.xz",
-            "size": 8037472
-          },
-          {
-            "name": "RogueSquadron64Recomp-macos-v1.0.0.zip",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-macos-v1.0.0.zip",
-            "size": 17074068
-          },
-          {
-            "name": "RogueSquadron64Recomp-v1.0.0-aarch64.AppImage",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-v1.0.0-aarch64.AppImage",
-            "size": 10877448
-          },
-          {
-            "name": "RogueSquadron64Recomp-v1.0.0-aarch64.flatpak",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-v1.0.0-aarch64.flatpak",
-            "size": 6172760
-          },
-          {
-            "name": "RogueSquadron64Recomp-v1.0.0-armhf.AppImage",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-v1.0.0-armhf.AppImage",
-            "size": 10665348
-          },
-          {
-            "name": "RogueSquadron64Recomp-v1.0.0-i686.AppImage",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-v1.0.0-i686.AppImage",
-            "size": 12041592
-          },
-          {
-            "name": "RogueSquadron64Recomp-v1.0.0-x86_64.AppImage",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-v1.0.0-x86_64.AppImage",
-            "size": 11274744
-          },
-          {
-            "name": "RogueSquadron64Recomp-v1.0.0-x86_64.flatpak",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-v1.0.0-x86_64.flatpak",
-            "size": 6696912
-          },
-          {
-            "name": "RogueSquadron64Recomp-windows-x64-v1.0.0.zip",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-windows-x64-v1.0.0.zip",
-            "size": 24548869
-          },
-          {
-            "name": "RogueSquadron64Recomp-windows-x86-v1.0.0.zip",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-windows-x86-v1.0.0.zip",
-            "size": 22144474
-          },
-          {
-            "name": "rs64_relay-linux-x64-v1.0.0.tar.gz",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/rs64_relay-linux-x64-v1.0.0.tar.gz",
-            "size": 615856
-          },
-          {
-            "name": "rs64_relay-windows-x64-v1.0.0.zip",
-            "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/rs64_relay-windows-x64-v1.0.0.zip",
-            "size": 224677
-          }
-        ]
       }
     ],
     "misteralex95/xrecomp": [
@@ -17594,10 +17624,10 @@
       },
       {
         "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (78855f4a)",
-        "date": "2026-12-25T12:02:16Z",
+        "name": "XRecomp, latest main (753eab03)",
+        "date": "2026-12-25T21:27:29Z",
         "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at 78855f4a: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-78855f4a.apk on the device, or adb install -r xrecomp-78855f4a.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "notes": "XRecomp for Android built by CI from main at 753eab03: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-753eab03.apk on the device, or adb install -r xrecomp-753eab03.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
         "assets": [
           {
             "name": "ffmpeg-7.0.2.tar.xz",
@@ -17605,9 +17635,9 @@
             "size": 10795332
           },
           {
-            "name": "xrecomp-78855f4a.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-78855f4a.apk",
-            "size": 64742293
+            "name": "xrecomp-753eab03.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-753eab03.apk",
+            "size": 64742297
           }
         ]
       },
@@ -19394,6 +19424,85 @@
     ],
     "open-annihilation/open-annihilation": [
       {
+        "tag": "v0.9.12",
+        "name": "Open Annihilation v0.9.12",
+        "date": "2026-12-25T20:16:43Z",
+        "page": "https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.12",
+        "notes": "Open Annihilation v0.9.12, an open-source engine for playing Total Annihilation on macOS, Windows, Linux, iPhone and iPad, and, experimentally, the Steam Deck, with the game data from your own copy of the game.\n\n**You need an installed copy of Total Annihilation with the 3.1 update** (for example the GOG edition), **or the free 1997 Total Annihilation demo** (see [Playing the demo](https://github.com/open-annihilation/open-annihilation#playing-the-demo)). No game data is included.\n\n## What's new in 0.9.12\n\n### New\n\n- **Escalation 10.3's rules.** Everything the 10.3 release of TA: Escalation changes in the game's own rules now has an equivalent here, as 27 new options a mod can turn on. They stay off in the base game and in every mod that doesn't ask for them. Among them:\n  - area damage that reaches every aircraft in a stack, aircraft just past the map's edge that can be seen and hit, and interceptors that cover a circle;\n  - factories that take orders while they are being built, ground units that guard aircraft, and a better metal extractor placed straight over an old one;\n  - a grid of buildings laid in one drag, and a group moved to a line you draw;\n  - health bars in five colours, stockpiles and passengers shown over units, and nanolathe in the player's colours;\n  - sharing that is split between every ally, `+give` for metal and energy, and `.mute` for one player's chat, pings or drawings.\n- **Encrypted network games.** A mod can have its network games encrypt their packets. A player whose game has no key gets plain packets, so games with others work as before.\n- **A warning before a silent player is dropped.** When a player stops answering during a match, a window now opens after 30 seconds with the countdown, the chat and **Reject Now**, as in 3.1c. It closes when the player is heard again.\n\n### Better\n\n- **The megamap matches the patched original's.** The pointer shows the cursor for what is under it, player colours follow the mod's, holding the queue key shows orders, build footprints, routes and weapon ranges, the box filters work, and icons stand where their units do on high ground.\n\n### Fixed\n\n- A loaded game keeps the units that were selected when it was saved, instead of selecting the commander.\n- The minimap's range rings follow the selection while the game is paused.\n- A mod's share dialog laid out for a larger screen is drawn whole.\n- Skirmish offers a side past Core only when the mod has a picture for it.\n- A map that starts a player with its own units in place of a commander gives that player the full starting resources.\n- With cheats on, a unit another player types no longer appears on your machine too.\n- A computer player's long chat lines show in full, over as many lines as they need, instead of stopping partway through a word.\n\n### Security\n\n- Network games take a message only from a machine that may send it, so nobody else who can reach the game's port can remove a player, end the game or speak as the host. One machine can no longer hold every free place in a game.\n- The update check asks over HTTPS first. It falls back to plain HTTP where that doesn't work, such as on Windows XP; updates are signed either way.\n- Web links that hide where they lead no longer open.\n- Damaged or hostile saves, models, map previews and packages can no longer hang the game, use up its memory or reach outside their own folder.\n- A launcher can name the key a host's copy of the game's key is encrypted to, with `--platform-key` or in its launch file. A game started without a launcher sends no copy.\n- Implement the undisclosed TADR behaviours for network encryption on TA: Forever.\n\n## Downloads\n\n| System | File | Notes |\n|---|---|---|\n| macOS 11 or later (Intel and Apple silicon) | `open-annihilation-v0.9.12-macos-universal.pkg` | Installs **Open Annihilation.app** in Applications. Signed with a Developer ID and notarized by Apple |\n| | `open-annihilation-v0.9.12-macos-universal.zip` | The same app in a zip |\n| Windows 64-bit...",
+        "assets": [
+          {
+            "name": "open-annihilation-v0.9.12-linux-arm64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.12/open-annihilation-v0.9.12-linux-arm64.zip",
+            "size": 31437352
+          },
+          {
+            "name": "open-annihilation-v0.9.12-linux-armhf.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.12/open-annihilation-v0.9.12-linux-armhf.zip",
+            "size": 27821046
+          },
+          {
+            "name": "open-annihilation-v0.9.12-linux-x86_64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.12/open-annihilation-v0.9.12-linux-x86_64.zip",
+            "size": 32677941
+          },
+          {
+            "name": "open-annihilation-v0.9.12-macos-universal.pkg",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.12/open-annihilation-v0.9.12-macos-universal.pkg",
+            "size": 47306313
+          },
+          {
+            "name": "open-annihilation-v0.9.12-macos-universal.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.12/open-annihilation-v0.9.12-macos-universal.zip",
+            "size": 47468604
+          },
+          {
+            "name": "open-annihilation-v0.9.12-steam-deck.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.12/open-annihilation-v0.9.12-steam-deck.zip",
+            "size": 33831609
+          },
+          {
+            "name": "open-annihilation-v0.9.12-windows-95-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.12/open-annihilation-v0.9.12-windows-95-setup.exe",
+            "size": 34769804
+          },
+          {
+            "name": "open-annihilation-v0.9.12-windows-95.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.12/open-annihilation-v0.9.12-windows-95.zip",
+            "size": 46980527
+          },
+          {
+            "name": "open-annihilation-v0.9.12-windows-arm64-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.12/open-annihilation-v0.9.12-windows-arm64-setup.exe",
+            "size": 20799867
+          },
+          {
+            "name": "open-annihilation-v0.9.12-windows-arm64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.12/open-annihilation-v0.9.12-windows-arm64.zip",
+            "size": 30213777
+          },
+          {
+            "name": "open-annihilation-v0.9.12-windows-x64-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.12/open-annihilation-v0.9.12-windows-x64-setup.exe",
+            "size": 23290361
+          },
+          {
+            "name": "open-annihilation-v0.9.12-windows-x64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.12/open-annihilation-v0.9.12-windows-x64.zip",
+            "size": 32256276
+          },
+          {
+            "name": "open-annihilation-v0.9.12-windows-x86-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.12/open-annihilation-v0.9.12-windows-x86-setup.exe",
+            "size": 25234728
+          },
+          {
+            "name": "open-annihilation-v0.9.12-windows-x86.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.12/open-annihilation-v0.9.12-windows-x86.zip",
+            "size": 34378374
+          }
+        ]
+      },
+      {
         "tag": "v0.9.11",
         "name": "Open Annihilation v0.9.11",
         "date": "2026-12-24T04:49:00Z",
@@ -19785,85 +19894,6 @@
             "name": "open-annihilation-v0.9.7-windows-x86.zip",
             "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.7/open-annihilation-v0.9.7-windows-x86.zip",
             "size": 34018451
-          }
-        ]
-      },
-      {
-        "tag": "v0.9.6",
-        "name": "Open Annihilation v0.9.6",
-        "date": "2026-12-08T03:17:34Z",
-        "page": "https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.6",
-        "notes": "Open Annihilation v0.9.6, an open-source engine for playing Total Annihilation on macOS, Windows, Linux, iPhone and iPad, and, experimentally, the Steam Deck, with the game data from your own copy of the game.\n\n**You need an installed copy of Total Annihilation with the 3.1 update** (for example the GOG edition), **or the free 1997 Total Annihilation demo** (see [Playing the demo](https://github.com/open-annihilation/open-annihilation#playing-the-demo)). No game data is included.\n\n## What's new in 0.9.6\n\n### Enhanced Mode\n\n- **Units go round parked units.** A ground unit that has stood still for five seconds is now in other units' way, as a building is. A group sent through parked units goes round them, instead of driving into them and stopping in a line along their edge. Units on the move still pass through one another, so an army moves through itself as before.\n- **Patrols that meet head-on keep going.** Half of a patrol could stop for good where its units met on the way back. Now every unit keeps patrolling, as in 3.1c.\n- **Units sent where they can't go stop at the nearest ground** they can reach, instead of rocking back and forth beside it.\n- **Big groups follow straighter routes,** with only the corners a straight line can't cut.\n- **Shared routes fit rough ground.** On ragged shores, slopes and wooded ground, such as Dire Straits, a big group now follows one shared route, instead of each unit waiting its turn for a route of its own and walking straight at the goal meanwhile. In one test, 300 units sent across a wooded island got on their way at once and went both ways round a plateau, instead of queueing at its corner.\n- **Enhanced Mode is still Revision 1, with these changes.** A battle room with a player on 0.9.3 to 0.9.5 waits at START until they update, or plays with Enhanced Mode off. Saved and recorded games from those versions still play as they were made.\n\n## Downloads\n\n| System | File | Notes |\n|---|---|---|\n| macOS 11 or later (Intel and Apple silicon) | `open-annihilation-v0.9.6-macos-universal.pkg` | Installs **Open Annihilation.app** in Applications. Signed with a Developer ID and notarized by Apple |\n| | `open-annihilation-v0.9.6-macos-universal.zip` | The same app in a zip |\n| Windows 64-bit | `open-annihilation-v0.9.6-windows-x64-setup.exe` | Installer; `open-annihilation-v0.9.6-windows-x64.zip` holds the same files |\n| Windows 32-bit, including XP SP3 | `open-annihilation-v0.9.6-windows-x86-setup.exe` | Installer, or the `.zip`. Needs a Pentium III, Athlon XP or newer |\n| Windows 11 on ARM | `open-annihilation-v0.9.6-windows-arm64-setup.exe` | Installer, or the `.zip` |\n| Windows 95, 98 or Me | `open-annihilation-v0.9.6-windows-95-setup.exe` | Installer, or the `.zip`. Needs a Pentium II or newer |\n| Linux x86-64 | `open-annihilation-v0.9.6-linux-x86_64.zip` | glibc 2.28 or later; an X11 or Wayland desktop |\n| Steam Deck (LCD and OLED) | `open-annihilation-v0.9.6-steam-deck.zip` | Experimental. The Linux x86-64 package with the Steam Input templates and library artwork |\n| Linux ARM64, including Raspberry Pi OS 64-bit | `open-annihilation-v0.9.6-linux-arm64.zip` | glibc 2.28 or later |\n| Linux 32-bit ARM (ARMv7), including Raspberry Pi OS 32-bit Bookworm | `open-annihilation-v0.9.6-linux-armhf.zip` | glibc 2.36 or later (Debian 12) |\n\nStart **Open Annihilation.app** on macOS, `open-annihilation.exe` on Windows or `open-annihilation` on Linux. On first start the setup asks for your language and your Total Annihilation folder or installer, and copies the game once.\n\nLicensed under the GNU GPL v3; bundled third-party libraries and fonts are listed in [ATTRIBUTIONS.md](https://github.com/open-annihilation/open-annihilation/blob/main/ATTRIBUTIONS.md). The Open Annihilation name, logo and icons are not covered by the GPL; see [COPYRIGHT](https://github.com/open-annihilation/open-annihilation/blob/main/COPYRIGHT).\n\n**SHA-256**\n\n```\nb775e7fc9ac1b3161f1fa9c89431d0e333935c0bc505e1eef2670d82108970fa  open-annih...",
-        "assets": [
-          {
-            "name": "open-annihilation-v0.9.6-linux-arm64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-linux-arm64.zip",
-            "size": 30679031
-          },
-          {
-            "name": "open-annihilation-v0.9.6-linux-armhf.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-linux-armhf.zip",
-            "size": 27179525
-          },
-          {
-            "name": "open-annihilation-v0.9.6-linux-x86_64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-linux-x86_64.zip",
-            "size": 31893914
-          },
-          {
-            "name": "open-annihilation-v0.9.6-macos-universal.pkg",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-macos-universal.pkg",
-            "size": 46561292
-          },
-          {
-            "name": "open-annihilation-v0.9.6-macos-universal.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-macos-universal.zip",
-            "size": 46716418
-          },
-          {
-            "name": "open-annihilation-v0.9.6-steam-deck.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-steam-deck.zip",
-            "size": 33047562
-          },
-          {
-            "name": "open-annihilation-v0.9.6-windows-95-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-windows-95-setup.exe",
-            "size": 33963443
-          },
-          {
-            "name": "open-annihilation-v0.9.6-windows-95.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-windows-95.zip",
-            "size": 45982634
-          },
-          {
-            "name": "open-annihilation-v0.9.6-windows-arm64-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-windows-arm64-setup.exe",
-            "size": 20281371
-          },
-          {
-            "name": "open-annihilation-v0.9.6-windows-arm64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-windows-arm64.zip",
-            "size": 29588274
-          },
-          {
-            "name": "open-annihilation-v0.9.6-windows-x64-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-windows-x64-setup.exe",
-            "size": 22750999
-          },
-          {
-            "name": "open-annihilation-v0.9.6-windows-x64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-windows-x64.zip",
-            "size": 31609501
-          },
-          {
-            "name": "open-annihilation-v0.9.6-windows-x86-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-windows-x86-setup.exe",
-            "size": 24640714
-          },
-          {
-            "name": "open-annihilation-v0.9.6-windows-x86.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.6/open-annihilation-v0.9.6-windows-x86.zip",
-            "size": 33650205
           }
         ]
       }
@@ -33868,10 +33898,10 @@
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
         "tag": "devel-build",
-        "name": "Development build (devel @ 65eb160, 2026-12-25)",
-        "date": "2026-12-25T10:53:07Z",
+        "name": "Development build (devel @ a80d0c9, 2026-12-25)",
+        "date": "2026-12-25T18:08:51Z",
         "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ 65eb160: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(65eb160) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Names for save state slots** (#1097, thanks wazerxo). **Rename** in **Settings › Saves** gives slot 1-5 a name of\n  up to 32 characters. The name stays with the slot when you save over it, and is not copied by Save states sync.\n- **Android touch controls: stick clicks, pinned buttons and Show HUD** (#1129). There is now an **R3** button (first\n  person); hold the controller button to edit the layout, where you can also add **L3** and a **HUD** button that brings\n  the faded HUD back for 5 seconds, remove any of the three, and set a button to **Always visible** so it stays in\n  Flexible while the others follow the context. Saved layouts load as before.\n- **RecompLauncher support** (#1126). Releases include `recomplauncher.json`, so RecompLauncher can set the game up from\n  your own copy (asking for the disc keys a `.wux` or `.wud` needs), start it, choose full screen or a window, and back\n  up your save. The game also takes `--fullscreen` and `--windowed` for one start (docs/recomplauncher.md). Not tried in\n  RecompLauncher yet.\n- **Skip cutscenes.** With **Mods › Built-in › Skip cutscenes** on, hold **+** during a cutscene to skip the rest of it.\n  Every step of the scene still runs, undrawn and silent, so items, flags and Link's place end up as if it had been\n  watched; a long scene takes a few seconds, with the scene racing by on the Vulkan renderer. Questions and parts you\n  play stop the skip, and a scene that cannot be skipped says so. Off by default (docs/cutscene-skip.md).\n- **Save states can sync with your save folder** (#1124, thanks keton). With a folder chosen under **Settings › Saves ›\n  Save folder**, the new **Save states sync** keeps your save states in it too, under `states/`, so a cloud app carries\n  them to your other computers: **Manual save slots only** (slots 1-5), or **Manual and autosaved states** (als...",
+        "notes": "**Development build of devel @ a80d0c9: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(a80d0c9) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Names for save state slots** (#1097, thanks wazerxo). **Rename** in **Settings › Saves** gives slot 1-5 a name of\n  up to 32 characters. The name stays with the slot when you save over it, and is not copied by Save states sync.\n- **Android touch controls: stick clicks, pinned buttons and Show HUD** (#1129). There is now an **R3** button (first\n  person); hold the controller button to edit the layout, where you can also add **L3** and a **HUD** button that brings\n  the faded HUD back for 5 seconds, remove any of the three, and set a button to **Always visible** so it stays in\n  Flexible while the others follow the context. Saved layouts load as before.\n- **RecompLauncher support** (#1126). Releases include `recomplauncher.json`, so RecompLauncher can set the game up from\n  your own copy (asking for the disc keys a `.wux` or `.wud` needs), start it, choose full screen or a window, and back\n  up your save. The game also takes `--fullscreen` and `--windowed` for one start (docs/recomplauncher.md). Not tried in\n  RecompLauncher yet.\n- **Skip cutscenes.** With **Mods › Built-in › Skip cutscenes** on, hold **+** during a cutscene to skip the rest of it.\n  Every step of the scene still runs, undrawn and silent, so items, flags and Link's place end up as if it had been\n  watched; a long scene takes a few seconds, with the scene racing by on the Vulkan renderer. Questions and parts you\n  play stop the skip, and a scene that cannot be skipped says so. Off by default (docs/cutscene-skip.md).\n- **Save states can sync with your save folder** (#1124, thanks keton). With a folder chosen under **Settings › Saves ›\n  Save folder**, the new **Save states sync** keeps your save states in it too, under `states/`, so a cloud app carries\n  them to your other computers: **Manual save slots only** (slots 1-5), or **Manual and autosaved states** (als...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -33879,49 +33909,49 @@
             "size": 1070
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.65eb160e-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-android-arm64.apk",
-            "size": 179412844
+            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-android-arm64.apk",
+            "size": 179413256
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.65eb160e-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-android-x86_64.apk",
-            "size": 182842241
+            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-android-x86_64.apk",
+            "size": 182842605
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.65eb160e-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-linux-aarch64.AppImage",
+            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-linux-aarch64.AppImage",
             "size": 382401032
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.65eb160e-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-linux-aarch64.zip",
-            "size": 450402368
+            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-linux-aarch64.zip",
+            "size": 450404186
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.65eb160e-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-linux-x86_64.AppImage",
+            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-linux-x86_64.AppImage",
             "size": 377383416
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.65eb160e-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-linux-x86_64.zip",
-            "size": 440012541
+            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-linux-x86_64.zip",
+            "size": 440014315
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.65eb160e-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-macos-arm64.zip",
-            "size": 40974510
+            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-macos-arm64.zip",
+            "size": 40975403
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.65eb160e-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-windows-arm64.zip",
-            "size": 66309276
+            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-windows-arm64.zip",
+            "size": 66309611
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.65eb160e-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.65eb160e-windows-x86_64.zip",
-            "size": 90949241
+            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-windows-x86_64.zip",
+            "size": 90950017
           }
         ]
       },
