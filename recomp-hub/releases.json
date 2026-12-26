@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:51:47Z",
+  "updatedAt": "2026-12-26T13:00:03Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -15392,6 +15392,35 @@
     ],
     "lostartefacts/trx": [
       {
+        "tag": "latest",
+        "name": "Development snapshot",
+        "date": "2024-03-26T21:10:06Z",
+        "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
+        "notes": "**Unreleased** – **f20586824268561534ae224f550c26655bb6175d** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n\n**Lua**\n- Added `trx.path.resolve_all`, which lists the files of a folder from the mod, the games it builds on and the configuration directory together\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n\n**TR4**\n- Added a `remove_duplicates` property to pickups, which removes the other items of the same object from the level once Lara takes one (TRX2203)\n- Fixed the Sun Goddess disappearing from view during the flyby after Lara places it in Sacred Lake (TRX2212)\n- Fixed some animating objects being visible before they are triggered (TRX2226)\n- Fixed cogs not hurting Lara while they turn, and Lara walking through a cog that is still (TRX2199)\n- Fixed the fuse flames in the Palaces levels not moving toward the oily water (TRX2210)\n- Fixed Lara's reflection disappearing from the mirror while she uses the binoculars (TRX2211)\n\n**Saves and settings**\n- Fixed loading a save into a level whose items changed, which gave an item the saved state of another object (TRX2230)",
+        "assets": [
+          {
+            "name": "TRX-1.13-22-gf205868-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-22-gf205868-Windows_32-bit.zip",
+            "size": 82773678
+          },
+          {
+            "name": "TRX-1.13-22-gf205868-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-22-gf205868-Linux.zip",
+            "size": 67173470
+          },
+          {
+            "name": "TRX-1.13-22-gf205868-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-22-gf205868-Windows.zip",
+            "size": 88061989
+          },
+          {
+            "name": "TRX-1.13-22-gf205868-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-22-gf205868-TombEditor.zip",
+            "size": 80896184
+          }
+        ]
+      },
+      {
         "tag": "trx-1.13",
         "name": "TRX 1.13",
         "date": "2026-12-24T11:10:59Z",
@@ -15422,35 +15451,6 @@
             "name": "TRX-1.13-Windows.zip",
             "url": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.13/TRX-1.13-Windows.zip",
             "size": 361828701
-          }
-        ]
-      },
-      {
-        "tag": "latest",
-        "name": "Development snapshot",
-        "date": "2024-03-26T21:10:06Z",
-        "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **ef062c5cbac9bc202fddbe5d86b99611f9bc2167** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n\n**Lua**\n- Added `trx.path.resolve_all`, which lists the files of a folder from the mod, the games it builds on and the configuration directory together\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n\n**TR4**\n- Added a `remove_duplicates` property to pickups, which removes the other items of the same object from the level once Lara takes one (TRX2203)\n- Fixed the Sun Goddess disappearing from view during the flyby after Lara places it in Sacred Lake (TRX2212)\n- Fixed some animating objects being visible before they are triggered (TRX2226)\n- Fixed cogs not hurting Lara while they turn, and Lara walking through a cog that is still (TRX2199)\n- Fixed the fuse flames in the Palaces levels not moving toward the oily water (TRX2210)\n- Fixed Lara's reflection disappearing from the mirror while she uses the binoculars (TRX2211)\n\n**Saves and settings**\n- Fixed loading a save into a level whose items changed, which gave an item the saved state of another object (TRX2230)",
-        "assets": [
-          {
-            "name": "TRX-1.13-21-gef062c5-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-21-gef062c5-TombEditor.zip",
-            "size": 80896184
-          },
-          {
-            "name": "TRX-1.13-21-gef062c5-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-21-gef062c5-Windows.zip",
-            "size": 88061989
-          },
-          {
-            "name": "TRX-1.13-21-gef062c5-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-21-gef062c5-Linux.zip",
-            "size": 67173470
-          },
-          {
-            "name": "TRX-1.13-21-gef062c5-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-21-gef062c5-Windows_32-bit.zip",
-            "size": 82773678
           }
         ]
       },
@@ -17594,6 +17594,25 @@
     ],
     "misteralex95/xrecomp": [
       {
+        "tag": "xrecomp-latest",
+        "name": "XRecomp, latest main (3c3b53dd)",
+        "date": "2026-12-26T11:39:36Z",
+        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
+        "notes": "XRecomp for Android built by CI from main at 3c3b53dd: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-3c3b53dd.apk on the device, or adb install -r xrecomp-3c3b53dd.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "assets": [
+          {
+            "name": "ffmpeg-7.0.2.tar.xz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/ffmpeg-7.0.2.tar.xz",
+            "size": 10795332
+          },
+          {
+            "name": "xrecomp-3c3b53dd.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-3c3b53dd.apk",
+            "size": 64758389
+          }
+        ]
+      },
+      {
         "tag": "xrecomp-v0.19.12",
         "name": "XRecomp v0.19.12",
         "date": "2026-12-25T08:24:35Z",
@@ -17619,25 +17638,6 @@
             "name": "xrecomp-v0.19.12.apk.sha256",
             "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.12/xrecomp-v0.19.12.apk.sha256",
             "size": 87
-          }
-        ]
-      },
-      {
-        "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (753eab03)",
-        "date": "2026-12-25T21:27:29Z",
-        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at 753eab03: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-753eab03.apk on the device, or adb install -r xrecomp-753eab03.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
-        "assets": [
-          {
-            "name": "ffmpeg-7.0.2.tar.xz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/ffmpeg-7.0.2.tar.xz",
-            "size": 10795332
-          },
-          {
-            "name": "xrecomp-753eab03.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-753eab03.apk",
-            "size": 64742297
           }
         ]
       },
@@ -23260,6 +23260,45 @@
     ],
     "power-pudu/egg-of-time": [
       {
+        "tag": "v1.9.2",
+        "name": "Egg of Time v1.9.2: Merry Christmas!",
+        "date": "2026-12-26T07:53:46Z",
+        "page": "https://github.com/power-pudu/egg-of-time/releases/tag/v1.9.2",
+        "notes": "## Fixes\n- Steam languages: Character names in text boxes no longer turn into \"eeeee\" after changing the language twice (#145).\n- Translation patches: Valid .bps patches are no longer refused as malformed (#157).\n- Theater: The menu's music stops when a Steam or modded movie plays (#140).\n- Fast forward: No long black screen before the Epoch's time travel screen (#141).\n- Text boxes at the top of the screen: The line under them no longer flickers (#149).\n- One screen menus:\n  - Shops and Equipment: The item lists scroll on the Japanese version and in every Window Design (#142).\n  - Shops: Long descriptions are shown whole, in every Window Design (#142).\n  - Shops: Japanese text and three-digit values are no longer cut off.\n  - Equipment: Tapping the top edge of a slot takes that slot.\n  - Main Menu: No ghost cards with a party of one or two, and the location shows in the blue Window Design too (#142).\n- Widescreen and zoom out:\n  - Dragon Tank: The fight stays on screen when zoomed out (#145).\n  - Black Omen's entrance: The Epoch flies on out of the view instead of vanishing (#148).\n  - Courtroom: The sun over the window stays whole as the view moves down (#151).\n  - Guillotine room: No guillotine pieces under the room (#152).\n  - Prison Towers bridge: The towers are whole when zoomed out, and the sky is no longer cut (#153).\n  - Geno Dome elevator: No black bands above and below the cab (#154).\n  - Zeal's map: The clouds drift, not the islands (#155).\n  - Lavos's room: The water flows on past the top and bottom of the view, and the Ocean Palace scenes no longer show Lavos repeated at the sides (#131).\n- eggoftime.log: Now has a crash report and more details about your setup. Please attach it when you report a crash (#144).\n\n## From 1.9.0\n### Features\n- Discord rich presence! Your Discord status shows the area, era, party and play time (#133).\n<img width=\"400\" height=\"171\" alt=\"Discord presence\" src=\"https://github.com/user-attachments/assets/9547f2e0-781d-462e-a172-b980aa9186f8\" />\n\n\n- System Settings: Modernized layout on every screen, drawn in the game's Window Design color and textures. Fully usable with a gamepad.\n<img width=\"700\" height=\"427\" alt=\"New System Settings\" src=\"https://github.com/user-attachments/assets/d2d97078-3b3c-4f24-b6fd-b4cf3b9e5420\" />\n\n- New Cheats:\n  - Turn-based battles, enemies wait while you choose a command (#134).\n  - No random encounters. Field's enemies and random encounters no longer start battles. Bosses still do.\n\n- Updated game icon, and added on platforms were it was missing.\n\n### Fixes\n- Choosing \"Go to the title screen\" at start-up with a gamepad no longer resumes the game (#60).\n- One screen menus: Party cards and the Bestiary match every Window Design (#134, #137).\n- Fast forward: Every frame is drawn again.\n- Widescreen and zoom out:\n  - Death Peak: The summit's sky, eclipse and moon are scaled to fill the view, with no black blocks or repeated text beside text boxes; zoom out stops at the Steam edges' rows (#130, #131).\n  - Lavos's room: Every layer and the water stay reflected at the sides (#131).\n  - Zeal sinking: No strips of the island's underside at the top (#125).\n  - Trann Dome: No snap entering, steady fog in fast forward, and no portal circles as the time gate's flash ends (#139).\n  - Lucca's house: The Sun Stone's beam rises past the top of the screen; no tear beside the text box in the Sun Shrine's flash (#138).\n  - Mayor's manor tech tutorial: No black sides as the yellow line goes (#135).\n  - Text boxes in rooms with no layer under them show the room in the margins (#87).\n  - World map: Clouds fill the view while arriving through a time gate.\n  - Tree shadows are whole from a room's first frame of fade in.\n\n---\n\n```\nEgg of Time\n===========\n\nA native PC port of Chrono Trigger (Nintendo DS), made by static recompilation.\n\nThis download contains no part of the game. You need your own dump of Chrono Trigger for the\nNintendo DS, one of:\n  USA     YQUE  SHA-1 11f9e8204e48...",
+        "assets": [
+          {
+            "name": "EggOfTime-v1.9.2-android.apk",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.9.2/EggOfTime-v1.9.2-android.apk",
+            "size": 19174829
+          },
+          {
+            "name": "EggOfTime-v1.9.2-linux-x64.tar.gz",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.9.2/EggOfTime-v1.9.2-linux-x64.tar.gz",
+            "size": 131154547
+          },
+          {
+            "name": "EggOfTime-v1.9.2-macos-arm64.zip",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.9.2/EggOfTime-v1.9.2-macos-arm64.zip",
+            "size": 107905282
+          },
+          {
+            "name": "EggOfTime-v1.9.2-windows-x64.zip",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.9.2/EggOfTime-v1.9.2-windows-x64.zip",
+            "size": 133979899
+          },
+          {
+            "name": "EggOfTime-v1.9.2-x86_64.AppImage",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.9.2/EggOfTime-v1.9.2-x86_64.AppImage",
+            "size": 120506872
+          },
+          {
+            "name": "EggOfTime-v1.9.2-x86_64.AppImage.zsync",
+            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.9.2/EggOfTime-v1.9.2-x86_64.AppImage.zsync",
+            "size": 206183
+          }
+        ]
+      },
+      {
         "tag": "v1.9.0",
         "name": "Egg of Time v1.9.0: Discord rich presence, and modernized System Settings",
         "date": "2026-12-22T04:21:07Z",
@@ -23451,45 +23490,6 @@
             "name": "EggOfTime-v1.7.5-x86_64.AppImage.zsync",
             "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.5/EggOfTime-v1.7.5-x86_64.AppImage.zsync",
             "size": 205147
-          }
-        ]
-      },
-      {
-        "tag": "v1.7.4",
-        "name": "Egg of Time v1.7.4: Fixing latest issues",
-        "date": "2026-12-07T01:59:58Z",
-        "page": "https://github.com/power-pudu/egg-of-time/releases/tag/v1.7.4",
-        "notes": "## Features\r\n- Bestiary in one screen mode: Redesigned page. The monster is shown in its full height, the info packed in two columns, and the list is scrollable. Bosses with long names go on two lines, and a back button sits at the bottom left corner for Android (#55).\r\n\r\n## Fixes\r\n- Japanese ROM: The game builds again (#51).\r\n- Camera smoothing: Arris Dome's drifting fog moves smoothly instead of stepping a pixel at a time (#50).\r\n- Android dual screen: The second screen goes to the right display and no longer steals the gamepad's buttons (#58, #59).\r\n- Resume prompt: A gamepad connected after the screen opened now works, and the cursor no longer wraps around (#60).\r\n- Main Menu and Save bar (one screen): A long location name no longer overlaps the time and gold (#36).\r\n- Widescreen and zoom out: No more font tiles in the Dimensional Vortex lab, and the pendant's glow is no longer hidden by the Steam room edges (#37).\r\n- Zoom out: Battle numbers (damage, Miss!) stay over their target with the smaller text (#38).\r\n- Zoom out: Small battle rooms no longer split apart during attack effects (#49).\r\n- Widescreen and zoom out: Arris Dome's fog stays in place at a room's ends and goes on seamless beside the screen, and the Fair portal's lights no longer show through the trees (#50).\r\n- Steam room edges: Fixed a few leaf tiles floating in the corners and other problems at Frog's home (#61).\r\n- Zoom out and widescreen: Death Peak's snow no longer shakes above and below the screen, and stays over the Steam room edges in battle (#53).\r\n\r\n---\r\n\r\n```\r\nEgg of Time\r\n===========\r\n\r\nA native PC port of Chrono Trigger (Nintendo DS), made by static recompilation.\r\n\r\nThis download contains no part of the game. You need your own dump of Chrono Trigger for the\r\nNintendo DS, one of:\r\n  USA     YQUE  SHA-1 11f9e8204e484eab42181b210c9f214584be75bf\r\n  Europe  YQUP  SHA-1 a6c69d789a6f2e31b27fba950423bea3c2f30a37\r\n  Japan   YQUJ  SHA-1 afc91a3f1f6c1bd02845b76416239e4dabfae19f\r\n\r\nGetting started\r\n---------------\r\n1. Unzip this folder anywhere you can write to (not Program Files).\r\n2. Start \"Egg of Time.exe\" and choose your ROM file (.nds). It is copied to rom\\CT.nds.\r\n3. The first start builds the game from your ROM: a few minutes, with a progress bar. Later starts\r\n   begin at once. A new version of Egg of Time builds it again when it needs to.\r\n\r\nThe build uses the tools in kit\\ (dsd, Python, LLVM/clang); nothing is installed and nothing is\r\ndownloaded. What it makes stays in game\\. If it fails, game\\build.log has the details.\r\nMessages and errors (shaders, mods) go to eggoftime.log.\r\n\r\nYour saves (rom\\CT.sav), save states (rom\\CT.state, F5 / F7) and settings (eggoftime.ini) stay in\r\nthis folder. To update, unzip the new version over this one.\r\n\r\nControls: arrows = D-pad, X = A, Z = B, S = X, A = Y, Q = L, W = R, Enter = Start, Backspace = Select,\r\nF1 System Settings, F2 layout, F3 swap screens, F4 filter, F11 fullscreen, hold Left Shift to fast forward, hold Esc for 3 seconds to quit.\r\nGamepads work too (hold the right trigger to fast forward, Back for 3 seconds to quit). Remap keys and gamepad buttons in\r\nSystem Settings > Controls.\r\nMods: replacement cutscenes, music and sounds go in mods\\cutscenes, mods\\music and mods\\sounds, and translation patches\r\n(.ips, .bps, .xdelta, .delta) in mods\\translation (see the readme files there). A translation\r\npatch is applied to your ROM when the game is built, in memory: rom\\CT.nds stays the unmodified\r\ndump. Patches made for Chrono Trigger (Japan) or (Europe) work too, with your dump of that version\r\nbeside them. RetroArch shaders go in mods\\shaders\\glsl (.glslp, .glsl) and mods\\shaders\\slang\r\n(.slangp, .slang), and are chosen in System Settings > Shader.\r\nRetroAchievements: log in under System Settings > Achievements, or write \"username = <name>\"\r\nand \"password = <password>\" into retroachievements.ini, beside eggoftime.ini: the next start logs\r\nin and keeps only a login token. Achievements count as softcore....",
-        "assets": [
-          {
-            "name": "EggOfTime-v1.7.4-android-beta.apk",
-            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.4/EggOfTime-v1.7.4-android-beta.apk",
-            "size": 12620238
-          },
-          {
-            "name": "EggOfTime-v1.7.4-linux-x64.tar.gz",
-            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.4/EggOfTime-v1.7.4-linux-x64.tar.gz",
-            "size": 130498535
-          },
-          {
-            "name": "EggOfTime-v1.7.4-macos-arm64.zip",
-            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.4/EggOfTime-v1.7.4-macos-arm64.zip",
-            "size": 107955873
-          },
-          {
-            "name": "EggOfTime-v1.7.4-windows-x64.zip",
-            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.4/EggOfTime-v1.7.4-windows-x64.zip",
-            "size": 133324773
-          },
-          {
-            "name": "EggOfTime-v1.7.4-x86_64.AppImage",
-            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.4/EggOfTime-v1.7.4-x86_64.AppImage",
-            "size": 119884280
-          },
-          {
-            "name": "EggOfTime-v1.7.4-x86_64.AppImage.zsync",
-            "url": "https://github.com/power-pudu/egg-of-time/releases/download/v1.7.4/EggOfTime-v1.7.4-x86_64.AppImage.zsync",
-            "size": 205119
           }
         ]
       }
@@ -30595,6 +30595,65 @@
     ],
     "tmcleroy/spelunkomp": [
       {
+        "tag": "v0.15.0-beta.1",
+        "name": "Spelunkomp 0.15.0-beta.1",
+        "date": "2026-12-26T09:30:50Z",
+        "page": "https://github.com/tmcleroy/spelunkomp/releases/tag/v0.15.0-beta.1",
+        "notes": "Four more games: Raiden, Raiden II and Raiden DX, on two more boards (Seibu's), with training features, and Guwange:\nOmen, an arrangement of Guwange Blue Label. The controller's sticks can be given to any action, the text over the\npicture comes in four sizes, scenes can be exported on every board, and three CRT DOS shaders are added. On Android,\nAuto shot and touch movement 1:1 come to more games, and Muchi Muchi Pork! and Deathsmiles no longer slow down twice on\nsome phones. Score by stage no longer loses its stages with Run-ahead on.\n\nUnofficial native ports of Cave's arcade shooting games (the CV1000, Cave's 68000 boards and IGS's PGM), in one\ndownload with one launcher. **No game is included: you need your own ROM sets**\n([which ones](https://github.com/tmcleroy/spelunkomp#what-you-need)).\nEach download includes `spelunkomp.dat` for this version, for a ROM manager (**clrmamepro**, **ROMVault**) to check\nand rebuild your sets; see [MAME's guide to ROM sets](https://docs.mamedev.org/usingmame/aboutromsets.html) for how\nsplit, merged and non-merged sets work and why files may be missing.\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 13 or later, Apple silicon or Intel | **Spelunkomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **Spelunkomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **Spelunkomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64) | **Spelunkomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM, with Vulkan | **Spelunkomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **Spelunkomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"Spelunkomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `Spelunkomp` folder, open **spelunkomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf Spelunkomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `Spelunkomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/Spelunkomp/spelunkomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux x86_64 file. In the file manager (Dolphin), right-click it, choose **Extract → Extract\n   archive here**, and move the `Spelunkomp` folder where it can stay (for example a new `Applications` folder\n   in your home folder).\n3. Put your ROM sets in one folder on the device.\n4. In the `Spelunkomp` folder, open **spelunkomp-launcher**, press **Choose folder…** on the **Games** page and pick that folder.\n5. On each game's page, press **Add to Steam**. Go back with **Return to Gaming Mode**: the games are in your\n   Library under **Non-Steam**.\n\n### Android\n1. Download **Spelunkomp-android.apk** on the phone or tablet ...",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.15.0-beta.1/SHA256SUMS.txt",
+            "size": 462
+          },
+          {
+            "name": "Spelunkomp-android.apk",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.15.0-beta.1/Spelunkomp-android.apk",
+            "size": 282867702
+          },
+          {
+            "name": "Spelunkomp-linux-arm64.tar.gz",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.15.0-beta.1/Spelunkomp-linux-arm64.tar.gz",
+            "size": 354736792
+          },
+          {
+            "name": "Spelunkomp-linux-x86_64.tar.gz",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.15.0-beta.1/Spelunkomp-linux-x86_64.tar.gz",
+            "size": 356844710
+          },
+          {
+            "name": "Spelunkomp-macOS.zip",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.15.0-beta.1/Spelunkomp-macOS.zip",
+            "size": 612499740
+          },
+          {
+            "name": "Spelunkomp-windows-x64.zip",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.15.0-beta.1/Spelunkomp-windows-x64.zip",
+            "size": 271714741
+          },
+          {
+            "name": "update-linux-arm64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.15.0-beta.1/update-linux-arm64.txt",
+            "size": 21316
+          },
+          {
+            "name": "update-linux-x86_64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.15.0-beta.1/update-linux-x86_64.txt",
+            "size": 21319
+          },
+          {
+            "name": "update-macos.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.15.0-beta.1/update-macos.txt",
+            "size": 24782
+          },
+          {
+            "name": "update-windows-x64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.15.0-beta.1/update-windows-x64.txt",
+            "size": 21981
+          }
+        ]
+      },
+      {
         "tag": "v0.14.0-beta.1",
         "name": "Spelunkomp 0.14.0-beta.1",
         "date": "2026-12-23T08:47:50Z",
@@ -30841,65 +30900,6 @@
             "name": "update-windows-x64.txt",
             "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.11.0-beta.1/update-windows-x64.txt",
             "size": 16484
-          }
-        ]
-      },
-      {
-        "tag": "v0.10.4-beta.1",
-        "name": "Spelunkomp 0.10.4-beta.1",
-        "date": "2026-12-10T05:18:17Z",
-        "page": "https://github.com/tmcleroy/spelunkomp/releases/tag/v0.10.4-beta.1",
-        "notes": "Muchi Muchi Pork! runs at full speed on phones and handhelds whose GPU slowed it down.\n\n### Fixed\n\nUnofficial native ports of Cave's arcade shooting games (the CV1000, Cave's 68000 boards and IGS's PGM), in one\ndownload with one launcher. **No game is included: you need your own ROM sets**\n([which ones](https://github.com/tmcleroy/spelunkomp#what-you-need)).\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 13 or later, Apple silicon or Intel | **Spelunkomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **Spelunkomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **Spelunkomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64) | **Spelunkomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM, with Vulkan | **Spelunkomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **Spelunkomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"Spelunkomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `Spelunkomp` folder, open **spelunkomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf Spelunkomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `Spelunkomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/Spelunkomp/spelunkomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux x86_64 file. In the file manager (Dolphin), right-click it, choose **Extract → Extract\n   archive here**, and move the `Spelunkomp` folder where it can stay (for example a new `Applications` folder\n   in your home folder).\n3. Put your ROM sets in one folder on the device.\n4. In the `Spelunkomp` folder, open **spelunkomp-launcher**, press **Choose folder…** on the **Games** page and pick that folder.\n5. On each game's page, press **Add to Steam**. Go back with **Return to Gaming Mode**: the games are in your\n   Library under **Non-Steam**.\n\n### Android\n1. Download **Spelunkomp-android.apk** on the phone or tablet and open it. Android asks to allow installs from the\n   browser or file manager the first time: allow it, then press **Install**.\n2. Open **Spelunkomp**, press **Add ROM sets…** and pick your ROM sets' zips: they are copied into the app.\n3. Press **Play** beside a game. The screen's own controls show until a gamepad is used.\n\n## Update\n\nFrom this release on, the launcher updates itself to the next ones. It checks for a new version when it opens (the\n**Check when the launcher opens** switch on its update card turns that off) and offers it on the update card at the\ntop of the **Games** page: **Update** downloads it, checks it and starts the new version. On Android, **Update**\ndownloads the new APK, checks it and opens Android's installer...",
-        "assets": [
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.4-beta.1/SHA256SUMS.txt",
-            "size": 462
-          },
-          {
-            "name": "Spelunkomp-android.apk",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.4-beta.1/Spelunkomp-android.apk",
-            "size": 141987654
-          },
-          {
-            "name": "Spelunkomp-linux-arm64.tar.gz",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.4-beta.1/Spelunkomp-linux-arm64.tar.gz",
-            "size": 191838798
-          },
-          {
-            "name": "Spelunkomp-linux-x86_64.tar.gz",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.4-beta.1/Spelunkomp-linux-x86_64.tar.gz",
-            "size": 193346077
-          },
-          {
-            "name": "Spelunkomp-macOS.zip",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.4-beta.1/Spelunkomp-macOS.zip",
-            "size": 303174500
-          },
-          {
-            "name": "Spelunkomp-windows-x64.zip",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.4-beta.1/Spelunkomp-windows-x64.zip",
-            "size": 137338565
-          },
-          {
-            "name": "update-linux-arm64.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.4-beta.1/update-linux-arm64.txt",
-            "size": 15757
-          },
-          {
-            "name": "update-linux-x86_64.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.4-beta.1/update-linux-x86_64.txt",
-            "size": 15759
-          },
-          {
-            "name": "update-macos.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.4-beta.1/update-macos.txt",
-            "size": 18340
-          },
-          {
-            "name": "update-windows-x64.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.10.4-beta.1/update-windows-x64.txt",
-            "size": 16297
           }
         ]
       }
@@ -33375,6 +33375,65 @@
     ],
     "yuutatsubasa/free-riders-recompiled": [
       {
+        "tag": "v0.10.84",
+        "name": "v0.10.84 — Screenshots, photo mode and controller updates",
+        "date": "2026-12-26T10:06:10Z",
+        "page": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.84",
+        "notes": "## Changes\n\n### Controller\n\n- **Swimming on a controller changed.** Under water, X now works as in the No Kinect Patch: you stroke when you press X, and the longer you hold it, the faster you stroke. Before, holding X stroked on every frame, about 60 times a second, which made swimming much easier than intended. If you prefer the old way, open the launcher, go to **Controls › Pad swimming** and choose **Original (hold X for full speed)**.\n- **The left stick moves the selection in menus**, as the D-pad does. It is off in races, and while the right stick is moving the hand.\n- **Reaching to the side no longer cancels steering.** With a controller, pushing the right stick to grab rings or poles while turning used to drop the turn for a moment. You now keep turning.\n\n### New\n\n- **Screenshots** (Controls › Screenshots): press F12 (or, on Linux and macOS, the pad's Share or Capture button) to save a picture of the game without a hitch. They are saved as PNG or JPEG in your Pictures folder, under \"Free Riders Recompiled\". You can choose another key or turn the key off. Not on Android and iOS, which have their own screenshot buttons.\n- **Photo mode** (Controls, off by default): pause a one-player race and press F9 for a free camera with the HUD hidden. Take the picture with the screenshot key.\n- **Achievements in the game's menu:** Main Menu › My Data has a new **Achievements** button. It opens the same achievements page as L3 + R3 or F1.\n- **Graphics options:** anisotropic filtering, shadow resolution and a motion blur switch. They default to how the game looked before.\n- **Menu cursor smoothing:** \"Menu cursor with a mouse or touch\" (Controls › Player 1) and \"Menu cursor with your hand\" (Motion input › Advanced settings). Both default to **Game's own**, so nothing changes unless you pick a number. At 0 the mouse cursor follows the pointer with no delay.\n\n### Fixes and speed\n\n- **A narrower window shows the middle of the picture.** With Aspect Ratio set to Auto, if you resize the window to a narrower shape while playing, the picture now fills the window's height. The race HUD stays at the window's edges. Before, it shrank the whole picture and added black bars.\n- **Vulkan races on screens wider than 16:9 run at full speed.** At 21:9 a Vulkan race used to take about 15 ms per frame just to place the HUD. It now takes about 1 ms. Direct3D 12 also gets a little faster.\n- **Story scenes are no longer skipped by a resting mouse.** Leaving the mouse over the middle of the window in a World Grand Prix story scene or on the title screen pressed SKIP. Now you skip by holding START (a key, a pad button, or a finger on a touch screen).\n- **Direct3D 12 prepares its graphics faster.** On Direct3D 12 the game keeps the graphics it prepared in a library on disk. On a fast PC, preparing at later starts went from about 0.45 s to 0.1 s. When the graphics driver's own cache doesn't have them, as for a game moved to a new folder, it went from 3.4 s to 1.0 s (on 2 threads, as on a 4-thread PC, from 7.9 s to 1.4 s). After a driver update the library is started again.\n- **Smooth motion** handles displays whose real refresh rate is lower than the display mode says, and missed flips.\n\nSeveral of these come from knuckleslee's new core (#467): screenshots, photo mode, the My Data achievements button, the graphics options, cursor smoothing, the Direct3D 12 pipeline library, the window-shape change and the story-scene fix. The controller changes come from comparing our controls with the No Kinect Patch. Only its behaviour was compared; none of its code is used.\n\n## Validation\n\n- **Windows x64 package:** a whole Dolphin Resort race on Vulkan with the validation layer (no errors), Direct3D 12 and Direct3D 11 (experimental) at feature levels 11.1 and 11.0; the copy without AVX; the title movie, an Avatar award, ultrawide, the Plain race loading screen, touch buttons, choosing AVATAR with no model, bike tricks, Smooth motion and the update check. Direct3D 12's pip...",
+        "assets": [
+          {
+            "name": "FreeRidersRecompiled-0.10.84-android-arm64-licenses.zip",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.84/FreeRidersRecompiled-0.10.84-android-arm64-licenses.zip",
+            "size": 79629
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.84-android-arm64.apk",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.84/FreeRidersRecompiled-0.10.84-android-arm64.apk",
+            "size": 104871332
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.84-android-arm64.apk.idsig",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.84/FreeRidersRecompiled-0.10.84-android-arm64.apk.idsig",
+            "size": 836995
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.84-android10-arm64.apk",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.84/FreeRidersRecompiled-0.10.84-android10-arm64.apk",
+            "size": 104887716
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.84-android10-arm64.apk.idsig",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.84/FreeRidersRecompiled-0.10.84-android10-arm64.apk.idsig",
+            "size": 836995
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.84-ios-arm64.ipa",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.84/FreeRidersRecompiled-0.10.84-ios-arm64.ipa",
+            "size": 44510061
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.84-linux-x64.tar.gz",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.84/FreeRidersRecompiled-0.10.84-linux-x64.tar.gz",
+            "size": 62208390
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.84-macos-arm64.zip",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.84/FreeRidersRecompiled-0.10.84-macos-arm64.zip",
+            "size": 47738609
+          },
+          {
+            "name": "FreeRidersRecompiled-0.10.84-windows-x64.zip",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.84/FreeRidersRecompiled-0.10.84-windows-x64.zip",
+            "size": 69510312
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.84/SHA256SUMS.txt",
+            "size": 1033
+          }
+        ]
+      },
+      {
         "tag": "v0.10.83",
         "name": "v0.10.83 — Smooth motion and a faster first start",
         "date": "2026-12-23T13:38:47Z",
@@ -33665,65 +33724,6 @@
           {
             "name": "SHA256SUMS.txt",
             "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.79/SHA256SUMS.txt",
-            "size": 1033
-          }
-        ]
-      },
-      {
-        "tag": "v0.10.78",
-        "name": "v0.10.78 — Ultrawide World Grand Prix missions",
-        "date": "2026-11-27T15:44:57Z",
-        "page": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.78",
-        "notes": "## Changes\n\n- **Ultrawide (21:9 and wider): World Grand Prix mission races are no longer stretched.** With Aspect Ratio set to Auto on a screen wider than 16:9, a World Grand Prix mission race that came right after a story scene used to stretch the 16:9 picture across the screen. Now these races show more of the course at the sides, like other races. 16:9 screens are unchanged. Thanks to kolomeets80 for the report. For #461\n\n## Validation\n\n- **The #461 route on Windows** (World Grand Prix, Team Heroes Mission 01, from a new save): in a 21:9 window (1680x720, Aspect Ratio Auto) the countdown and the pause screen show more of the course at the sides with normal proportions; at 16:9 the picture is as before.\n- **The rest, as in 0.10.77:**\n  - **Windows x64 package:**\n    - A whole Dolphin Resort race on Vulkan with the validation layer: no errors, full speed (1.000).\n    - The title movie, Sharp scaling and an Avatar award in the middle of a race.\n    - Direct3D 11 (experimental) at feature levels 11.1 and 11.0.\n    - The copy without AVX: full speed, and no AVX instructions outside Microsoft's C runtime.\n    - The picture redrawn after resizing the window on Vulkan, Direct3D 12 and Direct3D 11.\n    - The Plain race loading screen at 16:9 and 20:9, with pad input and its silence.\n    - Touch buttons: round in a 19.5:9 window, hidden or unnamed buttons, and a moved and resized layout.\n    - Choosing AVATAR with no model set: the race starts with an empty rider.\n    - The update check.\n  - **Linux archive** (Ubuntu 22.04 build, software rendering): it raced on a 1920x1080 and a 1024x768 display, the copy without AVX raced too, it opened a native Wayland window, and the window was resized during a race. The launcher still adds itself to the application menu.\n  - **macOS (M1) package:** a whole race at full speed with no MoltenVK errors, plus a race with sound, one with CPU difficulty Hard and one with the Plain race loading screen.\n  - **AYN Thor** (120 Hz screen):\n    - a whole race (0.999);\n    - touch and tilt (0.998);\n    - camera motion (0.999);\n    - Race step rate 120 (0.987);\n    - CPU difficulty Hard offline (0.999);\n    - all game threads on one CPU core, with sound (0.999).\n- **Android APKs:** same signing key as before, so they install over 0.10.77.\n- **Unit tests:**\n  - Windows: 201 passed.\n  - Linux: 193 passed.\n  - macOS: 189 of 191 passed. The 2 that failed are the same tests that earlier releases failed.\n  - GitHub Actions builds and tests passed on Windows, Linux, macOS and Android.\n- **Not tested:** an ultrawide screen on Android, macOS or Linux (the 21:9 check ran on Windows), a phone with a Mali GPU, and an iPhone (the iOS app was built only).\n\n## Downloads\n\n- **Windows x64:** download and extract the Windows ZIP; run `FreeRidersRecompiled.exe`.\n- **Linux x64:** download and extract the Linux archive; run `FreeRidersRecompiled` (after that, it is in your application menu).\n- **Android 10 or later:** prefer `android10-arm64.apk`.\n- **Android 9:** use `android-arm64.apk`.\n- **Android version code:** 126. The companion licence archive applies to both APKs.\n- **macOS 14 or later (Apple Silicon):** download and extract the macOS ZIP; open `FreeRidersRecompiled.app` (right-click › Open the first time).\n- **iOS:** `ios-arm64.ipa`, to install with your own sideloading tool.\n- **Online server:** `docker pull ghcr.io/yuutatsubasa/free-riders-server:0.10.31` (unchanged).\n- **Checksums:** `SHA256SUMS.txt`.\n\nUse your own game disc image. No game data, private saves or test overrides are included.\n\n## Known limitations\n\nThe same as [v0.10.6](https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.6#known-limitations).",
-        "assets": [
-          {
-            "name": "FreeRidersRecompiled-0.10.78-android-arm64-licenses.zip",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.78/FreeRidersRecompiled-0.10.78-android-arm64-licenses.zip",
-            "size": 78185
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.78-android-arm64.apk",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.78/FreeRidersRecompiled-0.10.78-android-arm64.apk",
-            "size": 106341796
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.78-android-arm64.apk.idsig",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.78/FreeRidersRecompiled-0.10.78-android-arm64.apk.idsig",
-            "size": 845187
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.78-android10-arm64.apk",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.78/FreeRidersRecompiled-0.10.78-android10-arm64.apk",
-            "size": 106358180
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.78-android10-arm64.apk.idsig",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.78/FreeRidersRecompiled-0.10.78-android10-arm64.apk.idsig",
-            "size": 845187
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.78-ios-arm64.ipa",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.78/FreeRidersRecompiled-0.10.78-ios-arm64.ipa",
-            "size": 44608947
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.78-linux-x64.tar.gz",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.78/FreeRidersRecompiled-0.10.78-linux-x64.tar.gz",
-            "size": 62237206
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.78-macos-arm64.zip",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.78/FreeRidersRecompiled-0.10.78-macos-arm64.zip",
-            "size": 47814361
-          },
-          {
-            "name": "FreeRidersRecompiled-0.10.78-windows-x64.zip",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.78/FreeRidersRecompiled-0.10.78-windows-x64.zip",
-            "size": 69534075
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.78/SHA256SUMS.txt",
             "size": 1033
           }
         ]
