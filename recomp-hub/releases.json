@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:00:03Z",
+  "updatedAt": "2026-12-26T21:48:56Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -812,6 +812,55 @@
     ],
     "artemnikonov/hpengine": [
       {
+        "tag": "v1.5.2",
+        "name": "HPEngine 1.5.2",
+        "date": "2026-12-26T14:00:20Z",
+        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.5.2",
+        "notes": "- **Steam Deck / Linux with a touch screen:** the spell lessons of Philosopher's Stone can be traced with a finger —\n  touch the figure and follow it. Menus take taps. Nothing to switch on. The Linux touch path is by Fernando Tello (#32).\n- **120 Hz displays (MacBook Pro):** Philosopher's Stone and Chamber of Secrets could lose frames for a whole session\n  since 1.5.0 (#21). The frame timing that 1.4.5 had in this situation is back.\n- **Prisoner of Azkaban:** far less garbage per step and per frame, so the pauses of the collector are a few a minute\n  instead of about one a second on a Steam Deck.\n- **Loading:** the first moments after a level loads are smoother in Philosopher's Stone and Chamber of Secrets; a song\n  no longer holds the game while its file is read (Chamber of Secrets, Prisoner of Azkaban).\n- **Launcher:** moving the data folder to a FAT/exFAT drive finishes now, and an interrupted move is reported at the\n  next start. When the setup stops unexpectedly the message shows what it printed (#35).\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
+        "assets": [
+          {
+            "name": "HPEngine-Launcher-macOS.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.2/HPEngine-Launcher-macOS.zip",
+            "size": 128249710
+          },
+          {
+            "name": "HPEngine-Launcher-macOS.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.2/HPEngine-Launcher-macOS.zip.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.2/HPEngine-linux-x64.tar.gz",
+            "size": 113992509
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.2/HPEngine-linux-x64.tar.gz.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-osx-arm64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.2/HPEngine-osx-arm64.tar.gz",
+            "size": 53507506
+          },
+          {
+            "name": "HPEngine-osx-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.2/HPEngine-osx-x64.tar.gz",
+            "size": 58080098
+          },
+          {
+            "name": "HPEngine-win-x64.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.2/HPEngine-win-x64.zip",
+            "size": 117023183
+          },
+          {
+            "name": "HPEngine-win-x64.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.2/HPEngine-win-x64.zip.sig",
+            "size": 88
+          }
+        ]
+      },
+      {
         "tag": "v1.5.1",
         "name": "HPEngine 1.5.1",
         "date": "2026-12-25T12:51:47Z",
@@ -1052,55 +1101,6 @@
           {
             "name": "HPEngine-win-x64.zip.sig",
             "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.2/HPEngine-win-x64.zip.sig",
-            "size": 88
-          }
-        ]
-      },
-      {
-        "tag": "v1.4.1",
-        "name": "HPEngine 1.4.1",
-        "date": "2026-12-20T20:48:05Z",
-        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.4.1",
-        "notes": "# HPEngine 1.4.1\n\n**A Graphics switch in the game's Options, and fixes for Prisoner of Azkaban.**\n\n- New: **Graphics: Improved / Original** in the Options of Philosopher's Stone and Chamber of Secrets. Original draws the 3D world as the 2001 renderer did; the switch takes effect at once. The new menu items are translated into the language of your game edition.\n- Prisoner of Azkaban on Windows: character shadows are drawn again (issue #23).\n- Prisoner of Azkaban: Harry is thrown off the Glacius ice slide at its edge, and challenge stars you have already found show as a blue ghost, as in the original.\n- Philosopher's Stone and Chamber of Secrets: opening the in-game Options no longer drops the game to 30 ticks per second (issue #21).\n- Chamber of Secrets tab of the launcher: New Game and Load Game in the launcher's language. iOS builds get a larger memory limit (thanks to @andygeek, #22).\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
-        "assets": [
-          {
-            "name": "HPEngine-Launcher-macOS.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-Launcher-macOS.zip",
-            "size": 119675160
-          },
-          {
-            "name": "HPEngine-Launcher-macOS.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-Launcher-macOS.zip.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-linux-x64.tar.gz",
-            "size": 109529664
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-linux-x64.tar.gz.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-osx-arm64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-osx-arm64.tar.gz",
-            "size": 49593402
-          },
-          {
-            "name": "HPEngine-osx-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-osx-x64.tar.gz",
-            "size": 53671784
-          },
-          {
-            "name": "HPEngine-win-x64.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-win-x64.zip",
-            "size": 112697220
-          },
-          {
-            "name": "HPEngine-win-x64.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.1/HPEngine-win-x64.zip.sig",
             "size": 88
           }
         ]
@@ -5466,6 +5466,30 @@
       }
     ],
     "devzer0d4y/mcx360-edition": [
+      {
+        "tag": "R3",
+        "name": "MCX360 Edition 2.0",
+        "date": "2026-12-26T15:43:51Z",
+        "page": "https://github.com/DevZer0D4Y/MCX360-EDITION/releases/tag/R3",
+        "notes": "## MCX360 Edition 2.0: Windows, macOS and Linux\n\nMCX360 Edition now runs on **Windows, macOS and Linux** as well as iPhone. You still need your own disc and Title Update 9 (see the README).\n\n### Downloads\n- **Windows** (10/11, x64): `MCX360-Windows.zip`\n- **macOS** (13+, Apple Silicon): `MCX360-Mac.zip`\n- **Linux** (x86-64, glibc 2.35+, Vulkan): `MCX360-Linux-x86_64.tar.gz`\n\n### New\n- **Keyboard and mouse**: real mouse look, Ctrl to sprint, mouse pointer in menus, inventory and crafting, mouse wheel for the hotbar, lists and the skin selector.\n- **F4 Controls**: rebind every action and change mouse speed. **F10**: all settings. **F11**: fullscreen.\n- App icon on every version.\n\n### Fixes\n- Exit Game closes the game cleanly (it could crash on Windows).\n- The mouse cursor shows in menus and no longer flickers in the inventory.\n- The skin selector no longer turns the camera behind it.\n- The `\\` key no longer opens a console.\n- A problem inside the Achievements or Controls screen closes that screen instead of crashing the game, and Windows crash reports now say what went wrong.\n\n### Linux notes\n- Run `./mcx360` once to create `~/MCX360`, then put your `game` and `tu` folders there.\n- With no sound device the game runs without sound instead of crashing.\n- Tested on Ubuntu 22.04 with software rendering. Please report any problems on real hardware.\n\nLogs are in the `logs` folder next to the program. Please attach the newest `mc360_*.log` (and `crash.dmp` on Windows) to bug reports.",
+        "assets": [
+          {
+            "name": "MCX360-Linux-x86_64.tar.gz",
+            "url": "https://github.com/DevZer0D4Y/MCX360-EDITION/releases/download/R3/MCX360-Linux-x86_64.tar.gz",
+            "size": 39482138
+          },
+          {
+            "name": "MCX360-Mac.zip",
+            "url": "https://github.com/DevZer0D4Y/MCX360-EDITION/releases/download/R3/MCX360-Mac.zip",
+            "size": 28819389
+          },
+          {
+            "name": "MCX360-Windows.zip",
+            "url": "https://github.com/DevZer0D4Y/MCX360-EDITION/releases/download/R3/MCX360-Windows.zip",
+            "size": 22177113
+          }
+        ]
+      },
       {
         "tag": "R2",
         "name": "MCX360 Edition 1.1",
@@ -10212,6 +10236,85 @@
     ],
     "fthomys/resettlered4": [
       {
+        "tag": "nightly",
+        "name": "ReSettlered IV nightly",
+        "date": "2026-12-26T15:55:08Z",
+        "page": "https://github.com/fthomys/ReSettlered4/releases/tag/nightly",
+        "notes": "The newest build of main, nightly-20261226-f95c51d, made by the CI for every push.\nIt may break things that worked; the releases are the tested versions.\n\n<!-- resettlered-build sha=f95c51d time=1798300065 version=nightly-20261226-f95c51d -->",
+        "assets": [
+          {
+            "name": "ReSettlered4-nightly-20261226-f95c51d-android-arm64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-android-arm64.apk",
+            "size": 71445800
+          },
+          {
+            "name": "ReSettlered4-nightly-20261226-f95c51d-android-x86_64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-android-x86_64.apk",
+            "size": 73517082
+          },
+          {
+            "name": "ReSettlered4-nightly-20261226-f95c51d-linux-aarch64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-linux-aarch64.AppImage",
+            "size": 19397128
+          },
+          {
+            "name": "ReSettlered4-nightly-20261226-f95c51d-linux-aarch64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-linux-aarch64.tar.gz",
+            "size": 20193376
+          },
+          {
+            "name": "ReSettlered4-nightly-20261226-f95c51d-linux-x86_64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-linux-x86_64.AppImage",
+            "size": 21924344
+          },
+          {
+            "name": "ReSettlered4-nightly-20261226-f95c51d-linux-x86_64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-linux-x86_64.tar.gz",
+            "size": 22644028
+          },
+          {
+            "name": "ReSettlered4-nightly-20261226-f95c51d-macos-arm64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-macos-arm64.dmg",
+            "size": 102447670
+          },
+          {
+            "name": "ReSettlered4-nightly-20261226-f95c51d-macos-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-macos-arm64.zip",
+            "size": 92169663
+          },
+          {
+            "name": "ReSettlered4-nightly-20261226-f95c51d-macos-x86_64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-macos-x86_64.dmg",
+            "size": 79677603
+          },
+          {
+            "name": "ReSettlered4-nightly-20261226-f95c51d-macos-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-macos-x86_64.zip",
+            "size": 70627533
+          },
+          {
+            "name": "ReSettlered4-nightly-20261226-f95c51d-windows-arm64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-windows-arm64-setup.exe",
+            "size": 50546722
+          },
+          {
+            "name": "ReSettlered4-nightly-20261226-f95c51d-windows-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-windows-arm64.zip",
+            "size": 76313544
+          },
+          {
+            "name": "ReSettlered4-nightly-20261226-f95c51d-windows-x86_64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-windows-x86_64-setup.exe",
+            "size": 22715094
+          },
+          {
+            "name": "ReSettlered4-nightly-20261226-f95c51d-windows-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-windows-x86_64.zip",
+            "size": 30488918
+          }
+        ]
+      },
+      {
         "tag": "v1.2.6",
         "name": "ReSettlered IV v1.2.6",
         "date": "2026-12-23T12:26:54Z",
@@ -10287,85 +10390,6 @@
             "name": "ReSettlered4-v1.2.6-windows-x86_64.zip",
             "url": "https://github.com/fthomys/ReSettlered4/releases/download/v1.2.6/ReSettlered4-v1.2.6-windows-x86_64.zip",
             "size": 30488541
-          }
-        ]
-      },
-      {
-        "tag": "nightly",
-        "name": "ReSettlered IV nightly",
-        "date": "2026-12-23T12:27:17Z",
-        "page": "https://github.com/fthomys/ReSettlered4/releases/tag/nightly",
-        "notes": "The newest build of main, nightly-20261223-502b767, made by the CI for every push.\nIt may break things that worked; the releases are the tested versions.\n\n<!-- resettlered-build sha=502b767 time=1798028407 version=nightly-20261223-502b767 -->",
-        "assets": [
-          {
-            "name": "ReSettlered4-nightly-20261223-502b767-android-arm64.apk",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-android-arm64.apk",
-            "size": 71445064
-          },
-          {
-            "name": "ReSettlered4-nightly-20261223-502b767-android-x86_64.apk",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-android-x86_64.apk",
-            "size": 73516690
-          },
-          {
-            "name": "ReSettlered4-nightly-20261223-502b767-linux-aarch64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-linux-aarch64.AppImage",
-            "size": 19397128
-          },
-          {
-            "name": "ReSettlered4-nightly-20261223-502b767-linux-aarch64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-linux-aarch64.tar.gz",
-            "size": 20195506
-          },
-          {
-            "name": "ReSettlered4-nightly-20261223-502b767-linux-x86_64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-linux-x86_64.AppImage",
-            "size": 21920248
-          },
-          {
-            "name": "ReSettlered4-nightly-20261223-502b767-linux-x86_64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-linux-x86_64.tar.gz",
-            "size": 22642398
-          },
-          {
-            "name": "ReSettlered4-nightly-20261223-502b767-macos-arm64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-macos-arm64.dmg",
-            "size": 102828315
-          },
-          {
-            "name": "ReSettlered4-nightly-20261223-502b767-macos-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-macos-arm64.zip",
-            "size": 92168439
-          },
-          {
-            "name": "ReSettlered4-nightly-20261223-502b767-macos-x86_64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-macos-x86_64.dmg",
-            "size": 79700430
-          },
-          {
-            "name": "ReSettlered4-nightly-20261223-502b767-macos-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-macos-x86_64.zip",
-            "size": 70627077
-          },
-          {
-            "name": "ReSettlered4-nightly-20261223-502b767-windows-arm64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-windows-arm64-setup.exe",
-            "size": 50558083
-          },
-          {
-            "name": "ReSettlered4-nightly-20261223-502b767-windows-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-windows-arm64.zip",
-            "size": 76314958
-          },
-          {
-            "name": "ReSettlered4-nightly-20261223-502b767-windows-x86_64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-windows-x86_64-setup.exe",
-            "size": 22711734
-          },
-          {
-            "name": "ReSettlered4-nightly-20261223-502b767-windows-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261223-502b767-windows-x86_64.zip",
-            "size": 30488205
           }
         ]
       },
@@ -12199,6 +12223,65 @@
     ],
     "ihhub/fheroes2": [
       {
+        "tag": "1.1.19",
+        "name": "version 1.1.19",
+        "date": "2026-12-26T14:05:49Z",
+        "page": "https://github.com/ihhub/fheroes2/releases/tag/1.1.19",
+        "notes": "- Added proper icons for sleeping heroes\r\n- Added the Abyss object and the Scroll of the Depths artifact\r\n- Added Snowy variants of Witch Doctor's Hut and Mercenary Camp\r\n- Added the ability to restart scenarios from the File Options dialog\r\n- Over _**20**_ issues have been closed since the 1.1.18 release\r\n\r\nFull list of changes can be found [here](https://github.com/ihhub/fheroes2/blob/master/changelog.txt).\r\n\r\nPlease follow the [**installation guide**](https://ihhub.github.io/fheroes2/INSTALL.html) to download and install fheroes2.",
+        "assets": [
+          {
+            "name": "fheroes2_android.zip",
+            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_android.zip",
+            "size": 27897498
+          },
+          {
+            "name": "fheroes2_macos_x86-64_SDL2.zip",
+            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_macos_x86-64_SDL2.zip",
+            "size": 5538726
+          },
+          {
+            "name": "fheroes2_psv.zip",
+            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_psv.zip",
+            "size": 15149923
+          },
+          {
+            "name": "fheroes2_switch.zip",
+            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_switch.zip",
+            "size": 9039598
+          },
+          {
+            "name": "fheroes2_ubuntu_arm64_SDL2.zip",
+            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_ubuntu_arm64_SDL2.zip",
+            "size": 5847484
+          },
+          {
+            "name": "fheroes2_ubuntu_x86-64_SDL2.zip",
+            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_ubuntu_x86-64_SDL2.zip",
+            "size": 6093728
+          },
+          {
+            "name": "fheroes2_windows_x64_SDL2.zip",
+            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_windows_x64_SDL2.zip",
+            "size": 13034496
+          },
+          {
+            "name": "fheroes2_windows_x64_SDL2_installer.exe",
+            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_windows_x64_SDL2_installer.exe",
+            "size": 36605398
+          },
+          {
+            "name": "fheroes2_windows_x86_SDL2.zip",
+            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_windows_x86_SDL2.zip",
+            "size": 12428477
+          },
+          {
+            "name": "fheroes2_windows_x86_SDL2_installer.exe",
+            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.19/fheroes2_windows_x86_SDL2_installer.exe",
+            "size": 24495587
+          }
+        ]
+      },
+      {
         "tag": "1.1.18",
         "name": "version 1.1.18",
         "date": "2026-11-08T20:45:36Z",
@@ -12492,144 +12575,85 @@
             "size": 23779861
           }
         ]
-      },
-      {
-        "tag": "1.1.13",
-        "name": "version 1.1.13",
-        "date": "2025-12-21T11:13:57Z",
-        "page": "https://github.com/ihhub/fheroes2/releases/tag/1.1.13",
-        "notes": "- Improve Random Map Generator capabilities and stability\r\n- Bring the iOS build to a playable state\r\n- Improve the AI’s use of spells in battles, including additional spells\r\n- Add drag-to-draw functionality to the Terrain and Erase brushes in the Editor\r\n- Over _**30**_ issues have been closed since the 1.1.12 release\r\n\r\nFull list of changes can be found [here](https://github.com/ihhub/fheroes2/wiki/Change-Log).\r\n\r\nPlease follow the [**installation guide**](https://ihhub.github.io/fheroes2/INSTALL.html) to download and install fheroes2.",
-        "assets": [
-          {
-            "name": "fheroes2_android.zip",
-            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.13/fheroes2_android.zip",
-            "size": 26364437
-          },
-          {
-            "name": "fheroes2_macos_x86-64_SDL2.zip",
-            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.13/fheroes2_macos_x86-64_SDL2.zip",
-            "size": 4709475
-          },
-          {
-            "name": "fheroes2_psv.zip",
-            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.13/fheroes2_psv.zip",
-            "size": 8336332
-          },
-          {
-            "name": "fheroes2_switch.zip",
-            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.13/fheroes2_switch.zip",
-            "size": 8124337
-          },
-          {
-            "name": "fheroes2_ubuntu_arm64_SDL2.zip",
-            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.13/fheroes2_ubuntu_arm64_SDL2.zip",
-            "size": 4908281
-          },
-          {
-            "name": "fheroes2_ubuntu_x86-64_SDL2.zip",
-            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.13/fheroes2_ubuntu_x86-64_SDL2.zip",
-            "size": 5142335
-          },
-          {
-            "name": "fheroes2_windows_x64_SDL2.zip",
-            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.13/fheroes2_windows_x64_SDL2.zip",
-            "size": 12163252
-          },
-          {
-            "name": "fheroes2_windows_x64_SDL2_installer.exe",
-            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.13/fheroes2_windows_x64_SDL2_installer.exe",
-            "size": 35698601
-          },
-          {
-            "name": "fheroes2_windows_x86_SDL2.zip",
-            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.13/fheroes2_windows_x86_SDL2.zip",
-            "size": 11557948
-          },
-          {
-            "name": "fheroes2_windows_x86_SDL2_installer.exe",
-            "url": "https://github.com/ihhub/fheroes2/releases/download/1.1.13/fheroes2_windows_x86_SDL2_installer.exe",
-            "size": 23585939
-          }
-        ]
       }
     ],
     "isledecomp/isle-portable": [
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-25T23:32:56Z",
+        "date": "2026-12-26T17:50:41Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/51863138873",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/51981446490",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 14002427
+            "size": 14004479
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12914567
+            "size": 12916947
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23720626
+            "size": 23722572
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24237290
+            "size": 24238356
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2464892
+            "size": 2464973
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1072813
+            "size": 1072921
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3573484
+            "size": 3575444
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2492657
+            "size": 2493426
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4306294
+            "size": 4308680
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2283152
+            "size": 2283666
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20221442
+            "size": 20220555
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21449029
+            "size": 21449326
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1443506
+            "size": 1443863
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2345609
+            "size": 2342764
           },
           {
             "name": "isle-assets.zip",
@@ -12639,12 +12663,12 @@
           {
             "name": "isle-hdaudio.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-hdaudio.zip",
-            "size": 298041650
+            "size": 297625563
           },
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3120460
+            "size": 3120588
           },
           {
             "name": "isle.cia",
@@ -12659,22 +12683,22 @@
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7252657
+            "size": 7252950
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/Isle_Portable-x86_64.AppImage",
-            "size": 31275512
+            "size": 31271416
           },
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2516992
+            "size": 2510248
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2743184
+            "size": 2741616
           }
         ]
       }
@@ -13388,36 +13412,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-26-233eee1d54bae87907d006306bd79588a1e47993",
-        "name": "Pre-release-GR2port-2026-12-26-233eee1d5",
-        "date": "2026-12-26T05:44:35Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-26-233eee1d54bae87907d006306bd79588a1e47993",
-        "notes": "Commit: [233eee1d54bae87907d006306bd79588a1e47993](https://github.com/junminlee2004/GR2port/commit/233eee1d54bae87907d006306bd79588a1e47993)",
+        "tag": "Pre-release-GR2port-2026-12-26-8bdd4a85cf57fd0e0e5086318ba553eb4685381e",
+        "name": "Pre-release-GR2port-2026-12-26-8bdd4a85c",
+        "date": "2026-12-26T15:21:33Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-26-8bdd4a85cf57fd0e0e5086318ba553eb4685381e",
+        "notes": "Commit: [8bdd4a85cf57fd0e0e5086318ba553eb4685381e](https://github.com/junminlee2004/GR2port/commit/8bdd4a85cf57fd0e0e5086318ba553eb4685381e)",
         "assets": [
           {
-            "name": "GR2port.build.233eee1d.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-233eee1d54bae87907d006306bd79588a1e47993/GR2port.build.233eee1d.Android.zip",
-            "size": 106696408
+            "name": "GR2port.build.8bdd4a85.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-8bdd4a85cf57fd0e0e5086318ba553eb4685381e/GR2port.build.8bdd4a85.Android.zip",
+            "size": 106687717
           },
           {
-            "name": "GR2port.build.233eee1d.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-233eee1d54bae87907d006306bd79588a1e47993/GR2port.build.233eee1d.Linux.ARM64.zip",
-            "size": 112677547
+            "name": "GR2port.build.8bdd4a85.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-8bdd4a85cf57fd0e0e5086318ba553eb4685381e/GR2port.build.8bdd4a85.Linux.ARM64.zip",
+            "size": 112682234
           },
           {
-            "name": "GR2port.build.233eee1d.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-233eee1d54bae87907d006306bd79588a1e47993/GR2port.build.233eee1d.Linux.zip",
-            "size": 102150095
+            "name": "GR2port.build.8bdd4a85.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-8bdd4a85cf57fd0e0e5086318ba553eb4685381e/GR2port.build.8bdd4a85.Linux.zip",
+            "size": 102158236
           },
           {
-            "name": "GR2port.build.233eee1d.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-233eee1d54bae87907d006306bd79588a1e47993/GR2port.build.233eee1d.macOS.zip",
-            "size": 75292087
+            "name": "GR2port.build.8bdd4a85.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-8bdd4a85cf57fd0e0e5086318ba553eb4685381e/GR2port.build.8bdd4a85.macOS.zip",
+            "size": 75291630
           },
           {
-            "name": "GR2port.build.233eee1d.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-233eee1d54bae87907d006306bd79588a1e47993/GR2port.build.233eee1d.Windows.zip",
-            "size": 141741959
+            "name": "GR2port.build.8bdd4a85.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-8bdd4a85cf57fd0e0e5086318ba553eb4685381e/GR2port.build.8bdd4a85.Windows.zip",
+            "size": 141742000
           }
         ]
       },
@@ -15396,29 +15420,8 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **f20586824268561534ae224f550c26655bb6175d** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n\n**Lua**\n- Added `trx.path.resolve_all`, which lists the files of a folder from the mod, the games it builds on and the configuration directory together\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n\n**TR4**\n- Added a `remove_duplicates` property to pickups, which removes the other items of the same object from the level once Lara takes one (TRX2203)\n- Fixed the Sun Goddess disappearing from view during the flyby after Lara places it in Sacred Lake (TRX2212)\n- Fixed some animating objects being visible before they are triggered (TRX2226)\n- Fixed cogs not hurting Lara while they turn, and Lara walking through a cog that is still (TRX2199)\n- Fixed the fuse flames in the Palaces levels not moving toward the oily water (TRX2210)\n- Fixed Lara's reflection disappearing from the mirror while she uses the binoculars (TRX2211)\n\n**Saves and settings**\n- Fixed loading a save into a level whose items changed, which gave an item the saved state of another object (TRX2230)",
-        "assets": [
-          {
-            "name": "TRX-1.13-22-gf205868-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-22-gf205868-Windows_32-bit.zip",
-            "size": 82773678
-          },
-          {
-            "name": "TRX-1.13-22-gf205868-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-22-gf205868-Linux.zip",
-            "size": 67173470
-          },
-          {
-            "name": "TRX-1.13-22-gf205868-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-22-gf205868-Windows.zip",
-            "size": 88061989
-          },
-          {
-            "name": "TRX-1.13-22-gf205868-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-22-gf205868-TombEditor.zip",
-            "size": 80896184
-          }
-        ]
+        "notes": "**Unreleased** – **0ba627642f5d2837dc9780be807ba78733d5cd9d** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n\n**Lua**\n- Added `trx.path.resolve_all`, which lists the files of a folder from the mod, the games it builds on and the configuration directory together\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n- Added `trx.events.on_fmv_end`, which happens once a movie has finished or been skipped (TRX2152)\n- Added `trx.game.Level.hub_levels`, which lists the levels of the hub a level belongs to (TRX2269)\n- Added `trx.game.Level.hub_title`, which names the hub that a level starts (TRX2269)\n- Added a `hub_title` field to the level entries of the game strings, which names the hub that the level starts (TRX2269)\n- Changed `trx.lara.head_rot` and `trx.lara.torso_rot` to be writable (TRX2152)\n\n**TR4**\n- Added a `remove_duplicates` property to pickups, which removes the other items of the same object from the level once Lara takes one (TRX2203)\n- Added the Alexandria movie, which plays as in the original game and leaves Lara where it ends (TRX2152)\n- Added the binoculars in the hands of Lara's reflection, in the Coastal Ruins mirror, while she uses them (TRX2228)\n- Added the aiming pose of the revolver and the crossbow to Lara's reflection, in the Coastal Ruins mirror, while she uses the laser sight (TRX2270)\n- Changed the statistics screen to show the totals of the whole hub, not only of the level Lara is in: in the inventory ring and the pause menu, and when a level ends with the move to the next hub (TRX2269)\n- Fixed the Sun Goddess disappearing from view during the flyby after Lara places it in Sacred Lake (TRX2212)\n- Fixed some animating objects being visible before they are triggered (TRX2226)\n- Fixed cogs not hurting Lara while they turn, and Lara walking through a cog that is still (TRX2199)\n- Fixed the fuse flames in the Palaces levels not moving toward the oily water (TRX2210)\n- Fixed Lara's reflection disappearing from the mirror while she uses the binoculars (TRX2211)\n- Fixed a missing water flush sound in Temple of Poseidon (TRX2250)\n- Fixed enemies that should disappear staying in Temple of Karnak, The Great Hypostyle Hall, Desert Railroad and Catacombs (TRX2248)\n- Fixed wrong textures on the last carriage of the train in Desert Railroad (OG bug) (TRX2124)\n\n**Saves and settings**\n- Fixed loading a save into a level whose items changed, which gave an item the saved state of another object (TRX2230)",
+        "assets": []
       },
       {
         "tag": "trx-1.13",
@@ -15704,51 +15707,105 @@
     ],
     "matt-pulsipher/gt3-revisited": [
       {
+        "tag": "v0.11.0",
+        "name": "GT3 Revisited v0.11.0",
+        "date": "2026-12-26T21:28:56Z",
+        "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/v0.11.0",
+        "notes": "The Revisited menus have a new layout across the home screen, race setup, car database, settings and online lobbies. The new layout uses the full width of your screen. Your current car and paint stay in view while you browse alternatives, and you can page through the starting grid without leaving the race settings. GT3’s original in-game menus are still available.\n\n**Playing online?** Everyone in the lobby needs 0.11. Update together before hosting. Finish any suspended race in the build that saved it before updating.\n\n## A tour of the new menus\n\n- **Home screen.** Racing and the car database are on the left. Settings, controls, mods and saves are on the right. Select the disc at the top to switch games.\n- **Picking a car.** Browse by maker or arcade class, or search across the whole list. Your current car and paint stay visible while you look. Confirm a new combination to go straight back to race setup, or back out to keep the original.\n- **Online battle.** The grid, course and car previews stay in view while you change the rules or your setup. Page through the grid with L2 and R2 without losing your place in the settings. On touch, drag the grid and tap **Race rules** or **Your car** to switch panels.\n- **Choosing a course.** Search by name and preview the layout and distance before you commit. Press L2 or F to open **Find**.\n- **Touch and desktop controls.** Tap a row to open it, swipe through lists and drag sliders directly. With a mouse, scroll the panel under the pointer and right-click to go back. Button prompts follow the controller or keyboard you're using.\n\n## Setting up a race\n\n- In Quick race, choose tires for your car or set them for each opponent in a custom grid. You can also change the whole field at once. Thanks to @deepforestfish for the original tire option (#836).\n- If the host uses a mod course, you can download the required files in the lobby. Everyone must have a matching course before the race starts. The game keeps conflicting local files intact.\n- Mod cars can use different wheels and tire images on each axle. The lobby offers missing front and rear wheels together.\n\n## Display and controls\n\n- Choose **30 fps**, **60 fps** or **Unlimited** under **Settings → Display → Frame rate target**. At 30 fps input still targets 60 Hz. VR follows the headset.\n- Adjust rumble strength for each player. Android can reduce the frame rate as the device warms up and raise it again as it cools.\n- Custom shaders can use scene depth. This release also fixes tire spray on Vulkan, a Mesa graphics crash and excessive glow on cars and rims.\n- The log now records memory use and breaks down slow frames to help diagnose performance problems.",
+        "assets": [
+          {
+            "name": "gt3r-android.apk",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.11.0/gt3r-android.apk",
+            "size": 53047683
+          },
+          {
+            "name": "gt3r-linux-arm64-vr.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.11.0/gt3r-linux-arm64-vr.AppImage",
+            "size": 21002760
+          },
+          {
+            "name": "gt3r-linux-x86_64.tar.gz",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.11.0/gt3r-linux-x86_64.tar.gz",
+            "size": 22772523
+          },
+          {
+            "name": "gt3r-macos-arm64.zip",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.11.0/gt3r-macos-arm64.zip",
+            "size": 16993943
+          },
+          {
+            "name": "gt3r-quest.apk",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.11.0/gt3r-quest.apk",
+            "size": 27173339
+          },
+          {
+            "name": "gt3r-windows-x64-vr.zip",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.11.0/gt3r-windows-x64-vr.zip",
+            "size": 15091040
+          },
+          {
+            "name": "gt3r-windows-x64.zip",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.11.0/gt3r-windows-x64.zip",
+            "size": 14179733
+          },
+          {
+            "name": "gt3r-x86_64.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.11.0/gt3r-x86_64.AppImage",
+            "size": 21793272
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.11.0/SHA256SUMS",
+            "size": 701
+          }
+        ]
+      },
+      {
         "tag": "nightly",
-        "name": "GT3 Revisited nightly 0.10.1-nightly.20261225",
-        "date": "2026-12-25T15:59:57Z",
+        "name": "GT3 Revisited nightly 0.10.1-nightly.20261226",
+        "date": "2026-12-26T15:09:06Z",
         "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.10.1-nightly.20261225**, made automatically from master (628077a7436842cdd10ccfb8b72550444542b4e6) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.10.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.10.0\n- Input: add per-player rumble_strength setting and slider (#786) (b3d48c2)\n- Keep the outside replay speed and gear beside the pedal gauges (daa852d)\n- Android: a thermal governor that holds a frame rate a warm phone can keep (9ef13b8)\n- Match GT3's whole-unit widescreen shift for the replay meter and pedals (83812c4)\n- Merge pull request #794 from matt-pulsipher/fix/replay-tachometer-681 (16fccc3)\n- Android: pace thermal steps against the actual display (3722ec2)\n- Android: enable automatic thermal control in GT3 (071b351)\n- Reuse lighting and post-processing textures on supersampled views (c7ed943)\n- Fix Vulkan tire spray and synchronize compute sampling (e7b2996)\n- Preview shader mods on garage and showroom cars while preserving menu transparency (2fe7bb3)\n- Merge pull request #796 from matt-pulsipher/t3/gt4-755-renderer (53656fb)\n- Merge pull request #795 from Alexun78/pr/thermal-governor (89185d8)\n- Merge pull request #797 from matt-pulsipher/t3/garage-shader-preview-public (31db468)\n- Windows: suppress DLL loader dialogs in OpenGL ES probes (#799) (384189c)\n- Voice mixer: a voice at a time over the block, in straight passes (the same samples) (890b465)\n- Guard band: upload_clipped transforms vertices in runs, the planes once per item (the same output) (bb4b025)\n- Input: load rumble_strength as the slider sets it; not a number falls back to 1.00 (#786) (4b5e7f1)\n- Guard band: Geometry::positions starts empty in brace-initialized Geometry, and a mesh with no vertices returns early (fcee2d3)\n- Voice mixer: render_voice's work area as a typed struct (5a10d48)\n- Merge pull request #787 from aozerbe/rumble-strength (c1f7c21)\n- Merge pull request #801 from Alexun78/pr/mixer-straight-passes (6607931)\n- Apply the Vulkan compute sampling fix on Android and Quest (b7fe3a2)\n- Merge pull request #805 from matt-pulsipher/t3/android-compute-sampling (ef8b852)\n- Merge pull request #802 from Alexun78/pr/upload-clipped-batched (2a80d9a)\n- Remember driving views and center the in-car gauges (issue 653) (63d5ab2)\n- Mods: a mod's textures listed when it is on, not at every start while it is off (fd7044e)\n- Mod cars: their own tire picture ([model] tire) (6601eed)\n- Cars: a larger depth bias for the pre-pass, so no triangle fails against it on Metal (feb338c)\n- Input: Xbox impulse triggers follow the trigger strength settings (ea0de29)\n- Races: a mod wheel's glTF rim spins sharp, not turned as a disc rim's image (68a4e75)\n- Merge pull request #810 from matt-pulsipher/fix/race-view-653 (fdb3da5)\n- Keep the car pre-pass and color pass aligned on Metal (8d5e5e9)\n- Input: use force feedback defaults for non-finite settings (1baae20)\n- Use the resolved race rim for spin blur and lighting (a43d11b)\n- Tune resolution before dropping car reflections and separate manual benchmarks (5233a37)\n- Merge pull request #809 from vlad-artyomov/xbox-trigger-strength (a59d195)\n- Merge pull request #811 from Alexun78/pr/mod-rim-blur (d3400fb)\n- Merge pull request #808 from vlad-artyomov/prepass-depth-bias (e1acf37)\n- Merge pull request #813 from matt-pulsipher/t3/car-reflection-settings (0f227a9)\n- Reload mod car tire pictures with the car database (cb288de)\n- Offer mod car downloads from online arcade classes (7381511)\n- Merge pull request #807 from Alexun78/pr/mod-car-tyre-texture (bb8d13c)\n- Wheel blur: the hub's movement on screen shared, the spinning image's turn a parameter (d8cfd32)\n- Merge pull request #814 from matt-pulsiphe...",
+        "notes": "Nightly build **0.10.1-nightly.20261226**, made automatically from master (7cbe7d7ec8b4ceb43f70d90ac02fc642458e6d07) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.10.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.10.0\n- Input: add per-player rumble_strength setting and slider (#786) (b3d48c2)\n- Keep the outside replay speed and gear beside the pedal gauges (daa852d)\n- Android: a thermal governor that holds a frame rate a warm phone can keep (9ef13b8)\n- Match GT3's whole-unit widescreen shift for the replay meter and pedals (83812c4)\n- Merge pull request #794 from matt-pulsipher/fix/replay-tachometer-681 (16fccc3)\n- Android: pace thermal steps against the actual display (3722ec2)\n- Android: enable automatic thermal control in GT3 (071b351)\n- Reuse lighting and post-processing textures on supersampled views (c7ed943)\n- Fix Vulkan tire spray and synchronize compute sampling (e7b2996)\n- Preview shader mods on garage and showroom cars while preserving menu transparency (2fe7bb3)\n- Merge pull request #796 from matt-pulsipher/t3/gt4-755-renderer (53656fb)\n- Merge pull request #795 from Alexun78/pr/thermal-governor (89185d8)\n- Merge pull request #797 from matt-pulsipher/t3/garage-shader-preview-public (31db468)\n- Windows: suppress DLL loader dialogs in OpenGL ES probes (#799) (384189c)\n- Voice mixer: a voice at a time over the block, in straight passes (the same samples) (890b465)\n- Guard band: upload_clipped transforms vertices in runs, the planes once per item (the same output) (bb4b025)\n- Input: load rumble_strength as the slider sets it; not a number falls back to 1.00 (#786) (4b5e7f1)\n- Guard band: Geometry::positions starts empty in brace-initialized Geometry, and a mesh with no vertices returns early (fcee2d3)\n- Voice mixer: render_voice's work area as a typed struct (5a10d48)\n- Merge pull request #787 from aozerbe/rumble-strength (c1f7c21)\n- Merge pull request #801 from Alexun78/pr/mixer-straight-passes (6607931)\n- Apply the Vulkan compute sampling fix on Android and Quest (b7fe3a2)\n- Merge pull request #805 from matt-pulsipher/t3/android-compute-sampling (ef8b852)\n- Merge pull request #802 from Alexun78/pr/upload-clipped-batched (2a80d9a)\n- Remember driving views and center the in-car gauges (issue 653) (63d5ab2)\n- Mods: a mod's textures listed when it is on, not at every start while it is off (fd7044e)\n- Mod cars: their own tire picture ([model] tire) (6601eed)\n- Cars: a larger depth bias for the pre-pass, so no triangle fails against it on Metal (feb338c)\n- Input: Xbox impulse triggers follow the trigger strength settings (ea0de29)\n- Races: a mod wheel's glTF rim spins sharp, not turned as a disc rim's image (68a4e75)\n- Merge pull request #810 from matt-pulsipher/fix/race-view-653 (fdb3da5)\n- Keep the car pre-pass and color pass aligned on Metal (8d5e5e9)\n- Input: use force feedback defaults for non-finite settings (1baae20)\n- Use the resolved race rim for spin blur and lighting (a43d11b)\n- Tune resolution before dropping car reflections and separate manual benchmarks (5233a37)\n- Merge pull request #809 from vlad-artyomov/xbox-trigger-strength (a59d195)\n- Merge pull request #811 from Alexun78/pr/mod-rim-blur (d3400fb)\n- Merge pull request #808 from vlad-artyomov/prepass-depth-bias (e1acf37)\n- Merge pull request #813 from matt-pulsipher/t3/car-reflection-settings (0f227a9)\n- Reload mod car tire pictures with the car database (cb288de)\n- Offer mod car downloads from online arcade classes (7381511)\n- Merge pull request #807 from Alexun78/pr/mod-car-tyre-texture (bb8d13c)\n- Wheel blur: the hub's movement on screen shared, the spinning image's turn a parameter (d8cfd32)\n- Merge pull request #814 from matt-pulsiphe...",
         "assets": [
           {
             "name": "gt3r-android.apk",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-android.apk",
-            "size": 52014643
+            "size": 52382943
           },
           {
             "name": "gt3r-linux-arm64-vr.AppImage",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-arm64-vr.AppImage",
-            "size": 20556296
+            "size": 20621832
           },
           {
             "name": "gt3r-linux-x86_64.tar.gz",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-x86_64.tar.gz",
-            "size": 22243326
+            "size": 22336740
           },
           {
             "name": "gt3r-macos-arm64.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-macos-arm64.zip",
-            "size": 16616545
+            "size": 16707218
           },
           {
             "name": "gt3r-quest.apk",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-quest.apk",
-            "size": 26697195
+            "size": 26877463
           },
           {
             "name": "gt3r-windows-x64-vr.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64-vr.zip",
-            "size": 14881272
+            "size": 14943826
           },
           {
             "name": "gt3r-windows-x64.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64.zip",
-            "size": 13970564
+            "size": 14033500
           },
           {
             "name": "gt3r-x86_64.AppImage",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-x86_64.AppImage",
-            "size": 21305848
+            "size": 21383672
           },
           {
             "name": "SHA256SUMS",
@@ -15952,99 +16009,55 @@
             "size": 519
           }
         ]
-      },
-      {
-        "tag": "v0.9.4",
-        "name": "GT3 Revisited v0.9.4",
-        "date": "2026-12-05T20:19:17Z",
-        "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/v0.9.4",
-        "notes": "GT3 Revisited 0.9.4 adds mouse steering on computers, sells a car's stock wheels at the wheel shop, and installs PCSX2 texture packs straight from their .zip files.\n\nAs always, you need a disc image (`.iso` or `.chd`) made from your own copy of *Gran Turismo 3 A-Spec*, or of a *Gran Turismo Concept* release for Concept support.\n\n## New\n\n- Controls: Mouse steering on computers, with an optional mouse throttle and brake (#625, thanks @Alejandro-Suarez-Rincon)\n- PAL: the Opel and Vauxhall dealers in every European language (#633)\n- Car database: put a car's stock wheels on sale at the wheel shop\n- Mods: a .zip of PCSX2's texture folders installs as texture packs (#616, thanks @sxdot)\n- Mods: exported disc rims load back as mod wheel rims\n- Memory cards: 16, 32 and 64 MB card images are read\n\n## Fixes\n\n- Normal-car events accept stock cars on sports or racing tires (#620, thanks @apex-late)\n- Arcade races: the HUD's back panels are no longer black after the menus (#636)\n- License FAIL screen: the darkened picture of the original (#599)\n- Arcade car page: the whole page blurs behind the step buttons, as in the original (thanks @apex-late)\n- Touch controls: the camera button no longer pauses the race when tapped near its edge\n- Scenery beside the camera no longer flashes white\n- Started from a launcher, the game uses the launcher's data folder and leaves updates to it\n\n## Online\n\n0.9.4 plays online with 0.9.0 to 0.9.3. Players join hosts on their own version line (0.9.x with 0.9.x).\n\n## Downloads\n\n| Platform | File |\n|---|---|\n| Windows (x64) | `gt3r-windows-x64.zip` |\n| Windows PC VR (Quest Link, SteamVR) | `gt3r-windows-x64-vr.zip` |\n| macOS (Apple Silicon, macOS 12+) | `gt3r-macos-arm64.zip` |\n| Linux (x86_64, Vulkan or OpenGL ES) | `gt3r-linux-x86_64.tar.gz` |\n| Android (7.0+) | `gt3r-android.apk` |\n| Meta Quest | `gt3r-quest.apk` |\n\nFirst launch on each platform: [Installing](https://github.com/matt-pulsipher/GT3-revisited#installing).\n\nVerify downloads with `SHA256SUMS` or `gh attestation verify <file> --repo matt-pulsipher/GT3-revisited`.\n\nGT3 Revisited is MIT-licensed. *Gran Turismo* is a trademark of Sony Interactive Entertainment; this project is not affiliated with or endorsed by Sony or Polyphony Digital.\n\n**Full Changelog**: https://github.com/matt-pulsipher/GT3-revisited/compare/v0.9.3...v0.9.4",
-        "assets": [
-          {
-            "name": "gt3r-android.apk",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.4/gt3r-android.apk",
-            "size": 30931045
-          },
-          {
-            "name": "gt3r-linux-x86_64.tar.gz",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.4/gt3r-linux-x86_64.tar.gz",
-            "size": 13607595
-          },
-          {
-            "name": "gt3r-macos-arm64.zip",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.4/gt3r-macos-arm64.zip",
-            "size": 10380551
-          },
-          {
-            "name": "gt3r-quest.apk",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.4/gt3r-quest.apk",
-            "size": 16600249
-          },
-          {
-            "name": "gt3r-windows-x64-vr.zip",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.4/gt3r-windows-x64-vr.zip",
-            "size": 11421060
-          },
-          {
-            "name": "gt3r-windows-x64.zip",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.4/gt3r-windows-x64.zip",
-            "size": 10506484
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.9.4/SHA256SUMS",
-            "size": 519
-          }
-        ]
       }
     ],
     "matt-pulsipher/gt4-revisited": [
       {
         "tag": "nightly",
-        "name": "GT4 Revisited nightly 0.3.1-nightly.20261225",
-        "date": "2026-12-25T16:13:40Z",
+        "name": "GT4 Revisited nightly 0.3.1-nightly.20261226",
+        "date": "2026-12-26T15:28:25Z",
         "page": "https://github.com/matt-pulsipher/GT4-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.3.1-nightly.20261225**, made automatically from master (ecdaa204c370cc5b3143f90d9160aac38469082d) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.3.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.3.0\n- Support up to four distinct wheels in a mod GLB rim (9c9569d)\n- Mod events: Gran Turismo 3's roulette for two to four prize cars (dcbe4b8)\n- Prize roulette: the car won goes on into the page's own presentation (af20ad3)\n- Prize roulette: timed to the page's music, the car revealed as its drum roll ends (9225a67)\n- Android: the thermal governor, never over the frame rate the game would draw (16516b9)\n- Android: the thermal governor asks for its first step's display mode too, and never takes the display's limit for a slow device (f63e287)\n- Refresh custom cameras and race settings when returning from pre-race Options (dcda1e7)\n- Fix additive brake lamps on mod car bodies under Full lighting (ef59c03)\n- Keep menu cars and prizes at the selected resolution during fades (f7de01c)\n- Android: let the system choose the initial refresh and keep benchmarks independent (c735286)\n- Show START at pit exit only for A-Spec (b21056a)\n- Restore race HUD shadows, anchor the course logo and fade race transitions (048db33)\n- Use the replay camera for B-spec standing starts (89f0034)\n- Merge pull request #763 from matt-pulsipher/t3/fix-race-entry-effect (ebccc37)\n- Merge pull request #765 from matt-pulsipher/fix/menu-model-resolution-759 (3488841)\n- Restore the race gap car's shadow and correct its framing (ad36dac)\n- Merge pull request #768 from matt-pulsipher/t3/bspec-start-camera-721 (861d9ad)\n- Merge upstream/master (0.3.0) into mod-event-random-prize (ccb913c)\n- Prize roulette: stands down for Spec II's prize car randomizer, which gives a car of its own (bba82e2)\n- Merge remote-tracking branch 'upstream/master' into mod-glb-four-wheels (8f0b4b3)\n- Mod GLB rims: tell the wheels apart before load_glb, which makes one mesh of all the nodes (4bbdcb6)\n- Spec II's dealer page: a mod maker's own brochure pictures, as many as its mod has (4dff00e)\n- Reuse supersampled lighting textures and fix Vulkan tire spray (dd124e9)\n- Show shader mods on garage and showroom cars with the shared renderer (f99133b)\n- Merge pull request #775 from matt-pulsipher/t3/issue-755-public (5cd677d)\n- Merge GT4 master and use GT3's thermal and renderer fixes (fc2f196)\n- Keep the renderer fixes and garage shaders together in the GT3 engine pin (494a848)\n- Merge pull request #778 from matt-pulsipher/t3/garage-shader-preview-public (6349aed)\n- Merge GT4 master and keep the newer GT3 garage shader fixes (cfa9506)\n- Merge pull request #770 from matt-pulsipher/t3/fix-render-resolution-accuracy (875e333)\n- Merge pull request #762 from Alexun78/pr/thermal-governor (6b0c252)\n- Merge pull request #767 from matt-pulsipher/t3/issue-651-public (e260d7c)\n- Show pit stops in race replays, including Dive Replay (4cd6304)\n- Merge pull request #782 from matt-pulsipher/t3/issue-718-public (0306d9f)\n- Merge public master and keep pit replay wheel visibility with body lighting (1769c4c)\n- Merge public master and keep pit replay cameras on the shared dissolve timing (a3ad4a1)\n- Merge pull request #764 from matt-pulsipher/t3/issue-758-public (2414c3e)\n- Merge pull request #766 from matt-pulsipher/fix/race-hud-fades-653 (367b8fb)\n- Honor Spec II cameras and driving assists in online races (07584ea)\n- Synchronize Vulkan compute sampling on Android and Quest (9ce27c0)\n- Controls: mouse steering in races, as GT3 Revisited has it (265413d)\n- Settings > Display: each 3D resolution size shows its picture's pixels (\"300% (11520x6480)\") (b89b07a)\n- Merge pull request #783 from ...",
+        "notes": "Nightly build **0.3.1-nightly.20261226**, made automatically from master (21366759248eb9e8678f2590d1169345fefaa5ec) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.3.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.3.0\n- Support up to four distinct wheels in a mod GLB rim (9c9569d)\n- Mod events: Gran Turismo 3's roulette for two to four prize cars (dcbe4b8)\n- Prize roulette: the car won goes on into the page's own presentation (af20ad3)\n- Prize roulette: timed to the page's music, the car revealed as its drum roll ends (9225a67)\n- Android: the thermal governor, never over the frame rate the game would draw (16516b9)\n- Android: the thermal governor asks for its first step's display mode too, and never takes the display's limit for a slow device (f63e287)\n- Refresh custom cameras and race settings when returning from pre-race Options (dcda1e7)\n- Fix additive brake lamps on mod car bodies under Full lighting (ef59c03)\n- Keep menu cars and prizes at the selected resolution during fades (f7de01c)\n- Android: let the system choose the initial refresh and keep benchmarks independent (c735286)\n- Show START at pit exit only for A-Spec (b21056a)\n- Restore race HUD shadows, anchor the course logo and fade race transitions (048db33)\n- Use the replay camera for B-spec standing starts (89f0034)\n- Merge pull request #763 from matt-pulsipher/t3/fix-race-entry-effect (ebccc37)\n- Merge pull request #765 from matt-pulsipher/fix/menu-model-resolution-759 (3488841)\n- Restore the race gap car's shadow and correct its framing (ad36dac)\n- Merge pull request #768 from matt-pulsipher/t3/bspec-start-camera-721 (861d9ad)\n- Merge upstream/master (0.3.0) into mod-event-random-prize (ccb913c)\n- Prize roulette: stands down for Spec II's prize car randomizer, which gives a car of its own (bba82e2)\n- Merge remote-tracking branch 'upstream/master' into mod-glb-four-wheels (8f0b4b3)\n- Mod GLB rims: tell the wheels apart before load_glb, which makes one mesh of all the nodes (4bbdcb6)\n- Spec II's dealer page: a mod maker's own brochure pictures, as many as its mod has (4dff00e)\n- Reuse supersampled lighting textures and fix Vulkan tire spray (dd124e9)\n- Show shader mods on garage and showroom cars with the shared renderer (f99133b)\n- Merge pull request #775 from matt-pulsipher/t3/issue-755-public (5cd677d)\n- Merge GT4 master and use GT3's thermal and renderer fixes (fc2f196)\n- Keep the renderer fixes and garage shaders together in the GT3 engine pin (494a848)\n- Merge pull request #778 from matt-pulsipher/t3/garage-shader-preview-public (6349aed)\n- Merge GT4 master and keep the newer GT3 garage shader fixes (cfa9506)\n- Merge pull request #770 from matt-pulsipher/t3/fix-render-resolution-accuracy (875e333)\n- Merge pull request #762 from Alexun78/pr/thermal-governor (6b0c252)\n- Merge pull request #767 from matt-pulsipher/t3/issue-651-public (e260d7c)\n- Show pit stops in race replays, including Dive Replay (4cd6304)\n- Merge pull request #782 from matt-pulsipher/t3/issue-718-public (0306d9f)\n- Merge public master and keep pit replay wheel visibility with body lighting (1769c4c)\n- Merge public master and keep pit replay cameras on the shared dissolve timing (a3ad4a1)\n- Merge pull request #764 from matt-pulsipher/t3/issue-758-public (2414c3e)\n- Merge pull request #766 from matt-pulsipher/fix/race-hud-fades-653 (367b8fb)\n- Honor Spec II cameras and driving assists in online races (07584ea)\n- Synchronize Vulkan compute sampling on Android and Quest (9ce27c0)\n- Controls: mouse steering in races, as GT3 Revisited has it (265413d)\n- Settings > Display: each 3D resolution size shows its picture's pixels (\"300% (11520x6480)\") (b89b07a)\n- Merge pull request #783 from ...",
         "assets": [
           {
             "name": "gt4r-android.apk",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-android.apk",
-            "size": 73378679
+            "size": 73586871
           },
           {
             "name": "gt4r-linux-arm64-vr.AppImage",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-arm64-vr.AppImage",
-            "size": 30071304
+            "size": 30149128
           },
           {
             "name": "gt4r-linux-x86_64.AppImage",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.AppImage",
-            "size": 32578040
+            "size": 32647672
           },
           {
             "name": "gt4r-linux-x86_64.tar.gz",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.tar.gz",
-            "size": 34358306
+            "size": 34453029
           },
           {
             "name": "gt4r-macos-arm64.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-macos-arm64.zip",
-            "size": 25060937
+            "size": 25125344
           },
           {
             "name": "gt4r-quest.apk",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-quest.apk",
-            "size": 36826331
+            "size": 36924635
           },
           {
             "name": "gt4r-windows-x64-vr.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64-vr.zip",
-            "size": 19531774
+            "size": 19577290
           },
           {
             "name": "gt4r-windows-x64.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64.zip",
-            "size": 18618104
+            "size": 18658833
           },
           {
             "name": "SHA256SUMS",
@@ -17594,11 +17607,40 @@
     ],
     "misteralex95/xrecomp": [
       {
+        "tag": "xrecomp-v0.19.13",
+        "name": "XRecomp v0.19.13",
+        "date": "2026-12-26T14:15:47Z",
+        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-v0.19.13",
+        "notes": "# XRecomp 0.19.13\n\nMore original Xbox games get further, the picture and the sound cost the processor less, and the bottom screen has two\nmore panels. Android only.\n\n**Prepare your games again to get all of it.** Your games keep playing as they are, and some of the fixes below reach\nthem at once; those marked (prepare) need « Prepare again » on the game's page. Nothing is prepared again without you\nasking, and saves are kept.\n\n- **Games that stopped early.** Causes found and fixed while running 25 discs we own on a computer:\n  - Reads from the disc answer as the console's do. Burnout 2 took its disc for damaged, then waited for ever on its\n    loading screen; it now reaches its title screen. Forza Motorsport showed its disc error too.\n  - Functions the preparation cut short are whole again (prepare): Ninja Gaiden Black stopped after a second on one.\n  - Forza Motorsport's code compiles (prepare).\n  - Psychonauts' scripts run (prepare), and its picture is no longer black.\n- **Pictures that were wrong**: the menu labels of Crimson Skies all read as the first one, and the text on Morrowind's\n  title was drawn as large as its background.\n- **Less work for the processor**:\n  - Scenes drawn with flat shading, all of GTA San Andreas, are computed by the graphics chip.\n  - The sound no longer resets itself 23 times a second, and its registers are called directly (prepare).\n  - A game's idle threads give way to the ones that work.\n  - A game that holds itself to 30 frames per second (GTA San Andreas, Halo) is no longer slowed to 20.\n- **Vulkan, still experimental**: running out of graphics memory no longer loses parts of the picture for good. If it\n  keeps happening, the game goes on with OpenGL ES.\n- **Two more panels for the bottom screen**, on two-screen devices:\n  - Souvenirs: a picture of the game every five minutes while the panel is up, kept on the device only.\n  - Companion: a small animal that lives with the game, and jumps when the game shakes the controller.\n  - Detached parts copies much less for a small part, with the same picture.\n- **Interface**: no text cut in the new interface, one icon and one word for each action, and square screens fit better.\n\nYour settings, prepared games and saves are kept: install it over the version you have.\n\n## What was measured, and what is expected\n\nMeasured on a Mac (M1 Max), not on an Android device:\n\n- GTA San Andreas, flat shading: 17.7 ms of drawing a frame before, 3.2 after, with OpenGL.\n- Sound registers: 28 % of the main thread of Project Gotham Racing before, 0.4 % after; 27 % of Jade Empire's before,\n  under 0.1 % after.\n\nExpected, not measured: the same causes are there on Android, so these games should run better there too. By how much is\nnot known.\n\n## Known problems\n\n- **Nothing in this version was tried on a real Android device**, only in an emulator with a small demo of ours. The\n  games named above were run on a computer. They get further than before; that does not make them playable to the end.\n- **The panels of the bottom screen have never been tried on a real two-screen device.** Their effect on speed and heat\n  is not measured there; Detached parts and Ambience, which copy the game's picture, are the ones to watch.\n- Vulkan is new: a game may draw wrongly or stop with it. Go back to OpenGL ES if so.\n\n## En français\n\nPlus de jeux de la première Xbox vont plus loin, l'image et le son demandent moins au processeur, et l'écran du bas a deux\npanneaux de plus. Android seulement.\n\n**Préparez de nouveau vos jeux pour tout avoir.** Vos jeux marchent toujours tels quels, et une partie des corrections les\ntouche tout de suite ; celles marquées (préparer) demandent « Préparer à nouveau » sur la page du jeu. Rien n'est préparé de\nnouveau sans votre demande, et les sauvegardes sont gardées.\n\n- **Des jeux qui s'arrêtaient tôt.** Causes trouvées et corrigées en lançant 25 disques à nous sur un ordinateur :\n  - Les lectures du disque répondent comme sur la console. Burnout 2 croyait ...",
+        "assets": [
+          {
+            "name": "ffmpeg-7.0.2.tar.xz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.13/ffmpeg-7.0.2.tar.xz",
+            "size": 10795332
+          },
+          {
+            "name": "xrecomp-v0.19.13-symbols.tar.gz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.13/xrecomp-v0.19.13-symbols.tar.gz",
+            "size": 47787581
+          },
+          {
+            "name": "xrecomp-v0.19.13.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.13/xrecomp-v0.19.13.apk",
+            "size": 60321353
+          },
+          {
+            "name": "xrecomp-v0.19.13.apk.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.13/xrecomp-v0.19.13.apk.sha256",
+            "size": 87
+          }
+        ]
+      },
+      {
         "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (3c3b53dd)",
-        "date": "2026-12-26T11:39:36Z",
+        "name": "XRecomp, latest main (6ee5586d)",
+        "date": "2026-12-26T19:49:46Z",
         "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at 3c3b53dd: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-3c3b53dd.apk on the device, or adb install -r xrecomp-3c3b53dd.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "notes": "XRecomp for Android built by CI from main at 6ee5586d: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-6ee5586d.apk on the device, or adb install -r xrecomp-6ee5586d.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
         "assets": [
           {
             "name": "ffmpeg-7.0.2.tar.xz",
@@ -17606,9 +17648,9 @@
             "size": 10795332
           },
           {
-            "name": "xrecomp-3c3b53dd.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-3c3b53dd.apk",
-            "size": 64758389
+            "name": "xrecomp-6ee5586d.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-6ee5586d.apk",
+            "size": 64758385
           }
         ]
       },
@@ -17804,75 +17846,6 @@
           {
             "name": "xrecomp-v0.19.9.apk.sha256",
             "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.9/xrecomp-v0.19.9.apk.sha256",
-            "size": 86
-          }
-        ]
-      },
-      {
-        "tag": "xrecomp-v0.19.8",
-        "name": "XRecomp v0.19.8",
-        "date": "2026-12-16T10:14:56Z",
-        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-v0.19.8",
-        "notes": "# XRecomp 0.19.8\n\n<!-- Highlights: what changed, what works, known problems. Written by hand, kept across updates. -->\n\nPrivacy of the reports about a failed Prepare (« Send report », and the automatic ones when turned on).\n\n- **A Prepare failure report no longer names your files or folders.** Its message and the attached `prepare.log` now\n  say `<path>/<name>.iso` where your game's path, a document's `content://` address or a network share was written,\n  names with spaces and accents included, and the game's file name is masked wherever it appears. When the log cannot\n  be masked or read, the report goes without it, and a missing log no longer stops « Send report ». The log is still\n  at most 256 KB (its first 32 KB and its end). The same on the Mac launcher.\n- Game and « Report a problem » reports drop the folders of `content://` and network addresses too, as the privacy text\n  says.\n\nKnown: a name written alone in a log, with no path and no game file type, can still get through; the app's own folders\nand the toolkit's file names (`default.xbe`, `x.py`) stay, they are what the report is for. Reports waiting to be sent\nfrom before the update keep the old masking. Not checked on a device yet.\n\n## Changes\n\n<!-- release:changes start (generated from the commits; rewritten on every push to main) -->\n\n### Prepare reports\n\n- no folder or file name of the player's in the message and prepare.log (a500b1c0)\n\n<!-- release:changes end -->\n\n---\n\nBuilt by CI from ee30a536. arm64-v8a, Android 11+. No game inside.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\n\n### Desktop\n\n- `*-macos-arm64.zip`: the XRecomp app for Macs with Apple silicon (macOS 14+) in the toolkit folder it drives.\n  Keep `XRecomp.app` inside that folder. It is not notarized: before the first launch, run\n  `xattr -dr com.apple.quarantine <the XRecomp folder>` in Terminal (otherwise macOS blocks the app, or\n  runs it from a copy that cannot see its toolkit). Setup lists the Homebrew packages and Python it needs.\n- `*-linux-x86_64.tar.gz`, `*-linux-arm64.tar.gz`: the toolkit for Linux, with its prebuilt runtime and the\n  GBA / PS1 / N64 players: `bash tools/linux/install_deps.sh`, then `./xrecomp prepare /path/to/game.iso`,\n  `./xrecomp play <game>` (docs/desktop/cli.md « Install »).\n- `*-windows-x86_64.zip` (experimental, Xbox games only): the toolkit for Windows 10/11 x86-64. Python 3 and\n  Visual Studio's Build Tools (C++), then `xrecomp.cmd prepare C:\\path\\to\\game.iso` and\n  `xrecomp.cmd play <game>` (docs/desktop/windows.md).\n\nNo game inside: you prepare your own games on your computer.",
-        "assets": [
-          {
-            "name": "ffmpeg-7.0.2.tar.xz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/ffmpeg-7.0.2.tar.xz",
-            "size": 10795332
-          },
-          {
-            "name": "xrecomp-v0.19.8-linux-arm64.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-linux-arm64.tar.gz",
-            "size": 28717432
-          },
-          {
-            "name": "xrecomp-v0.19.8-linux-arm64.tar.gz.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-linux-arm64.tar.gz.sha256",
-            "size": 101
-          },
-          {
-            "name": "xrecomp-v0.19.8-linux-x86_64.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-linux-x86_64.tar.gz",
-            "size": 28828109
-          },
-          {
-            "name": "xrecomp-v0.19.8-linux-x86_64.tar.gz.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-linux-x86_64.tar.gz.sha256",
-            "size": 102
-          },
-          {
-            "name": "xrecomp-v0.19.8-macos-arm64.zip",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-macos-arm64.zip",
-            "size": 31373447
-          },
-          {
-            "name": "xrecomp-v0.19.8-macos-arm64.zip.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-macos-arm64.zip.sha256",
-            "size": 98
-          },
-          {
-            "name": "xrecomp-v0.19.8-symbols.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-symbols.tar.gz",
-            "size": 46936505
-          },
-          {
-            "name": "xrecomp-v0.19.8-windows-x86_64.zip",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-windows-x86_64.zip",
-            "size": 27163833
-          },
-          {
-            "name": "xrecomp-v0.19.8-windows-x86_64.zip.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8-windows-x86_64.zip.sha256",
-            "size": 101
-          },
-          {
-            "name": "xrecomp-v0.19.8.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8.apk",
-            "size": 59187931
-          },
-          {
-            "name": "xrecomp-v0.19.8.apk.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.8/xrecomp-v0.19.8.apk.sha256",
             "size": 86
           }
         ]
@@ -19905,6 +19878,55 @@
     ],
     "open-goal/jak-project": [
       {
+        "tag": "v0.4.3",
+        "name": "v0.4.3",
+        "date": "2026-12-26T19:02:03Z",
+        "page": "https://github.com/open-goal/jak-project/releases/tag/v0.4.3",
+        "notes": "## What's Changed\n* jakx: add missing locker pool mask by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4525\n* jakx: bump launch control table by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4528\n* jakx: always use debug driver heaps by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4529\n\n\n**Full Changelog**: https://github.com/open-goal/jak-project/compare/v0.4.2...v0.4.3",
+        "assets": [
+          {
+            "name": "opengoal-linux-v0.4.3.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.3/opengoal-linux-v0.4.3.tar.gz",
+            "size": 47473758
+          },
+          {
+            "name": "opengoal-lsp-linux-v0.4.3.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.3/opengoal-lsp-linux-v0.4.3.bin",
+            "size": 13269584
+          },
+          {
+            "name": "opengoal-lsp-macos-arm-v0.4.3.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.3/opengoal-lsp-macos-arm-v0.4.3.bin",
+            "size": 10325264
+          },
+          {
+            "name": "opengoal-lsp-macos-intel-v0.4.3.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.3/opengoal-lsp-macos-intel-v0.4.3.bin",
+            "size": 11651640
+          },
+          {
+            "name": "opengoal-lsp-windows-v0.4.3.exe",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.3/opengoal-lsp-windows-v0.4.3.exe",
+            "size": 17384448
+          },
+          {
+            "name": "opengoal-macos-arm-v0.4.3.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.3/opengoal-macos-arm-v0.4.3.tar.gz",
+            "size": 44985017
+          },
+          {
+            "name": "opengoal-macos-intel-v0.4.3.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.3/opengoal-macos-intel-v0.4.3.tar.gz",
+            "size": 46267210
+          },
+          {
+            "name": "opengoal-windows-v0.4.3.zip",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.3/opengoal-windows-v0.4.3.zip",
+            "size": 46560652
+          }
+        ]
+      },
+      {
         "tag": "v0.4.2",
         "name": "v0.4.2",
         "date": "2026-12-26T04:09:44Z",
@@ -20146,55 +20168,6 @@
             "name": "opengoal-windows-v0.3.9.zip",
             "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.9/opengoal-windows-v0.3.9.zip",
             "size": 42598650
-          }
-        ]
-      },
-      {
-        "tag": "v0.3.8",
-        "name": "v0.3.8",
-        "date": "2026-09-20T04:27:59Z",
-        "page": "https://github.com/open-goal/jak-project/releases/tag/v0.3.8",
-        "notes": "## What's Changed\n* arm64: Apple Silicon support by @Parker-Aphelion in https://github.com/open-goal/jak-project/pull/4390\n* ci: revert change to compilation check by @xTVaser in https://github.com/open-goal/jak-project/pull/4394\n* [Jak 2 and Jak 3]: Fixing menu text boundaries and drawing alignments for Automatic and Custom aspect ratios by @Jakjm in https://github.com/open-goal/jak-project/pull/4380\n* [jak3] Extend speedrun menus for selecting secrets by @dallmeyer in https://github.com/open-goal/jak-project/pull/4397\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4403\n* Added missing <algorithm> header to fix compiler error. by @Jakjm in https://github.com/open-goal/jak-project/pull/4396\n* d/jx: More files by @xTVaser in https://github.com/open-goal/jak-project/pull/4360\n* Add imgui option to restart in retail mode by @dallmeyer in https://github.com/open-goal/jak-project/pull/4404\n* [jak3] Add autosplits for side mission golds, orbs per level by @dallmeyer in https://github.com/open-goal/jak-project/pull/4398\n* decompiler: fix missing merc and shrub texture replacements by @trippjoe in https://github.com/open-goal/jak-project/pull/4405\n* d/jx: Disassemble and compare VU programs, add reference tests, create a diff report by @xTVaser in https://github.com/open-goal/jak-project/pull/4406\n* [jak3] `game-score` decomp cleanup, track minigame rank in autosplitter instead of task status by @dallmeyer in https://github.com/open-goal/jak-project/pull/4409\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4408\n* ci: fix issues in offline test workflow when running for an untrusted author by @xTVaser in https://github.com/open-goal/jak-project/pull/4411\n* fix(docs): Update path for project-overview iso_data-help file by @gogoasa-c in https://github.com/open-goal/jak-project/pull/4407\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4416\n* cmake: point to correct draco_features.h location by @BreakPoints in https://github.com/open-goal/jak-project/pull/4410\n* [decompiler] Extracting Sound Effects and Music by @Jakjm in https://github.com/open-goal/jak-project/pull/4401\n* Time Of Day Colors for GLBs by @Jakjm in https://github.com/open-goal/jak-project/pull/4111\n* jak2: fix language change not working through progress menu by @ManDude in https://github.com/open-goal/jak-project/pull/4418\n* decompiler: limit level extraction workers to hardware concurrency by @trippjoe in https://github.com/open-goal/jak-project/pull/4417\n* goalc: default to arm64 when built for ARM by @trippjoe in https://github.com/open-goal/jak-project/pull/4419\n* ci: allow explicitly providing the release tag by @xTVaser in https://github.com/open-goal/jak-project/pull/4421\n* extractor: dont default to x86 instructions on arm64 by @trippjoe in https://github.com/open-goal/jak-project/pull/4420\n* ci: ensure explicit tag is pushed in release pipeline by @xTVaser in https://github.com/open-goal/jak-project/pull/4422\n* ci: use `gh` instead of `git` in release-pipeline by @xTVaser in https://github.com/open-goal/jak-project/pull/4423\n\n## New Contributors\n* @gogoasa-c made their first contribution in https://github.com/open-goal/jak-project/pull/4407\n\n**Full Changelog**: https://github.com/open-goal/jak-project/compare/v0.3.6...v0.3.8",
-        "assets": [
-          {
-            "name": "opengoal-linux-v0.3.8.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.8/opengoal-linux-v0.3.8.tar.gz",
-            "size": 43500794
-          },
-          {
-            "name": "opengoal-lsp-linux-v0.3.8.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.8/opengoal-lsp-linux-v0.3.8.bin",
-            "size": 12950024
-          },
-          {
-            "name": "opengoal-lsp-macos-arm-v0.3.8.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.8/opengoal-lsp-macos-arm-v0.3.8.bin",
-            "size": 10108208
-          },
-          {
-            "name": "opengoal-lsp-macos-intel-v0.3.8.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.8/opengoal-lsp-macos-intel-v0.3.8.bin",
-            "size": 11440400
-          },
-          {
-            "name": "opengoal-lsp-windows-v0.3.8.exe",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.8/opengoal-lsp-windows-v0.3.8.exe",
-            "size": 17098752
-          },
-          {
-            "name": "opengoal-macos-arm-v0.3.8.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.8/opengoal-macos-arm-v0.3.8.tar.gz",
-            "size": 41220847
-          },
-          {
-            "name": "opengoal-macos-intel-v0.3.8.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.8/opengoal-macos-intel-v0.3.8.tar.gz",
-            "size": 42473861
-          },
-          {
-            "name": "opengoal-windows-v0.3.8.zip",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.8/opengoal-windows-v0.3.8.zip",
-            "size": 42586764
           }
         ]
       }
@@ -29931,6 +29904,20 @@
         ]
       },
       {
+        "tag": "test-2026-12-26-windows",
+        "name": "Test build 2026-12-26 (Windows, Hyper Fighting): new overlay text",
+        "date": "2026-12-26T19:31:36Z",
+        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/test-2026-12-26-windows",
+        "notes": "A test build for Windows: version 2.8.0 plus the new look of the text over the game ([#909](https://github.com/tmcleroy/cps2recomp/pull/909), [#910](https://github.com/tmcleroy/cps2recomp/pull/910)), and nothing else new. **The Hyper Fighting games only**: Street Fighter II Hyper Fighting, the CSL Edition and the CSL Remix Edition. It plays online with the normal 2.8.0 (the other player doesn't need this build), and no launcher offers it as an update.\n\n**What's new**\n\n- All the text over the game is in new, sharper letters, white with a black outline, with no boxes.\n- **Overlay font** (Esc, in the menu) switches between Retro, the default, and Smooth.\n- Online, the ping is at the top right, on the same line as the names and the score.\n- For jitter, rollbacks and each player's delay up there too: press Esc during a match, open **Network stats**, and set it to **Detailed**.\n\n**To install:** you need 2.8.0 already. Close the launcher and the games, then unpack the zip into your CPS-2 Recomp folder (the one with `cps2recomp-launcher.exe`) and replace the three files. Your settings, saves and other games stay as they are.\n\n**To go back:** unpack the normal 2.8.0 zip over it.\n\nThis replaces the earlier test builds of the same day.",
+        "assets": [
+          {
+            "name": "CPS2Recomp-HyperFighting-overlay-text-2-windows-x64.zip",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/test-2026-12-26-windows/CPS2Recomp-HyperFighting-overlay-text-2-windows-x64.zip",
+            "size": 16275304
+          }
+        ]
+      },
+      {
         "tag": "test-2026-12-22-windows-2",
         "name": "Test build 2 2026-12-22 (Windows): Super Turbo, Cammy's stage",
         "date": "2026-12-22T19:21:55Z",
@@ -30033,20 +30020,6 @@
             "name": "update-windows-x64.txt",
             "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/update-windows-x64.txt",
             "size": 18833
-          }
-        ]
-      },
-      {
-        "tag": "test-2026-12-14-macos",
-        "name": "Test build 2026-12-14 (macOS, Catalina)",
-        "date": "2026-12-15T02:33:17Z",
-        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/test-2026-12-14-macos",
-        "notes": "Test build of the `catalina` branch at 89290ab (PR #771, on top of main 775948d), macOS only. It does not update itself: unpack it and use it in place of your copy.\n\n- Runs on macOS 10.15 Catalina and later, Intel Macs included (the releases so far needed macOS 13)\n- Otherwise the same as main: all 63 games\n\nPlease say whether it opens and plays on your Mac, and which Mac and macOS you have.",
-        "assets": [
-          {
-            "name": "CPS2Recomp-macOS.zip",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/test-2026-12-14-macos/CPS2Recomp-macOS.zip",
-            "size": 795059127
           }
         ]
       }
