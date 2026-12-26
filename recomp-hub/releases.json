@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:53:12Z",
+  "updatedAt": "2026-12-26T05:51:47Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -8030,6 +8030,70 @@
     ],
     "fizl0/openmx": [
       {
+        "tag": "v0.35.0",
+        "name": "openMX 0.35.0",
+        "date": "2026-12-26T00:07:30Z",
+        "page": "https://github.com/FIZL0/openmx/releases/tag/v0.35.0",
+        "notes": "openMX is *MX Unleashed* (PS2, 2004) rewritten from scratch: the original's physics, tricks and timing, proved\ntick for tick, on today's screens at any resolution, with split screen, online play and mods.\n\n## Download\n\n| Platform | File | How to play |\n|---|---|---|\n| **Windows** 10/11 | [`openmx-windows-x86_64.zip`](https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-windows-x86_64.zip) | Unzip, then drop your ISO on `openmx.exe` once; start `openmx.exe` after |\n| **Mac** (Apple Silicon: M1 and later, macOS 11+) | [`openmx-macos-arm64.dmg`](https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-macos-arm64.dmg) | Open it and drag openMX onto Applications. It isn't notarized, so the first time: right-click it → Open; on macOS 15 and later, open it once, then System Settings → Privacy & Security → Open Anyway. It asks for your ISO on first start; the game's update notice opens the release page |\n| **Linux** / **Steam Deck** | [`openmx-linux-x86_64.tar.gz`](https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-linux-x86_64.tar.gz) | Unpack, run `./openmx your.iso` (or drop the ISO on it) once; `./openmx` after. For Steam (with artwork): run `add-to-steam.sh` |\n| **iPhone** / **iPad** (iOS 15+) | [add the source in one tap](https://openmx.dev/ios.html) | Easiest: add the source in one tap (Feather, AltStore, SideStore), or add `https://fizl0.github.io/apps/source.json` under Sources by hand; install openMX from it and updates arrive there. Then put your ISO in Files → On My iPhone → openMX. Touch controls or a controller. Signing it yourself instead: [`openmx-ios.ipa`](https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-ios.ipa) (unsigned; Sideloadly, AltStore…) |\n| **Android** 8+ | [`openmx-android.apk`](https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-android.apk) | Install it (allow unknown apps), then pick your ISO on first start. Touch controls or a controller; the game offers its updates |\n| **Browser** | [openmx.dev](https://openmx.dev/) | Nothing to install |\n\nEvery download above runs the **native sim**: the original's physics on your machine's plain floats, faster\nthan the PS2's arithmetic and not bit-for-bit with it;\nonline, it meets every other native build of 0.35.0. (The exact, PS2-arithmetic build is `tools/build.sh --exact-sim`.)\n\n## What you need\n\nYour own disc image of *MX Unleashed* (USA, SLUS-20767). **No game data is included**, and the game reads\nyour ISO on your own machine: nothing is uploaded.\n\n## New in 0.35.0\n\n- The big screens in the MX vs. ATV and Untamed stadiums were blank white. They now show a live picture of your own view, as in the original games. In split screen, each player's view has its own picture. Works with and without a graphics card.\n- On MX vs. ATV tracks, far bushes and plants are now lit on the side the sun is on and shaded on the other, like the original. Before, they were lit evenly all round, and some looked too pale.\n\n## Verify the download\n\n`SHA256SUMS` is signed with the project's [minisign](https://jedisct1.github.io/minisign/) key:\n\n```\nminisign -Vm SHA256SUMS -x SHA256SUMS.sig -P RWR5k+YX2ExPu+K20wH/sYFDvspA24up2ppnqRox43r5olE12STps2Xe && sha256sum -c --ignore-missing SHA256SUMS\n```",
+        "assets": [
+          {
+            "name": "altstore-source.json",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.35.0/altstore-source.json",
+            "size": 55440
+          },
+          {
+            "name": "openmx-android.apk",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-android.apk",
+            "size": 37349868
+          },
+          {
+            "name": "openmx-ios.ipa",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-ios.ipa",
+            "size": 14791226
+          },
+          {
+            "name": "openmx-linux-x86_64",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-linux-x86_64",
+            "size": 47140520
+          },
+          {
+            "name": "openmx-linux-x86_64.tar.gz",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-linux-x86_64.tar.gz",
+            "size": 21296034
+          },
+          {
+            "name": "openmx-macos-arm64.dmg",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-macos-arm64.dmg",
+            "size": 15954499
+          },
+          {
+            "name": "openmx-windows-x86_64.exe",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-windows-x86_64.exe",
+            "size": 50791424
+          },
+          {
+            "name": "openmx-windows-x86_64.zip",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-windows-x86_64.zip",
+            "size": 21304238
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.35.0/SHA256SUMS",
+            "size": 695
+          },
+          {
+            "name": "SHA256SUMS.sig",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.35.0/SHA256SUMS.sig",
+            "size": 276
+          },
+          {
+            "name": "web.tar.gz",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.35.0/web.tar.gz",
+            "size": 8595305
+          }
+        ]
+      },
+      {
         "tag": "v0.34.0",
         "name": "openMX 0.34.0",
         "date": "2026-12-25T07:22:33Z",
@@ -8346,70 +8410,6 @@
             "name": "web.tar.gz",
             "url": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/web.tar.gz",
             "size": 8560606
-          }
-        ]
-      },
-      {
-        "tag": "v0.29.0",
-        "name": "openMX 0.29.0",
-        "date": "2026-12-08T21:50:40Z",
-        "page": "https://github.com/FIZL0/openmx/releases/tag/v0.29.0",
-        "notes": "openMX is *MX Unleashed* (PS2, 2004) rewritten from scratch: the original's physics, tricks and timing, proved\ntick for tick, on today's screens at any resolution, with split screen, online play and mods.\n\n## Download\n\n| Platform | File | How to play |\n|---|---|---|\n| **Windows** 10/11 | [`openmx-windows-x86_64.zip`](https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-windows-x86_64.zip) | Unzip, then drop your ISO on `openmx.exe` once; start `openmx.exe` after |\n| **Mac** (Apple Silicon: M1 and later, macOS 11+) | [`openmx-macos-arm64.dmg`](https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-macos-arm64.dmg) | Open it and drag openMX onto Applications. It isn't notarized, so the first time: right-click it → Open; on macOS 15 and later, open it once, then System Settings → Privacy & Security → Open Anyway. It asks for your ISO on first start; the game's update notice opens the release page |\n| **Linux** / **Steam Deck** | [`openmx-linux-x86_64.tar.gz`](https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-linux-x86_64.tar.gz) | Unpack, run `./openmx your.iso` (or drop the ISO on it) once; `./openmx` after. For Steam (with artwork): run `add-to-steam.sh` |\n| **iPhone** / **iPad** (iOS 15+) | [add the source in one tap](https://openmx.dev/ios.html) | Easiest: add the source in one tap (Feather, AltStore, SideStore), or add `https://fizl0.github.io/apps/source.json` under Sources by hand; install openMX from it and updates arrive there. Then put your ISO in Files → On My iPhone → openMX. Touch controls or a controller. Signing it yourself instead: [`openmx-ios.ipa`](https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-ios.ipa) (unsigned; Sideloadly, AltStore…) |\n| **Android** 8+ | [`openmx-android.apk`](https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-android.apk) | Install it (allow unknown apps), then pick your ISO on first start. Touch controls or a controller; the game offers its updates |\n| **Browser** | [openmx.dev](https://openmx.dev/) | Nothing to install |\n\nEvery download above runs the **native sim**: the original's physics on your machine's plain floats, faster\nthan the PS2's arithmetic and not bit-for-bit with it;\nonline, it meets every other native build of 0.29.0. (The exact, PS2-arithmetic build is `tools/build.sh --exact-sim`.)\n\n## What you need\n\nYour own disc image of *MX Unleashed* (USA, SLUS-20767). **No game data is included**, and the game reads\nyour ISO on your own machine: nothing is uploaded.\n\n## New in 0.29.0\n\n- In the open world, the free09 track's ground near the rider now gets the original's fine detail texture, as it already did when you ride free09 on its own.\n- On maps taken from MX vs. ATV, the ground's fine detail texture now repeats at the original's size. On some maps it was drawn too small or too large.\n\n## Verify the download\n\n`SHA256SUMS` is signed with the project's [minisign](https://jedisct1.github.io/minisign/) key:\n\n```\nminisign -Vm SHA256SUMS -x SHA256SUMS.sig -P RWR5k+YX2ExPu+K20wH/sYFDvspA24up2ppnqRox43r5olE12STps2Xe && sha256sum -c --ignore-missing SHA256SUMS\n```",
-        "assets": [
-          {
-            "name": "altstore-source.json",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/altstore-source.json",
-            "size": 50311
-          },
-          {
-            "name": "openmx-android.apk",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-android.apk",
-            "size": 37071340
-          },
-          {
-            "name": "openmx-ios.ipa",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-ios.ipa",
-            "size": 14677996
-          },
-          {
-            "name": "openmx-linux-x86_64",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-linux-x86_64",
-            "size": 47215768
-          },
-          {
-            "name": "openmx-linux-x86_64.tar.gz",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-linux-x86_64.tar.gz",
-            "size": 21254381
-          },
-          {
-            "name": "openmx-macos-arm64.dmg",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-macos-arm64.dmg",
-            "size": 15828969
-          },
-          {
-            "name": "openmx-windows-x86_64.exe",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-windows-x86_64.exe",
-            "size": 50514944
-          },
-          {
-            "name": "openmx-windows-x86_64.zip",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-windows-x86_64.zip",
-            "size": 21159275
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/SHA256SUMS",
-            "size": 695
-          },
-          {
-            "name": "SHA256SUMS.sig",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/SHA256SUMS.sig",
-            "size": 276
-          },
-          {
-            "name": "web.tar.gz",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/web.tar.gz",
-            "size": 8555162
           }
         ]
       }
@@ -12557,84 +12557,84 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-25T05:29:40Z",
+        "date": "2026-12-25T23:32:56Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/51727306090",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/51863138873",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 14001476
+            "size": 14002427
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12912737
+            "size": 12914567
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23720553
+            "size": 23720626
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24236874
+            "size": 24237290
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2464543
+            "size": 2464892
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1072616
+            "size": 1072813
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3573347
+            "size": 3573484
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2492544
+            "size": 2492657
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4305698
+            "size": 4306294
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2282631
+            "size": 2283152
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20221469
+            "size": 20221442
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21448478
+            "size": 21449029
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1443305
+            "size": 1443506
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2341167
+            "size": 2345609
           },
           {
             "name": "isle-assets.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-assets.zip",
-            "size": 457383755
+            "size": 457383771
           },
           {
             "name": "isle-hdaudio.zip",
@@ -12644,12 +12644,12 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3120164
+            "size": 3120460
           },
           {
             "name": "isle.cia",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-            "size": 2236352
+            "size": 2236864
           },
           {
             "name": "isle.nro",
@@ -12659,22 +12659,22 @@
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7252659
+            "size": 7252657
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/Isle_Portable-x86_64.AppImage",
-            "size": 31279608
+            "size": 31275512
           },
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2517744
+            "size": 2516992
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2738168
+            "size": 2743184
           }
         ]
       }
@@ -13388,6 +13388,40 @@
     ],
     "junminlee2004/gr2port": [
       {
+        "tag": "Pre-release-GR2port-2026-12-26-233eee1d54bae87907d006306bd79588a1e47993",
+        "name": "Pre-release-GR2port-2026-12-26-233eee1d5",
+        "date": "2026-12-26T05:44:35Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-26-233eee1d54bae87907d006306bd79588a1e47993",
+        "notes": "Commit: [233eee1d54bae87907d006306bd79588a1e47993](https://github.com/junminlee2004/GR2port/commit/233eee1d54bae87907d006306bd79588a1e47993)",
+        "assets": [
+          {
+            "name": "GR2port.build.233eee1d.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-233eee1d54bae87907d006306bd79588a1e47993/GR2port.build.233eee1d.Android.zip",
+            "size": 106696408
+          },
+          {
+            "name": "GR2port.build.233eee1d.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-233eee1d54bae87907d006306bd79588a1e47993/GR2port.build.233eee1d.Linux.ARM64.zip",
+            "size": 112677547
+          },
+          {
+            "name": "GR2port.build.233eee1d.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-233eee1d54bae87907d006306bd79588a1e47993/GR2port.build.233eee1d.Linux.zip",
+            "size": 102150095
+          },
+          {
+            "name": "GR2port.build.233eee1d.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-233eee1d54bae87907d006306bd79588a1e47993/GR2port.build.233eee1d.macOS.zip",
+            "size": 75292087
+          },
+          {
+            "name": "GR2port.build.233eee1d.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-26-233eee1d54bae87907d006306bd79588a1e47993/GR2port.build.233eee1d.Windows.zip",
+            "size": 141741959
+          }
+        ]
+      },
+      {
         "tag": "v1.25",
         "name": "GR2port v1.25: official mali GPU support, ARM64 optimizations, new features, crash fixes, bug fixes",
         "date": "2026-12-24T04:59:57Z",
@@ -13418,40 +13452,6 @@
             "name": "GR2port.build.dee3d8ba.Windows.zip",
             "url": "https://github.com/junminlee2004/GR2port/releases/download/v1.25/GR2port.build.dee3d8ba.Windows.zip",
             "size": 141727237
-          }
-        ]
-      },
-      {
-        "tag": "Pre-release-GR2port-2026-12-24-dc8187a584352be6f6eabb4125127fa30b2afcd0",
-        "name": "Pre-release-GR2port-2026-12-24-dc8187a58",
-        "date": "2026-12-24T23:23:10Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-24-dc8187a584352be6f6eabb4125127fa30b2afcd0",
-        "notes": "Commit: [dc8187a584352be6f6eabb4125127fa30b2afcd0](https://github.com/junminlee2004/GR2port/commit/dc8187a584352be6f6eabb4125127fa30b2afcd0)",
-        "assets": [
-          {
-            "name": "GR2port.build.dc8187a5.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dc8187a584352be6f6eabb4125127fa30b2afcd0/GR2port.build.dc8187a5.Android.zip",
-            "size": 106690562
-          },
-          {
-            "name": "GR2port.build.dc8187a5.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dc8187a584352be6f6eabb4125127fa30b2afcd0/GR2port.build.dc8187a5.Linux.ARM64.zip",
-            "size": 70583562
-          },
-          {
-            "name": "GR2port.build.dc8187a5.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dc8187a584352be6f6eabb4125127fa30b2afcd0/GR2port.build.dc8187a5.Linux.zip",
-            "size": 102155740
-          },
-          {
-            "name": "GR2port.build.dc8187a5.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dc8187a584352be6f6eabb4125127fa30b2afcd0/GR2port.build.dc8187a5.macOS.zip",
-            "size": 75290584
-          },
-          {
-            "name": "GR2port.build.dc8187a5.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-24-dc8187a584352be6f6eabb4125127fa30b2afcd0/GR2port.build.dc8187a5.Windows.zip",
-            "size": 141742084
           }
         ]
       },
@@ -17880,6 +17880,40 @@
     ],
     "mr-finster/akmw40": [
       {
+        "tag": "v1.3.1",
+        "name": "Alex Kidd in Miracle World: 40 Year Edition v1.3.1",
+        "date": "2026-12-26T05:07:49Z",
+        "page": "https://github.com/mr-finster/akmw40/releases/tag/v1.3.1",
+        "notes": "**Miracle Run fixes, all from your reports.**\n\n- **You always come back somewhere safe after losing a life.** Sometimes the game still put you back partly inside a block, where you couldn't jump or punch.\n- **Boxes you've opened in a castle stay opened.** They used to come back every time you left the room and returned, so you could collect from the same box again and again.\n- **Water stages are more of a challenge.** Rocks now hang down from the surface every screen or two, so you can't swim along the very top past everything. There's always a way under.\n- **The volcano shaft looks right.** Its background no longer switches to water and back, or shows blocks that don't belong there.\n- **The Telepathy Ball is always within reach.** It could lie on a ledge you couldn't get to without the Cane of Flight.\n- **The pink star box in the cave opens now.** It looked like any other box, but nothing could break it.\n\nSeeds keep their stages: apart from these fixes, a seed you know plays the same.\n\nAlso in this version, from the updates since 1.3.0:\n\n- **Browser:** your save, settings and ROM are safe on a slow start, a quick save is kept even if you close the tab straight away, and two tabs no longer overwrite each other's saves.\n- **Android:** the game stays in landscape, and the picture stays sharp through a hiccup.\n- **Windows and Linux:** no more memory piling up while the game is minimised.\n- **Less memory:** about 75 MB less once you've been playing for half a minute, on every system.\n\nNew in 1.3: the picture takes 2 to 9 times less graphics work, and Controls has **Touch size** and **Touch opacity**.\n\n**You'll need your own ROM**, *Alex Kidd in Miracle World (USA, Europe) (Rev 1)*, a `.sms` file, or a `.zip` with it inside (SHA-1 `6d052e0cca3f2712434efd856f733c03011be41c`). No game files are included.\n\n| Download | For |\n| --- | --- |\n| `AlexKidd-mac.zip` | macOS 10.13 or later, Apple silicon and Intel. Unzip it and move the AlexKidd folder out of Downloads (to Applications, say) with Finder before you open the app the first time. It isn't notarized, so the first time, right-click the app and choose Open. On macOS 15 or later, open it once, then go to System Settings > Privacy & Security > Open Anyway. |\n| `AlexKidd-windows.zip` | Windows 10 (1903) or 11, 64-bit. It isn't signed, so if SmartScreen stops it, hit More info, then Run anyway. |\n| `AlexKidd-linux-x86_64.tar.gz` | Linux x86-64 and the Steam Deck (glibc 2.35+, so Ubuntu 22.04, Debian 12, SteamOS 3 or newer) |\n| `AlexKidd-linux-arm64.tar.gz` | Linux on ARM64, like a Raspberry Pi 5 or ARM laptops and boards (glibc 2.35+) |\n| `AlexKidd-android.apk` | Android 8.0 or later, 64-bit and 32-bit phones. Open it on your phone or tablet and allow installs from your browser when asked. |\n\nAlready playing? Unzip the new version over your AlexKidd folder: your settings and saves are kept. This is an unofficial fan project, not affiliated with or endorsed by Sega.\n\n\n\n---\n\n**Updated (hotfix 1).** Same version, new downloads:\n\n- **Miracle Run: no more dying as you walk into a castle room.** Enemies no longer wait right by the way in, from any side, and jumping up into the room above never puts you inside its blocks.\n\nSeeds keep their stages. Some castle rooms have their enemies in new places.\n\nAlready playing? Download it again and unzip it over your AlexKidd folder: your settings and saves are kept. On Android, install the new APK over the old one.",
+        "assets": [
+          {
+            "name": "AlexKidd-android.apk",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.1/AlexKidd-android.apk",
+            "size": 7423444
+          },
+          {
+            "name": "AlexKidd-linux-arm64.tar.gz",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.1/AlexKidd-linux-arm64.tar.gz",
+            "size": 4405496
+          },
+          {
+            "name": "AlexKidd-linux-x86_64.tar.gz",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.1/AlexKidd-linux-x86_64.tar.gz",
+            "size": 4683271
+          },
+          {
+            "name": "AlexKidd-mac.zip",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.1/AlexKidd-mac.zip",
+            "size": 6994673
+          },
+          {
+            "name": "AlexKidd-windows.zip",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.1/AlexKidd-windows.zip",
+            "size": 5067243
+          }
+        ]
+      },
+      {
         "tag": "v1.3.0",
         "name": "Alex Kidd in Miracle World: 40 Year Edition v1.3.0",
         "date": "2026-12-20T03:34:17Z",
@@ -18048,38 +18082,98 @@
             "size": 5001204
           }
         ]
-      },
-      {
-        "tag": "v1.0.0",
-        "name": "Alex Kidd in Miracle World: 40 Year Edition v1.0.0",
-        "date": "2026-12-07T07:06:18Z",
-        "page": "https://github.com/mr-finster/akmw40/releases/tag/v1.0.0",
-        "notes": "**Happy 40th, Alex.** This is Alex Kidd in Miracle World (Sega Master System, 1986), recompiled to run natively on your computer and remastered for his 40th birthday. It's the first release.\n\n- **40 Year art.** Every tile and sprite redrawn 16-bit style in the Mega Drive's colours, with drop shadows and parallax skies. It's made from your own ROM the first time you start the game. Flip back to the 1986 look any time with a shoulder button (or F9).\n- **As wide as your screen.** Anything from 16:9 up to 32:9, filled in from the game's own levels, enemies and all.\n- **Smooth motion** at 120, 144, 240 Hz and up, with the game still running at its own 60.\n- **FM music.** Every level got its own YM2413 arrangement. Or stick with the original sound chip.\n- **Rewind** up to 20 seconds. Just hold the left trigger.\n- **Miracle Run.** A new adventure every time, built from the game's own pieces, from a seed you can share with a friend, with a brand new ending.\n- **The Arena.** Up to four players or CPUs on bikes and peticopters, with the Power Bracelet, trapdoors and storms.\n- **13 languages**, the game's own messages included. Plus rice ball or hamburger, CRT, LCD and composite shaders, rumble, save states and a run timer.\n\n**You'll need your own ROM**, *Alex Kidd in Miracle World (USA, Europe) (Rev 1)*, a `.sms` file, or a `.zip` with it inside (SHA-1 `6d052e0cca3f2712434efd856f733c03011be41c`). No game files are included.\n\n| Download | For |\n| --- | --- |\n| `AlexKidd-mac.zip` | macOS 10.13 or later, Apple silicon and Intel. Unzip it and move the AlexKidd folder out of Downloads (to Applications, say) with Finder before you open the app the first time, or macOS runs it from a hidden copy that can't see its roms folder and settings. It isn't notarized, so the first time, right-click the app and choose Open. On macOS 15 or later, open it once, then go to System Settings > Privacy & Security > Open Anyway. |\n| `AlexKidd-windows.zip` | Windows 10 (1903) or 11, 64-bit. It isn't signed, so if SmartScreen stops it, hit More info, then Run anyway. |\n| `AlexKidd-linux-x86_64.tar.gz` | Linux x86-64 and the Steam Deck (glibc 2.35+, so Ubuntu 22.04, Debian 12, SteamOS 3 or newer) |\n| `AlexKidd-linux-arm64.tar.gz` | Linux on ARM64, like a Raspberry Pi 5 or ARM laptops and boards (glibc 2.35+) |\n\nUnpack it, start it and give it your ROM. Everything stays in the game's folder. This is an unofficial fan project, not affiliated with or endorsed by Sega.\n\n\n\n\n---\n\n**Updated 8 Dec 2026 (hotfix 1).** Same version, new downloads:\n\n- **Windows: smoother fullscreen.** Fullscreen is now a borderless window, the way most PC games do it, which should fix the fullscreen lag some PCs had. Prefer the old way? Options > Screen > Fullscreen mode > Standard.\n- **Windows: a little less input lag** on 120 Hz and faster screens.\n- **Windows: a safety net for graphics drivers.** If the driver crashes the game while it starts, the next start uses OpenGL instead of crashing again.\n\nAlready playing? Download it again and unzip it over your AlexKidd folder: your settings and saves are kept.",
-        "assets": [
-          {
-            "name": "AlexKidd-linux-arm64.tar.gz",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.0.0/AlexKidd-linux-arm64.tar.gz",
-            "size": 4336559
-          },
-          {
-            "name": "AlexKidd-linux-x86_64.tar.gz",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.0.0/AlexKidd-linux-x86_64.tar.gz",
-            "size": 4607488
-          },
-          {
-            "name": "AlexKidd-mac.zip",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.0.0/AlexKidd-mac.zip",
-            "size": 6856101
-          },
-          {
-            "name": "AlexKidd-windows.zip",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.0.0/AlexKidd-windows.zip",
-            "size": 4989044
-          }
-        ]
       }
     ],
     "nathanialf/ico-pc": [
+      {
+        "tag": "v0.12.8",
+        "name": "v0.12.8",
+        "date": "2026-12-26T01:47:34Z",
+        "page": "https://github.com/nathanialf/ico-pc/releases/tag/v0.12.8",
+        "notes": "Happy holidays!\n\n## New\n\n- In Developer mode, Options > Developer > Keep stage settings between areas keeps the values you change in the debug menu's Stage Setting tools (light, shadows, fog, film noise and the other settings) when the next area loads. Off by default.\n- On a Chromebook, Options > Graphics tells you when the graphics chip is drawing the game.\n\n## Fixed\n\n- Android save states made with v0.12.7 resume where they were saved, as those of earlier versions do; until version 1.0 a state from another version may still go back to its last checkpoint.\n- On Options > Remap controls, the arrow that shows there are more rows sits closer to the list.\n- On some computers a room's wind or running water could be missing after a slow room change, with only the birds left. These sounds now stay.\n- On phones using OpenGL ES, and on PCs using OpenGL or Direct3D with vsync on, the game could stay at 30 pictures a second for a whole session after a short hitch at start-up. It now goes back to full speed by itself, usually within a few seconds.\n- On computers whose pictures take long to draw (the processor drawing them, or a Chromebook's graphics chip), the game no longer runs at half speed at frame rates of 60 and above, and no longer slows down and then runs too fast to catch up, which also put the sound of cutscenes seconds behind. It can still lose a moment right after the picture suddenly gets heavier, such as on entering a new area. Not yet tried on a Chromebook.\n- The climbing test room (Extras > Unused content) no longer closes the game shortly after you enter it on computers.\n- On Chromebooks that draw with their graphics chip, the title screen and the opening ran at a few pictures a second with the Original preset, and new areas took seconds to appear. The game now hands its textures to the chip in a quicker way there. Not yet tried on a Chromebook.\n- Changing the preset loads only the textures that need it. On a slow connection to the graphics chip it could take over ten seconds and end the game.\n- Shadows no longer go missing for a moment when the picture's shape changes.\n- On a Chromebook that draws with its graphics chip, the game no longer closes with \"The graphics card stopped responding\" while ChromeOS is still preparing the game's graphics, or after a change of the preset or the aspect ratio. The first start may take a few minutes. Not yet tried on a Chromebook.\n- On a Chromebook that draws with its graphics chip, the faster way of drawing the 3D scenes now works. It was always switched off there. Not yet tried on a Chromebook.\n- On a Chromebook, when the processor draws the game, its window has its title bar again, so you can drag it; the picture in that window can look a little softer than before. When the graphics chip draws the game, the window still has no title bar for now. Not yet tried on a Chromebook.\n- Switching the Graphics API to OpenGL or OpenGL ES no longer flashes the whole window in one colour.\n- On a Chromebook, choosing OpenGL while playing now tells you that the graphics chip is only used after you start the game again.\n- On Linux, switching the Graphics API several times no longer uses more and more memory on computers that draw with the processor.\n- On a Chromebook's shelf and in Linux menus, the game's icon is a light letter on a dark circle. It was barely visible on white. If you already added the game to the applications menu, the icon changes by itself the next time you start the game.\n- On computers using OpenGL or Direct3D 11, the game could get stuck at 30 pictures a second after a slow area until you opened the pause menu. It now speeds back up by itself.\n- Saving a state no longer freezes the game for a few seconds on slower computers.\n- You can leave the credits you watch from Extras: press Start (Escape on a keyboard, Back on a phone) and you are back on the Extras page. Credits watched to the end also return there.\n- On the North American disc and the August 2001 preview, finishing...",
+        "assets": [
+          {
+            "name": "ico-pc-v0.12.8-android.apk",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-android.apk",
+            "size": 22293057
+          },
+          {
+            "name": "ico-pc-v0.12.8-ios-unsigned.ipa",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-ios-unsigned.ipa",
+            "size": 11828653
+          },
+          {
+            "name": "ico-pc-v0.12.8-linux-aarch64.AppImage",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-linux-aarch64.AppImage",
+            "size": 32762376
+          },
+          {
+            "name": "ico-pc-v0.12.8-linux-aarch64.AppImage.sha256",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-linux-aarch64.AppImage.sha256",
+            "size": 104
+          },
+          {
+            "name": "ico-pc-v0.12.8-linux-arm64-portable.tar.gz",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-linux-arm64-portable.tar.gz",
+            "size": 35948643
+          },
+          {
+            "name": "ico-pc-v0.12.8-linux-arm64-portable.tar.gz.sha256",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-linux-arm64-portable.tar.gz.sha256",
+            "size": 109
+          },
+          {
+            "name": "ico-pc-v0.12.8-linux-arm64.tar.gz",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-linux-arm64.tar.gz",
+            "size": 35949279
+          },
+          {
+            "name": "ico-pc-v0.12.8-linux-arm64.tar.gz.sha256",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-linux-arm64.tar.gz.sha256",
+            "size": 100
+          },
+          {
+            "name": "ico-pc-v0.12.8-linux-portable.tar.gz",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-linux-portable.tar.gz",
+            "size": 39934216
+          },
+          {
+            "name": "ico-pc-v0.12.8-linux-x86_64.AppImage",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-linux-x86_64.AppImage",
+            "size": 36370936
+          },
+          {
+            "name": "ico-pc-v0.12.8-linux-x86_64.AppImage.sha256",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-linux-x86_64.AppImage.sha256",
+            "size": 103
+          },
+          {
+            "name": "ico-pc-v0.12.8-linux.tar.gz",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-linux.tar.gz",
+            "size": 39931536
+          },
+          {
+            "name": "ico-pc-v0.12.8-macos-arm64.dmg",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-macos-arm64.dmg",
+            "size": 13567002
+          },
+          {
+            "name": "ico-pc-v0.12.8-macos-arm64.zip",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-macos-arm64.zip",
+            "size": 12277674
+          },
+          {
+            "name": "ico-pc-v0.12.8-win-portable.zip",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-win-portable.zip",
+            "size": 46292634
+          },
+          {
+            "name": "ico-pc-v0.12.8-win.zip",
+            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.8/ico-pc-v0.12.8-win.zip",
+            "size": 46293776
+          }
+        ]
+      },
       {
         "tag": "v0.12.7",
         "name": "v0.12.7",
@@ -18522,95 +18616,6 @@
             "name": "ico-pc-v0.12.3-win.zip",
             "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.3/ico-pc-v0.12.3-win.zip",
             "size": 44766049
-          }
-        ]
-      },
-      {
-        "tag": "v0.12.2",
-        "name": "v0.12.2",
-        "date": "2026-12-08T15:24:22Z",
-        "page": "https://github.com/nathanialf/ico-pc/releases/tag/v0.12.2",
-        "notes": "## New\n\n- Options > Controls > Trigger stages: with a controller whose triggers are analog, a light pull of L2 or R2 counts as the button (the camera zooms as soon as you start to pull R2), and pulling a trigger all the way down becomes a second button you can give any action under Remap controls, where it shows as L2 (full) or R2 (full). Off by default; the row shows only while such a controller is connected.\n- Remap controls can now use a controller's extra buttons, such as a share, capture or microphone button or a GameCube controller's trigger clicks. They show as Extra 1 to Extra 6 and do nothing until you give them an action.\n- A PlayStation 4 or PlayStation 5 controller's light now follows the game: soft white while Yorda is with Ico, bright white while he holds her hand, dim amber while she is away from him, a slow red pulse while she is carried off, a red flash when Ico is hit, a white swell when you save on a couch, a flickering blue-white while the idols open a door, and a fade to dark at a game over. Options > Controls > Light bar turns it off; the row shows while such a controller is connected. On Linux this needs Steam's controller rules, and on Android a phone that lets games colour the controller's light.\n- On a PlayStation 5 controller, with Options > Controls > Trigger stages On, a trigger whose full pull has an action now pushes back from about a fifth of its pull and gives way just before the full pull. It is cleared when you quit, turn Trigger stages Off or take the action off the full pull. Not on phones or tablets; on Linux it needs Steam's controller rules. It has not yet been tried on a real controller.\n- RetroAchievements: in Options > Achievements you can sign in with your RetroAchievements account to earn its achievements for the European disc as you play (casual mode only), on Windows, Linux, Android, macOS and iOS. Once signed in, each achievement shows whether your account has it too, with RetroAchievements' own words and points. The fields type with your device's own keyboard (on a phone its keyboard opens, with its own paste); a computer with no keyboard gets an on-screen grid. Nothing is sent over the internet unless you sign in; the Options guide says what is sent. On Android the game now has internet access, which Android gives at install without asking; it is used only for RetroAchievements, and only once you sign in.\n- The achievements are now RetroAchievements' 32 for ICO. The game keeps track of them itself on every disc, with no account needed, and shows them in Options > Achievements with two marks on each row: earned in the game, and earned on your RetroAchievements account. An achievement earned both ways shows one pop-up, and the ones your account already has are marked earned in the game too. Earning one in the game alone never adds it to your account. An achievement is earned only by what you do while playing, never by loading a save or a save state that is past it. Three cannot be earned on the North American disc, the August 2001 preview or the June 2001 demo, and their line says so.\n- **All earlier achievement progress is wiped.** The game's own 30 achievements from earlier versions are gone, replaced by the new list, and every achievement you had earned is cleared the first time you start this version. Nothing brings them back. Achievements already earned on your RetroAchievements account are marked again once you sign in. Your play statistics are kept, and the endings you have seen still keep the credits open in Extras.\n- **Note on save states:** a save state made with an earlier version may continue from its last checkpoint instead of the exact moment it was saved. This stays possible until version 1.0. Save states made with this version resume exactly.\n\n## Fixed\n\n- An attempted fix for the game freezing for a few seconds as you enter some rooms when the game's folder is on a network drive.\n- After a renderer change under Options > Graphics that took longer than 10 second...",
-        "assets": [
-          {
-            "name": "ico-pc-v0.12.2-android.apk",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-android.apk",
-            "size": 17016186
-          },
-          {
-            "name": "ico-pc-v0.12.2-ios-unsigned.ipa",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-ios-unsigned.ipa",
-            "size": 11483617
-          },
-          {
-            "name": "ico-pc-v0.12.2-linux-aarch64.AppImage",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-linux-aarch64.AppImage",
-            "size": 28490248
-          },
-          {
-            "name": "ico-pc-v0.12.2-linux-aarch64.AppImage.sha256",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-linux-aarch64.AppImage.sha256",
-            "size": 104
-          },
-          {
-            "name": "ico-pc-v0.12.2-linux-arm64-portable.tar.gz",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-linux-arm64-portable.tar.gz",
-            "size": 31306472
-          },
-          {
-            "name": "ico-pc-v0.12.2-linux-arm64-portable.tar.gz.sha256",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-linux-arm64-portable.tar.gz.sha256",
-            "size": 109
-          },
-          {
-            "name": "ico-pc-v0.12.2-linux-arm64.tar.gz",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-linux-arm64.tar.gz",
-            "size": 31307353
-          },
-          {
-            "name": "ico-pc-v0.12.2-linux-arm64.tar.gz.sha256",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-linux-arm64.tar.gz.sha256",
-            "size": 100
-          },
-          {
-            "name": "ico-pc-v0.12.2-linux-portable.tar.gz",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-linux-portable.tar.gz",
-            "size": 35323524
-          },
-          {
-            "name": "ico-pc-v0.12.2-linux-x86_64.AppImage",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-linux-x86_64.AppImage",
-            "size": 32025080
-          },
-          {
-            "name": "ico-pc-v0.12.2-linux-x86_64.AppImage.sha256",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-linux-x86_64.AppImage.sha256",
-            "size": 103
-          },
-          {
-            "name": "ico-pc-v0.12.2-linux.tar.gz",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-linux.tar.gz",
-            "size": 35324919
-          },
-          {
-            "name": "ico-pc-v0.12.2-macos-arm64.dmg",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-macos-arm64.dmg",
-            "size": 13184255
-          },
-          {
-            "name": "ico-pc-v0.12.2-macos-arm64.zip",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-macos-arm64.zip",
-            "size": 11926841
-          },
-          {
-            "name": "ico-pc-v0.12.2-win-portable.zip",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-win-portable.zip",
-            "size": 41864377
-          },
-          {
-            "name": "ico-pc-v0.12.2-win.zip",
-            "url": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.2/ico-pc-v0.12.2-win.zip",
-            "size": 41865517
           }
         ]
       }
@@ -19900,6 +19905,202 @@
     ],
     "open-goal/jak-project": [
       {
+        "tag": "v0.4.2",
+        "name": "v0.4.2",
+        "date": "2026-12-26T04:09:44Z",
+        "page": "https://github.com/open-goal/jak-project/releases/tag/v0.4.2",
+        "notes": "## What's Changed\n* run fr3 extract by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4516\n\n\n**Full Changelog**: https://github.com/open-goal/jak-project/compare/v0.4.1...v0.4.2",
+        "assets": [
+          {
+            "name": "opengoal-linux-v0.4.2.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.2/opengoal-linux-v0.4.2.tar.gz",
+            "size": 47472544
+          },
+          {
+            "name": "opengoal-lsp-linux-v0.4.2.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.2/opengoal-lsp-linux-v0.4.2.bin",
+            "size": 13269584
+          },
+          {
+            "name": "opengoal-lsp-macos-arm-v0.4.2.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.2/opengoal-lsp-macos-arm-v0.4.2.bin",
+            "size": 10325264
+          },
+          {
+            "name": "opengoal-lsp-macos-intel-v0.4.2.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.2/opengoal-lsp-macos-intel-v0.4.2.bin",
+            "size": 11651640
+          },
+          {
+            "name": "opengoal-lsp-windows-v0.4.2.exe",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.2/opengoal-lsp-windows-v0.4.2.exe",
+            "size": 17384448
+          },
+          {
+            "name": "opengoal-macos-arm-v0.4.2.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.2/opengoal-macos-arm-v0.4.2.tar.gz",
+            "size": 44988915
+          },
+          {
+            "name": "opengoal-macos-intel-v0.4.2.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.2/opengoal-macos-intel-v0.4.2.tar.gz",
+            "size": 46267340
+          },
+          {
+            "name": "opengoal-windows-v0.4.2.zip",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.2/opengoal-windows-v0.4.2.zip",
+            "size": 46559598
+          }
+        ]
+      },
+      {
+        "tag": "v0.4.1",
+        "name": "v0.4.1",
+        "date": "2026-12-26T02:13:34Z",
+        "page": "https://github.com/open-goal/jak-project/releases/tag/v0.4.1",
+        "notes": "## What's Changed\n* Disable code decompilation for Jak X by @dallmeyer in https://github.com/open-goal/jak-project/pull/4515\n\n\n**Full Changelog**: https://github.com/open-goal/jak-project/compare/v0.3.10...v0.4.1",
+        "assets": [
+          {
+            "name": "opengoal-linux-v0.4.1.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.1/opengoal-linux-v0.4.1.tar.gz",
+            "size": 47476342
+          },
+          {
+            "name": "opengoal-lsp-linux-v0.4.1.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.1/opengoal-lsp-linux-v0.4.1.bin",
+            "size": 13269584
+          },
+          {
+            "name": "opengoal-lsp-macos-arm-v0.4.1.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.1/opengoal-lsp-macos-arm-v0.4.1.bin",
+            "size": 10325264
+          },
+          {
+            "name": "opengoal-lsp-macos-intel-v0.4.1.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.1/opengoal-lsp-macos-intel-v0.4.1.bin",
+            "size": 11651640
+          },
+          {
+            "name": "opengoal-lsp-windows-v0.4.1.exe",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.1/opengoal-lsp-windows-v0.4.1.exe",
+            "size": 17384448
+          },
+          {
+            "name": "opengoal-macos-arm-v0.4.1.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.1/opengoal-macos-arm-v0.4.1.tar.gz",
+            "size": 44983651
+          },
+          {
+            "name": "opengoal-macos-intel-v0.4.1.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.1/opengoal-macos-intel-v0.4.1.tar.gz",
+            "size": 46268557
+          },
+          {
+            "name": "opengoal-windows-v0.4.1.zip",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.1/opengoal-windows-v0.4.1.zip",
+            "size": 46560612
+          }
+        ]
+      },
+      {
+        "tag": "v0.4.0",
+        "name": "v0.4.0",
+        "date": "2026-12-26T00:27:53Z",
+        "page": "https://github.com/open-goal/jak-project/releases/tag/v0.4.0",
+        "notes": "## What's Changed\n* github: add AI policy, contributing gidelines, and a PR template that all xref each other by @xTVaser in https://github.com/open-goal/jak-project/pull/4447\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4453\n* [Jak X] Updating hacks.jsonc so that we avoid decompiling ASM functions by @Jakjm in https://github.com/open-goal/jak-project/pull/4452\n* type searcher: fix jak x by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4456\n* d/jx: Part 5 - another 100ish files by @xTVaser in https://github.com/open-goal/jak-project/pull/4450\n* decompx: many decompiler improvements, new tools, fix offline tests, and a bunch of files by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4462\n* d/jx `pad`, most of`keyboard`, bunch of vehicle/level enums by @dallmeyer in https://github.com/open-goal/jak-project/pull/4460\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4464\n* d/jx: Part 6 - 135 more files decompiled by @xTVaser in https://github.com/open-goal/jak-project/pull/4463\n* goalc: treat WSA_IO_PENDING as a socket timeout on windows by @AyxGit in https://github.com/open-goal/jak-project/pull/4465\n* d/jx: Part 7 - add fixes to most of the files i deferred in the last PR by @xTVaser in https://github.com/open-goal/jak-project/pull/4469\n* [decompiler] Fix Sound-Effects Extraction on Windows by @Jakjm in https://github.com/open-goal/jak-project/pull/4459\n* decompx: more decompiler improvements/fixes and files by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4470\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4471\n* Fix typo in AI policy by @ManDude in https://github.com/open-goal/jak-project/pull/4472\n* Preserve glow depth format when resizing the probe framebuffer to prevent occlusion errors by @soulofmischief in https://github.com/open-goal/jak-project/pull/4474\n* d/jx `light-trails`, `shadow-vu1`, `shadow-cpu`, `sprite`, `sprite-glow`, `fmv-player` by @dallmeyer in https://github.com/open-goal/jak-project/pull/4473\n* Remove `-nosound` by @ManDude in https://github.com/open-goal/jak-project/pull/4480\n* decompx: more files and fixes by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4488\n* game, decompx: finish jak x decomp, boot fixes, etc. by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4492\n* third-party: add ffmpeg libs for mac by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4493\n* [Jak X] Kernel work by @Jakjm in https://github.com/open-goal/jak-project/pull/4451\n* build(deps): bump hendrikmuhs/ccache-action from 1.2.24 to 1.2.26 by @dependabot[bot] in https://github.com/open-goal/jak-project/pull/4489\n* [jak2/jak3] Fix `menu-generic-confirm-option` behavior by @dallmeyer in https://github.com/open-goal/jak-project/pull/4484\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4481\n* [989snd] Fixing Sound Effect Playback and Extraction for Jak X by @Jakjm in https://github.com/open-goal/jak-project/pull/4461\n* deps: update SDL to 3.4.20 by @Jakjm in https://github.com/open-goal/jak-project/pull/4486\n* jakx: misc fixes, add pckernel and pc menus by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4502\n* Fix Hfrag tile bucket rendering. by @TROYNELSON12 in https://github.com/open-goal/jak-project/pull/4494\n* [jakx] Add iso hashes for extractor by @dallmeyer in https://github.com/open-goal/jak-project/pull/4501\n* jakx: fix subtitle editor by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4503\n* jakx: fix vag player pause by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4505\n* jakx: add level borrow heap multiplier by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4506\n* [jak2/3/x] Small enhancements for `popup-menu` by @dallmeyer in https://github.com/open-goal/jak-project/pull/4500...",
+        "assets": [
+          {
+            "name": "opengoal-linux-v0.4.0.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.0/opengoal-linux-v0.4.0.tar.gz",
+            "size": 47473113
+          },
+          {
+            "name": "opengoal-lsp-linux-v0.4.0.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.0/opengoal-lsp-linux-v0.4.0.bin",
+            "size": 13269584
+          },
+          {
+            "name": "opengoal-lsp-macos-arm-v0.4.0.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.0/opengoal-lsp-macos-arm-v0.4.0.bin",
+            "size": 10325264
+          },
+          {
+            "name": "opengoal-lsp-macos-intel-v0.4.0.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.0/opengoal-lsp-macos-intel-v0.4.0.bin",
+            "size": 11651640
+          },
+          {
+            "name": "opengoal-lsp-windows-v0.4.0.exe",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.0/opengoal-lsp-windows-v0.4.0.exe",
+            "size": 17384448
+          },
+          {
+            "name": "opengoal-macos-arm-v0.4.0.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.0/opengoal-macos-arm-v0.4.0.tar.gz",
+            "size": 44986147
+          },
+          {
+            "name": "opengoal-macos-intel-v0.4.0.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.0/opengoal-macos-intel-v0.4.0.tar.gz",
+            "size": 46268286
+          },
+          {
+            "name": "opengoal-windows-v0.4.0.zip",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.4.0/opengoal-windows-v0.4.0.zip",
+            "size": 46559718
+          }
+        ]
+      },
+      {
+        "tag": "v0.3.10",
+        "name": "v0.3.10",
+        "date": "2026-12-25T23:21:35Z",
+        "page": "https://github.com/open-goal/jak-project/releases/tag/v0.3.10",
+        "notes": "## What's Changed\n* github: add AI policy, contributing gidelines, and a PR template that all xref each other by @xTVaser in https://github.com/open-goal/jak-project/pull/4447\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4453\n* [Jak X] Updating hacks.jsonc so that we avoid decompiling ASM functions by @Jakjm in https://github.com/open-goal/jak-project/pull/4452\n* type searcher: fix jak x by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4456\n* d/jx: Part 5 - another 100ish files by @xTVaser in https://github.com/open-goal/jak-project/pull/4450\n* decompx: many decompiler improvements, new tools, fix offline tests, and a bunch of files by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4462\n* d/jx `pad`, most of`keyboard`, bunch of vehicle/level enums by @dallmeyer in https://github.com/open-goal/jak-project/pull/4460\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4464\n* d/jx: Part 6 - 135 more files decompiled by @xTVaser in https://github.com/open-goal/jak-project/pull/4463\n* goalc: treat WSA_IO_PENDING as a socket timeout on windows by @AyxGit in https://github.com/open-goal/jak-project/pull/4465\n* d/jx: Part 7 - add fixes to most of the files i deferred in the last PR by @xTVaser in https://github.com/open-goal/jak-project/pull/4469\n* [decompiler] Fix Sound-Effects Extraction on Windows by @Jakjm in https://github.com/open-goal/jak-project/pull/4459\n* decompx: more decompiler improvements/fixes and files by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4470\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4471\n* Fix typo in AI policy by @ManDude in https://github.com/open-goal/jak-project/pull/4472\n* Preserve glow depth format when resizing the probe framebuffer to prevent occlusion errors by @soulofmischief in https://github.com/open-goal/jak-project/pull/4474\n* d/jx `light-trails`, `shadow-vu1`, `shadow-cpu`, `sprite`, `sprite-glow`, `fmv-player` by @dallmeyer in https://github.com/open-goal/jak-project/pull/4473\n* Remove `-nosound` by @ManDude in https://github.com/open-goal/jak-project/pull/4480\n* decompx: more files and fixes by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4488\n* game, decompx: finish jak x decomp, boot fixes, etc. by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4492\n* third-party: add ffmpeg libs for mac by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4493\n* [Jak X] Kernel work by @Jakjm in https://github.com/open-goal/jak-project/pull/4451\n* build(deps): bump hendrikmuhs/ccache-action from 1.2.24 to 1.2.26 by @dependabot[bot] in https://github.com/open-goal/jak-project/pull/4489\n* [jak2/jak3] Fix `menu-generic-confirm-option` behavior by @dallmeyer in https://github.com/open-goal/jak-project/pull/4484\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4481\n* [989snd] Fixing Sound Effect Playback and Extraction for Jak X by @Jakjm in https://github.com/open-goal/jak-project/pull/4461\n* deps: update SDL to 3.4.20 by @Jakjm in https://github.com/open-goal/jak-project/pull/4486\n* jakx: misc fixes, add pckernel and pc menus by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4502\n* Fix Hfrag tile bucket rendering. by @TROYNELSON12 in https://github.com/open-goal/jak-project/pull/4494\n* [jakx] Add iso hashes for extractor by @dallmeyer in https://github.com/open-goal/jak-project/pull/4501\n* jakx: fix subtitle editor by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4503\n* jakx: fix vag player pause by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4505\n* jakx: add level borrow heap multiplier by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4506\n* [jak2/3/x] Small enhancements for `popup-menu` by @dallmeyer in https://github.com/open-goal/jak-project/pull/4500...",
+        "assets": [
+          {
+            "name": "opengoal-linux-v0.3.10.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.10/opengoal-linux-v0.3.10.tar.gz",
+            "size": 47473878
+          },
+          {
+            "name": "opengoal-lsp-linux-v0.3.10.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.10/opengoal-lsp-linux-v0.3.10.bin",
+            "size": 13269584
+          },
+          {
+            "name": "opengoal-lsp-macos-arm-v0.3.10.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.10/opengoal-lsp-macos-arm-v0.3.10.bin",
+            "size": 10325264
+          },
+          {
+            "name": "opengoal-lsp-macos-intel-v0.3.10.bin",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.10/opengoal-lsp-macos-intel-v0.3.10.bin",
+            "size": 11651640
+          },
+          {
+            "name": "opengoal-lsp-windows-v0.3.10.exe",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.10/opengoal-lsp-windows-v0.3.10.exe",
+            "size": 17384448
+          },
+          {
+            "name": "opengoal-macos-arm-v0.3.10.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.10/opengoal-macos-arm-v0.3.10.tar.gz",
+            "size": 44989195
+          },
+          {
+            "name": "opengoal-macos-intel-v0.3.10.tar.gz",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.10/opengoal-macos-intel-v0.3.10.tar.gz",
+            "size": 46267510
+          },
+          {
+            "name": "opengoal-windows-v0.3.10.zip",
+            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.10/opengoal-windows-v0.3.10.zip",
+            "size": 46559735
+          }
+        ]
+      },
+      {
         "tag": "v0.3.9",
         "name": "v0.3.9",
         "date": "2026-10-15T23:15:46Z",
@@ -19994,202 +20195,6 @@
             "name": "opengoal-windows-v0.3.8.zip",
             "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.8/opengoal-windows-v0.3.8.zip",
             "size": 42586764
-          }
-        ]
-      },
-      {
-        "tag": "v0.3.6",
-        "name": "v0.3.6",
-        "date": "2026-08-25T03:22:31Z",
-        "page": "https://github.com/open-goal/jak-project/releases/tag/v0.3.6",
-        "notes": "## What's Changed\n* goalc: fix compilation error in arm64 code by @iHR4K in https://github.com/open-goal/jak-project/pull/4337\n* [jak1] Patch autosave/progress lock in speedrun mode by @dallmeyer in https://github.com/open-goal/jak-project/pull/4340\n* Update `def-actor` to version 8 for jak3 by @dallmeyer in https://github.com/open-goal/jak-project/pull/4342\n* [jak1] Prevent debug crash in subtitle code by @dallmeyer in https://github.com/open-goal/jak-project/pull/4348\n* Jak 2 - Polish base game text translation + updating font db by @rafalekkB in https://github.com/open-goal/jak-project/pull/4332\n* New Crowdin updates - July 2026 by @xTVaser in https://github.com/open-goal/jak-project/pull/4349\n* fix(gfx): generate cloud mipmaps after unbinding the render FBO by @semeaj in https://github.com/open-goal/jak-project/pull/4344\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4351\n* jak2: Add Brazilian Portuguese base game text by @rafaa-freitas in https://github.com/open-goal/jak-project/pull/4350\n* game: ensure overwritten subtitle lines have the `merge` flag disabled by @xTVaser in https://github.com/open-goal/jak-project/pull/4352\n* fix(runtime): add missing break after JakX goal_main (jakx) by @semeaj in https://github.com/open-goal/jak-project/pull/4356\n* [jak3] fix missing Hfrag desert terrain on macOS by @trippjoe in https://github.com/open-goal/jak-project/pull/4353\n* [jak1] Reinstate NaN check in nav code by @dallmeyer in https://github.com/open-goal/jak-project/pull/4359\n* Jak 1: Add Galician base text translation as well as game_text.gp update by @SilversHotsuin in https://github.com/open-goal/jak-project/pull/4358\n* goalc: add debug server by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4365\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4368\n* fix: Windows toolchain compatibility (curl 8.21 re-vendor, endless reconfigure loop) by @semeaj in https://github.com/open-goal/jak-project/pull/4355\n* Jak1: Changed one line to fit the screen in 4X3 (Galician) by @SilversHotsuin in https://github.com/open-goal/jak-project/pull/4363\n* custom levels: fix potential use after free in custom region generation on windows by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4369\n* fix: typo in decompression error checking by @trippjoe in https://github.com/open-goal/jak-project/pull/4370\n* decompiler: misc gltf exporter fixes by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4371\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4374\n* cmake: look in `/usr/lib64` for libraries as well by @xTVaser in https://github.com/open-goal/jak-project/pull/4379\n* Fixed mirror world hud alignment. by @Jakjm in https://github.com/open-goal/jak-project/pull/4373\n* goalc: replicate tests for the majority of ARM64 non-simd cases by @xTVaser in https://github.com/open-goal/jak-project/pull/4377\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4382\n* goalc: arm64 vector float ops were not float ops by @Parker-Aphelion in https://github.com/open-goal/jak-project/pull/4384\n* goalc: arm64 SIMD encoders emitted the wrong instructions by @Parker-Aphelion in https://github.com/open-goal/jak-project/pull/4385\n* goalc: arm64 vector loads and stores with a register offset were wrong by @Parker-Aphelion in https://github.com/open-goal/jak-project/pull/4386\n* [Jak 3]: Fixing spelling of precursor in french. by @Jakjm in https://github.com/open-goal/jak-project/pull/4381\n* ci: install `brotli` explicitly on macOS runners by @xTVaser in https://github.com/open-goal/jak-project/pull/4392\n* ci: fix another macOS dependency (http2) by @xTVaser in https://github.com/open-goal/jak-project/pull/4393\n\n## New Contributors\n* @iHR4K made their first contribution in https://github.com/open-goal/jak-project/pull/...",
-        "assets": [
-          {
-            "name": "opengoal-linux-v0.3.6.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.6/opengoal-linux-v0.3.6.tar.gz",
-            "size": 43037303
-          },
-          {
-            "name": "opengoal-lsp-linux-v0.3.6.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.6/opengoal-lsp-linux-v0.3.6.bin",
-            "size": 12904968
-          },
-          {
-            "name": "opengoal-lsp-macos-arm-v0.3.6.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.6/opengoal-lsp-macos-arm-v0.3.6.bin",
-            "size": 11377272
-          },
-          {
-            "name": "opengoal-lsp-macos-intel-v0.3.6.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.6/opengoal-lsp-macos-intel-v0.3.6.bin",
-            "size": 11377272
-          },
-          {
-            "name": "opengoal-lsp-windows-v0.3.6.exe",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.6/opengoal-lsp-windows-v0.3.6.exe",
-            "size": 17000960
-          },
-          {
-            "name": "opengoal-macos-arm-v0.3.6.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.6/opengoal-macos-arm-v0.3.6.tar.gz",
-            "size": 42001033
-          },
-          {
-            "name": "opengoal-macos-intel-v0.3.6.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.6/opengoal-macos-intel-v0.3.6.tar.gz",
-            "size": 42000808
-          },
-          {
-            "name": "opengoal-windows-v0.3.6.zip",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.6/opengoal-windows-v0.3.6.zip",
-            "size": 42097216
-          }
-        ]
-      },
-      {
-        "tag": "v0.3.5",
-        "name": "v0.3.5",
-        "date": "2026-07-04T01:15:26Z",
-        "page": "https://github.com/open-goal/jak-project/releases/tag/v0.3.5",
-        "notes": "## What's Changed\n* build(deps): bump actions/checkout from 4 to 7 by @dependabot[bot] in https://github.com/open-goal/jak-project/pull/4329\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4327\n* cmake: disable `libpsl` when building libcurl by @xTVaser in https://github.com/open-goal/jak-project/pull/4335\n* goalc: Finish converting all load/store instructions to ARM64 by @xTVaser in https://github.com/open-goal/jak-project/pull/4334\n* game: fall back to english splash screen before accessing map by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4336\n\n\n**Full Changelog**: https://github.com/open-goal/jak-project/compare/v0.3.4...v0.3.5",
-        "assets": [
-          {
-            "name": "opengoal-linux-v0.3.5.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.5/opengoal-linux-v0.3.5.tar.gz",
-            "size": 41921626
-          },
-          {
-            "name": "opengoal-lsp-linux-v0.3.5.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.5/opengoal-lsp-linux-v0.3.5.bin",
-            "size": 12798472
-          },
-          {
-            "name": "opengoal-lsp-macos-arm-v0.3.5.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.5/opengoal-lsp-macos-arm-v0.3.5.bin",
-            "size": 11261440
-          },
-          {
-            "name": "opengoal-lsp-macos-intel-v0.3.5.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.5/opengoal-lsp-macos-intel-v0.3.5.bin",
-            "size": 11261440
-          },
-          {
-            "name": "opengoal-lsp-windows-v0.3.5.exe",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.5/opengoal-lsp-windows-v0.3.5.exe",
-            "size": 16883200
-          },
-          {
-            "name": "opengoal-macos-arm-v0.3.5.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.5/opengoal-macos-arm-v0.3.5.tar.gz",
-            "size": 39007729
-          },
-          {
-            "name": "opengoal-macos-intel-v0.3.5.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.5/opengoal-macos-intel-v0.3.5.tar.gz",
-            "size": 39007702
-          },
-          {
-            "name": "opengoal-windows-v0.3.5.zip",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.5/opengoal-windows-v0.3.5.zip",
-            "size": 41130236
-          }
-        ]
-      },
-      {
-        "tag": "v0.3.4",
-        "name": "v0.3.4",
-        "date": "2026-07-01T21:20:59Z",
-        "page": "https://github.com/open-goal/jak-project/releases/tag/v0.3.4",
-        "notes": "<!-- invalid:Splash screen crash when using some languages -->\r\n\r\n## What's Changed\r\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4262\r\n* Update Jak 1 Portuguese (pt-pt) translations by @luis-gmonkey in https://github.com/open-goal/jak-project/pull/4263\r\n* jak3: fix dark eco vent powerup anim by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4269\r\n* decomp: resolve first batch of trivial files by @xTVaser in https://github.com/open-goal/jak-project/pull/4266\r\n* game: fix missing event.type comparison in joystick axis motion handler (pressure sensitive axii) by @trippjoe in https://github.com/open-goal/jak-project/pull/4286\r\n* jak1: fix mole crash on foot by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4294\r\n* jak2: add missing inline declaration in `vector*!` by @trippjoe in https://github.com/open-goal/jak-project/pull/4287\r\n* jak1: clean up `control-info` names and other misc cleanup by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4295\r\n* build-actor: set `shader-cnt` to 0 for dummy `merc-fragment` by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4296\r\n* decompiler: `extract_anim` model name remap by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4297\r\n* jak3: make actor LOD setting affect lightning quality in elec gates by @ManDude in https://github.com/open-goal/jak-project/pull/4292\r\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4273\r\n* jak3: Dev commentary subtitles by @Aloqas in https://github.com/open-goal/jak-project/pull/4281\r\n* libco: Update to latest version from ares by @Ziemas in https://github.com/open-goal/jak-project/pull/4282\r\n* custom levels: support custom regions in jak2/3 by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4300\r\n* deps: update to SDL 3.4.10 by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4301\r\n* [jak2/3] Fix dark/light eco HUD not flashing after save file is X hours old by @dallmeyer in https://github.com/open-goal/jak-project/pull/4285\r\n* jak2/3: implement ocean envmap by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4303\r\n* loader: allow manual reload of fr3 data by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4304\r\n* jak3: fix zoom blur flashbang in retail by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4305\r\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4306\r\n* decompiler: reduce memory usage during texture pack installation by lazily loading texture replacements and serializing level building by @trippjoe in https://github.com/open-goal/jak-project/pull/4278\r\n* [jak3] proofreading & correcting FR subtitle lines by @YohanDFN in https://github.com/open-goal/jak-project/pull/4272\r\n* ci: init offline runner allowlist by @xTVaser in https://github.com/open-goal/jak-project/pull/4307\r\n* ci: move offline tests to a GHA self-hosted runner by @xTVaser in https://github.com/open-goal/jak-project/pull/4308\r\n* [jak3] Include orbs in crates for track skill debug option by @dallmeyer in https://github.com/open-goal/jak-project/pull/4275\r\n* [jak1] Show max of flying-lurker distances on HUD by @dallmeyer in https://github.com/open-goal/jak-project/pull/4309\r\n* custom levels: support camera entities and custom keyframe values by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4310\r\n* [jak3] track-skill: Better check for orbs collected from crate by @dallmeyer in https://github.com/open-goal/jak-project/pull/4312\r\n* d/jx: Another round of files by @xTVaser in https://github.com/open-goal/jak-project/pull/4311\r\n* CI: Periodic Controller Database Update by @OpenGOALBot in https://github.com/open-goal/jak-project/pull/4313\r\n* decompiler: export blerc data to glb by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4316\r\n* decompiler: detect `light-trail-tracker-spawn` macro by @Hat-Kid...",
-        "assets": [
-          {
-            "name": "opengoal-linux-v0.3.4.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.4/opengoal-linux-v0.3.4.tar.gz",
-            "size": 41896413
-          },
-          {
-            "name": "opengoal-lsp-linux-v0.3.4.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.4/opengoal-lsp-linux-v0.3.4.bin",
-            "size": 12720648
-          },
-          {
-            "name": "opengoal-lsp-macos-arm-v0.3.4.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.4/opengoal-lsp-macos-arm-v0.3.4.bin",
-            "size": 11183472
-          },
-          {
-            "name": "opengoal-lsp-macos-intel-v0.3.4.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.4/opengoal-lsp-macos-intel-v0.3.4.bin",
-            "size": 11183472
-          },
-          {
-            "name": "opengoal-lsp-windows-v0.3.4.exe",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.4/opengoal-lsp-windows-v0.3.4.exe",
-            "size": 16797184
-          },
-          {
-            "name": "opengoal-macos-arm-v0.3.4.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.4/opengoal-macos-arm-v0.3.4.tar.gz",
-            "size": 38977628
-          },
-          {
-            "name": "opengoal-macos-intel-v0.3.4.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.4/opengoal-macos-intel-v0.3.4.tar.gz",
-            "size": 38978173
-          },
-          {
-            "name": "opengoal-windows-v0.3.4.zip",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.4/opengoal-windows-v0.3.4.zip",
-            "size": 41098917
-          }
-        ]
-      },
-      {
-        "tag": "v0.3.3",
-        "name": "v0.3.3",
-        "date": "2026-05-04T19:59:15Z",
-        "page": "https://github.com/open-goal/jak-project/releases/tag/v0.3.3",
-        "notes": "## What's Changed\n* jak3: fix `region` regression by @Hat-Kid in https://github.com/open-goal/jak-project/pull/4264\n\n\n**Full Changelog**: https://github.com/open-goal/jak-project/compare/v0.3.2...v0.3.3",
-        "assets": [
-          {
-            "name": "opengoal-linux-v0.3.3.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.3/opengoal-linux-v0.3.3.tar.gz",
-            "size": 40367542
-          },
-          {
-            "name": "opengoal-lsp-linux-v0.3.3.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.3/opengoal-lsp-linux-v0.3.3.bin",
-            "size": 12499432
-          },
-          {
-            "name": "opengoal-lsp-macos-arm-v0.3.3.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.3/opengoal-lsp-macos-arm-v0.3.3.bin",
-            "size": 10974872
-          },
-          {
-            "name": "opengoal-lsp-macos-intel-v0.3.3.bin",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.3/opengoal-lsp-macos-intel-v0.3.3.bin",
-            "size": 10974872
-          },
-          {
-            "name": "opengoal-lsp-windows-v0.3.3.exe",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.3/opengoal-lsp-windows-v0.3.3.exe",
-            "size": 16510464
-          },
-          {
-            "name": "opengoal-macos-arm-v0.3.3.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.3/opengoal-macos-arm-v0.3.3.tar.gz",
-            "size": 37468611
-          },
-          {
-            "name": "opengoal-macos-intel-v0.3.3.tar.gz",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.3/opengoal-macos-intel-v0.3.3.tar.gz",
-            "size": 37468535
-          },
-          {
-            "name": "opengoal-windows-v0.3.3.zip",
-            "url": "https://github.com/open-goal/jak-project/releases/download/v0.3.3/opengoal-windows-v0.3.3.zip",
-            "size": 39616573
           }
         ]
       }
@@ -24996,11 +25001,6 @@
         "notes": "Older automatic builds. The newest build of each platform is on [Realtime builds](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime).\n\n- Windows: the last 30 builds, `SHPC_rt-<version>.zip`. The launcher's **Build Settings → Realtime updates** can roll back to any of them for you.\n- Linux, macOS, iOS, Android: the last 15 builds of each, named `<platform>_<date>-<commit>`.\n\nThese are untested builds. Back up `gamedata/save` before going back to an older one.",
         "assets": [
           {
-            "name": "SHPC-linux-x64_2026.12.15-65dbe035b.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.15-65dbe035b.tar.gz",
-            "size": 28847282
-          },
-          {
             "name": "SHPC-linux-x64_2026.12.15-adac360f7.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.15-adac360f7.tar.gz",
             "size": 28846742
@@ -25071,9 +25071,9 @@
             "size": 29347902
           },
           {
-            "name": "SHPC-macos-arm64_2026.12.15-65dbe035b.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.15-65dbe035b.zip",
-            "size": 15088606
+            "name": "SHPC-linux-x64_2026.12.26-d99ae56a1.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.26-d99ae56a1.tar.gz",
+            "size": 29347790
           },
           {
             "name": "SHPC-macos-arm64_2026.12.15-adac360f7.zip",
@@ -25146,9 +25146,9 @@
             "size": 15565197
           },
           {
-            "name": "SHPC_rt-2026.12.12.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.12.1.zip",
-            "size": 46255266
+            "name": "SHPC-macos-arm64_2026.12.26-d99ae56a1.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.26-d99ae56a1.zip",
+            "size": 15565246
           },
           {
             "name": "SHPC_rt-2026.12.12.2.zip",
@@ -25296,9 +25296,9 @@
             "size": 46806468
           },
           {
-            "name": "SilentHill-android_2026.12.15-32d3b5e53.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.15-32d3b5e53.apk",
-            "size": 15468283
+            "name": "SHPC_rt-2026.12.26.1.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.26.1.zip",
+            "size": 46797053
           },
           {
             "name": "SilentHill-android_2026.12.15-784d725d3.apk",
@@ -25371,9 +25371,9 @@
             "size": 15494203
           },
           {
-            "name": "SilentHill-ios-unsigned_2026.12.15-369341211.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.15-369341211.ipa",
-            "size": 9035343
+            "name": "SilentHill-android_2026.12.26-0cac9b8af.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.26-0cac9b8af.apk",
+            "size": 16027764
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.15-9735a89e1.ipa",
@@ -25444,6 +25444,11 @@
             "name": "SilentHill-ios-unsigned_2026.12.19-f96409f22.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-f96409f22.ipa",
             "size": 9016854
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2026.12.26-060e545d9.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.26-060e545d9.ipa",
+            "size": 9510297
           }
         ]
       }
@@ -25612,11 +25617,6 @@
         "notes": "Older automatic builds. The newest build of each platform is on [Realtime builds](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime).\n\n- Windows: the last 30 builds, `SHPC_rt-<version>.zip`. The launcher's **Build Settings → Realtime updates** can roll back to any of them for you.\n- Linux, macOS, iOS, Android: the last 15 builds of each, named `<platform>_<date>-<commit>`.\n\nThese are untested builds. Back up `gamedata/save` before going back to an older one.",
         "assets": [
           {
-            "name": "SHPC-linux-x64_2026.12.15-65dbe035b.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.15-65dbe035b.tar.gz",
-            "size": 28847282
-          },
-          {
             "name": "SHPC-linux-x64_2026.12.15-adac360f7.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.15-adac360f7.tar.gz",
             "size": 28846742
@@ -25687,9 +25687,9 @@
             "size": 29347902
           },
           {
-            "name": "SHPC-macos-arm64_2026.12.15-65dbe035b.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.15-65dbe035b.zip",
-            "size": 15088606
+            "name": "SHPC-linux-x64_2026.12.26-d99ae56a1.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.26-d99ae56a1.tar.gz",
+            "size": 29347790
           },
           {
             "name": "SHPC-macos-arm64_2026.12.15-adac360f7.zip",
@@ -25762,9 +25762,9 @@
             "size": 15565197
           },
           {
-            "name": "SHPC_rt-2026.12.12.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.12.1.zip",
-            "size": 46255266
+            "name": "SHPC-macos-arm64_2026.12.26-d99ae56a1.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.26-d99ae56a1.zip",
+            "size": 15565246
           },
           {
             "name": "SHPC_rt-2026.12.12.2.zip",
@@ -25912,9 +25912,9 @@
             "size": 46806468
           },
           {
-            "name": "SilentHill-android_2026.12.15-32d3b5e53.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.15-32d3b5e53.apk",
-            "size": 15468283
+            "name": "SHPC_rt-2026.12.26.1.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.26.1.zip",
+            "size": 46797053
           },
           {
             "name": "SilentHill-android_2026.12.15-784d725d3.apk",
@@ -25987,9 +25987,9 @@
             "size": 15494203
           },
           {
-            "name": "SilentHill-ios-unsigned_2026.12.15-369341211.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.15-369341211.ipa",
-            "size": 9035343
+            "name": "SilentHill-android_2026.12.26-0cac9b8af.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.26-0cac9b8af.apk",
+            "size": 16027764
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.15-9735a89e1.ipa",
@@ -26060,6 +26060,11 @@
             "name": "SilentHill-ios-unsigned_2026.12.19-f96409f22.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-f96409f22.ipa",
             "size": 9016854
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2026.12.26-060e545d9.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.26-060e545d9.ipa",
+            "size": 9510297
           }
         ]
       }
@@ -26518,6 +26523,104 @@
     ],
     "speedbreakerproject/speedbreaker": [
       {
+        "tag": "v0.2.9",
+        "name": "SpeedBreaker v0.2.9",
+        "date": "2026-12-26T03:54:03Z",
+        "page": "https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.9",
+        "notes": "## What's new\n\n- **Android (beta)** (GitHub issue #7, asked for by abhayap): SpeedBreaker for Android 10 or later, on 64-bit phones and tablets with Vulkan 1.2 graphics, as `SpeedBreaker-android-arm64.apk`. You install the game from your own disc image, picked in Android's file picker, and play with a controller. It aims for 60 fps; a phone that can't keep up runs it at a lower frame rate, at the game's normal speed. It's a beta, tested on one phone so far: a Pixel 7 Pro, at about 45 fps at first and about 30 once the phone is hot. Newer phones are expected to get closer to 60.\n- **Catch Up** (PR #122 by Bl4ckH4nd-87): Settings > Game > Catch Up sets how much the AI catches up. 100%, the default, is the game's own; 50% weakens it. It changes at once.\n- **Motion Blur Off** (GitHub issue #110, asked for by Billabong1985; from krittinen's PR #128): Settings > Graphics > Motion Blur has Original, the default, and Off. Off removes the game's screen-wide blur at speed and while boosting, and keeps the rest of the picture.\n- **Intel integrated graphics on Linux run lighter** (#121, reported by YALdysse): they now get the fewer render passes and lighter shadow work Windows already uses there. In a race on the laptop in #121, about 51 fps instead of 46.\n- Settings > Graphics: Internal Resolution is now the first row.\n- A one-time note says how to open the settings, until you've opened them yourself.\n\n## Fixed\n\n- **The sound on Windows with stereo speakers or headphones** (reported by RoberMC in GitHub issue #117): the game played about 10 dB quieter than it should, so it needed the Windows volume turned up well past other games'. The game mixes its sound in 5.1, and the stereo mixdown SpeedBreaker left to its audio library turned it down to about a third. SpeedBreaker now mixes it down itself, at the game's own level, the way macOS does, with a limiter that keeps the loudest moments from distorting. If you turned the Windows volume up for SpeedBreaker, you can turn it back down. On a Mac, iPhone, iPad, Steam Deck or other SteamOS device, and with 5.1 or 7.1 speakers (7.1 Speakers on or off), the sound is unchanged.\n- **Black pictures at the start of the first race after installing**: a Quick Race could begin with several seconds of black or incomplete pictures while its shaders were built (4 to 6 seconds on a Mac). The game now waits for them instead, once: under 2 seconds on that Mac, about 25 seconds on a slow Windows laptop.\n- **Zstandard 1.6.0, for texture mods** (from feelbadinc's PR #109): the decoder that unpacks texture mods' `.zst` files is updated from 1.5.7 to 1.6.0, which fixes CVE-2026-124851 (streaming decompression of a malformed file could expose uninitialized memory). Texture mods are its only use, so nothing else in the game changes.\n- A single picture could come out black, with only the dials on it, the first time in a session the game changed how it draws a race. It showed on a phone; on other systems it mostly fell into the race's opening fade. Windows had most of this fix already.\n- Windows: an install into a folder you choose now puts a SpeedBreaker shortcut to SpeedBreaker.exe in it, and the last installer page says where SpeedBreaker.exe is, with a button for a desktop shortcut (#141).\n- Mac: Cmd+, opens and closes the settings again. Since v0.2.0 one press did both at once, so nothing seemed to happen.\n- A game copy set up by hand (game/files, or Documents/game/files on iPhone and iPad) with files missing or cut short is no longer started, where it crashed: the game says the copy is incomplete and the log names the files.\n- SteamOS: the launcher deletes the libraries an update unpacked over the old folder left in `lib/`.\n- SteamOS: if the system is too old for the download, the launcher now says so (\"SpeedBreaker needs a newer SteamOS.\") instead of closing with no message.\n\n## How to update\n\n- Mac: drag the new SpeedBreaker into Applications and choose Replace, then allow it once more with Open Anyway (Syst...",
+        "assets": [
+          {
+            "name": "SpeedBreaker-0.2.9-ios.ipa",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-0.2.9-ios.ipa",
+            "size": 27826815
+          },
+          {
+            "name": "SpeedBreaker-0.2.9-ios.ipa.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-0.2.9-ios.ipa.sha256",
+            "size": 93
+          },
+          {
+            "name": "SpeedBreaker-0.2.9-third-party-source.tar.xz",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-0.2.9-third-party-source.tar.xz",
+            "size": 213560376
+          },
+          {
+            "name": "SpeedBreaker-0.2.9-third-party-source.tar.xz.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-0.2.9-third-party-source.tar.xz.sha256",
+            "size": 111
+          },
+          {
+            "name": "SpeedBreaker-android-arm64.apk",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-android-arm64.apk",
+            "size": 69930144
+          },
+          {
+            "name": "SpeedBreaker-android-arm64.apk.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-android-arm64.apk.sha256",
+            "size": 97
+          },
+          {
+            "name": "SpeedBreaker-macos.dmg",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-macos.dmg",
+            "size": 32616403
+          },
+          {
+            "name": "SpeedBreaker-macos.dmg.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-macos.dmg.sha256",
+            "size": 89
+          },
+          {
+            "name": "SpeedBreaker-steamos-arm64.tar.xz",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-steamos-arm64.tar.xz",
+            "size": 16903304
+          },
+          {
+            "name": "SpeedBreaker-steamos-arm64.tar.xz.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-steamos-arm64.tar.xz.sha256",
+            "size": 100
+          },
+          {
+            "name": "SpeedBreaker-steamos-x86_64.tar.xz",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-steamos-x86_64.tar.xz",
+            "size": 20069716
+          },
+          {
+            "name": "SpeedBreaker-steamos-x86_64.tar.xz.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9/SpeedBreaker-steamos-x86_64.tar.xz.sha256",
+            "size": 101
+          }
+        ]
+      },
+      {
+        "tag": "v0.2.9-windows-beta.12",
+        "name": "SpeedBreaker v0.2.9 for Windows (beta 12)",
+        "date": "2026-12-26T03:54:22Z",
+        "page": "https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.9-windows-beta.12",
+        "notes": "# SpeedBreaker v0.2.9 for Windows: beta 12\n\n**This is a beta.** It's the same v0.2.9 as the Mac and SteamOS downloads. Please try it and [tell us how it runs](#reporting-a-problem), especially if you have an AMD or NVIDIA graphics card.\n\n## Download\n\n`SpeedBreaker-0.2.9-windows-x64-beta.zip`, below, with its `.sha256` checksum file.\n\n## What's new since beta 11\n\nv0.2.9's changes (the game shows them once, under \"What's new\", the first time it starts):\n\n- **The sound on Windows with stereo speakers or headphones** (reported by RoberMC in GitHub issue #117): the game played about 10 dB quieter than it should, so it needed the Windows volume turned up well past other games'. The game mixes its sound in 5.1, and the stereo mixdown SpeedBreaker left to its audio library turned it down to about a third. SpeedBreaker now mixes it down itself, at the game's own level, the way macOS does, with a limiter that keeps the loudest moments from distorting. If you turned the Windows volume up for SpeedBreaker, you can turn it back down. On a Mac, iPhone, iPad, Steam Deck or other SteamOS device, and with 5.1 or 7.1 speakers (7.1 Speakers on or off), the sound is unchanged.\n- Windows: an install into a folder you choose now puts a SpeedBreaker shortcut to SpeedBreaker.exe in it, and the last installer page says where SpeedBreaker.exe is, with a button for a desktop shortcut (#141).\n- **Black pictures at the start of the first race after installing**: a Quick Race could begin with several seconds of black or incomplete pictures while its shaders were built (4 to 6 seconds on a Mac). The game now waits for them instead, once: under 2 seconds on that Mac, about 25 seconds on a slow Windows laptop.\n- **Catch Up** (PR #122 by Bl4ckH4nd-87): Settings > Game > Catch Up sets how much the AI catches up. 100%, the default, is the game's own; 50% weakens it. It changes at once.\n- **Motion Blur Off** (GitHub issue #110, asked for by Billabong1985; from krittinen's PR #128): Settings > Graphics > Motion Blur has Original, the default, and Off. Off removes the game's screen-wide blur at speed and while boosting, and keeps the rest of the picture.\n- Settings > Graphics: Internal Resolution is now the first row.\n- A one-time note says how to open the settings, until you've opened them yourself.\n- A game copy set up by hand (game/files, or Documents/game/files on iPhone and iPad) with files missing or cut short is no longer started, where it crashed: the game says the copy is incomplete and the log names the files.\n- **Zstandard 1.6.0, for texture mods** (from feelbadinc's PR #109): the decoder that unpacks texture mods' `.zst` files is updated from 1.5.7 to 1.6.0, which fixes CVE-2026-124851 (streaming decompression of a malformed file could expose uninitialized memory). Texture mods are its only use, so nothing else in the game changes.\n\n**On our test laptop** (Intel UHD Graphics 620, Core i5-10210U): a Quick Race runs at about 27.2 fps at 1280x720, as in beta 11 (27.3 in the same session). The first race after installing took about 25 seconds longer to load, once, with a note that says why; after that no wait was longer than a tenth of a second. Internal Resolution 2x is too heavy for it (7 to 8 fps in beta 11).\n\n**NVIDIA and AMD cards aren't measured here.** That's what we'd like your help with, especially how Shadow Edges (Smooth) and Internal Resolution 2x and above run on yours.\n\n**If your game closes after a GPU reset**, please run it once with `NFSMW_GPU_MARKERS=1` (see below) until it happens again, and attach the bug report: its crash report then says which part of the picture the GPU had finished and which it was drawing. The markers are off by default because on Intel graphics they cost about 0.5 to 1.5 ms of GPU time a frame.\n\n## If something looks or runs worse\n\nOpen a Command Prompt in the game's folder, set one of these, then run `SpeedBreaker.exe` from the same window:\n\n```\nset NFSMW_SHADOW_COPY=0          (the shadows drawn the way beta 1...",
+        "assets": [
+          {
+            "name": "SpeedBreaker-0.2.9-windows-third-party-source.tar.xz",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9-windows-beta.12/SpeedBreaker-0.2.9-windows-third-party-source.tar.xz",
+            "size": 11434944
+          },
+          {
+            "name": "SpeedBreaker-0.2.9-windows-third-party-source.tar.xz.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9-windows-beta.12/SpeedBreaker-0.2.9-windows-third-party-source.tar.xz.sha256",
+            "size": 119
+          },
+          {
+            "name": "SpeedBreaker-0.2.9-windows-x64-beta.zip",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9-windows-beta.12/SpeedBreaker-0.2.9-windows-x64-beta.zip",
+            "size": 24851855
+          },
+          {
+            "name": "SpeedBreaker-0.2.9-windows-x64-beta.zip.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9-windows-beta.12/SpeedBreaker-0.2.9-windows-x64-beta.zip.sha256",
+            "size": 106
+          }
+        ]
+      },
+      {
         "tag": "v0.2.8",
         "name": "SpeedBreaker v0.2.8",
         "date": "2026-12-04T20:50:23Z",
@@ -26689,94 +26792,6 @@
           {
             "name": "SpeedBreaker-0.2.7-windows-x64-beta.zip.sha256",
             "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7-windows-beta.10/SpeedBreaker-0.2.7-windows-x64-beta.zip.sha256",
-            "size": 106
-          }
-        ]
-      },
-      {
-        "tag": "v0.2.6",
-        "name": "SpeedBreaker v0.2.6",
-        "date": "2026-11-18T19:11:10Z",
-        "page": "https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.6",
-        "notes": "## What's new\n\n- **Bringing in a save** (#83, #105): a save from an Xbox 360 or from another install now comes into\n  the game. Quit SpeedBreaker, put the save in the save folder, and start the game again. It takes\n  an Xbox 360 save package, the save file taken out of one, a save's folder copied without the small\n  file that goes beside it, and the 454107D9 folder the Xenia emulator keeps its saves in. A save\n  comes in only if it passes the game's own checks, the ones it runs on its own saves. What you put\n  in moves to an `imported` folder inside the save folder, a save that's already there under the\n  same name is never replaced, and `import-log.txt` there says what came in and what didn't. The\n  save folder is `~/Library/Application Support/SpeedBreaker/save` on a Mac,\n  `%LOCALAPPDATA%\\SpeedBreaker\\save` on Windows, and `~/.local/share/speedbreaker/save` on Linux and\n  the Steam Deck. On iPhone and iPad, put it in the Files app under On My iPhone (or On My iPad) >\n  SpeedBreaker instead, where the game's files go; the `imported` folder and `import-log.txt` are\n  there too, and the log also says why a file there wasn't taken.\n- **Sharper shadows for less work on a Mac** (#90): where Shadow Resolution's Auto picked 2x\n  (Internal Resolution at 2x or more), a Mac now gets a wider 3600x1600 shadow map instead of\n  3200x3200. It gives back nearly all the detail across the picture that v0.2.2's fix for shadows\n  missing at the sides (#81) took away, and on an M1 Pro MacBook Pro it takes 1.5 to 1.7 ms less GPU\n  time a frame in a race than 2x, and about 190 MB less memory. The row shows \"Auto (3600x1600)\".\n  Other graphics cards keep 2x, and Steam Deck and Steam Frame keep 1x.\n- **A gentler Frame Rate Auto on iPhone, iPad and Mac** (#71): Auto no longer drops to 30 just\n  because the system reports the device as hot (\"serious\") while the game still holds 60. It keeps\n  60 for as long as the game holds it, and drops to 30 when it can't, or at once at \"critical\", the\n  last step before the system starts shutting things down. At 30 it tries 60 again after a few\n  minutes, even while the device is still warm, instead of waiting for it to cool all the way down,\n  which can take half an hour on a phone; a try that doesn't hold waits longer before the next.\n  Frame Rate's default is still 60.\n\n## Fixed\n\n- **The rear-view mirror and the reflections on the car** (#89): their picture had stair-stepped\n  edges at every setting, because SpeedBreaker drew the car's surroundings with one sample a pixel\n  where the game asks for four. Now they get four (drawn at twice the size each way and averaged),\n  so the mirror's edges and lamp posts are smooth, close to the Xbox 360's. It costs about 0.4 ms of\n  GPU time a frame in a race on a Steam Deck, and nothing measurable on an M1 Pro Mac; on Intel UHD\n  Graphics 620 about 2 ms (1.6 fps).\n- Shadow Resolution above 1x: the game checked the whole shadow map for changes at every draw that\n  uses it, and now checks again only after new data is written. On a Steam Deck, measured with the\n  3600x1600 map, that takes about 1 ms a frame off the render thread, and the busiest city stretch\n  we test runs at about 57 fps instead of 52. 1.5x and 2x went through the same check, so if you\n  chose one of them yourself, it runs lighter too.\n- iPhone, iPad, Mac, Steam Deck and Steam Machine: the game spends less of the CPU waiting, with the\n  same picture and frame rate (#71). Threads that wait for the GPU, for new work or for their next\n  turn now check less often and go to sleep sooner, and one late wake-up no longer makes a thread\n  spin for a whole second. In a race on an iPhone 18 Pro Max that's 6 to 16 % less CPU and 9 to 21 %\n  less CPU energy (13 to 42 % less in the menus), and on an M1 Pro Mac 4 to 12 % less CPU power, at\n  the same 60 fps. On a Steam Deck only the wait for new work and the late wake-up fix are on,\n  because the other two cost frames in the busiest scenes there: about 8 % less CPU in a...",
-        "assets": [
-          {
-            "name": "SpeedBreaker-0.2.6-ios.ipa",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.6/SpeedBreaker-0.2.6-ios.ipa",
-            "size": 27557909
-          },
-          {
-            "name": "SpeedBreaker-0.2.6-ios.ipa.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.6/SpeedBreaker-0.2.6-ios.ipa.sha256",
-            "size": 93
-          },
-          {
-            "name": "SpeedBreaker-0.2.6-third-party-source.tar.xz",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.6/SpeedBreaker-0.2.6-third-party-source.tar.xz",
-            "size": 213558060
-          },
-          {
-            "name": "SpeedBreaker-0.2.6-third-party-source.tar.xz.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.6/SpeedBreaker-0.2.6-third-party-source.tar.xz.sha256",
-            "size": 111
-          },
-          {
-            "name": "SpeedBreaker-macos.dmg",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.6/SpeedBreaker-macos.dmg",
-            "size": 32204679
-          },
-          {
-            "name": "SpeedBreaker-macos.dmg.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.6/SpeedBreaker-macos.dmg.sha256",
-            "size": 89
-          },
-          {
-            "name": "SpeedBreaker-steamos-arm64.tar.xz",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.6/SpeedBreaker-steamos-arm64.tar.xz",
-            "size": 16786032
-          },
-          {
-            "name": "SpeedBreaker-steamos-arm64.tar.xz.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.6/SpeedBreaker-steamos-arm64.tar.xz.sha256",
-            "size": 100
-          },
-          {
-            "name": "SpeedBreaker-steamos-x86_64.tar.xz",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.6/SpeedBreaker-steamos-x86_64.tar.xz",
-            "size": 19837800
-          },
-          {
-            "name": "SpeedBreaker-steamos-x86_64.tar.xz.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.6/SpeedBreaker-steamos-x86_64.tar.xz.sha256",
-            "size": 101
-          }
-        ]
-      },
-      {
-        "tag": "v0.2.6-windows-beta.9",
-        "name": "SpeedBreaker v0.2.6 for Windows (beta 9)",
-        "date": "2026-11-18T19:11:51Z",
-        "page": "https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.6-windows-beta.9",
-        "notes": "# SpeedBreaker v0.2.6 for Windows: beta 9\n\n**This is a beta.** It's the same v0.2.6 as the Mac and SteamOS downloads. Please try it and\n[tell us how it runs](#reporting-a-problem), especially if you have an AMD or NVIDIA graphics card.\n\n## Download\n\n`SpeedBreaker-0.2.6-windows-x64-beta.zip`, below, with its `.sha256` checksum file.\n\n## What's new since beta 8\n\nv0.2.6's changes (the game shows them once, under \"What's new\", the first time it starts):\n\n- **When the graphics driver stops answering and Windows resets the GPU** (reported with Intel\n  graphics: #57, #99 and #101), the game now closes within a few seconds and writes a crash report.\n  Before, it could also freeze for good, with no report. The resets themselves aren't fixed yet; the\n  report now says more about where they happen, and the log lists the GPU resets Windows recorded in\n  the last 14 days. This is what the GPU test build (v0.2.5-test-gpu-markers) brought; it's in\n  the beta now.\n- **Bringing in a save** (#83, #105): a save from an Xbox 360 or from another install now comes into\n  the game. Quit SpeedBreaker, put the save in `%LOCALAPPDATA%\\SpeedBreaker\\save` (`save-pal-es` with\n  the Spanish PAL disc), and start the game again. It takes an Xbox 360 save package, the save file\n  taken out of one, a save's folder copied without the small file that goes beside it, and the\n  454107D9 folder the Xenia emulator keeps its saves in. A save comes in only if it passes the game's\n  own checks. What you put in moves to an `imported` folder inside the save folder, a save that's\n  already there under the same name is never replaced, and `import-log.txt` there says what came in\n  and what didn't.\n- **The rear-view mirror and the reflections on the car** (#89): their picture had stair-stepped edges\n  at every setting, because SpeedBreaker drew the car's surroundings with one sample a pixel where the\n  game asks for four. Now they get four (drawn at twice the size each way and averaged), so the\n  mirror's edges and lamp posts are smooth, close to the Xbox 360's.\n- Shadow Resolution above 1x: the game checked the whole shadow map for changes at every draw that\n  uses it, and now checks again only after new data is written. 1.5x and 2x went through the same\n  check, so if you chose one of them yourself, it runs lighter too.\n- Sharper UI: where its last pass has nothing to do (the picture isn't enlarged, or is enlarged by a\n  whole number), the game no longer prepares that pass every frame.\n- At 16:9 and on ultrawide screens, the menus' graffiti tags now start at the top edge of the screen\n  (#87).\n\n**On our test laptop** (Intel UHD Graphics 620, Core i5-10210U): the main menu runs at about 35 to 36 fps, as in beta 8,\nand a Quick Race at about 28 fps at 1024x576, against about 30 in beta 8. That is the smoother mirror: it costs about\n1.6 fps there, about 2 ms of GPU time a race frame. With `NFSMW_CUBE_AA=off` beta 9 runs as beta 8 did, with beta 8's\nmirror. `NFSMW_GPU_MARKERS=1` costs about 0.5 to 0.7 ms more in a race. Internal Resolution 2x is still far too heavy for\nthis GPU (7 to 8 fps).\n\n**NVIDIA and AMD cards aren't measured here.** That's what we'd like your help with, especially how\nShadow Edges (Smooth) and Internal Resolution 2x and above run on yours.\n\n**If your game closes after a GPU reset**, please run it once with `NFSMW_GPU_MARKERS=1` (see below)\nuntil it happens again, and attach the bug report: its crash report then says which part of the picture\nthe GPU had finished and which it was drawing. The markers are off by default because on Intel graphics\nthey cost about 0.5 to 1.5 ms of GPU time a frame.\n\n## If something looks or runs worse\n\nOpen a Command Prompt in the game's folder, set one of these, then run `SpeedBreaker.exe` from the same\nwindow:\n\n```\nset NFSMW_CUBE_AA=off            (the mirror's surroundings drawn as in beta 8)\nset NFSMW_UI_MASK_LAZY=0         (Sharper UI's last pass prepared every frame, as in beta 8)\nset NFSMW_GPU_MARKERS=1          (no...",
-        "assets": [
-          {
-            "name": "SpeedBreaker-0.2.6-windows-third-party-source.tar.xz",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.6-windows-beta.9/SpeedBreaker-0.2.6-windows-third-party-source.tar.xz",
-            "size": 11434916
-          },
-          {
-            "name": "SpeedBreaker-0.2.6-windows-third-party-source.tar.xz.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.6-windows-beta.9/SpeedBreaker-0.2.6-windows-third-party-source.tar.xz.sha256",
-            "size": 119
-          },
-          {
-            "name": "SpeedBreaker-0.2.6-windows-x64-beta.zip",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.6-windows-beta.9/SpeedBreaker-0.2.6-windows-x64-beta.zip",
-            "size": 24501001
-          },
-          {
-            "name": "SpeedBreaker-0.2.6-windows-x64-beta.zip.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.6-windows-beta.9/SpeedBreaker-0.2.6-windows-x64-beta.zip.sha256",
             "size": 106
           }
         ]
@@ -29852,6 +29867,70 @@
     ],
     "tmcleroy/cps2recomp": [
       {
+        "tag": "v2.8.0",
+        "name": "v2.8.0",
+        "date": "2026-12-26T05:51:17Z",
+        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.8.0",
+        "notes": "**Twenty-four more arcade games from Capcom's boards, Ultra Final Fighter, 3D views of every game, and a menu in your own colours.**\nBoth Dungeons & Dragons games, Battle Circuit, The King of Dragons, Knights of the Round, Eco Fighters, Strider, Mercs, both\narcade Mega Man games, U.N. Squadron, Carrier Air Wing, Varth, Forgotten Worlds, Three Wonders, Magic Sword, Willow and\nmore join the collection, all early: tell us what you find. Mercs and Knights of the Round can be played by four. Any game\ncan be looked at, and played, in 3D; the in-game menu has themes; your own shaders have one folder for every game;\nCPS+ 2.0 soundtracks play; and Android takes your own music. **Online, both players need this version.**\n\nUnofficial native ports of Capcom's CPS-2 (and CPS-1) arcade games, in one download with one launcher. **No game\nis included: you need your own ROM sets** ([which ones](https://github.com/tmcleroy/cps2recomp#what-you-need)).\nEach download includes `cps2recomp.dat` for this version, for a ROM manager (**clrmamepro**, **ROMVault**) to check\nand rebuild your sets; see [MAME's guide to ROM sets](https://docs.mamedev.org/usingmame/aboutromsets.html) for how\nsplit, merged and non-merged sets work and why files may be missing.\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 10.15 Catalina or later, Apple silicon or Intel | **CPS2Recomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **CPS2Recomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **CPS2Recomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64: ARM handhelds, single-board computers) | **CPS2Recomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM phones and tablets | **CPS2Recomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **CPS-2 Recomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"CPS-2 Recomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `CPS2Recomp` folder, open **cps2recomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**. If Windows Security takes a game\n   away as `Program:Win32/Wacapew.A!ml` (its guess about new programs, not something it found in it), restore it\n   from **Protection history**; the programs are built in public from this repository.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf CPS2Recomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `CPS2Recomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/CPS2Recomp/cps2recomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Android\n1. Download the APK on your phone or tablet and open it to install it (allow installs from your browser or file\n   manager when asked).\n2. Copy your ROM sets to the phone (USB, or any file manager). In the app, on the **Games** page, press **Add ROM\n   sets…** and choose them....",
+        "assets": [
+          {
+            "name": "CPS2Recomp-android.apk",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/CPS2Recomp-android.apk",
+            "size": 534766731
+          },
+          {
+            "name": "CPS2Recomp-linux-arm64.tar.gz",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/CPS2Recomp-linux-arm64.tar.gz",
+            "size": 699884326
+          },
+          {
+            "name": "CPS2Recomp-linux-x86_64.tar.gz",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/CPS2Recomp-linux-x86_64.tar.gz",
+            "size": 703879416
+          },
+          {
+            "name": "CPS2Recomp-macOS.zip",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/CPS2Recomp-macOS.zip",
+            "size": 1191151183
+          },
+          {
+            "name": "CPS2Recomp-windows-x64.zip",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/CPS2Recomp-windows-x64.zip",
+            "size": 570236710
+          },
+          {
+            "name": "csl-patcher.html",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/csl-patcher.html",
+            "size": 153926
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/SHA256SUMS.txt",
+            "size": 462
+          },
+          {
+            "name": "update-linux-arm64.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/update-linux-arm64.txt",
+            "size": 23286
+          },
+          {
+            "name": "update-linux-x86_64.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/update-linux-x86_64.txt",
+            "size": 23288
+          },
+          {
+            "name": "update-macos.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/update-macos.txt",
+            "size": 27107
+          },
+          {
+            "name": "update-windows-x64.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.8.0/update-windows-x64.txt",
+            "size": 24052
+          }
+        ]
+      },
+      {
         "tag": "test-2026-12-22-windows-2",
         "name": "Test build 2 2026-12-22 (Windows): Super Turbo, Cammy's stage",
         "date": "2026-12-22T19:21:55Z",
@@ -29968,70 +30047,6 @@
             "name": "CPS2Recomp-macOS.zip",
             "url": "https://github.com/tmcleroy/cps2recomp/releases/download/test-2026-12-14-macos/CPS2Recomp-macOS.zip",
             "size": 795059127
-          }
-        ]
-      },
-      {
-        "tag": "v2.6.0",
-        "name": "v2.6.0",
-        "date": "2026-12-13T00:04:07Z",
-        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.6.0",
-        "notes": "**Armored Warriors, Final Fight Anniversary Edition and Super Puzzle Fighter II X', four players in Alien vs. Predator\nand Cadillacs and Dinosaurs, and high scores that are kept.** Two new games join the collection, with KScl's X' as a mod\nof Super Puzzle Fighter II Turbo. Every game but Ring of Destruction keeps its ranking from one play to the next, and the\nmenu's Free play is the board's own. Online, two players who invite each other at the same moment now connect, a first-to\nset is kept as one replay with its score, and the waiting room shows everyone's ping. **Online, both players need this\nversion.**\n\nUnofficial native ports of Capcom's CPS-2 (and CPS-1) arcade games, in one download with one launcher. **No game\nis included: you need your own ROM sets** ([which ones](https://github.com/tmcleroy/cps2recomp#what-you-need)).\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 13 or later, Apple silicon or Intel | **CPS2Recomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **CPS2Recomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **CPS2Recomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64: ARM handhelds, single-board computers) | **CPS2Recomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM phones and tablets | **CPS2Recomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **CPS-2 Recomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"CPS-2 Recomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `CPS2Recomp` folder, open **cps2recomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**. If Windows Security takes a game\n   away as `Program:Win32/Wacapew.A!ml` (its guess about new programs, not something it found in it), restore it\n   from **Protection history**; the programs are built in public from this repository.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf CPS2Recomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `CPS2Recomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/CPS2Recomp/cps2recomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Android\n1. Download the APK on your phone or tablet and open it to install it (allow installs from your browser or file\n   manager when asked).\n2. Copy your ROM sets to the phone (USB, or any file manager). In the app, on the **Games** page, press **Add ROM\n   sets…** and choose them. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux file. In the file manager (Dolphin), right-click it, choose **Extract → Extract archive\n   here**, and move the `CPS2Recomp` folder where it can stay (for example a new `Applications` folder in your\n   home folder).\n3. Put your ROM sets in one folder on the device (from a U...",
-        "assets": [
-          {
-            "name": "CPS2Recomp-android.apk",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.6.0/CPS2Recomp-android.apk",
-            "size": 349766313
-          },
-          {
-            "name": "CPS2Recomp-linux-arm64.tar.gz",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.6.0/CPS2Recomp-linux-arm64.tar.gz",
-            "size": 465570283
-          },
-          {
-            "name": "CPS2Recomp-linux-x86_64.tar.gz",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.6.0/CPS2Recomp-linux-x86_64.tar.gz",
-            "size": 465662793
-          },
-          {
-            "name": "CPS2Recomp-macOS.zip",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.6.0/CPS2Recomp-macOS.zip",
-            "size": 792287505
-          },
-          {
-            "name": "CPS2Recomp-windows-x64.zip",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.6.0/CPS2Recomp-windows-x64.zip",
-            "size": 359833464
-          },
-          {
-            "name": "csl-patcher.html",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.6.0/csl-patcher.html",
-            "size": 153926
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.6.0/SHA256SUMS.txt",
-            "size": 462
-          },
-          {
-            "name": "update-linux-arm64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.6.0/update-linux-arm64.txt",
-            "size": 17998
-          },
-          {
-            "name": "update-linux-x86_64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.6.0/update-linux-x86_64.txt",
-            "size": 18000
-          },
-          {
-            "name": "update-macos.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.6.0/update-macos.txt",
-            "size": 20981
-          },
-          {
-            "name": "update-windows-x64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.6.0/update-windows-x64.txt",
-            "size": 18652
           }
         ]
       }
@@ -33898,10 +33913,10 @@
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
         "tag": "devel-build",
-        "name": "Development build (devel @ a80d0c9, 2026-12-25)",
-        "date": "2026-12-25T18:08:51Z",
+        "name": "Development build (devel @ 5da72d9, 2026-12-26)",
+        "date": "2026-12-26T04:37:09Z",
         "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ a80d0c9: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(a80d0c9) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Names for save state slots** (#1097, thanks wazerxo). **Rename** in **Settings › Saves** gives slot 1-5 a name of\n  up to 32 characters. The name stays with the slot when you save over it, and is not copied by Save states sync.\n- **Android touch controls: stick clicks, pinned buttons and Show HUD** (#1129). There is now an **R3** button (first\n  person); hold the controller button to edit the layout, where you can also add **L3** and a **HUD** button that brings\n  the faded HUD back for 5 seconds, remove any of the three, and set a button to **Always visible** so it stays in\n  Flexible while the others follow the context. Saved layouts load as before.\n- **RecompLauncher support** (#1126). Releases include `recomplauncher.json`, so RecompLauncher can set the game up from\n  your own copy (asking for the disc keys a `.wux` or `.wud` needs), start it, choose full screen or a window, and back\n  up your save. The game also takes `--fullscreen` and `--windowed` for one start (docs/recomplauncher.md). Not tried in\n  RecompLauncher yet.\n- **Skip cutscenes.** With **Mods › Built-in › Skip cutscenes** on, hold **+** during a cutscene to skip the rest of it.\n  Every step of the scene still runs, undrawn and silent, so items, flags and Link's place end up as if it had been\n  watched; a long scene takes a few seconds, with the scene racing by on the Vulkan renderer. Questions and parts you\n  play stop the skip, and a scene that cannot be skipped says so. Off by default (docs/cutscene-skip.md).\n- **Save states can sync with your save folder** (#1124, thanks keton). With a folder chosen under **Settings › Saves ›\n  Save folder**, the new **Save states sync** keeps your save states in it too, under `states/`, so a cloud app carries\n  them to your other computers: **Manual save slots only** (slots 1-5), or **Manual and autosaved states** (als...",
+        "notes": "**Development build of devel @ 5da72d9: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(5da72d9) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **New Settings layout.** Settings now sort every option by what you want to do: Quick setup, Game, Controls,\n  Picture, Performance, Sound, System, Mods and Help, with folding sections, a search over all options and their help\n  texts, a dot on options changed from their default, **Reset section** on each section and a Show advanced switch per\n  page. The menu has a new look: page tabs on L and R, one row per option with its help line and its control on the right,\n  and the community mods as cards with their descriptions. **Quick setup** has four presets, **Performance**, **Balanced**, **Quality** and **Original**, plus **Custom**, which\n  lights up when your settings match none of them and brings your own settings back after you try a preset. Every\n  option keeps its saved value. The old tabs stay for one more release: turn off\n  **System › Menu › New Settings layout** (or start with `WWHD_SETTINGS2=0`).\n- **Names for save state slots** (#1097, thanks wazerxo). **Rename** in **Settings › Saves** gives slot 1-5 a name of\n  up to 32 characters. The name stays with the slot when you save over it, and is not copied by Save states sync.\n- **Android touch controls: stick clicks, pinned buttons and Show HUD** (#1129). There is now an **R3** button (first\n  person); hold the controller button to edit the layout, where you can also add **L3** and a **HUD** button that brings\n  the faded HUD back for 5 seconds, remove any of the three, and set a button to **Always visible** so it stays in\n  Flexible while the others follow the context. Saved layouts load as before.\n- **RecompLauncher support** (#1126). Releases include `recomplauncher.json`, so RecompLauncher can set the game up from\n  your own copy (asking for the disc keys a `.wux` or `.wud` needs), start it, choose full screen or a window, and back\n  up your save. The game also take...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -33909,49 +33924,49 @@
             "size": 1070
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-android-arm64.apk",
-            "size": 179413256
+            "name": "WindWakerHD-v0.6.2-devel.5da72d99-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.5da72d99-android-arm64.apk",
+            "size": 179848480
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-android-x86_64.apk",
-            "size": 182842605
+            "name": "WindWakerHD-v0.6.2-devel.5da72d99-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.5da72d99-android-x86_64.apk",
+            "size": 183285601
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-linux-aarch64.AppImage",
-            "size": 382401032
+            "name": "WindWakerHD-v0.6.2-devel.5da72d99-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.5da72d99-linux-aarch64.AppImage",
+            "size": 383511048
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-linux-aarch64.zip",
-            "size": 450404186
+            "name": "WindWakerHD-v0.6.2-devel.5da72d99-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.5da72d99-linux-aarch64.zip",
+            "size": 451727459
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-linux-x86_64.AppImage",
-            "size": 377383416
+            "name": "WindWakerHD-v0.6.2-devel.5da72d99-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.5da72d99-linux-x86_64.AppImage",
+            "size": 378513912
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-linux-x86_64.zip",
-            "size": 440014315
+            "name": "WindWakerHD-v0.6.2-devel.5da72d99-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.5da72d99-linux-x86_64.zip",
+            "size": 441342184
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-macos-arm64.zip",
-            "size": 40975403
+            "name": "WindWakerHD-v0.6.2-devel.5da72d99-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.5da72d99-macos-arm64.zip",
+            "size": 41336436
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-windows-arm64.zip",
-            "size": 66309611
+            "name": "WindWakerHD-v0.6.2-devel.5da72d99-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.5da72d99-windows-arm64.zip",
+            "size": 66545080
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.a80d0c91-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.a80d0c91-windows-x86_64.zip",
-            "size": 90950017
+            "name": "WindWakerHD-v0.6.2-devel.5da72d99-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.5da72d99-windows-x86_64.zip",
+            "size": 91303276
           }
         ]
       },
@@ -34273,6 +34288,35 @@
     ],
     "zolaware/reblue": [
       {
+        "tag": "nightly-v1.7.0-d09fe6207-sf6685933",
+        "name": "reblue v1.7.0.188 dev nightly",
+        "date": "2026-12-26T01:48:18Z",
+        "page": "https://github.com/zolaware/reblue/releases/tag/nightly-v1.7.0-d09fe6207-sf6685933",
+        "notes": "Built against [rexglue-sdk `nightly-20261225-f6685933`](https://github.com/rexglue/rexglue-sdk/releases/tag/nightly-20261225-f6685933).\n\nChanges since previous dev nightly (`fe77f522`):\n\n- chore: bump v1.7.0 (09fe620)\n- build: install CMake 3.31 in the Linux CI (8fd0544)\n- refactor: give each engine object in the interpolation code one layout (3ddbd06)\n- fix: draw the last tick of the turn order window's closing slide (337ebf7)\n- fix: keep the motion blur in a paused cutscene (6de0516)\n- refactor: remove the ntsc_filter setting (263de48)\n- fix: keep the first tick of a cutscene fade-in opaque (d898d55)\n- perf: look up the color of a model once per frame (fd73337)\n- fix: sample model colors only while the render thread waits (3a99ecd)\n- fix: blend model fades that take three ticks (7640e3d)\n- fix: interpolate the Moon Laser's fades to black between ticks (8c5bb7e)\n- fix: hook the motion blur and the minimap widget without a detour (54f22fa)\n- docs: correct two comments on the stomp scene camera and the minimap (af0c5de)\n- feat: turn the NTSC filter's jitter on by default (b2b4bf8)\n- fix: interpolate the minimap between ticks (894f611)\n- fix: fade the star over empty search points at the same speed at any frame rate (8b6d003)\n- fix: sway the camera at the original speed when Shu is defeated in the stomp scene (e3899af)\n- fix: interpolate the full-screen battle fades between ticks (3927411)\n- fix: interpolate scrolling model textures between ticks (86c771a)\n- fix: scroll conveyor belts evenly when their texture loops (c86c0d9)\n- fix: show repeated damage flashes at once (75ba35d)\n- fix: keep the close-up window's picture at the game's own sizes (8c29e03)\n- fix: step the ActEv03 party cards at the original speed at any frame rate (ec75b8a)\n- fix: interpolate the button-mashing meters of the action events between ticks (9662ce3)\n- fix: interpolate the minigame and action event windows between ticks (38c5d32)\n- fix: project the Moon Laser's target marker with the interpolated camera (f0452a3)\n- fix: interpolate the Moon Laser's charge bar and points text between ticks (5616fe9)\n- fix: interpolate the mech shooter's lock-on markers between ticks (ad5ad63)\n- fix: interpolate the mech shooter's crosshair between ticks (992020a)\n- fix: interpolate the mech shooter's gauges between ticks (a90f540)\n- fix: interpolate the credits between ticks (d709f2d)\n- fix: fade the cutscene screen smoothly between ticks (c1dd9f3)\n- fix: keep the camera motion blur steady at any frame rate (abf0b6f)\n- fix: blink the player fully on and off after a battle above 30 fps (709dee1)\n- fix: interpolate the area map's panning between ticks (f0abc93)\n- fix: interpolate the infrared beams between ticks (74e34ab)\n- fix: interpolate the search beam of the patrol robots between ticks (144e644)\n- fix: stop the stage light flickering at the start of a cutscene above 30 fps (e6b9fab)\n- fix: interpolate the ailment icons' blink and bob between ticks (655838c)\n- fix: interpolate the party cards between ticks (adf1eed)\n- fix: stop the party flickering in the dark rooms of dungeon 05 above 30 fps (1186a86)\n- fix: blend model fades and color changes between ticks (49f4ab5)\n- fix: interpolate the battle's slanted close-up window between ticks (48d9015)\n- fix: interpolate the battle camera's dissolve between ticks (abdc362)\n- fix: interpolate the skill roulette between ticks (b328bde)\n- fix: interpolate the speaking character's window between ticks (1978ec6)\n- fix: run the NTSC filter jitter at the original speed at any frame rate (bf56773)\n- docs: correct where the NTSC filter is used and what its setting does (34acc7a)\n- fix: ripple the heat haze at the same speed at any frame rate (5e2f862)\n- fix: interpolate the area name plate between ticks (3038713)\n- fix: interpolate the command list window between ticks (c98cc31)\n- fix: move the battle charge line at the same speed at any frame rate (b9ca504)\n- fix: interpolate the battle turn order panels between ticks (bc4f876)\n-...",
+        "assets": [
+          {
+            "name": "reblue-1.7.0-dev-09fe6207-f6685933-aarch64.AppImage",
+            "url": "https://github.com/zolaware/reblue/releases/download/nightly-v1.7.0-d09fe6207-sf6685933/reblue-1.7.0-dev-09fe6207-f6685933-aarch64.AppImage",
+            "size": 72993184
+          },
+          {
+            "name": "reblue-1.7.0-dev-09fe6207-f6685933-win-amd64-symbols.zip",
+            "url": "https://github.com/zolaware/reblue/releases/download/nightly-v1.7.0-d09fe6207-sf6685933/reblue-1.7.0-dev-09fe6207-f6685933-win-amd64-symbols.zip",
+            "size": 43748686
+          },
+          {
+            "name": "reblue-1.7.0-dev-09fe6207-f6685933-win-amd64.zip",
+            "url": "https://github.com/zolaware/reblue/releases/download/nightly-v1.7.0-d09fe6207-sf6685933/reblue-1.7.0-dev-09fe6207-f6685933-win-amd64.zip",
+            "size": 53993235
+          },
+          {
+            "name": "reblue-1.7.0-dev-09fe6207-f6685933-x86_64.AppImage",
+            "url": "https://github.com/zolaware/reblue/releases/download/nightly-v1.7.0-d09fe6207-sf6685933/reblue-1.7.0-dev-09fe6207-f6685933-x86_64.AppImage",
+            "size": 73333136
+          }
+        ]
+      },
+      {
         "tag": "nightly-v1.6.1-dfe77f522-s98d64e9e",
         "name": "reblue v1.6.1.186 dev nightly",
         "date": "2026-12-23T00:13:47Z",
@@ -34424,35 +34468,6 @@
             "name": "reblue-1.5.0-x86_64.AppImage",
             "url": "https://github.com/zolaware/reblue/releases/download/v1.5.0/reblue-1.5.0-x86_64.AppImage",
             "size": 70252944
-          }
-        ]
-      },
-      {
-        "tag": "nightly-v1.5.0-dd69e586f-s1f288172",
-        "name": "reblue v1.5.0.181 dev nightly",
-        "date": "2026-12-12T13:32:03Z",
-        "page": "https://github.com/zolaware/reblue/releases/tag/nightly-v1.5.0-dd69e586f-s1f288172",
-        "notes": "Built against [rexglue-sdk `nightly-20261212-1f288172`](https://github.com/rexglue/rexglue-sdk/releases/tag/nightly-20261212-1f288172).\n\nChanges since previous dev nightly (`d6dd89f4`):\n\n- ci: extract the SDK with 7-Zip where unzip is missing (d69e586)\n- feat: add the new German translations (01783a8)\n- build: split reblue_common into one library per module (9994567)\n- refactor: layer the modules so none includes a higher one (2dd8ece)\n- refactor: sort the remaining engine files into folders (7f38b1c)\n- refactor: give update, install paths and memory one owner each (fc448e5)\n- refactor: fill the menus through engine item variables (a0b8dc2)\n- feat(render): add live AO resolution and quality controls (d6d9bb1)\n- fix: keep dev and experimental settings out of the config file (a90dd71)\n- refactor: run host screens on HostMainTask (8ab7318)\n- feat(render): add a live GTAO option alongside SSAO (9820220)\n- refactor: attach and release engine state with the title (e11888f)\n- fix: apply the cache path from the config file (6a3d461)\n- refactor: hold per-title engine state in HostState (da6f0f6)\n- fix: clear SaveStore when the title unloads (001575e)\n- refactor: tidy the audio, core and vfs modules (3478cd2)\n- refactor: sort the engine into folders and split large files (c72b80e)\n- refactor: read engine memory through structs (87d6dd8)\n- refactor: trim the engine header includes (b29bdd3)\n- perf: cut per-draw bone, constant and texture work (9993c3d)\n- ci: configure and build once per platform (cfa1700)\n- build: tidy the CMake setup (59967b4)\n- refactor: tidy comments and names and use SDK helpers (b64f208)\n- feat: add the remaining French translations (e529fde)\n- refactor: read the disc digest and module through the SDK (91aec28)\n- feat: add the remaining Spanish translations (8f4c6bf)\n- feat: aim with the mouse in Mechat (cea85f8)\n- feat: restart the game in place after a settings, language pack, DLC or mod change (9295928)\n- feat: let translations word a settings row's options its own way (86ab811)\n- feat: add experimental lua support (1b41d08)\n- feat: add experimental ambient occlusion (7f83508)\n- feat: add command list event markers when using devmode (2f8df5f)\n- feat: add experimental subsurface scattering (e518cda)\n- feat: scale the subsurface scattering prepass with the output resolution (ee1bff1)\n- refactor: name the 2_10_10_10 float EDRAM format and the scatter texture site (8a3ac67)\n- feat: add a stage_warp devmode command (ed6d5d8)\n- fix: mount DL_Param.ipk at its own priority and extend the download alias for db patch rows (ad6adf3)\n- fix: give the first mod in the list priority (8a77b30)\n- refactor: rename ScriptManTask::MapId to Chapter (d9b9dca)\n- refactor: name the second word of an equipped skill pair rank (21e73f0)\n- fix: read battle wins and escapes from the offsets the records screen uses (ec95e19)\n- fix: read the item and skill tables the right way round in GameTables (dfd88f8)\n- chore: rename item, skill, enemy and sound bank functions to their engine names in functions.toml (7cdd1f6)\n- chore: move per-event log lines from INFO to DEBUG (3ea11e2)\n- chore: remove log lines that fire per frame, draw or buffer (501bc61)\n- fix: report the loading screen only while it is visible (ddb8730)\n- fix: remove the sound bank Async_Read lines from the debug output (1d1e5cb)\n- fix: accept punctuation in Mindows text entry (5fa5000)\n- feat: add a Debug Keyboard action that sends the keyboard to the engine debug systems (00d6107)\n- refactor: use rex::ExitCode for the setup commands and exit 64 on a bad command line (fc888ef)",
-        "assets": [
-          {
-            "name": "reblue-1.5.0-dev-d69e586f-1f288172-aarch64.AppImage",
-            "url": "https://github.com/zolaware/reblue/releases/download/nightly-v1.5.0-dd69e586f-s1f288172/reblue-1.5.0-dev-d69e586f-1f288172-aarch64.AppImage",
-            "size": 59304352
-          },
-          {
-            "name": "reblue-1.5.0-dev-d69e586f-1f288172-win-amd64-symbols.zip",
-            "url": "https://github.com/zolaware/reblue/releases/download/nightly-v1.5.0-dd69e586f-s1f288172/reblue-1.5.0-dev-d69e586f-1f288172-win-amd64-symbols.zip",
-            "size": 37863788
-          },
-          {
-            "name": "reblue-1.5.0-dev-d69e586f-1f288172-win-amd64.zip",
-            "url": "https://github.com/zolaware/reblue/releases/download/nightly-v1.5.0-dd69e586f-s1f288172/reblue-1.5.0-dev-d69e586f-1f288172-win-amd64.zip",
-            "size": 44100160
-          },
-          {
-            "name": "reblue-1.5.0-dev-d69e586f-1f288172-x86_64.AppImage",
-            "url": "https://github.com/zolaware/reblue/releases/download/nightly-v1.5.0-dd69e586f-s1f288172/reblue-1.5.0-dev-d69e586f-1f288172-x86_64.AppImage",
-            "size": 61548944
           }
         ]
       }
