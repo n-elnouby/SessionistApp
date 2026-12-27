@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:43:00Z",
+  "updatedAt": "2026-12-27T13:14:25Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -812,6 +812,55 @@
     ],
     "artemnikonov/hpengine": [
       {
+        "tag": "v1.5.3",
+        "name": "HPEngine 1.5.3",
+        "date": "2026-12-27T11:52:36Z",
+        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.5.3",
+        "notes": "- **Philosopher's Stone:** Peeves no longer gets stuck in a wall during the first fight with him (#39).\n- **Philosopher's Stone and Chamber of Secrets, gamepad:** a drop-down on the Options page stays open when A is\n  released, and the cursor no longer jumps to another button such as Back (#40).\n- **Philosopher's Stone and Chamber of Secrets:** memory is cleaned up in small steps between frames, which shortens\n  the longest pauses behind the rare one- or two-frame stutter at 120 Hz (#21). Memory no longer grows with every level\n  change.\n- **Chamber of Secrets:** no more black walls and floors when a save could not be loaded at the start. By Jeroen Evens\n  (#38).\n- **macOS:** the launcher now asks for macOS 14 or newer, which is what the .NET runtime inside it needs (#35).\n- **Launcher (Windows, Linux):** the \"setup stopped unexpectedly\" message is shown in the launcher's language.\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
+        "assets": [
+          {
+            "name": "HPEngine-Launcher-macOS.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.3/HPEngine-Launcher-macOS.zip",
+            "size": 128297064
+          },
+          {
+            "name": "HPEngine-Launcher-macOS.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.3/HPEngine-Launcher-macOS.zip.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.3/HPEngine-linux-x64.tar.gz",
+            "size": 114015005
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.3/HPEngine-linux-x64.tar.gz.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-osx-arm64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.3/HPEngine-osx-arm64.tar.gz",
+            "size": 53523270
+          },
+          {
+            "name": "HPEngine-osx-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.3/HPEngine-osx-x64.tar.gz",
+            "size": 58102166
+          },
+          {
+            "name": "HPEngine-win-x64.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.3/HPEngine-win-x64.zip",
+            "size": 117046166
+          },
+          {
+            "name": "HPEngine-win-x64.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.3/HPEngine-win-x64.zip.sig",
+            "size": 88
+          }
+        ]
+      },
+      {
         "tag": "v1.5.2",
         "name": "HPEngine 1.5.2",
         "date": "2026-12-26T14:00:20Z",
@@ -1052,55 +1101,6 @@
           {
             "name": "HPEngine-win-x64.zip.sig",
             "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.4/HPEngine-win-x64.zip.sig",
-            "size": 88
-          }
-        ]
-      },
-      {
-        "tag": "v1.4.2",
-        "name": "HPEngine 1.4.2",
-        "date": "2026-12-21T11:48:25Z",
-        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.4.2",
-        "notes": "# HPEngine 1.4.2\n\n**Fewer stalls in Prisoner of Azkaban, and more detail in the log for bug reports.**\n\n- Prisoner of Azkaban: work against the short stalls reported on the Steam Deck and on macOS (issue #21). A sound heard for the first time is decoded while frames keep being shown, sound package headers are read once, and the launchers give the game a smaller garbage collector budget, so its pauses are shorter. The game's log is written on a background thread.\n- The log now says what a slow frame spent its time on, in all three games, and lists any texture the graphics driver refused to create, with the driver's own error. This is to track down the missing hair in Prisoner of Azkaban on Windows (issue #23).\n- Chamber of Secrets tab of the launcher: the New Game and Load Game pages are in the launcher's language too.\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
-        "assets": [
-          {
-            "name": "HPEngine-Launcher-macOS.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.2/HPEngine-Launcher-macOS.zip",
-            "size": 119762639
-          },
-          {
-            "name": "HPEngine-Launcher-macOS.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.2/HPEngine-Launcher-macOS.zip.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.2/HPEngine-linux-x64.tar.gz",
-            "size": 109574735
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.2/HPEngine-linux-x64.tar.gz.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-osx-arm64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.2/HPEngine-osx-arm64.tar.gz",
-            "size": 49633828
-          },
-          {
-            "name": "HPEngine-osx-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.2/HPEngine-osx-x64.tar.gz",
-            "size": 53712853
-          },
-          {
-            "name": "HPEngine-win-x64.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.2/HPEngine-win-x64.zip",
-            "size": 112741053
-          },
-          {
-            "name": "HPEngine-win-x64.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.2/HPEngine-win-x64.zip.sig",
             "size": 88
           }
         ]
@@ -10238,79 +10238,79 @@
       {
         "tag": "nightly",
         "name": "ReSettlered IV nightly",
-        "date": "2026-12-26T15:55:08Z",
+        "date": "2026-12-27T12:07:41Z",
         "page": "https://github.com/fthomys/ReSettlered4/releases/tag/nightly",
-        "notes": "The newest build of main, nightly-20261226-f95c51d, made by the CI for every push.\nIt may break things that worked; the releases are the tested versions.\n\n<!-- resettlered-build sha=f95c51d time=1798300065 version=nightly-20261226-f95c51d -->",
+        "notes": "The newest build of main, nightly-20261227-95f7cab, made by the CI for every push.\nIt may break things that worked; the releases are the tested versions.\n\n<!-- resettlered-build sha=95f7cab time=1798372867 version=nightly-20261227-95f7cab -->",
         "assets": [
           {
-            "name": "ReSettlered4-nightly-20261226-f95c51d-android-arm64.apk",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-android-arm64.apk",
-            "size": 71445800
+            "name": "ReSettlered4-nightly-20261227-95f7cab-android-arm64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261227-95f7cab-android-arm64.apk",
+            "size": 71447240
           },
           {
-            "name": "ReSettlered4-nightly-20261226-f95c51d-android-x86_64.apk",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-android-x86_64.apk",
-            "size": 73517082
+            "name": "ReSettlered4-nightly-20261227-95f7cab-android-x86_64.apk",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261227-95f7cab-android-x86_64.apk",
+            "size": 73518626
           },
           {
-            "name": "ReSettlered4-nightly-20261226-f95c51d-linux-aarch64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-linux-aarch64.AppImage",
-            "size": 19397128
+            "name": "ReSettlered4-nightly-20261227-95f7cab-linux-aarch64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261227-95f7cab-linux-aarch64.AppImage",
+            "size": 19401224
           },
           {
-            "name": "ReSettlered4-nightly-20261226-f95c51d-linux-aarch64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-linux-aarch64.tar.gz",
-            "size": 20193376
+            "name": "ReSettlered4-nightly-20261227-95f7cab-linux-aarch64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261227-95f7cab-linux-aarch64.tar.gz",
+            "size": 20202468
           },
           {
-            "name": "ReSettlered4-nightly-20261226-f95c51d-linux-x86_64.AppImage",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-linux-x86_64.AppImage",
+            "name": "ReSettlered4-nightly-20261227-95f7cab-linux-x86_64.AppImage",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261227-95f7cab-linux-x86_64.AppImage",
             "size": 21924344
           },
           {
-            "name": "ReSettlered4-nightly-20261226-f95c51d-linux-x86_64.tar.gz",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-linux-x86_64.tar.gz",
-            "size": 22644028
+            "name": "ReSettlered4-nightly-20261227-95f7cab-linux-x86_64.tar.gz",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261227-95f7cab-linux-x86_64.tar.gz",
+            "size": 22647366
           },
           {
-            "name": "ReSettlered4-nightly-20261226-f95c51d-macos-arm64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-macos-arm64.dmg",
-            "size": 102447670
+            "name": "ReSettlered4-nightly-20261227-95f7cab-macos-arm64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261227-95f7cab-macos-arm64.dmg",
+            "size": 102450024
           },
           {
-            "name": "ReSettlered4-nightly-20261226-f95c51d-macos-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-macos-arm64.zip",
-            "size": 92169663
+            "name": "ReSettlered4-nightly-20261227-95f7cab-macos-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261227-95f7cab-macos-arm64.zip",
+            "size": 92171980
           },
           {
-            "name": "ReSettlered4-nightly-20261226-f95c51d-macos-x86_64.dmg",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-macos-x86_64.dmg",
-            "size": 79677603
+            "name": "ReSettlered4-nightly-20261227-95f7cab-macos-x86_64.dmg",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261227-95f7cab-macos-x86_64.dmg",
+            "size": 79717111
           },
           {
-            "name": "ReSettlered4-nightly-20261226-f95c51d-macos-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-macos-x86_64.zip",
-            "size": 70627533
+            "name": "ReSettlered4-nightly-20261227-95f7cab-macos-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261227-95f7cab-macos-x86_64.zip",
+            "size": 70629795
           },
           {
-            "name": "ReSettlered4-nightly-20261226-f95c51d-windows-arm64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-windows-arm64-setup.exe",
-            "size": 50546722
+            "name": "ReSettlered4-nightly-20261227-95f7cab-windows-arm64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261227-95f7cab-windows-arm64-setup.exe",
+            "size": 50560631
           },
           {
-            "name": "ReSettlered4-nightly-20261226-f95c51d-windows-arm64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-windows-arm64.zip",
-            "size": 76313544
+            "name": "ReSettlered4-nightly-20261227-95f7cab-windows-arm64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261227-95f7cab-windows-arm64.zip",
+            "size": 76316661
           },
           {
-            "name": "ReSettlered4-nightly-20261226-f95c51d-windows-x86_64-setup.exe",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-windows-x86_64-setup.exe",
-            "size": 22715094
+            "name": "ReSettlered4-nightly-20261227-95f7cab-windows-x86_64-setup.exe",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261227-95f7cab-windows-x86_64-setup.exe",
+            "size": 22720458
           },
           {
-            "name": "ReSettlered4-nightly-20261226-f95c51d-windows-x86_64.zip",
-            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261226-f95c51d-windows-x86_64.zip",
-            "size": 30488918
+            "name": "ReSettlered4-nightly-20261227-95f7cab-windows-x86_64.zip",
+            "url": "https://github.com/fthomys/ReSettlered4/releases/download/nightly/ReSettlered4-nightly-20261227-95f7cab-windows-x86_64.zip",
+            "size": 30493540
           }
         ]
       },
@@ -11822,6 +11822,154 @@
     ],
     "ignusloki/pt-pc": [
       {
+        "tag": "v1.1.6",
+        "name": "P.T. PC Port 1.1.6 — Concept Movie loading and memory fixes",
+        "date": "2026-12-27T09:32:52Z",
+        "page": "https://github.com/ignusloki/pt-pc/releases/tag/v1.1.6",
+        "notes": "# P.T. PC Port 1.1.6\n\nThis release brings [LoreanXavier’s 1.1.6 update](https://github.com/LoreanXavier/pt-pc/releases/tag/v1.1.6) to Windows, both Mac architectures, iPhone and iPad, and Android.\n\n- **Concept Movie loading** starts work in parallel and shows a spinning icon while the loop loads.\n- **Video memory** determines the texture size for the loop. The game uses fewer material slots and releases the loop’s models and textures when you leave. Mobile builds keep their 1024 px ceiling and can use smaller textures when memory is tight.\n- **Classroom door** accepts a wider viewing angle after about eight seconds. Walk away and you’ll hear the ball again. After about twelve seconds, looking toward the kneeling figure is enough to continue.\n\nKeep your game archives, saves and settings when updating. Each player supplies their own game files. See the [Concept Movie asset credits and license exceptions](https://github.com/ignusloki/pt-pc/blob/v1.1.6/NOTICE).\n\n## Downloads\n\n- **Windows x64** — Extract the portable ZIP and run `pt.exe`.\n- **[Mac](https://github.com/ignusloki/pt-pc/blob/v1.1.6/docs/macos.md)** — Choose `arm64` for Apple silicon or `x64` for Intel. Use the Setup ZIP for installation or the portable ZIP or DMG for the app. Mac builds are ad hoc signed.\n- **[iPhone and iPad](https://github.com/ignusloki/pt-pc/blob/v1.1.6/docs/mobile.md)** — The unsigned IPA requires sideloading and device signing.\n- **[Android](https://github.com/ignusloki/pt-pc/blob/v1.1.6/docs/android-installation.md)** — Install the signed arm64 APK over the existing beta to keep your data. Leave the existing app installed.\n\nOn-device gameplay testing for this mobile release is pending.\n\n[Built on Hallway Engine by LoreanXavier](https://github.com/LoreanXavier/pt-pc).",
+        "assets": [
+          {
+            "name": "LibOrbisPkg-Android-source.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.6/LibOrbisPkg-Android-source.zip",
+            "size": 222042
+          },
+          {
+            "name": "P.T.PC.Port-iOS-1.1.6.ipa",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.6/P.T.PC.Port-iOS-1.1.6.ipa",
+            "size": 635482391
+          },
+          {
+            "name": "P.T.PC.Port-macOS-arm64.dmg",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.6/P.T.PC.Port-macOS-arm64.dmg",
+            "size": 836398481
+          },
+          {
+            "name": "P.T.PC.Port-macOS-arm64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.6/P.T.PC.Port-macOS-arm64.zip",
+            "size": 827454378
+          },
+          {
+            "name": "P.T.PC.Port-macOS-x64.dmg",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.6/P.T.PC.Port-macOS-x64.dmg",
+            "size": 843534070
+          },
+          {
+            "name": "P.T.PC.Port-macOS-x64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.6/P.T.PC.Port-macOS-x64.zip",
+            "size": 833761400
+          },
+          {
+            "name": "P.T.PC.Port-Windows-x64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.6/P.T.PC.Port-Windows-x64.zip",
+            "size": 987093541
+          },
+          {
+            "name": "P.T.PC.Port.Setup-macOS-arm64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.6/P.T.PC.Port.Setup-macOS-arm64.zip",
+            "size": 837794847
+          },
+          {
+            "name": "P.T.PC.Port.Setup-macOS-x64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.6/P.T.PC.Port.Setup-macOS-x64.zip",
+            "size": 844912158
+          },
+          {
+            "name": "PT-1.1.6-arm64.apk",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.6/PT-1.1.6-arm64.apk",
+            "size": 942975980
+          },
+          {
+            "name": "RELEASE-BUILD.json",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.6/RELEASE-BUILD.json",
+            "size": 6444
+          },
+          {
+            "name": "RELEASE-NOTES.md",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.6/RELEASE-NOTES.md",
+            "size": 1792
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.6/SHA256SUMS",
+            "size": 1106
+          }
+        ]
+      },
+      {
+        "tag": "v1.1.5",
+        "name": "P.T. PC Port 1.1.5 — Game+ and Survive the Night update",
+        "date": "2026-12-27T08:44:23Z",
+        "page": "https://github.com/ignusloki/pt-pc/releases/tag/v1.1.5",
+        "notes": "# P.T. PC Port 1.1.5\n\nThis release brings [LoreanXavier’s 1.1.4 update](https://github.com/LoreanXavier/pt-pc/releases/tag/v1.1.4) and [1.1.5 fixes](https://github.com/LoreanXavier/pt-pc/releases/tag/v1.1.5) to Windows, both Mac architectures, iPhone and iPad, and Android.\n\n- **Game+** starts off on a new installation. After finishing the game, you can turn it on in **PC settings → Extras**. The update preserves an existing Game+ preference.\n- **Concept Movie loop** is available at the end of New Game+ 3. If you already finished that run, enable Game+ and open **PC settings → Extras → Loop browser** to play it without resetting your save. The extra content makes this download larger. See the [asset credits and exceptions](https://github.com/ignusloki/pt-pc/blob/v1.1.5/NOTICE).\n- **Survive the Night** has updated weapons, finishes and shooting mechanics.\n- **Loop browser** fits all 19 rows on screen with Game+ enabled. It now respects the Game+ switch and completion requirements. All previews are bundled.\n- **Mac and mobile** — Both Mac renderers respect the fixed framing during the new loop. Mobile devices and GPUs reporting a memory budget of 5 GiB or less use smaller textures for this loop to reduce memory pressure.\n\nKeep your game archives, saves and settings when updating. Each player supplies their own game files.\n\n## Downloads\n\n- **Windows x64** — Extract the portable ZIP and run `pt.exe`.\n- **[Mac](https://github.com/ignusloki/pt-pc/blob/v1.1.5/docs/macos.md)** — Choose `arm64` for Apple silicon or `x64` for Intel. Use the Setup ZIP for installation or the portable ZIP or DMG for the app. Mac builds are ad hoc signed.\n- **[iPhone and iPad](https://github.com/ignusloki/pt-pc/blob/v1.1.5/docs/mobile.md)** — The unsigned IPA requires sideloading and device signing.\n- **[Android](https://github.com/ignusloki/pt-pc/blob/v1.1.5/docs/android-installation.md)** — Install the signed arm64 APK over the existing beta to keep your data. Leave the existing app installed.\n\nOn-device gameplay testing for this mobile release is pending.\n\n[Built on Hallway Engine by LoreanXavier](https://github.com/LoreanXavier/pt-pc).",
+        "assets": [
+          {
+            "name": "LibOrbisPkg-Android-source.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.5/LibOrbisPkg-Android-source.zip",
+            "size": 222042
+          },
+          {
+            "name": "P.T.PC.Port-iOS-1.1.5.ipa",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.5/P.T.PC.Port-iOS-1.1.5.ipa",
+            "size": 635480123
+          },
+          {
+            "name": "P.T.PC.Port-macOS-arm64.dmg",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.5/P.T.PC.Port-macOS-arm64.dmg",
+            "size": 836379930
+          },
+          {
+            "name": "P.T.PC.Port-macOS-arm64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.5/P.T.PC.Port-macOS-arm64.zip",
+            "size": 827453668
+          },
+          {
+            "name": "P.T.PC.Port-macOS-x64.dmg",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.5/P.T.PC.Port-macOS-x64.dmg",
+            "size": 843453795
+          },
+          {
+            "name": "P.T.PC.Port-macOS-x64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.5/P.T.PC.Port-macOS-x64.zip",
+            "size": 833759885
+          },
+          {
+            "name": "P.T.PC.Port-Windows-x64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.5/P.T.PC.Port-Windows-x64.zip",
+            "size": 987093129
+          },
+          {
+            "name": "P.T.PC.Port.Setup-macOS-arm64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.5/P.T.PC.Port.Setup-macOS-arm64.zip",
+            "size": 837795031
+          },
+          {
+            "name": "P.T.PC.Port.Setup-macOS-x64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.5/P.T.PC.Port.Setup-macOS-x64.zip",
+            "size": 844912253
+          },
+          {
+            "name": "PT-1.1.5-arm64.apk",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.5/PT-1.1.5-arm64.apk",
+            "size": 942865388
+          },
+          {
+            "name": "RELEASE-BUILD.json",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.5/RELEASE-BUILD.json",
+            "size": 6206
+          },
+          {
+            "name": "RELEASE-NOTES.md",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.5/RELEASE-NOTES.md",
+            "size": 2165
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.5/SHA256SUMS",
+            "size": 1106
+          }
+        ]
+      },
+      {
         "tag": "v1.1.4",
         "name": "P.T. PC Port 1.1.4 — VHS filter and hallway loading fixes",
         "date": "2026-12-14T20:00:30Z",
@@ -12089,134 +12237,6 @@
             "name": "SHA256SUMS",
             "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.13/SHA256SUMS",
             "size": 738
-          }
-        ]
-      },
-      {
-        "tag": "v1.0.12",
-        "name": "P.T. PC Port 1.0.12 — iOS Beta 2",
-        "date": "2026-11-03T14:10:31Z",
-        "page": "https://github.com/ignusloki/pt-pc/releases/tag/v1.0.12",
-        "notes": "# P.T. PC Port 1.0.12 — iOS Beta 2\n\niOS Beta 2 fixes the iPhone 13 startup failure and a crash when enabling AirPlay\nScreen Mirroring. The reporting user confirmed that the game starts and AirPlay\nworks with the test build. This release includes an optimized iOS build and\nrebuilt Apple silicon and Intel Mac packages. Android remains an official source\nrelease, with no new public APK.\n\n## Changes since 1.0.11\n\n- Fix unsupported BC texture uploads for scene film grain and lens-flare masks\n  on iOS GPUs that require CPU decoding.\n- Reduce texture memory on iPhones and iPads with up to 4 GiB RAM by loading\n  mipmapped textures at up to 512 pixels. Larger devices retain the 1024-pixel\n  limit. Textures may look softer on the lower-memory profile.\n- Service iOS events during loading and pause uploads while backgrounded.\n  Memory guards now use the actual iOS process allowance.\n- Keep AirPlay mirroring on the existing game instance. External display scenes\n  no longer start a second game or send lifecycle events to the primary renderer.\n- Ship the IPA in the optimized Release configuration with detailed startup\n  tracing disabled. Optional diagnostic builds remain available from source.\n- Add regression coverage for BC decoding, texture budgets, loading lifecycle\n  handling and duplicate scene startup. Keep received diagnostic logs out of Git.\n\n## Downloads\n\n- iPhone/iPad: `P.T.PC.Port-iOS-Beta-2.ipa`.\n- Apple silicon Mac: `P.T.PC.Port.Setup-macOS-arm64.zip`, or the portable\n  `P.T.PC.Port-macOS-arm64.zip` / `P.T.PC.Port-macOS-arm64.dmg`.\n- Intel Mac: `P.T.PC.Port.Setup-macOS-x64.zip`, or the portable\n  `P.T.PC.Port-macOS-x64.zip` / `P.T.PC.Port-macOS-x64.dmg`.\n- Android: tagged source and the [build guide](https://github.com/ignusloki/pt-pc/blob/v1.0.12/docs/android-installation.md).\n  Self-built apps use version 1.0.12, code 17. No new APK is supplied.\n\nMac packages require macOS 14+ and a compatible Metal GPU. They use ad-hoc\nsigning; follow the [Mac opening instructions](https://github.com/ignusloki/pt-pc/blob/v1.0.12/docs/macos.md).\n\n## iOS game files\n\nThe IPA needs to be sideloaded. Users must provide their own game files; no\noriginal P.T. game files are included.\n\nPlace `chunk1.psarc`, `texture.qar`, and `pathid_list_ps4.bin` directly in the\napp's **Documents** folder, visible in Files as **On My iPhone/iPad → P.T.**\nA recognized regional folder such as `CUSA01127` inside Documents also works.\nIn a container-based installation, use the P.T. guest app's Documents folder.\nReopen P.T. after adding the files. Settings and saves remain in\n**Documents/data/**. See `IOS-BETA-INSTALLATION.txt` or the [iOS guide](https://github.com/ignusloki/pt-pc/blob/v1.0.12/docs/mobile.md).\n\n## Testing and remaining limits\n\nThe iPhone 13 reporter confirmed startup, gameplay and AirPlay with diagnostic\nbuild 5 on iOS 26.7.1. Earlier beta tests covered an iPhone 15 Pro Max and a\n12.9-inch iPad Pro (5th generation, M1) on iOS/iPadOS 26.6.2. The new optimized\nRelease IPA is rebuilt from the tagged source; those hardware reports describe\nthe test builds, not a separate test of the final IPA.\n\niOS remains beta. Performance, heat, broader hardware support and full\nplaythrough testing still need work. The lower-memory profile fixes the reported\nstartup failure; it is not a general frame-rate guarantee. Simulator support is\nnot provided. Intel packages are cross-compiled and audited; native Intel runtime\nand GPU testing have not been rerun for this release.\n\n`SHA256SUMS` and `RELEASE-BUILD.json` record package checksums, exact source and\nrelease validation. Packages contain no original game archives or private\nsigning material.\n\nBuild validation: 48 native Apple silicon test executables, HDR/MetalFX GPU checks, packaged voice loading, installer self-tests and an offscreen hallway load passed. Intel packages passed architecture, dependency, signature and archive audits. The iOS device Release build and IPA content audit passed.",
-        "assets": [
-          {
-            "name": "IOS-BETA-INSTALLATION.txt",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.12/IOS-BETA-INSTALLATION.txt",
-            "size": 802
-          },
-          {
-            "name": "IOS-SHA256SUMS",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.12/IOS-SHA256SUMS",
-            "size": 185
-          },
-          {
-            "name": "P.T.PC.Port-iOS-Beta-2.ipa",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.12/P.T.PC.Port-iOS-Beta-2.ipa",
-            "size": 94933850
-          },
-          {
-            "name": "P.T.PC.Port-macOS-arm64.dmg",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.12/P.T.PC.Port-macOS-arm64.dmg",
-            "size": 329461984
-          },
-          {
-            "name": "P.T.PC.Port-macOS-arm64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.12/P.T.PC.Port-macOS-arm64.zip",
-            "size": 320645639
-          },
-          {
-            "name": "P.T.PC.Port-macOS-x64.dmg",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.12/P.T.PC.Port-macOS-x64.dmg",
-            "size": 337743581
-          },
-          {
-            "name": "P.T.PC.Port-macOS-x64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.12/P.T.PC.Port-macOS-x64.zip",
-            "size": 328505208
-          },
-          {
-            "name": "P.T.PC.Port.Setup-macOS-arm64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.12/P.T.PC.Port.Setup-macOS-arm64.zip",
-            "size": 356921810
-          },
-          {
-            "name": "P.T.PC.Port.Setup-macOS-x64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.12/P.T.PC.Port.Setup-macOS-x64.zip",
-            "size": 367138836
-          },
-          {
-            "name": "RELEASE-BUILD.json",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.12/RELEASE-BUILD.json",
-            "size": 3806
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.12/SHA256SUMS",
-            "size": 921
-          }
-        ]
-      },
-      {
-        "tag": "v1.0.11",
-        "name": "P.T. PC Port 1.0.11 — macOS, Android source & iOS Beta 1",
-        "date": "2026-10-26T20:29:18Z",
-        "page": "https://github.com/ignusloki/pt-pc/releases/tag/v1.0.11",
-        "notes": "# P.T. PC Port 1.0.11 — Android official release and iOS Beta 1\n\nThis release adds the reconciled iPhone/iPad port from Alex Blount (**ilsonb**)'s\n[PR #5](https://github.com/ignusloki/pt-pc/pull/5) to the shared Mac/Android source.\nAndroid moves from Beta 5 to its first official **source release**. No new public APK is supplied. iOS remains **Beta 1**:\nit works in short tests on our iPhone and iPad, but performance needs optimization.\n\n## Downloads\n\n- Apple silicon Mac: `P.T.PC.Port.Setup-macOS-arm64.zip` or the portable\n  `P.T.PC.Port-macOS-arm64.zip`.\n- Intel Mac: `P.T.PC.Port.Setup-macOS-x64.zip` or the portable\n  `P.T.PC.Port-macOS-x64.zip`.\n- iOS Beta 1: `P.T.PC.Port-iOS-Beta-1.ipa`, an unsigned Debug build that needs to be sideloaded; see `IOS-BETA-INSTALLATION.txt`.\n- Android: use the tagged source and build/signing guide below; no new APK is included. The previous Android Beta 5 download stays on the 1.0.10 release.\n\nMac packages require macOS 14+ and a compatible Metal GPU. They remain ad-hoc\nsigned, without Apple notarization; follow the [Mac opening instructions](https://github.com/ignusloki/pt-pc/blob/v1.0.11/docs/macos.md).\nUse Setup over an existing installation to preserve game files and profiles.\nNo original P.T. game archives are included on any platform.\n\n## iOS Beta 1\n\n- iPhone/iPad app bundle with embedded MoltenVK, on-screen movement/look and menu\n  controls, safe-area placement, interrupted-touch release and lifecycle handling.\n- CPU-only Whisper linked statically for iOS, startup microphone permission and\n  the saved microphone toggle. Live recognition still needs broader device tests.\n- BC texture decoding for GPUs without BC support, a 1024-pixel texture mip cap,\n  half-resolution rendering, smaller bloom targets and a default 30 fps cap.\n- The same forest app icon used on Mac, compiled for iPhone and iPad.\n- The game files are stored in the app’s Documents folder. Native Files/PKG\n  selection and in-app extraction are not implemented.\n\nThe IPA needs to be sideloaded. Place `chunk1.psarc`, `texture.qar`, and `pathid_list_ps4.bin` directly in the app’s Documents folder, visible in Files as **On My iPhone/iPad → P.T.** A recognized regional folder such as `CUSA01127` inside Documents also works. Reopen the app after adding the files. No original game files are included.\n\nTested by the maintainer/user: **iPhone 15 Pro Max** and **12.9-inch iPad Pro,\n5th generation (M1)**, on **iOS/iPadOS 26.6.2**. Both were reported working,\nwith unsatisfactory performance. The published IPA was also sideloaded and\nconfirmed working on the iPad. These were Debug builds and short interactive\ntests, not full-playthrough or minimum-device certification.\nOptimization is deferred; this release does not claim a performance fix. The\ncontributor's other device reports remain separate evidence.\n\n## Android — first official source release\n\nThe source's Release launcher is now named **P.T. Android**, with version code\n**16**. Users build and sign their own APK. The last public prebuilt Android\npackage remains **1.0.10 Android Beta 5**; it is not renamed or republished as\n1.0.11. Official status describes the Android source release, not a newly\nverified official APK.\n\nExisting beta users: keep the beta installed to preserve game files and progress.\nA build signed with a different key cannot update it, even with a higher version\ncode. The build helper accepts `--application-id` so a self-built app can coexist\nunder a personal ID. It has separate storage and does not migrate saves\nimplicitly. The legacy default ID `org.ignusloki.pt.beta` and signature-dependent\nupdate compatibility remain available to builds made with the matching key.\nNever share private signing keys or uninstall the beta merely to switch keys.\n\nKeep direct PKG import, private game/profile storage, touch/menu navigation,\nsubtitle sizing, phone-microphone capture through AAudio, Vulkan diagnostics,\ntexture-memory limits and foreground/surface recovery. The narrow Lu...",
-        "assets": [
-          {
-            "name": "IOS-BETA-INSTALLATION.txt",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.11/IOS-BETA-INSTALLATION.txt",
-            "size": 754
-          },
-          {
-            "name": "IOS-SHA256SUMS",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.11/IOS-SHA256SUMS",
-            "size": 185
-          },
-          {
-            "name": "P.T.PC.Port-iOS-Beta-1.ipa",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.11/P.T.PC.Port-iOS-Beta-1.ipa",
-            "size": 100635084
-          },
-          {
-            "name": "P.T.PC.Port-macOS-arm64.dmg",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.11/P.T.PC.Port-macOS-arm64.dmg",
-            "size": 329517867
-          },
-          {
-            "name": "P.T.PC.Port-macOS-arm64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.11/P.T.PC.Port-macOS-arm64.zip",
-            "size": 320645461
-          },
-          {
-            "name": "P.T.PC.Port-macOS-x64.dmg",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.11/P.T.PC.Port-macOS-x64.dmg",
-            "size": 327471727
-          },
-          {
-            "name": "P.T.PC.Port-macOS-x64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.11/P.T.PC.Port-macOS-x64.zip",
-            "size": 318242977
-          },
-          {
-            "name": "P.T.PC.Port.Setup-macOS-arm64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.11/P.T.PC.Port.Setup-macOS-arm64.zip",
-            "size": 356916328
-          },
-          {
-            "name": "P.T.PC.Port.Setup-macOS-x64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.11/P.T.PC.Port.Setup-macOS-x64.zip",
-            "size": 356893326
-          },
-          {
-            "name": "RELEASE-BUILD.json",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.11/RELEASE-BUILD.json",
-            "size": 2496
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.11/SHA256SUMS",
-            "size": 655
           }
         ]
       }
@@ -15420,27 +15440,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **234034aa5c49b46ef0ddb4e2a23b40391bc05ac7** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n\n**Controls**\n- Fixed the Share/Create and Options buttons of PlayStation controllers showing each other's names in the controls menu (#7080 / TRX1970)\n\n**Lua**\n- Added `trx.path.resolve_all`, which lists the files of a folder from the mod, the games it builds on and the configuration directory together\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n- Added `trx.events.on_fmv_end`, which happens once a movie has finished or been skipped (TRX2152)\n- Added `trx.game.Level.hub_levels`, which lists the levels of the hub a level belongs to (TRX2269)\n- Added `trx.game.Level.hub_title`, which names the hub that a level starts (TRX2269)\n- Added a `hub_title` field to the level entries of the game strings, which names the hub that the level starts (TRX2269)\n- Changed `trx.lara.head_rot` and `trx.lara.torso_rot` to be writable (TRX2152)\n\n**TR3**\n- Fixed Lara slowly sinking while she stands on a flat swamp floor (TRX2275)\n\n**Rendering**\n- Fixed flare sparks, fire and smoke near Lara disappearing while she looks through the binoculars (#7251 / TRX2156)\n\n**Lara's movement**\n- Added an option to bring back the original TR4 flare jump and the keyhole and slot glitches when animated interactions are on (Gameplay → Fixes → Fix flare and keyhole glitches) (TRX2220)\n\n**TR4**\n- Added a `remove_duplicates` property to pickups, which removes the other items of the same object from the level once Lara takes one (TRX2203)\n- Added the Alexandria movie, which plays as in the original game and leaves Lara where it ends (TRX2152)\n- Added the binoculars in the hands of Lara's reflection, in the Coastal Ruins mirror, while she uses them (TRX2228)\n- Added the aiming pose of the revolver and the crossbow to Lara's reflection, in the Coastal Ruins mirror, while she uses the laser sight (TRX2270)\n- Added reflections of ricochets, explosion rings, bubbles, debris and torches, with their flames and light, to the mirrors in Sacred Lake and Coastal Ruins (TRX2189)\n- Changed the statistics screen to show the totals of the whole hub, not only of the level Lara is in: in the inventory ring and the pause menu, and when a level ends with the move to the next hub (TRX2269)\n- Fixed the Sun Goddess disappearing from view during the flyby after Lara places it in Sacred Lake (TRX2212)\n- Fixed some animating objects being visible before they are triggered (TRX2226)\n- Fixed cogs not hurting Lara while they turn, and Lara walking through a cog that is still (TRX2199)\n- Fixed the fuse flames in the Palaces levels not moving toward the oily water (TRX2210)\n- Fixed Lara's reflection disappearing from the mirror while she uses the binoculars (TRX2211)\n- Fixed a missing water flush sound in Temple of Poseidon (TRX2250)\n- Fixed enemies that should disappear staying in Temple of Karnak, The Great Hypostyle Hall, Desert Railroad and Catacombs (TRX2248)\n- Fixed wrong textures on the last carriage of the train in Desert Railroad (OG bug) (TRX2124)\n\n**Saves and settings**\n- Fixed loading a save into a level whose items changed, which gave an item the saved state of another object (TRX2230)",
+        "notes": "**Unreleased** – **5078249d8110a7fb6c4a87d9e8436dabca54f8a1** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a mod to add to the strings of every game it builds on, instead of only the first one\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older TRLEs that used incorrect wall portals (#7379 / TRX2277)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation controllers showing each other's names in the controls menu (#7080 / TRX1970)\n\n**Lua**\n- Added `trx.files`, which reads the game files and lists a folder from the mod, the games it builds on and the configuration directory together, and writes files in the folders that the game writes to\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n- Added `trx.events.on_fmv_end`, which happens once a movie has finished or been skipped (TRX2152)\n- Added `trx.game.Level.hub_levels`, which lists the levels of the hub a level belongs to (TRX2269)\n- Added `trx.game.Level.hub_title`, which names the hub that a level starts (TRX2269)\n- Added a `hub_title` field to the level entries of the game strings, which names the hub that the level starts (TRX2269)\n- Changed `trx.lara.head_rot` and `trx.lara.torso_rot` to be writable (TRX2152)\n- Changed `trx.path.config_dir`, `trx.path.cache_dir`, `trx.path.saves_dir` and `trx.path.screenshots_dir` to be `trx.path.cfg`, `trx.path.cache`, `trx.path.saves` and `trx.path.screenshots`, which name a folder in the game tree instead of a folder on the disk\n- Changed the file methods of `trx.path.Path` to be functions of `trx.files`, so that `trx.path` only works with the text of a path:\n  - `Path:read_text()` → `trx.files.read(path)`\n  - `Path:write_text(text)` → `trx.files.write(path, text)`\n  - `Path:exists()` → `trx.files.exists(path)`\n  - `Path:list()` → `trx.files.list(path)`\n  - `Path:is_reachable()` → `trx.files.is_writable(path)`\n- Changed `trx.game.screenshot()` to take a path in a folder that the game writes to, such as `screenshots/title.png`, instead of a path on the disk\n- Changed `game.Level.script_path` and `Track:path()` to return a path in the game folder, such as `scripts/gym.lua`, instead of a path on the disk\n- Removed `trx.path...",
         "assets": [
           {
-            "name": "TRX-1.13-49-g234034a-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-49-g234034a-Windows.zip",
-            "size": 88115253
+            "name": "TRX-1.13-76-g5078249-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-76-g5078249-TombEditor.zip",
+            "size": 80438696
           },
           {
-            "name": "TRX-1.13-49-g234034a-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-49-g234034a-TombEditor.zip",
-            "size": 80943455
+            "name": "TRX-1.13-76-g5078249-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-76-g5078249-Windows_32-bit.zip",
+            "size": 82940725
           },
           {
-            "name": "TRX-1.13-49-g234034a-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-49-g234034a-Windows_32-bit.zip",
-            "size": 82826432
+            "name": "TRX-1.13-76-g5078249-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-76-g5078249-Linux.zip",
+            "size": 67305132
           },
           {
-            "name": "TRX-1.13-49-g234034a-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-49-g234034a-Linux.zip",
-            "size": 67209990
+            "name": "TRX-1.13-76-g5078249-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-76-g5078249-Windows.zip",
+            "size": 88234146
           }
         ]
       },
@@ -17688,10 +17708,10 @@
       },
       {
         "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (53d20ca4)",
-        "date": "2026-12-27T02:47:42Z",
+        "name": "XRecomp, latest main (1c1a467d)",
+        "date": "2026-12-27T11:04:49Z",
         "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at 53d20ca4: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-53d20ca4.apk on the device, or adb install -r xrecomp-53d20ca4.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "notes": "XRecomp for Android built by CI from main at 1c1a467d: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-1c1a467d.apk on the device, or adb install -r xrecomp-1c1a467d.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
         "assets": [
           {
             "name": "ffmpeg-7.0.2.tar.xz",
@@ -17699,9 +17719,9 @@
             "size": 10795332
           },
           {
-            "name": "xrecomp-53d20ca4.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-53d20ca4.apk",
-            "size": 64766981
+            "name": "xrecomp-1c1a467d.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-1c1a467d.apk",
+            "size": 64775205
           }
         ]
       },
@@ -17863,6 +17883,40 @@
       }
     ],
     "mr-finster/akmw40": [
+      {
+        "tag": "v1.3.2",
+        "name": "Alex Kidd in Miracle World: 40 Year Edition v1.3.2",
+        "date": "2026-12-27T05:50:48Z",
+        "page": "https://github.com/mr-finster/akmw40/releases/tag/v1.3.2",
+        "notes": "**More to watch out for in Miracle Run, all from your reports.**\n\n- **Castles have the pink skull tiles.** Step on one and a ghost comes out. It waits a moment, then follows you until you leave the room. Each castle has four to six or so, never right by a doorway.\n- **Something at the bottom of the vertical stages.** The last stretch to the rice ball used to be bare ground. Now there are blocks to break, and usually an enemy or two. Some of the ones that look like Mt. Eternal end in its lake again, as in the original first level.\n- **Water stages: no more free ride along the top.** Small fish swim right up at the surface, and so do the big weaving fish or the mermen, depending on the stage.\n- **Plants only grow out of pits.** In vertical stages they could stand on any ledge.\n\nA seed you know still has the same stages in the same order, with these changes in them.\n\nAlso in this version, from 1.3.1 and its update:\n\n- **You always come back somewhere safe after losing a life,** and walking into a castle room no longer kills you before you can move.\n- **Boxes you've opened in a castle stay opened.**\n- **The Telepathy Ball is always within reach,** and the pink star box in the cave opens.\n\nNew in 1.3: the picture takes 2 to 9 times less graphics work, and Controls has **Touch size** and **Touch opacity**.\n\n**You'll need your own ROM**, *Alex Kidd in Miracle World (USA, Europe) (Rev 1)*, a `.sms` file, or a `.zip` with it inside (SHA-1 `6d052e0cca3f2712434efd856f733c03011be41c`). No game files are included.\n\n| Download | For |\n| --- | --- |\n| `AlexKidd-mac.zip` | macOS 10.13 or later, Apple silicon and Intel. Unzip it and move the AlexKidd folder out of Downloads (to Applications, say) with Finder before you open the app the first time. It isn't notarized, so the first time, right-click the app and choose Open. On macOS 15 or later, open it once, then go to System Settings > Privacy & Security > Open Anyway. |\n| `AlexKidd-windows.zip` | Windows 10 (1903) or 11, 64-bit. It isn't signed, so if SmartScreen stops it, hit More info, then Run anyway. |\n| `AlexKidd-linux-x86_64.tar.gz` | Linux x86-64 and the Steam Deck (glibc 2.35+, so Ubuntu 22.04, Debian 12, SteamOS 3 or newer) |\n| `AlexKidd-linux-arm64.tar.gz` | Linux on ARM64, like a Raspberry Pi 5 or ARM laptops and boards (glibc 2.35+) |\n| `AlexKidd-android.apk` | Android 8.0 or later, 64-bit and 32-bit phones. Open it on your phone or tablet and allow installs from your browser when asked. |\n\nAlready playing? Unzip the new version over your AlexKidd folder: your settings and saves are kept. This is an unofficial fan project, not affiliated with or endorsed by Sega.",
+        "assets": [
+          {
+            "name": "AlexKidd-android.apk",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.2/AlexKidd-android.apk",
+            "size": 7441496
+          },
+          {
+            "name": "AlexKidd-linux-arm64.tar.gz",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.2/AlexKidd-linux-arm64.tar.gz",
+            "size": 4416145
+          },
+          {
+            "name": "AlexKidd-linux-x86_64.tar.gz",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.2/AlexKidd-linux-x86_64.tar.gz",
+            "size": 4691055
+          },
+          {
+            "name": "AlexKidd-mac.zip",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.2/AlexKidd-mac.zip",
+            "size": 7001897
+          },
+          {
+            "name": "AlexKidd-windows.zip",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.2/AlexKidd-windows.zip",
+            "size": 5074463
+          }
+        ]
+      },
       {
         "tag": "v1.3.1",
         "name": "Alex Kidd in Miracle World: 40 Year Edition v1.3.1",
@@ -18030,40 +18084,6 @@
             "name": "AlexKidd-windows.zip",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.1.1/AlexKidd-windows.zip",
             "size": 5003926
-          }
-        ]
-      },
-      {
-        "tag": "v1.1.0",
-        "name": "Alex Kidd in Miracle World: 40 Year Edition v1.1.0",
-        "date": "2026-12-09T06:10:41Z",
-        "page": "https://github.com/mr-finster/akmw40/releases/tag/v1.1.0",
-        "notes": "**Alex Kidd 40 is now on Android, and in your browser.**\n\n- **Play in your browser.** No download: open [akmw40.pages.dev/play](https://akmw40.pages.dev/play/) in Chrome, Edge, Firefox or Safari, on a computer or a phone, and pick your ROM. It stays in your browser and is never uploaded. It's perfect for a quick go anywhere, though the downloads below run smoother, especially on older or low-power machines.\n- **Android.** Phones and tablets, with touch controls that change with what's on screen, or a controller.\n- **Snappier controls.** Quick taps are never missed now, and holding a direction after closing the menu no longer eats your next jump.\n- **The 40 Year art is made about twice as fast** the first time you start.\n- **Menus fit any screen**, a phone held upright included, plus lots of small fixes.\n\n**You'll need your own ROM**, *Alex Kidd in Miracle World (USA, Europe) (Rev 1)*, a `.sms` file, or a `.zip` with it inside (SHA-1 `6d052e0cca3f2712434efd856f733c03011be41c`). No game files are included.\n\n| Download | For |\n| --- | --- |\n| `AlexKidd-mac.zip` | macOS 10.13 or later, Apple silicon and Intel. Unzip it and move the AlexKidd folder out of Downloads (to Applications, say) with Finder before you open the app the first time. It isn't notarized, so the first time, right-click the app and choose Open. On macOS 15 or later, open it once, then go to System Settings > Privacy & Security > Open Anyway. |\n| `AlexKidd-windows.zip` | Windows 10 (1903) or 11, 64-bit. It isn't signed, so if SmartScreen stops it, hit More info, then Run anyway. |\n| `AlexKidd-linux-x86_64.tar.gz` | Linux x86-64 and the Steam Deck (glibc 2.35+, so Ubuntu 22.04, Debian 12, SteamOS 3 or newer) |\n| `AlexKidd-linux-arm64.tar.gz` | Linux on ARM64, like a Raspberry Pi 5 or ARM laptops and boards (glibc 2.35+) |\n| `AlexKidd-android.apk` | Android 8.0 or later. Open it on your phone or tablet and allow installs from your browser when asked. |\n\nAlready playing? Unzip the new version over your AlexKidd folder: your settings and saves are kept. This is an unofficial fan project, not affiliated with or endorsed by Sega.",
-        "assets": [
-          {
-            "name": "AlexKidd-android.apk",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.1.0/AlexKidd-android.apk",
-            "size": 3614584
-          },
-          {
-            "name": "AlexKidd-linux-arm64.tar.gz",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.1.0/AlexKidd-linux-arm64.tar.gz",
-            "size": 4347740
-          },
-          {
-            "name": "AlexKidd-linux-x86_64.tar.gz",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.1.0/AlexKidd-linux-x86_64.tar.gz",
-            "size": 4620717
-          },
-          {
-            "name": "AlexKidd-mac.zip",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.1.0/AlexKidd-mac.zip",
-            "size": 6880664
-          },
-          {
-            "name": "AlexKidd-windows.zip",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.1.0/AlexKidd-windows.zip",
-            "size": 5001204
           }
         ]
       }
@@ -29866,6 +29886,20 @@
     ],
     "tmcleroy/cps2recomp": [
       {
+        "tag": "test-2026-12-27-windows",
+        "name": "Test build 2026-12-27 (Windows, Hyper Fighting): online slowdown and freezes",
+        "date": "2026-12-27T06:09:39Z",
+        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/test-2026-12-27-windows",
+        "notes": "A test build for Windows, to fix the online slowdown and to find what makes a match freeze: version 2.8.0 plus the new look of the text over the game, and [#915](https://github.com/tmcleroy/cps2recomp/pull/915). **The Hyper Fighting games only**: Street Fighter II Hyper Fighting, the CSL Edition and the CSL Remix Edition. It plays online with the normal 2.8.0, and no launcher offers it as an update.\n\n**What's new**\n\n- An uneven connection slows the game and its music down much less.\n- After a short hitch on one computer, the match catches up at once, where it used to run slow for both.\n- If your controller drops out in a match, the game says so on the screen.\n- The log says what held a match up: your computer (and which part of the game) or the wait for the other player.\n- During a match that is relayed or held up, the game sends the online service a short report of how it is going: the connection, the waits and what caused them. It has no names, IP addresses, chat or log in it; the service adds your country and internet provider.\n\nA freeze of a second on the other player's computer still stops yours. Their log is the one that says why, so it helps most if both of you have this build.\n\n**To install:** you need 2.8.0 already. Close the launcher and the games, then unpack the zip into your CPS-2 Recomp folder (the one with `cps2recomp-launcher.exe`) and replace the three files. Your settings, saves and other games stay as they are.\n\n**If it slows down or freezes:** note the time and who you were playing, and send both players' logs.\n\n**To go back:** unpack the normal 2.8.0 zip over it.",
+        "assets": [
+          {
+            "name": "CPS2Recomp-HyperFighting-online-test-windows-x64.zip",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/test-2026-12-27-windows/CPS2Recomp-HyperFighting-online-test-windows-x64.zip",
+            "size": 16264128
+          }
+        ]
+      },
+      {
         "tag": "v2.8.0",
         "name": "v2.8.0",
         "date": "2026-12-26T05:51:17Z",
@@ -29982,70 +30016,6 @@
             "name": "CPS2Recomp-windows-x64.zip",
             "url": "https://github.com/tmcleroy/cps2recomp/releases/download/test-2026-12-19-windows/CPS2Recomp-windows-x64.zip",
             "size": 375662811
-          }
-        ]
-      },
-      {
-        "tag": "v2.7.0",
-        "name": "v2.7.0",
-        "date": "2026-12-18T00:22:22Z",
-        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.7.0",
-        "notes": "**Capcom Sports Club and Warriors of Fate, online co-op for three and four players, and controls you can change while\nplaying.** Two new games join the collection: Capcom's soccer, basketball and tennis, with soccer co-op and golden goal,\nand Warriors of Fate for up to four. Every beat-'em-up now plays online with all its players, you can pick your side\nonline, and the in-game menu has a Controls tab. strygo's Street Fighter Alpha 3 Upper, Night Warriors EX and Ultra\nStreet Fighter II play as versions of their games, and Super Street Fighter II EX moves to rc16. **Online, both players\nneed this version.**\n\nUnofficial native ports of Capcom's CPS-2 (and CPS-1) arcade games, in one download with one launcher. **No game\nis included: you need your own ROM sets** ([which ones](https://github.com/tmcleroy/cps2recomp#what-you-need)).\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 10.15 Catalina or later, Apple silicon or Intel | **CPS2Recomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **CPS2Recomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **CPS2Recomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64: ARM handhelds, single-board computers) | **CPS2Recomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM phones and tablets | **CPS2Recomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **CPS-2 Recomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"CPS-2 Recomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `CPS2Recomp` folder, open **cps2recomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**. If Windows Security takes a game\n   away as `Program:Win32/Wacapew.A!ml` (its guess about new programs, not something it found in it), restore it\n   from **Protection history**; the programs are built in public from this repository.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf CPS2Recomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `CPS2Recomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/CPS2Recomp/cps2recomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Android\n1. Download the APK on your phone or tablet and open it to install it (allow installs from your browser or file\n   manager when asked).\n2. Copy your ROM sets to the phone (USB, or any file manager). In the app, on the **Games** page, press **Add ROM\n   sets…** and choose them. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux file. In the file manager (Dolphin), right-click it, choose **Extract → Extract archive\n   here**, and move the `CPS2Recomp` folder where it can stay (for example a new `Applications` folder in your\n   home folder).\n3. Put your ROM sets in one folder on the devic...",
-        "assets": [
-          {
-            "name": "CPS2Recomp-android.apk",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/CPS2Recomp-android.apk",
-            "size": 363040974
-          },
-          {
-            "name": "CPS2Recomp-linux-arm64.tar.gz",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/CPS2Recomp-linux-arm64.tar.gz",
-            "size": 482414576
-          },
-          {
-            "name": "CPS2Recomp-linux-x86_64.tar.gz",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/CPS2Recomp-linux-x86_64.tar.gz",
-            "size": 482470575
-          },
-          {
-            "name": "CPS2Recomp-macOS.zip",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/CPS2Recomp-macOS.zip",
-            "size": 823458857
-          },
-          {
-            "name": "CPS2Recomp-windows-x64.zip",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/CPS2Recomp-windows-x64.zip",
-            "size": 375256559
-          },
-          {
-            "name": "csl-patcher.html",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/csl-patcher.html",
-            "size": 153926
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/SHA256SUMS.txt",
-            "size": 462
-          },
-          {
-            "name": "update-linux-arm64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/update-linux-arm64.txt",
-            "size": 18171
-          },
-          {
-            "name": "update-linux-x86_64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/update-linux-x86_64.txt",
-            "size": 18173
-          },
-          {
-            "name": "update-macos.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/update-macos.txt",
-            "size": 21184
-          },
-          {
-            "name": "update-windows-x64.txt",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.7.0/update-windows-x64.txt",
-            "size": 18833
           }
         ]
       }
