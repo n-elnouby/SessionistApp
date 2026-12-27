@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:14:25Z",
+  "updatedAt": "2026-12-27T22:15:31Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -812,6 +812,55 @@
     ],
     "artemnikonov/hpengine": [
       {
+        "tag": "v1.5.4",
+        "name": "HPEngine 1.5.4",
+        "date": "2026-12-27T17:04:23Z",
+        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.5.4",
+        "notes": "- **Philosopher's Stone and Chamber of Secrets:** 1.5.3 could use far too much memory in some places and stutter heavily\n  there, for example in the corridor to the Chamber of Secrets. The memory change behind it (#21) is switched off again.\n\nIf you have 1.5.3, please update. Everything else from 1.5.3 is still in.\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
+        "assets": [
+          {
+            "name": "HPEngine-Launcher-macOS.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.4/HPEngine-Launcher-macOS.zip",
+            "size": 128297276
+          },
+          {
+            "name": "HPEngine-Launcher-macOS.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.4/HPEngine-Launcher-macOS.zip.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.4/HPEngine-linux-x64.tar.gz",
+            "size": 114015055
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.4/HPEngine-linux-x64.tar.gz.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-osx-arm64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.4/HPEngine-osx-arm64.tar.gz",
+            "size": 53523373
+          },
+          {
+            "name": "HPEngine-osx-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.4/HPEngine-osx-x64.tar.gz",
+            "size": 58102346
+          },
+          {
+            "name": "HPEngine-win-x64.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.4/HPEngine-win-x64.zip",
+            "size": 117045741
+          },
+          {
+            "name": "HPEngine-win-x64.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.4/HPEngine-win-x64.zip.sig",
+            "size": 88
+          }
+        ]
+      },
+      {
         "tag": "v1.5.3",
         "name": "HPEngine 1.5.3",
         "date": "2026-12-27T11:52:36Z",
@@ -1052,55 +1101,6 @@
           {
             "name": "HPEngine-win-x64.zip.sig",
             "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-win-x64.zip.sig",
-            "size": 88
-          }
-        ]
-      },
-      {
-        "tag": "v1.4.4",
-        "name": "HPEngine 1.4.4",
-        "date": "2026-12-21T17:58:33Z",
-        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.4.4",
-        "notes": "# HPEngine 1.4.4\n\nFixes a problem in 1.4.3 on macOS: the game window opened behind the launcher and did not get the keyboard until clicked (all three games). It comes to the front again, as in 1.4.2. Windows and Linux were not affected.\n\nAlso includes everything from 1.4.3:\n\n- Philosopher's Stone and Chamber of Secrets on 120 Hz displays (ProMotion): frames are even again, as in 1.3.2 (issue #21).\n- Philosopher's Stone: an aimed spell cast (Flipendo and the others) no longer stalls the game for a moment (issue #21).\n- Prisoner of Azkaban on Windows: a likely fix for Harry, Ron and Hermione drawn without hair (issue #23); please tell me in #23 whether it is gone.\n- Prisoner of Azkaban: the renderer no longer queues frames without limit (that could use gigabytes of memory and crash machines with less of it).\n- The log names your graphics card and driver, and in Philosopher's Stone and Chamber of Secrets a slow frame's line names the level.\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
-        "assets": [
-          {
-            "name": "HPEngine-Launcher-macOS.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.4/HPEngine-Launcher-macOS.zip",
-            "size": 119870501
-          },
-          {
-            "name": "HPEngine-Launcher-macOS.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.4/HPEngine-Launcher-macOS.zip.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.4/HPEngine-linux-x64.tar.gz",
-            "size": 109632837
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.4/HPEngine-linux-x64.tar.gz.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-osx-arm64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.4/HPEngine-osx-arm64.tar.gz",
-            "size": 49678932
-          },
-          {
-            "name": "HPEngine-osx-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.4/HPEngine-osx-x64.tar.gz",
-            "size": 53763986
-          },
-          {
-            "name": "HPEngine-win-x64.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.4/HPEngine-win-x64.zip",
-            "size": 112770269
-          },
-          {
-            "name": "HPEngine-win-x64.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.4/HPEngine-win-x64.zip.sig",
             "size": 88
           }
         ]
@@ -1971,6 +1971,55 @@
     ],
     "bytesnrust/spirited-drive": [
       {
+        "tag": "v0.21.0",
+        "name": "Spirited Drive 0.21.0",
+        "date": "2026-12-27T18:31:30Z",
+        "page": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.21.0",
+        "notes": "**Spirited Drive** 0.21.0 is our Christmas release: replays you hear from the television camera, traffic in single races, rivals that slip in rain and snow, and tournaments that remember where you were.\r\n<p>\r\n<img  width=\"49%\"  alt=\"tv helicopter\" src=\"https://github.com/user-attachments/assets/16d24c83-3c50-43ce-bb6d-d49050191584\" />\r\n<img  width=\"49%\"   alt=\"single race traffic\" src=\"https://github.com/user-attachments/assets/718d9279-7c46-4f4a-9ff9-604307314a9e\" />\r\n</p>\r\n\r\n## Install\r\n\r\nDownload the file for your system below:\r\n\r\n| System | File |\r\n|---|---|\r\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.21.0-macos.dmg` |\r\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.21.0-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\r\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.21.0-linux-amd64.deb` |\r\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.21.0-linux-x86_64.AppImage` |\r\n\r\nOn the first start, Spirited Drive Manager asks for your CD (a folder with its files, or an ISO image of your own disc) and where to keep your data. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\r\n\r\n**Updating?** Install the new version over the old one; your profile, settings and records are kept, in the same folder as before. With the Windows zip, delete the old folder first: don't unzip over it.\r\n\r\n## New in 0.21.0\r\n\r\nThere is a lot under the tree this year. The new driving and replay features are in Restomod, and the wheel settings work in all three modes. Try them and tell us how it goes.\r\n\r\n### Replays like on television\r\n\r\n- **Hear the car go by.** You now hear a replay from where the television camera stands: the engine swells as the car comes near, tyres, sirens and crashes move from one side to the other, and then it all fades down the road.\r\n- **A news helicopter overhead.** It holds the car steady, pulls in and out, drifts round it with a slight tremble and opens its view when another car closes in. In a police chase, AUTO often looks back at the pursuit from ahead.\r\n- **Cameras that find the car.** When a hill, a tree or a house front would get in the way, they move, and AUTO switches to a shot where you can see the action.\r\n- **Pause means pause.** Smoke hangs in the air, the front wheels stay just as you left them, and a rewind shows the new moment as soon as you let go.\r\n\r\n### Traffic\r\n\r\nA single race now has traffic and police on City, Coastal and Alpine, a touch the race against your rivals never had: five cars to get past while you fight for the lead, and a police car where the track has police. The traffic stays around you, so rivals far away do not meet it. Turn it on in Customize Spirited Drive, Driving, under Single race. This is new and little tested.\r\n\r\nHead-to-head gets **More**: ten traffic cars instead of six, and up to eight of them on the road at once, twice as many as before. With car colours on, traffic also comes in all sorts of colours.\r\n\r\nThe original circuits and tournaments stay as they were. Records set with extra traffic say MORE CARS, and 0.20.0 cannot play those replays.\r\n\r\n### Rivals in rain and snow\r\n\r\nThe weather is no longer your problem alone. In rain and snow your rivals lose grip too, brake earlier and take bends more carefully, and on snow you will really see it.\r\n\r\n### Tournaments that remember\r\n\r\nLeave a tournament half way and pick it up where you were: the card shows your best place and the race you are on, and RACE offers Continue or Start again.\r\n\r\nEach card shows its race's own weather, time and laps, finished races stay on the track selector, and you can browse eve...",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.21.0/SHA256SUMS.txt",
+            "size": 737
+          },
+          {
+            "name": "Spirited-Drive-0.21.0-linux-amd64.deb",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.21.0/Spirited-Drive-0.21.0-linux-amd64.deb",
+            "size": 18152508
+          },
+          {
+            "name": "Spirited-Drive-0.21.0-linux-x86_64.AppImage",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.21.0/Spirited-Drive-0.21.0-linux-x86_64.AppImage",
+            "size": 21154296
+          },
+          {
+            "name": "Spirited-Drive-0.21.0-macos-universal.zip",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.21.0/Spirited-Drive-0.21.0-macos-universal.zip",
+            "size": 26042350
+          },
+          {
+            "name": "Spirited-Drive-0.21.0-macos.dmg",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.21.0/Spirited-Drive-0.21.0-macos.dmg",
+            "size": 39376602
+          },
+          {
+            "name": "Spirited-Drive-0.21.0-windows-x64-setup.exe",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.21.0/Spirited-Drive-0.21.0-windows-x64-setup.exe",
+            "size": 21132809
+          },
+          {
+            "name": "Spirited-Drive-0.21.0-windows-x64.zip",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.21.0/Spirited-Drive-0.21.0-windows-x64.zip",
+            "size": 21782245
+          },
+          {
+            "name": "Spirited-Drive-linux-x86_64.AppImage",
+            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.21.0/Spirited-Drive-linux-x86_64.AppImage",
+            "size": 21154296
+          }
+        ]
+      },
+      {
         "tag": "v0.20.0",
         "name": "Spirited Drive 0.20.0",
         "date": "2026-12-24T16:34:53Z",
@@ -2212,55 +2261,6 @@
             "name": "Spirited-Drive-linux-x86_64.AppImage",
             "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.6/Spirited-Drive-linux-x86_64.AppImage",
             "size": 8829432
-          }
-        ]
-      },
-      {
-        "tag": "v0.16.5",
-        "name": "Spirited Drive 0.16.5",
-        "date": "2026-12-15T17:36:38Z",
-        "page": "https://github.com/BytesNRust/spirited-drive/releases/tag/v0.16.5",
-        "notes": "**Spirited Drive** 0.16.5 asks before the window closes, keeps your saves and replays in their own folders, and smooths the picture when traffic is moved.\r\n\r\n<p>\r\n<img width=\"385\" alt=\"Body shine: Soft on the left, Full on the right\" src=\"https://github.com/user-attachments/assets/dbabfe52-463a-41e1-b1cd-1761e2c9e08d\" />\r\n<img width=\"322\" alt=\"the Exit question over the paused race\" src=\"https://github.com/user-attachments/assets/5c359627-a6ab-4ec1-947a-62503b135cbd\" />\r\n</p>\r\n\r\n## Install\r\n\r\nDownload the file for your system below:\r\n\r\n| System | File |\r\n|---|---|\r\n| macOS 11 or later, Apple Silicon and Intel | `Spirited-Drive-0.16.5-macos.dmg` |\r\n| Windows 10 or 11, 64-bit | `Spirited-Drive-0.16.5-windows-x64-setup.exe` (no administrator needed), or the `.zip` |\r\n| Debian 12, Ubuntu 22.04 or newer, Linux Mint | `Spirited-Drive-0.16.5-linux-amd64.deb` |\r\n| Other Linux distributions, 64-bit | `Spirited-Drive-0.16.5-linux-x86_64.AppImage` |\r\n\r\nOn the first start, point the game at your CD, a folder with its files, or an ISO image of your own disc. Spirited Drive contains no EA content. The Mac app is signed and notarized by Apple. The Windows app is not signed yet, so Windows asks you to allow it the first time. Step by step: **[Windows 11](https://bytesnrust.com/spirited-drive/windows-11/)** · **[Mac](https://bytesnrust.com/spirited-drive/macos/)** · **[Linux](https://bytesnrust.com/spirited-drive/linux/)**. `SHA256SUMS.txt` has the checksum of every download.\r\n\r\n**Updating?** Install the new version over the old one; your profile, settings and records are kept. With the Windows zip, delete the old folder first: don't unzip over it.\r\n\r\n## New in 0.16.5\r\n\r\n- **No more jumps when traffic is moved.** Above 30 fps, the whole picture could jump ahead and stand still for a frame when the road moved a traffic car. Now only that car is affected and the rest stays smooth. This was the cause of the periodic stutter some of you reported (#417); let us know if you still see it.\r\n- **Closing the window asks first.** The window's close button (or Cmd-Q) now asks the game's Exit question on any screen after the first-run wizard. Yes leaves; No takes you back to exactly where you were. A race is paused first, and Customize and Controls Setup with unsaved changes say so. In a network race the race keeps running; a guest or host who closes the window leaves like the race's own Quit, and the others are told.\r\n- **Saves and replays in their own folders.** Saved games (.SAV, .VAR) go to a saves folder and replays (.RPL, .RPX) to a replays folder inside your player folder. What is at the root moves there once, at the first start; a file already in the way stays where it is and nothing is overwritten.\r\n- **Body shine in Customize.** A new row, Off / Soft / Full, sets the reflection on the cars' paint (glass and lamps are as before). Restomod only; Full by default.\r\n- **Audio sliders** move further the longer you hold Left or Right (and the pad), and dragging a knob with the mouse follows the pointer exactly.\r\n- **Rain on a slope.** A car sliding across its heading on a hill no longer makes the rain's centre jump from the sky to under the car.\r\n- **Ferrari 512 TR.** The rear marker lamp strip on its right side shines like glass instead of matte. Restomod only.\r\n- **Smaller:** a race's log now says its render scale and render threads, which helps when you send a log; the smooth sky is a little cheaper to draw, with the same picture.\r\n\r\n## Always in the workshop\r\n\r\nRestomod's car shine and colours and its track lighting are being tuned track by track and car by car. Expect some reflections in the wrong place, paint that does not take its colour, and tunnels or shadows that look off. The engine is solid; this is art and tuning, and it gets better with every update. Stock '96 and Restored '96 are not affected.\r\n\r\n## Known issues\r\n\r\n- The Windows app is not signed: Windows asks you to allow it the first time (see Install).\r\n- **Network races** work in a...",
-        "assets": [
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.5/SHA256SUMS.txt",
-            "size": 737
-          },
-          {
-            "name": "Spirited-Drive-0.16.5-linux-amd64.deb",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.5/Spirited-Drive-0.16.5-linux-amd64.deb",
-            "size": 7249524
-          },
-          {
-            "name": "Spirited-Drive-0.16.5-linux-x86_64.AppImage",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.5/Spirited-Drive-0.16.5-linux-x86_64.AppImage",
-            "size": 8821240
-          },
-          {
-            "name": "Spirited-Drive-0.16.5-macos-universal.zip",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.5/Spirited-Drive-0.16.5-macos-universal.zip",
-            "size": 10892394
-          },
-          {
-            "name": "Spirited-Drive-0.16.5-macos.dmg",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.5/Spirited-Drive-0.16.5-macos.dmg",
-            "size": 12410095
-          },
-          {
-            "name": "Spirited-Drive-0.16.5-windows-x64-setup.exe",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.5/Spirited-Drive-0.16.5-windows-x64-setup.exe",
-            "size": 10010078
-          },
-          {
-            "name": "Spirited-Drive-0.16.5-windows-x64.zip",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.5/Spirited-Drive-0.16.5-windows-x64.zip",
-            "size": 9491820
-          },
-          {
-            "name": "Spirited-Drive-linux-x86_64.AppImage",
-            "url": "https://github.com/BytesNRust/spirited-drive/releases/download/v0.16.5/Spirited-Drive-linux-x86_64.AppImage",
-            "size": 8821240
           }
         ]
       }
@@ -12601,79 +12601,79 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-27T02:32:10Z",
+        "date": "2026-12-27T21:49:54Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/52042162528",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/52171652013",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 14006958
+            "size": 14011709
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12918889
+            "size": 12923197
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23724699
+            "size": 23727433
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24233659
+            "size": 24235932
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2465879
+            "size": 2466619
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1073409
+            "size": 1073849
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3576572
+            "size": 3577640
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2493898
+            "size": 2494323
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4309513
+            "size": 4310608
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2284876
+            "size": 2285520
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20220682
+            "size": 20221140
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21451421
+            "size": 21452388
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1445125
+            "size": 1446414
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2341447
+            "size": 2341584
           },
           {
             "name": "isle-assets.zip",
@@ -12688,12 +12688,12 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3121580
+            "size": 3123212
           },
           {
             "name": "isle.cia",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-            "size": 2237376
+            "size": 2238400
           },
           {
             "name": "isle.nro",
@@ -12703,22 +12703,22 @@
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7252909
+            "size": 7255439
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/Isle_Portable-x86_64.AppImage",
-            "size": 31271416
+            "size": 31267320
           },
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2520640
+            "size": 2510128
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2744272
+            "size": 2740400
           }
         ]
       }
@@ -15440,27 +15440,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **5078249d8110a7fb6c4a87d9e8436dabca54f8a1** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a mod to add to the strings of every game it builds on, instead of only the first one\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older TRLEs that used incorrect wall portals (#7379 / TRX2277)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation controllers showing each other's names in the controls menu (#7080 / TRX1970)\n\n**Lua**\n- Added `trx.files`, which reads the game files and lists a folder from the mod, the games it builds on and the configuration directory together, and writes files in the folders that the game writes to\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n- Added `trx.events.on_fmv_end`, which happens once a movie has finished or been skipped (TRX2152)\n- Added `trx.game.Level.hub_levels`, which lists the levels of the hub a level belongs to (TRX2269)\n- Added `trx.game.Level.hub_title`, which names the hub that a level starts (TRX2269)\n- Added a `hub_title` field to the level entries of the game strings, which names the hub that the level starts (TRX2269)\n- Changed `trx.lara.head_rot` and `trx.lara.torso_rot` to be writable (TRX2152)\n- Changed `trx.path.config_dir`, `trx.path.cache_dir`, `trx.path.saves_dir` and `trx.path.screenshots_dir` to be `trx.path.cfg`, `trx.path.cache`, `trx.path.saves` and `trx.path.screenshots`, which name a folder in the game tree instead of a folder on the disk\n- Changed the file methods of `trx.path.Path` to be functions of `trx.files`, so that `trx.path` only works with the text of a path:\n  - `Path:read_text()` → `trx.files.read(path)`\n  - `Path:write_text(text)` → `trx.files.write(path, text)`\n  - `Path:exists()` → `trx.files.exists(path)`\n  - `Path:list()` → `trx.files.list(path)`\n  - `Path:is_reachable()` → `trx.files.is_writable(path)`\n- Changed `trx.game.screenshot()` to take a path in a folder that the game writes to, such as `screenshots/title.png`, instead of a path on the disk\n- Changed `game.Level.script_path` and `Track:path()` to return a path in the game folder, such as `scripts/gym.lua`, instead of a path on the disk\n- Removed `trx.path...",
+        "notes": "**Unreleased** – **43915b6ec52043fddbe54c08c86363f48b641aec** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added mod settings: options that a `mod.txt` declares show in the gameplay settings, with the name of the mod in the language of the player, and can switch the mod on or off\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a mod to add to the strings of every game it builds on, instead of only the first one\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older TRLEs that used incorrect wall portals (#7379 / TRX2277)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation controllers showing each other's names in the controls menu (#7080 / TRX1970)\n\n**Lua**\n- Added `trx.files`, which reads the game files and lists a folder from the mod, the games it builds on and the configuration directory together, and writes files in the folders that the game writes to\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n- Added `trx.events.on_fmv_end`, which happens once a movie has finished or been skipped (TRX2152)\n- Added `trx.game.Level.hub_levels`, which lists the levels of the hub a level belongs to (TRX2269)\n- Added `trx.game.Level.hub_title`, which names the hub that a level starts (TRX2269)\n- Added a `hub_title` field to the level entries of the game strings, which names the hub that the level starts (TRX2269)\n- Changed `trx.lara.head_rot` and `trx.lara.torso_rot` to be writable (TRX2152)\n- Changed `trx.path.config_dir`, `trx.path.cache_dir`, `trx.path.saves_dir` and `trx.path.screenshots_dir` to be `trx.path.cfg`, `trx.path.cache`, `trx.path.saves` and `trx.path.screenshots`, which name a folder in the game tree instead of a folder on the disk\n- Changed the file methods of `trx.path.Path` to be functions of `trx.files`, so that `trx.path` only works with the text of a path:\n  - `Path:read_text()` → `trx.files.read(path)`\n  - `Path:write_text(text)` → `trx.files.write(path, text)`\n  - `Path:exists()` → `trx.files.exists(path)`\n  - `Path:list()` → `...",
         "assets": [
           {
-            "name": "TRX-1.13-76-g5078249-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-76-g5078249-TombEditor.zip",
-            "size": 80438696
+            "name": "TRX-1.13-84-g43915b6-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-84-g43915b6-TombEditor.zip",
+            "size": 80899691
           },
           {
-            "name": "TRX-1.13-76-g5078249-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-76-g5078249-Windows_32-bit.zip",
-            "size": 82940725
+            "name": "TRX-1.13-84-g43915b6-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-84-g43915b6-Linux.zip",
+            "size": 67685906
           },
           {
-            "name": "TRX-1.13-76-g5078249-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-76-g5078249-Linux.zip",
-            "size": 67305132
+            "name": "TRX-1.13-84-g43915b6-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-84-g43915b6-Windows.zip",
+            "size": 88740482
           },
           {
-            "name": "TRX-1.13-76-g5078249-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-76-g5078249-Windows.zip",
-            "size": 88234146
+            "name": "TRX-1.13-84-g43915b6-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-84-g43915b6-Windows_32-bit.zip",
+            "size": 83440782
           }
         ]
       },
@@ -15802,6 +15802,60 @@
         ]
       },
       {
+        "tag": "nightly",
+        "name": "GT3 Revisited nightly 0.11.2-nightly.20261227",
+        "date": "2026-12-27T17:44:13Z",
+        "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/nightly",
+        "notes": "Nightly build **0.11.2-nightly.20261227**, made automatically from master (0165ccf501aabe0978fb3c8eb0ae6bc0a8692b87) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.11.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.11.1\n- Moderate malicious replies on issues and pull requests (387640f)\n- Build SDL and glslang without PCH under ccache (a0110a2)\n- Cache Apple Objective-C and Objective-C++ checks and report verbose cache stats (759f56e)\n- Limit the checkout path to five fixture-reading test sources (22bb210)\n- Build the 21 app sources shared by the game and tests once (2e45340)\n- Resolve glslang parser line directives for ccache under Ninja (b360b43)\n- Document the measured desktop build and cache tradeoffs (1dba55b)\n- Record the final Linux dependency rebuild and original GT3 suite (6f40584)\n- Tests: advance the relay join clock without sleeping for 130 seconds (#854) (88ffa44)\n- Merge pull request #855 from matt-pulsipher/perf/gt3-build (0165ccf)",
+        "assets": [
+          {
+            "name": "gt3r-android.apk",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-android.apk",
+            "size": 53052667
+          },
+          {
+            "name": "gt3r-linux-arm64-vr.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-arm64-vr.AppImage",
+            "size": 21006856
+          },
+          {
+            "name": "gt3r-linux-x86_64.tar.gz",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-x86_64.tar.gz",
+            "size": 22774966
+          },
+          {
+            "name": "gt3r-macos-arm64.zip",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-macos-arm64.zip",
+            "size": 16997979
+          },
+          {
+            "name": "gt3r-quest.apk",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-quest.apk",
+            "size": 27173395
+          },
+          {
+            "name": "gt3r-windows-x64-vr.zip",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64-vr.zip",
+            "size": 15094724
+          },
+          {
+            "name": "gt3r-windows-x64.zip",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64.zip",
+            "size": 14181918
+          },
+          {
+            "name": "gt3r-x86_64.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-x86_64.AppImage",
+            "size": 21793272
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/SHA256SUMS",
+            "size": 701
+          }
+        ]
+      },
+      {
         "tag": "v0.11.0",
         "name": "GT3 Revisited v0.11.0",
         "date": "2026-12-26T21:28:56Z",
@@ -15851,60 +15905,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.11.0/SHA256SUMS",
-            "size": 701
-          }
-        ]
-      },
-      {
-        "tag": "nightly",
-        "name": "GT3 Revisited nightly 0.10.1-nightly.20261226",
-        "date": "2026-12-26T15:09:06Z",
-        "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.10.1-nightly.20261226**, made automatically from master (7cbe7d7ec8b4ceb43f70d90ac02fc642458e6d07) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.10.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.10.0\n- Input: add per-player rumble_strength setting and slider (#786) (b3d48c2)\n- Keep the outside replay speed and gear beside the pedal gauges (daa852d)\n- Android: a thermal governor that holds a frame rate a warm phone can keep (9ef13b8)\n- Match GT3's whole-unit widescreen shift for the replay meter and pedals (83812c4)\n- Merge pull request #794 from matt-pulsipher/fix/replay-tachometer-681 (16fccc3)\n- Android: pace thermal steps against the actual display (3722ec2)\n- Android: enable automatic thermal control in GT3 (071b351)\n- Reuse lighting and post-processing textures on supersampled views (c7ed943)\n- Fix Vulkan tire spray and synchronize compute sampling (e7b2996)\n- Preview shader mods on garage and showroom cars while preserving menu transparency (2fe7bb3)\n- Merge pull request #796 from matt-pulsipher/t3/gt4-755-renderer (53656fb)\n- Merge pull request #795 from Alexun78/pr/thermal-governor (89185d8)\n- Merge pull request #797 from matt-pulsipher/t3/garage-shader-preview-public (31db468)\n- Windows: suppress DLL loader dialogs in OpenGL ES probes (#799) (384189c)\n- Voice mixer: a voice at a time over the block, in straight passes (the same samples) (890b465)\n- Guard band: upload_clipped transforms vertices in runs, the planes once per item (the same output) (bb4b025)\n- Input: load rumble_strength as the slider sets it; not a number falls back to 1.00 (#786) (4b5e7f1)\n- Guard band: Geometry::positions starts empty in brace-initialized Geometry, and a mesh with no vertices returns early (fcee2d3)\n- Voice mixer: render_voice's work area as a typed struct (5a10d48)\n- Merge pull request #787 from aozerbe/rumble-strength (c1f7c21)\n- Merge pull request #801 from Alexun78/pr/mixer-straight-passes (6607931)\n- Apply the Vulkan compute sampling fix on Android and Quest (b7fe3a2)\n- Merge pull request #805 from matt-pulsipher/t3/android-compute-sampling (ef8b852)\n- Merge pull request #802 from Alexun78/pr/upload-clipped-batched (2a80d9a)\n- Remember driving views and center the in-car gauges (issue 653) (63d5ab2)\n- Mods: a mod's textures listed when it is on, not at every start while it is off (fd7044e)\n- Mod cars: their own tire picture ([model] tire) (6601eed)\n- Cars: a larger depth bias for the pre-pass, so no triangle fails against it on Metal (feb338c)\n- Input: Xbox impulse triggers follow the trigger strength settings (ea0de29)\n- Races: a mod wheel's glTF rim spins sharp, not turned as a disc rim's image (68a4e75)\n- Merge pull request #810 from matt-pulsipher/fix/race-view-653 (fdb3da5)\n- Keep the car pre-pass and color pass aligned on Metal (8d5e5e9)\n- Input: use force feedback defaults for non-finite settings (1baae20)\n- Use the resolved race rim for spin blur and lighting (a43d11b)\n- Tune resolution before dropping car reflections and separate manual benchmarks (5233a37)\n- Merge pull request #809 from vlad-artyomov/xbox-trigger-strength (a59d195)\n- Merge pull request #811 from Alexun78/pr/mod-rim-blur (d3400fb)\n- Merge pull request #808 from vlad-artyomov/prepass-depth-bias (e1acf37)\n- Merge pull request #813 from matt-pulsipher/t3/car-reflection-settings (0f227a9)\n- Reload mod car tire pictures with the car database (cb288de)\n- Offer mod car downloads from online arcade classes (7381511)\n- Merge pull request #807 from Alexun78/pr/mod-car-tyre-texture (bb8d13c)\n- Wheel blur: the hub's movement on screen shared, the spinning image's turn a parameter (d8cfd32)\n- Merge pull request #814 from matt-pulsiphe...",
-        "assets": [
-          {
-            "name": "gt3r-android.apk",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-android.apk",
-            "size": 52382943
-          },
-          {
-            "name": "gt3r-linux-arm64-vr.AppImage",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-arm64-vr.AppImage",
-            "size": 20621832
-          },
-          {
-            "name": "gt3r-linux-x86_64.tar.gz",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-x86_64.tar.gz",
-            "size": 22336740
-          },
-          {
-            "name": "gt3r-macos-arm64.zip",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-macos-arm64.zip",
-            "size": 16707218
-          },
-          {
-            "name": "gt3r-quest.apk",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-quest.apk",
-            "size": 26877463
-          },
-          {
-            "name": "gt3r-windows-x64-vr.zip",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64-vr.zip",
-            "size": 14943826
-          },
-          {
-            "name": "gt3r-windows-x64.zip",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64.zip",
-            "size": 14033500
-          },
-          {
-            "name": "gt3r-x86_64.AppImage",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-x86_64.AppImage",
-            "size": 21383672
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/SHA256SUMS",
             "size": 701
           }
         ]
@@ -16118,6 +16118,60 @@
         ]
       },
       {
+        "tag": "nightly",
+        "name": "GT4 Revisited nightly 0.4.2-nightly.20261227",
+        "date": "2026-12-27T17:07:58Z",
+        "page": "https://github.com/matt-pulsipher/GT4-revisited/releases/tag/nightly",
+        "notes": "Nightly build **0.4.2-nightly.20261227**, made automatically from master (2be85efd214ff5063f8c48e46422cd320e8766e4) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.4.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.4.1\n- Moderate malicious replies on issues and pull requests (d7c70f3)\n- Build SDL and glslang without PCH under ccache (ae3fa8c)\n- Cache Apple Objective-C and Objective-C++ checks and report verbose cache stats (818940c)\n- Resolve glslang parser line directives for ccache under Ninja (75edce6)\n- Limit the GT4 checkout path to the app identity fixture test (be04f6d)\n- Share six UI objects between GT4 and its tests (f4b6c46)\n- Build the comparison checks and interpreter once for tests and gt4r_diff (0422c8c)\n- Record GT4 build timings, coverage and engine reuse (00cb3ed)\n- Merge pull request #851 from matt-pulsipher/perf/gt4-build (2be85ef)",
+        "assets": [
+          {
+            "name": "gt4r-android.apk",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-android.apk",
+            "size": 74687923
+          },
+          {
+            "name": "gt4r-linux-arm64-vr.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-arm64-vr.AppImage",
+            "size": 30624264
+          },
+          {
+            "name": "gt4r-linux-x86_64.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.AppImage",
+            "size": 33217016
+          },
+          {
+            "name": "gt4r-linux-x86_64.tar.gz",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.tar.gz",
+            "size": 35069872
+          },
+          {
+            "name": "gt4r-macos-arm64.zip",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-macos-arm64.zip",
+            "size": 25527329
+          },
+          {
+            "name": "gt4r-quest.apk",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-quest.apk",
+            "size": 37432571
+          },
+          {
+            "name": "gt4r-windows-x64-vr.zip",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64-vr.zip",
+            "size": 19796462
+          },
+          {
+            "name": "gt4r-windows-x64.zip",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64.zip",
+            "size": 18882646
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/SHA256SUMS",
+            "size": 707
+          }
+        ]
+      },
+      {
         "tag": "v0.4.0",
         "name": "GT4 Revisited v0.4.0",
         "date": "2026-12-26T22:31:54Z",
@@ -16167,60 +16221,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.4.0/SHA256SUMS",
-            "size": 707
-          }
-        ]
-      },
-      {
-        "tag": "nightly",
-        "name": "GT4 Revisited nightly 0.3.1-nightly.20261226",
-        "date": "2026-12-26T15:28:25Z",
-        "page": "https://github.com/matt-pulsipher/GT4-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.3.1-nightly.20261226**, made automatically from master (21366759248eb9e8678f2590d1169345fefaa5ec) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.3.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.3.0\n- Support up to four distinct wheels in a mod GLB rim (9c9569d)\n- Mod events: Gran Turismo 3's roulette for two to four prize cars (dcbe4b8)\n- Prize roulette: the car won goes on into the page's own presentation (af20ad3)\n- Prize roulette: timed to the page's music, the car revealed as its drum roll ends (9225a67)\n- Android: the thermal governor, never over the frame rate the game would draw (16516b9)\n- Android: the thermal governor asks for its first step's display mode too, and never takes the display's limit for a slow device (f63e287)\n- Refresh custom cameras and race settings when returning from pre-race Options (dcda1e7)\n- Fix additive brake lamps on mod car bodies under Full lighting (ef59c03)\n- Keep menu cars and prizes at the selected resolution during fades (f7de01c)\n- Android: let the system choose the initial refresh and keep benchmarks independent (c735286)\n- Show START at pit exit only for A-Spec (b21056a)\n- Restore race HUD shadows, anchor the course logo and fade race transitions (048db33)\n- Use the replay camera for B-spec standing starts (89f0034)\n- Merge pull request #763 from matt-pulsipher/t3/fix-race-entry-effect (ebccc37)\n- Merge pull request #765 from matt-pulsipher/fix/menu-model-resolution-759 (3488841)\n- Restore the race gap car's shadow and correct its framing (ad36dac)\n- Merge pull request #768 from matt-pulsipher/t3/bspec-start-camera-721 (861d9ad)\n- Merge upstream/master (0.3.0) into mod-event-random-prize (ccb913c)\n- Prize roulette: stands down for Spec II's prize car randomizer, which gives a car of its own (bba82e2)\n- Merge remote-tracking branch 'upstream/master' into mod-glb-four-wheels (8f0b4b3)\n- Mod GLB rims: tell the wheels apart before load_glb, which makes one mesh of all the nodes (4bbdcb6)\n- Spec II's dealer page: a mod maker's own brochure pictures, as many as its mod has (4dff00e)\n- Reuse supersampled lighting textures and fix Vulkan tire spray (dd124e9)\n- Show shader mods on garage and showroom cars with the shared renderer (f99133b)\n- Merge pull request #775 from matt-pulsipher/t3/issue-755-public (5cd677d)\n- Merge GT4 master and use GT3's thermal and renderer fixes (fc2f196)\n- Keep the renderer fixes and garage shaders together in the GT3 engine pin (494a848)\n- Merge pull request #778 from matt-pulsipher/t3/garage-shader-preview-public (6349aed)\n- Merge GT4 master and keep the newer GT3 garage shader fixes (cfa9506)\n- Merge pull request #770 from matt-pulsipher/t3/fix-render-resolution-accuracy (875e333)\n- Merge pull request #762 from Alexun78/pr/thermal-governor (6b0c252)\n- Merge pull request #767 from matt-pulsipher/t3/issue-651-public (e260d7c)\n- Show pit stops in race replays, including Dive Replay (4cd6304)\n- Merge pull request #782 from matt-pulsipher/t3/issue-718-public (0306d9f)\n- Merge public master and keep pit replay wheel visibility with body lighting (1769c4c)\n- Merge public master and keep pit replay cameras on the shared dissolve timing (a3ad4a1)\n- Merge pull request #764 from matt-pulsipher/t3/issue-758-public (2414c3e)\n- Merge pull request #766 from matt-pulsipher/fix/race-hud-fades-653 (367b8fb)\n- Honor Spec II cameras and driving assists in online races (07584ea)\n- Synchronize Vulkan compute sampling on Android and Quest (9ce27c0)\n- Controls: mouse steering in races, as GT3 Revisited has it (265413d)\n- Settings > Display: each 3D resolution size shows its picture's pixels (\"300% (11520x6480)\") (b89b07a)\n- Merge pull request #783 from ...",
-        "assets": [
-          {
-            "name": "gt4r-android.apk",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-android.apk",
-            "size": 73586871
-          },
-          {
-            "name": "gt4r-linux-arm64-vr.AppImage",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-arm64-vr.AppImage",
-            "size": 30149128
-          },
-          {
-            "name": "gt4r-linux-x86_64.AppImage",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.AppImage",
-            "size": 32647672
-          },
-          {
-            "name": "gt4r-linux-x86_64.tar.gz",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.tar.gz",
-            "size": 34453029
-          },
-          {
-            "name": "gt4r-macos-arm64.zip",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-macos-arm64.zip",
-            "size": 25125344
-          },
-          {
-            "name": "gt4r-quest.apk",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-quest.apk",
-            "size": 36924635
-          },
-          {
-            "name": "gt4r-windows-x64-vr.zip",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64-vr.zip",
-            "size": 19577290
-          },
-          {
-            "name": "gt4r-windows-x64.zip",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64.zip",
-            "size": 18658833
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/SHA256SUMS",
             "size": 707
           }
         ]
@@ -17708,10 +17708,10 @@
       },
       {
         "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (1c1a467d)",
-        "date": "2026-12-27T11:04:49Z",
+        "name": "XRecomp, latest main (14a8c28d)",
+        "date": "2026-12-27T20:49:53Z",
         "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at 1c1a467d: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-1c1a467d.apk on the device, or adb install -r xrecomp-1c1a467d.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "notes": "XRecomp for Android built by CI from main at 14a8c28d: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-14a8c28d.apk on the device, or adb install -r xrecomp-14a8c28d.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
         "assets": [
           {
             "name": "ffmpeg-7.0.2.tar.xz",
@@ -17719,9 +17719,9 @@
             "size": 10795332
           },
           {
-            "name": "xrecomp-1c1a467d.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-1c1a467d.apk",
-            "size": 64775205
+            "name": "xrecomp-14a8c28d.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-14a8c28d.apk",
+            "size": 64776441
           }
         ]
       },
@@ -20291,6 +20291,235 @@
     ],
     "opend2k/opend2k": [
       {
+        "tag": "v0.0.8",
+        "name": "OpenD2K 0.0.8 | Split screen, mods and the campaign editor",
+        "date": "2026-12-27T19:57:31Z",
+        "page": "https://github.com/OpenD2K/opend2k/releases/tag/v0.0.8",
+        "notes": "**OpenD2K 0.0.8** brings two-player split screen, a mod manager, a campaign editor, optional construction on site and\nfaster 3D rendering. The three original campaigns are still here. Choose the graphics you like and set the rules\nand controls separately.\n\nYou need your own copy of Dune 2000. OpenD2K includes no original game files. **Everyone in a multiplayer match needs\nthe final 0.0.8 release**, including anyone who tried a 0.0.8 test build.\n\n**Updating from 0.0.7?** Choose Update in the OpenD2K Launcher, then update the art packs for the new models,\nanimations and 3D performance improvements. Seven saves from 0.0.7 loaded in testing and reached the same game\nstate after another 500 ticks. Keep a backup of your saves before upgrading.\n\nChoose **Polski** or **한국어** at first launch or in the language options. The menus, mission texts, campaign\neditor and desktop Launcher support Polish and Korean. Both additions are text only. You can choose voices\nand movies separately.\n\n## Play together\n\n- **Split screen**. In Skirmish, open Players to share a base, play as allies or fight each other. For a campaign,\n  choose Multiplayer > Split screen > Co-op mission. Some missions let the second player command an existing ally\n  or start a separate base. Use two gamepads, or a mouse and keyboard plus one gamepad. Split screen supports\n  Original and Enhanced 2D. Enhanced requires 8 GB of memory. Saving is unavailable in split screen.\n- **Orders for computer allies**. Ask a Modern AI teammate for help. In a team skirmish with transfers enabled,\n  you can also give an MCV to a human ally.\n- **Large armies**. Sending an order to a very large group in multiplayer no longer stalls the game. Buildings\n  hidden by the shroud no longer give away their location through attack orders or sounds.\n\n## Build and create\n\n- **Mods** start off. Open Options > Mods to add content, switch mods on or off and change their order.\n  The highest enabled mod wins a conflict.\n- **Community > Library** works offline in both menu styles. Import, play, edit and export maps and campaigns\n  as `.d2kwork` files. Create branching missions and translated briefings in the campaign editor. Online browsing\n  and uploads are unavailable while the public workshop is offline.\n- **Construction on site** is an optional rule. Place a building first and watch it take shape there. You can\n  draw walls in a line. Production cards show how much ground a building takes.\n- **Repair Pad**. With Modern unit movement, vehicles wait for their turn and move clear after repairs.\n  The arms weld in different places along the vehicle. Optional airlift returns repaired vehicles to a rally point.\n- **Smarter harvesters**, an optional rule, spreads harvesters across nearby spice after they unload.\n\n## On the battlefield\n\n- **Modern unit movement**. Tanks and harvesters drive over enemy infantry in their path again. They\n  steer around friendly soldiers. When two harvesters meet between refineries, one gives way so they\n  can both get back to work.\n- New palaces for Atreides, Harkonnen and Ordos, a frigate on the Emperor's roof, an optional Imperial Guard tank\n  and a minigun for light infantry. Vehicle headlights shine from their lamps.\n- **Barracks**. In Enhanced 2D and 3D Reimagined, the Atreides eagle has a smaller head and shorter legs.\n  The Harkonnen ram looks up over the gate with a wider muzzle and tighter curls in its horns.\n  Captured barracks keep their architecture.\n- **Walls and towers** connect on each occupied side, even when damaged. In the new art packs and with Modern\n  effects, the gun fires from its barrel and the rocket tower alternates pods. The three redesigned build icons\n  show the new wall, gun tower and rocket tower. Range and damage stay the same.\n- **Running infantry**. With Smooth motion on, soldiers in Enhanced and 3D push off into a run and settle into\n  their firing stance. They get there and shoot at the same time as before.\n- **Sandworm**. Follow the ridge rou...",
+        "assets": [
+          {
+            "name": "artpack-manifest.json",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/artpack-manifest.json",
+            "size": 7626
+          },
+          {
+            "name": "OpenD2K-0.0.8-android.apk",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-android.apk",
+            "size": 147297186
+          },
+          {
+            "name": "OpenD2K-0.0.8-android.apk.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-android.apk.sha256",
+            "size": 92
+          },
+          {
+            "name": "OpenD2K-0.0.8-ios-unsigned.ipa",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-ios-unsigned.ipa",
+            "size": 90668761
+          },
+          {
+            "name": "OpenD2K-0.0.8-ios-unsigned.ipa.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-ios-unsigned.ipa.sha256",
+            "size": 97
+          },
+          {
+            "name": "OpenD2K-0.0.8-linux-x86_64.tar.gz",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-linux-x86_64.tar.gz",
+            "size": 93590537
+          },
+          {
+            "name": "OpenD2K-0.0.8-linux-x86_64.tar.gz.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-linux-x86_64.tar.gz.files",
+            "size": 88040
+          },
+          {
+            "name": "OpenD2K-0.0.8-linux-x86_64.tar.gz.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-linux-x86_64.tar.gz.sha256",
+            "size": 100
+          },
+          {
+            "name": "OpenD2K-0.0.8-macos-universal.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-macos-universal.zip",
+            "size": 102006275
+          },
+          {
+            "name": "OpenD2K-0.0.8-macos-universal.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-macos-universal.zip.files",
+            "size": 118269
+          },
+          {
+            "name": "OpenD2K-0.0.8-macos-universal.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-macos-universal.zip.sha256",
+            "size": 100
+          },
+          {
+            "name": "OpenD2K-0.0.8-windows-x64.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-windows-x64.zip",
+            "size": 99563764
+          },
+          {
+            "name": "OpenD2K-0.0.8-windows-x64.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-windows-x64.zip.files",
+            "size": 92959
+          },
+          {
+            "name": "OpenD2K-0.0.8-windows-x64.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-windows-x64.zip.sha256",
+            "size": 96
+          },
+          {
+            "name": "OpenD2K-ground-clutter-pack-0.0.8.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-ground-clutter-pack-0.0.8.zip",
+            "size": 5476475
+          },
+          {
+            "name": "OpenD2K-ground-clutter-pack-0.0.8.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-ground-clutter-pack-0.0.8.zip.files",
+            "size": 8559
+          },
+          {
+            "name": "OpenD2K-ground-clutter-pack-0.0.8.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-ground-clutter-pack-0.0.8.zip.sha256",
+            "size": 104
+          },
+          {
+            "name": "OpenD2K-photo-terrain-pack-0.0.8.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-photo-terrain-pack-0.0.8.zip",
+            "size": 78300684
+          },
+          {
+            "name": "OpenD2K-photo-terrain-pack-0.0.8.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-photo-terrain-pack-0.0.8.zip.files",
+            "size": 2958
+          },
+          {
+            "name": "OpenD2K-photo-terrain-pack-0.0.8.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-photo-terrain-pack-0.0.8.zip.sha256",
+            "size": 103
+          },
+          {
+            "name": "OpenD2K-previous-models-pack-0.0.8.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-previous-models-pack-0.0.8.zip",
+            "size": 116818775
+          },
+          {
+            "name": "OpenD2K-previous-models-pack-0.0.8.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-previous-models-pack-0.0.8.zip.files",
+            "size": 5831
+          },
+          {
+            "name": "OpenD2K-previous-models-pack-0.0.8.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-previous-models-pack-0.0.8.zip.sha256",
+            "size": 105
+          },
+          {
+            "name": "OpenD2K-redesign-pack-0.0.8.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-redesign-pack-0.0.8.zip",
+            "size": 774656813
+          },
+          {
+            "name": "OpenD2K-redesign-pack-0.0.8.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-redesign-pack-0.0.8.zip.files",
+            "size": 1131089
+          },
+          {
+            "name": "OpenD2K-redesign-pack-0.0.8.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-redesign-pack-0.0.8.zip.sha256",
+            "size": 98
+          },
+          {
+            "name": "OpenD2K-reimagined-models-pack-0.0.8.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-reimagined-models-pack-0.0.8.zip",
+            "size": 788431361
+          },
+          {
+            "name": "OpenD2K-reimagined-models-pack-0.0.8.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-reimagined-models-pack-0.0.8.zip.files",
+            "size": 53602
+          },
+          {
+            "name": "OpenD2K-reimagined-models-pack-0.0.8.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-reimagined-models-pack-0.0.8.zip.sha256",
+            "size": 107
+          },
+          {
+            "name": "OpenD2K-ru-ai-voices-pack-0.0.8.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-ru-ai-voices-pack-0.0.8.zip",
+            "size": 4373662
+          },
+          {
+            "name": "OpenD2K-ru-ai-voices-pack-0.0.8.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-ru-ai-voices-pack-0.0.8.zip.files",
+            "size": 27945
+          },
+          {
+            "name": "OpenD2K-ru-ai-voices-pack-0.0.8.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-ru-ai-voices-pack-0.0.8.zip.sha256",
+            "size": 102
+          },
+          {
+            "name": "OpenD2K-uk-ai-voices-pack-0.0.8.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-uk-ai-voices-pack-0.0.8.zip",
+            "size": 3875602
+          },
+          {
+            "name": "OpenD2K-uk-ai-voices-pack-0.0.8.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-uk-ai-voices-pack-0.0.8.zip.files",
+            "size": 27731
+          },
+          {
+            "name": "OpenD2K-uk-ai-voices-pack-0.0.8.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-uk-ai-voices-pack-0.0.8.zip.sha256",
+            "size": 102
+          },
+          {
+            "name": "OpenD2K-zh-ai-voices-pack-0.0.8.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-zh-ai-voices-pack-0.0.8.zip",
+            "size": 3538403
+          },
+          {
+            "name": "OpenD2K-zh-ai-voices-pack-0.0.8.zip.files",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-zh-ai-voices-pack-0.0.8.zip.files",
+            "size": 27702
+          },
+          {
+            "name": "OpenD2K-zh-ai-voices-pack-0.0.8.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-zh-ai-voices-pack-0.0.8.zip.sha256",
+            "size": 102
+          },
+          {
+            "name": "OpenD2KLauncher-0.0.8-linux-x86_64.tar.gz",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2KLauncher-0.0.8-linux-x86_64.tar.gz",
+            "size": 5780615
+          },
+          {
+            "name": "OpenD2KLauncher-0.0.8-linux-x86_64.tar.gz.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2KLauncher-0.0.8-linux-x86_64.tar.gz.sha256",
+            "size": 108
+          },
+          {
+            "name": "OpenD2KLauncher-0.0.8-macos-universal.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2KLauncher-0.0.8-macos-universal.zip",
+            "size": 8590955
+          },
+          {
+            "name": "OpenD2KLauncher-0.0.8-macos-universal.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2KLauncher-0.0.8-macos-universal.zip.sha256",
+            "size": 108
+          },
+          {
+            "name": "OpenD2KLauncher-0.0.8-windows-x64.zip",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2KLauncher-0.0.8-windows-x64.zip",
+            "size": 5064569
+          },
+          {
+            "name": "OpenD2KLauncher-0.0.8-windows-x64.zip.sha256",
+            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2KLauncher-0.0.8-windows-x64.zip.sha256",
+            "size": 104
+          }
+        ]
+      },
+      {
         "tag": "v0.0.8-test5",
         "name": "OpenD2K 0.0.8 test build 5 (Android)",
         "date": "2026-12-23T19:20:22Z",
@@ -20716,35 +20945,6 @@
           {
             "name": "OpenD2K-zh-ai-voices-pack-0.0.6.zip.sha256",
             "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6/OpenD2K-zh-ai-voices-pack-0.0.6.zip.sha256",
-            "size": 102
-          }
-        ]
-      },
-      {
-        "tag": "v0.0.6-test4",
-        "name": "OpenD2K 0.0.6 test build 4 (Dutch, Windows)",
-        "date": "2026-12-09T14:19:47Z",
-        "page": "https://github.com/OpenD2K/opend2k/releases/tag/v0.0.6-test4",
-        "notes": "**Test build, not a release.** A preview of 0.0.6. **Windows x64 only** for this one (unzip and start OpenD2K.exe, like 0.0.5). Expect rough edges; settings and saves may change before 0.0.6. As always, you need your own copy of the original Dune 2000 data (see the README).\n\n## New since test 3\n\n### Nederlands (Dutch)\n- Options, Language, **Nederlands** (`--language nl`): the interface, our own short mission briefings and unit descriptions, and the Emperor campaign (\"De Verborgen Hand\"), whose announcer, troops and territory-map lines now speak Dutch.\n- `OpenD2K-nl-ai-voices-pack-0.0.6.zip`: optional Dutch AI voices for all 250 lines of the original speech (OpenD2K's own generated audio, CC BY-NC-SA 4.0). Unzip and rename the folder `nl-ai-voices` to `nl-ai` inside `Voices/` in the settings folder (Options, Open data folder), so that `Voices/nl-ai/GAMESFX/*.AUD` exists.\n\n### Also new\n- **Русский is always in the language list**: OpenD2K's own Russian text now ships with the game (Russian speech with the AI voices download).\n- **Starport order limit** (game rule): 6 (original) / 10 / 15 / 20 / Unlimited. Thanks Duke Falcon!\n- **Wall repair** (game rule): repair your own walls (at most a new wall's price), or place a new wall on a damaged one. Thanks Wolfblade and TAK02!\n- **New options:** health bars \"Selected + hover\", double-click selection within 5 / 10 / 15 cells, box select without harvesters, \"Push\" drag scrolling, infantry size 0.5x.\n- Fixes: the Spanish \"MISIÓN CUMPLIDA\" banner (#74), the Raider description in Ordos mission 2, the skirmish money label in Russian / Ukrainian / Chinese.\n\nPlease report in the Discord or as a GitHub issue. Thank you!",
-        "assets": [
-          {
-            "name": "OpenD2K-0.0.6-test4-windows-x64.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test4/OpenD2K-0.0.6-test4-windows-x64.zip",
-            "size": 92545184
-          },
-          {
-            "name": "OpenD2K-0.0.6-test4-windows-x64.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test4/OpenD2K-0.0.6-test4-windows-x64.zip.sha256",
-            "size": 102
-          },
-          {
-            "name": "OpenD2K-nl-ai-voices-pack-0.0.6.zip",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test4/OpenD2K-nl-ai-voices-pack-0.0.6.zip",
-            "size": 3774186
-          },
-          {
-            "name": "OpenD2K-nl-ai-voices-pack-0.0.6.zip.sha256",
-            "url": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.6-test4/OpenD2K-nl-ai-voices-pack-0.0.6.zip.sha256",
             "size": 102
           }
         ]
@@ -33882,10 +34082,10 @@
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
         "tag": "devel-build",
-        "name": "Development build (devel @ 1aa38fd, 2026-12-27)",
-        "date": "2026-12-27T01:43:49Z",
+        "name": "Development build (devel @ b037533, 2026-12-27)",
+        "date": "2026-12-27T18:24:53Z",
         "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ 1aa38fd: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(1aa38fd) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **New Settings layout.** Settings now sort every option by what you want to do: Quick setup, Game, Controls,\n  Picture, Performance, Sound, System, Mods and Help, with folding sections, a search over all options and their help\n  texts, a dot on options changed from their default, **Reset section** on each section and a Show advanced switch per\n  page. The menu has a new look: page tabs on L and R, one row per option with its help line and its control on the right,\n  and the community mods as cards with their descriptions. **Quick setup** has four presets, **Performance**, **Balanced**, **Quality** and **Original**, plus **Custom**, which\n  lights up when your settings match none of them and brings your own settings back after you try a preset. Every\n  option keeps its saved value. The old tabs stay for one more release: turn off\n  **System › Menu › New Settings layout** (or start with `WWHD_SETTINGS2=0`).\n- **Names for save state slots** (#1097, thanks wazerxo). **Rename** in **Settings › Saves** gives slot 1-5 a name of\n  up to 32 characters. The name stays with the slot when you save over it, and is not copied by Save states sync.\n- **Android touch controls: stick clicks, pinned buttons and Show HUD** (#1129). There is now an **R3** button (first\n  person); hold the controller button to edit the layout, where you can also add **L3** and a **HUD** button that brings\n  the faded HUD back for 5 seconds, remove any of the three, and set a button to **Always visible** so it stays in\n  Flexible while the others follow the context. Saved layouts load as before.\n- **RecompLauncher support** (#1126). Releases include `recomplauncher.json`, so RecompLauncher can set the game up from\n  your own copy (asking for the disc keys a `.wux` or `.wud` needs), start it, choose full screen or a window, and back\n  up your save. The game also take...",
+        "notes": "**Development build of devel @ b037533: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(b037533) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **New Settings layout.** Settings now sort every option by what you want to do: Quick setup, Game, Controls,\n  Picture, Performance, Sound, System, Mods and Help, with folding sections, a search over all options and their help\n  texts, a dot on options changed from their default, **Reset section** on each section and a Show advanced switch per\n  page. The menu has a new look: page tabs on L and R, one row per option with its help line and its control on the right,\n  and the community mods as cards with their descriptions. **Quick setup** has four presets, **Performance**, **Balanced**, **Quality** and **Original**, plus **Custom**, which\n  lights up when your settings match none of them and brings your own settings back after you try a preset. Every\n  option keeps its saved value. The old tabs stay for one more release: turn off\n  **System › Menu › New Settings layout** (or start with `WWHD_SETTINGS2=0`).\n- **Move, resize or hide parts of the HUD** (#937, thanks wazerxo). **Settings › Game › HUD** has a **HUD\n  part** list: hearts, rupees, magic, buttons and d-pad icons. Each can be moved, made 50 to 200% of its size or always\n  hidden, and put back with **Reset this part** or **Reset all HUD parts**. The buttons move together. Everything starts\n  as the game draws it.\n  In the new Settings the controls are rows like the rest, with the changed dot and **Reset section**.\n- **Names for save state slots** (#1097, thanks wazerxo). **Rename** in **Settings › Saves** gives slot 1-5 a name of\n  up to 32 characters. The name stays with the slot when you save over it, and is not copied by Save states sync.\n- **Android touch controls: stick clicks, pinned buttons and Show HUD** (#1129). There is now an **R3** button (first\n  person); hold the controller button to edit the layout, where you can also add **L3** and a **HUD** button that b...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -33893,49 +34093,49 @@
             "size": 1070
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1aa38fd2-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1aa38fd2-android-arm64.apk",
-            "size": 179848968
+            "name": "WindWakerHD-v0.6.2-devel.b0375336-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-android-arm64.apk",
+            "size": 179881972
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1aa38fd2-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1aa38fd2-android-x86_64.apk",
-            "size": 183285813
+            "name": "WindWakerHD-v0.6.2-devel.b0375336-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-android-x86_64.apk",
+            "size": 183322573
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1aa38fd2-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1aa38fd2-linux-aarch64.AppImage",
-            "size": 383511048
+            "name": "WindWakerHD-v0.6.2-devel.b0375336-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-linux-aarch64.AppImage",
+            "size": 383773192
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1aa38fd2-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1aa38fd2-linux-aarch64.zip",
-            "size": 451727779
+            "name": "WindWakerHD-v0.6.2-devel.b0375336-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-linux-aarch64.zip",
+            "size": 452038505
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1aa38fd2-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1aa38fd2-linux-x86_64.AppImage",
-            "size": 378513912
+            "name": "WindWakerHD-v0.6.2-devel.b0375336-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-linux-x86_64.AppImage",
+            "size": 378776056
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1aa38fd2-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1aa38fd2-linux-x86_64.zip",
-            "size": 441342503
+            "name": "WindWakerHD-v0.6.2-devel.b0375336-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-linux-x86_64.zip",
+            "size": 441649001
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1aa38fd2-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1aa38fd2-macos-arm64.zip",
-            "size": 41336789
+            "name": "WindWakerHD-v0.6.2-devel.b0375336-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-macos-arm64.zip",
+            "size": 41369899
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1aa38fd2-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1aa38fd2-windows-arm64.zip",
-            "size": 66545549
+            "name": "WindWakerHD-v0.6.2-devel.b0375336-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-windows-arm64.zip",
+            "size": 66577277
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.1aa38fd2-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.1aa38fd2-windows-x86_64.zip",
-            "size": 91303117
+            "name": "WindWakerHD-v0.6.2-devel.b0375336-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-windows-x86_64.zip",
+            "size": 91355395
           }
         ]
       },
