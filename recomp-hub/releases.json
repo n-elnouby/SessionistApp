@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:15:31Z",
+  "updatedAt": "2026-12-28T06:28:08Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -2766,6 +2766,60 @@
     ],
     "cheviman/outrunners-port": [
       {
+        "tag": "v2.0.8",
+        "name": "OutRunners v2.0.8",
+        "date": "2026-12-28T02:18:06Z",
+        "page": "https://github.com/cheviman/outrunners-port/releases/tag/v2.0.8",
+        "notes": "OutRunners 2.0.8: TIME ATTACK no longer stops at the goal, the Switch has controls of its own, and there is a new CRT. As\nbefore, nothing of the game comes in these packages: keep your own `orunners.zip` (MAME's ROM set, World) beside the game,\nand it takes its assets out of it the first time it starts. The packages, each platform and device in its own:\n`outrunners-v2.0.8-windows-x64.zip`, `outrunners-v2.0.8-linux-x64.tar.gz`, `outrunners-v2.0.8-macos-universal.zip`,\n`outrunners-v2.0.8-raspberrypi-arm64.tar.gz`, `outrunners-v2.0.8-switch.zip`, `outrunners-v2.0.8-android.zip`,\n`outrunners-v2.0.8-ios.zip`, `outrunners-v2.0.8-anbernic.zip`, `outrunners-v2.0.8-r36s.zip`.\n\n**Fixed**\n\n- **TIME ATTACK could stop the game at the goal** (#97): it did when you raced a ghost of another car. On every platform.\n- **The pause of three and four players** (#95): its letters have their black border again.\n- **VIBRATION off turns every vibration off** (#98), the one of the tyres sliding too. TYRE SLIP still sets how strong\n  that one is, and how much a racing wheel goes light.\n\n**New**\n\n- **The Switch's controls** (#92): CONTROLS shows a Switch's buttons, and they start as A, Y or the right stick for the\n  gas, B for the brake, R or ZR and L or ZL for the shifts and X for the radio. If you had changed yours, they stay.\n- **BACK on the car select** (#91) lets go of the car you chose; with none chosen, player 1 goes back to the title.\n- **MULTIPLAYER on the Switch** (#94) always asks who plays, so somebody can join later.\n- **CRT ARCADE** in OPTIONS > VIDEO > PIXELS: a cabinet's tube, brighter than CRT, with a mask and a little glow. Not on\n  a Raspberry Pi, the Anbernic, the R36S, macOS nor iOS.\n\nYour saves and settings stay as they are, and so do the assets: on computers, iOS and the Raspberry Pi the game keeps the\npack 2.0.0 made. On the Switch, Android, Anbernic's handhelds and the R36S, make your game with this release's tool.\n\nNot checked: a real Switch, controller, wheel or phone. The stop at the goal was reproduced, and is gone, with the same\nrace on a computer. If the car select is slow on your Switch with three or four players (#96), tell it there with your\n`outrunners.log`.\n\n`README.txt` in each package says what its tools need. What a tool makes is yours alone: never share it.\nOutRunners is a trademark of SEGA; this project is not affiliated with or endorsed by SEGA, Nintendo, Google,\nApple, Raspberry Pi or Anbernic.",
+        "assets": [
+          {
+            "name": "outrunners-v2.0.8-anbernic.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.8/outrunners-v2.0.8-anbernic.zip",
+            "size": 8643712
+          },
+          {
+            "name": "outrunners-v2.0.8-android.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.8/outrunners-v2.0.8-android.zip",
+            "size": 8458970
+          },
+          {
+            "name": "outrunners-v2.0.8-ios.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.8/outrunners-v2.0.8-ios.zip",
+            "size": 1362467
+          },
+          {
+            "name": "outrunners-v2.0.8-linux-x64.tar.gz",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.8/outrunners-v2.0.8-linux-x64.tar.gz",
+            "size": 4667153
+          },
+          {
+            "name": "outrunners-v2.0.8-macos-universal.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.8/outrunners-v2.0.8-macos-universal.zip",
+            "size": 7269530
+          },
+          {
+            "name": "outrunners-v2.0.8-r36s.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.8/outrunners-v2.0.8-r36s.zip",
+            "size": 8703637
+          },
+          {
+            "name": "outrunners-v2.0.8-raspberrypi-arm64.tar.gz",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.8/outrunners-v2.0.8-raspberrypi-arm64.tar.gz",
+            "size": 4105385
+          },
+          {
+            "name": "outrunners-v2.0.8-switch.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.8/outrunners-v2.0.8-switch.zip",
+            "size": 10480345
+          },
+          {
+            "name": "outrunners-v2.0.8-windows-x64.zip",
+            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.8/outrunners-v2.0.8-windows-x64.zip",
+            "size": 3333228
+          }
+        ]
+      },
+      {
         "tag": "v2.0.7",
         "name": "OutRunners v2.0.7",
         "date": "2026-12-24T03:21:21Z",
@@ -3032,60 +3086,6 @@
             "name": "outrunners-v2.0.3-windows-x64.zip",
             "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.3/outrunners-v2.0.3-windows-x64.zip",
             "size": 3303681
-          }
-        ]
-      },
-      {
-        "tag": "v2.0.2",
-        "name": "OutRunners v2.0.2",
-        "date": "2026-12-21T00:10:31Z",
-        "page": "https://github.com/cheviman/outrunners-port/releases/tag/v2.0.2",
-        "notes": "OutRunners 2.0.2: the Switch at full speed again, and CRT light on the graphics chip again. As before, nothing of\nthe game comes in these packages: keep your own `orunners.zip` (MAME's ROM set, World) beside the game, and it\ntakes its assets out of it the first time it starts. The packages, each platform and device in its own:\n`outrunners-v2.0.2-windows-x64.zip`, `outrunners-v2.0.2-linux-x64.tar.gz`, `outrunners-v2.0.2-macos-universal.zip`,\n`outrunners-v2.0.2-raspberrypi-arm64.tar.gz`, `outrunners-v2.0.2-switch.zip`, `outrunners-v2.0.2-android.zip`,\n`outrunners-v2.0.2-ios.zip`, `outrunners-v2.0.2-anbernic.zip`, `outrunners-v2.0.2-r36s.zip`.\n\n**Fixed**\n\n- **The Switch well under 60 frames a second** (#81): 2.0 drew the picture on the graphics chip, which on a Switch\n  could not keep up (its graphics chip at 99%, the game at a fraction of its speed). The Switch's processor draws it\n  again, as up to 1.4.5, and the graphics chip only shows it. Measured on a computer, the drawing that moved takes a\n  Switch's graphics chip some 28 to 56 ms of a frame's 16.7.\n- **CRT slow on a Raspberry Pi 4** (#81): 2.0 worked CRT's look out again for every pixel of the screen, every\n  frame. Now the look is made once for the picture's size, as in 1.4.5, and the graphics chip only lays it over the\n  picture. The picture looks the same (each colour within 2 of 255 of 2.0.1's).\n\nYour saves and settings stay as they are, and so do the assets: on computers, iOS and the Raspberry Pi the game\nkeeps the pack 2.0.0 made. On the Switch, Android, Anbernic's handhelds and the R36S, make your game with this\nrelease's tool (a 1.x game's assets are not taken by 2.0, as 2.0.0's notes say).\n\nNot checked: a Switch (on Eden, an emulator, the game kept 60 frames a second with the processor's drawing, as a\n1.x game does there); CRT on a Raspberry Pi 4 (on a computer, with OpenGL and with OpenGL ES, a race's frame is\nwithin 2 of 255 of 2.0.1's in each colour).\n\n`README.txt` in each package says what its tools need. What a tool makes is yours alone: never share it.\nOutRunners is a trademark of SEGA; this project is not affiliated with or endorsed by SEGA, Nintendo, Google,\nApple, Raspberry Pi or Anbernic.",
-        "assets": [
-          {
-            "name": "outrunners-v2.0.2-anbernic.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-anbernic.zip",
-            "size": 8548683
-          },
-          {
-            "name": "outrunners-v2.0.2-android.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-android.zip",
-            "size": 8383066
-          },
-          {
-            "name": "outrunners-v2.0.2-ios.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-ios.zip",
-            "size": 1315766
-          },
-          {
-            "name": "outrunners-v2.0.2-linux-x64.tar.gz",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-linux-x64.tar.gz",
-            "size": 4625663
-          },
-          {
-            "name": "outrunners-v2.0.2-macos-universal.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-macos-universal.zip",
-            "size": 7187407
-          },
-          {
-            "name": "outrunners-v2.0.2-r36s.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-r36s.zip",
-            "size": 8601102
-          },
-          {
-            "name": "outrunners-v2.0.2-raspberrypi-arm64.tar.gz",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-raspberrypi-arm64.tar.gz",
-            "size": 4066166
-          },
-          {
-            "name": "outrunners-v2.0.2-switch.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-switch.zip",
-            "size": 10181495
-          },
-          {
-            "name": "outrunners-v2.0.2-windows-x64.zip",
-            "url": "https://github.com/cheviman/outrunners-port/releases/download/v2.0.2/outrunners-v2.0.2-windows-x64.zip",
-            "size": 3303577
           }
         ]
       }
@@ -15440,27 +15440,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **43915b6ec52043fddbe54c08c86363f48b641aec** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added mod settings: options that a `mod.txt` declares show in the gameplay settings, with the name of the mod in the language of the player, and can switch the mod on or off\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a mod to add to the strings of every game it builds on, instead of only the first one\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older TRLEs that used incorrect wall portals (#7379 / TRX2277)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation controllers showing each other's names in the controls menu (#7080 / TRX1970)\n\n**Lua**\n- Added `trx.files`, which reads the game files and lists a folder from the mod, the games it builds on and the configuration directory together, and writes files in the folders that the game writes to\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n- Added `trx.events.on_fmv_end`, which happens once a movie has finished or been skipped (TRX2152)\n- Added `trx.game.Level.hub_levels`, which lists the levels of the hub a level belongs to (TRX2269)\n- Added `trx.game.Level.hub_title`, which names the hub that a level starts (TRX2269)\n- Added a `hub_title` field to the level entries of the game strings, which names the hub that the level starts (TRX2269)\n- Changed `trx.lara.head_rot` and `trx.lara.torso_rot` to be writable (TRX2152)\n- Changed `trx.path.config_dir`, `trx.path.cache_dir`, `trx.path.saves_dir` and `trx.path.screenshots_dir` to be `trx.path.cfg`, `trx.path.cache`, `trx.path.saves` and `trx.path.screenshots`, which name a folder in the game tree instead of a folder on the disk\n- Changed the file methods of `trx.path.Path` to be functions of `trx.files`, so that `trx.path` only works with the text of a path:\n  - `Path:read_text()` → `trx.files.read(path)`\n  - `Path:write_text(text)` → `trx.files.write(path, text)`\n  - `Path:exists()` → `trx.files.exists(path)`\n  - `Path:list()` → `...",
+        "notes": "**Unreleased** – **1cb3e28189c82c3451366a4a7dcc469398b04bbe** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added mod settings: options that a `mod.txt` declares show in the gameplay settings, with the name of the mod in the language of the player, and can switch the mod on or off\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a mod to add to the strings of every game it builds on, instead of only the first one\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older custom levels that used incorrect wall portals (#7379 / TRX2277)\n- Fixed potential crashes in older custom levels that have doors placed beyond their room's bounds (#7378 / TRX2276)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation controllers showing each other's names in the controls menu (#7080 / TRX1970)\n\n**Lua**\n- Added `trx.files`, which reads the game files and lists a folder from the mod, the games it builds on and the configuration directory together, and writes files in the folders that the game writes to\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n- Added `trx.events.on_fmv_end`, which happens once a movie has finished or been skipped (TRX2152)\n- Added `trx.game.Level.hub_levels`, which lists the levels of the hub a level belongs to (TRX2269)\n- Added `trx.game.Level.hub_title`, which names the hub that a level starts (TRX2269)\n- Added a `hub_title` field to the level entries of the game strings, which names the hub that the level starts (TRX2269)\n- Changed `trx.lara.head_rot` and `trx.lara.torso_rot` to be writable (TRX2152)\n- Changed `trx.path.config_dir`, `trx.path.cache_dir`, `trx.path.saves_dir` and `trx.path.screenshots_dir` to be `trx.path.cfg`, `trx.path.cache`, `trx.path.saves` and `trx.path.screenshots`, which name a folder in the game tree instead of a folder on the disk\n- Changed the file methods of `trx.path.Path` to be functions of `trx.files`, so that `trx.path` only works with the text of a path:\n  - `Path:read_text()` → `trx.files.read(path)`\n  -...",
         "assets": [
           {
-            "name": "TRX-1.13-84-g43915b6-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-84-g43915b6-TombEditor.zip",
-            "size": 80899691
-          },
-          {
-            "name": "TRX-1.13-84-g43915b6-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-84-g43915b6-Linux.zip",
-            "size": 67685906
-          },
-          {
-            "name": "TRX-1.13-84-g43915b6-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-84-g43915b6-Windows.zip",
+            "name": "TRX-1.13-85-g1cb3e28-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-85-g1cb3e28-Windows.zip",
             "size": 88740482
           },
           {
-            "name": "TRX-1.13-84-g43915b6-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-84-g43915b6-Windows_32-bit.zip",
+            "name": "TRX-1.13-85-g1cb3e28-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-85-g1cb3e28-Windows_32-bit.zip",
             "size": 83440782
+          },
+          {
+            "name": "TRX-1.13-85-g1cb3e28-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-85-g1cb3e28-Linux.zip",
+            "size": 67685994
+          },
+          {
+            "name": "TRX-1.13-85-g1cb3e28-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-85-g1cb3e28-TombEditor.zip",
+            "size": 80900993
           }
         ]
       },
@@ -17678,6 +17678,25 @@
     ],
     "misteralex95/xrecomp": [
       {
+        "tag": "xrecomp-latest",
+        "name": "XRecomp, latest main (0cd9a1dd)",
+        "date": "2026-12-28T02:01:18Z",
+        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
+        "notes": "XRecomp for Android built by CI from main at 0cd9a1dd: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-0cd9a1dd.apk on the device, or adb install -r xrecomp-0cd9a1dd.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "assets": [
+          {
+            "name": "ffmpeg-7.0.2.tar.xz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/ffmpeg-7.0.2.tar.xz",
+            "size": 10795332
+          },
+          {
+            "name": "xrecomp-0cd9a1dd.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-0cd9a1dd.apk",
+            "size": 64781825
+          }
+        ]
+      },
+      {
         "tag": "xrecomp-v0.19.14",
         "name": "XRecomp v0.19.14",
         "date": "2026-12-27T02:43:46Z",
@@ -17703,25 +17722,6 @@
             "name": "xrecomp-v0.19.14.apk.sha256",
             "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.14/xrecomp-v0.19.14.apk.sha256",
             "size": 87
-          }
-        ]
-      },
-      {
-        "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (14a8c28d)",
-        "date": "2026-12-27T20:49:53Z",
-        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at 14a8c28d: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-14a8c28d.apk on the device, or adb install -r xrecomp-14a8c28d.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
-        "assets": [
-          {
-            "name": "ffmpeg-7.0.2.tar.xz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/ffmpeg-7.0.2.tar.xz",
-            "size": 10795332
-          },
-          {
-            "name": "xrecomp-14a8c28d.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-14a8c28d.apk",
-            "size": 64776441
           }
         ]
       },
@@ -23838,6 +23838,40 @@
     ],
     "randomityguy/mbhaxe": [
       {
+        "tag": "1.7.4",
+        "name": "1.7.4 Marble Blast Platinum",
+        "date": "2026-12-27T22:23:25Z",
+        "page": "https://github.com/RandomityGuy/MBHaxe/releases/tag/1.7.4",
+        "notes": "This update brings the following improvements\r\n- Updated collision detection to be identical with that from the original game, and optimize it.\r\n- Updated the particle system to be more accurate to that of the original game.\r\n- Added marble trails.\r\n- Added support for invisible dif surfaces.\r\n- Added smoothing to touch camera controls.\r\n- Added support for particle emitter objects.\r\n- Added support for custom frictions and custom particles without requiring custom code.\r\n- Added true full-screen support for notched displays for android.\r\n- Made powerup sounds for other marbles work in multiplayer.\r\n- Improved marble interpolation and control in multiplayer.\r\n- Fixed the game not being able to load audio from zip files.\r\n- Fixed not being able to load certain Marbleland custom levels.\r\n- Fixed Trapdoors, Landmines and Nukes not respecting custom reset times.\r\n- Fixed Trapdoor sounds not playing.\r\n- Fixed lag when completing a level.\r\n- Fixed lag when you are spectating a multiplayer match.\r\n- Fixed various issues when focusing in-game chat.\r\n- Fixed MBU Ice shader not being correct.\r\n- Fixed certain configurations of moving platforms and triggers not working.\r\n- Fixed default audio settings being wrong.",
+        "assets": [
+          {
+            "name": "MBHaxe-Platinum-iOS.ipa",
+            "url": "https://github.com/RandomityGuy/MBHaxe/releases/download/1.7.4/MBHaxe-Platinum-iOS.ipa",
+            "size": 266961616
+          },
+          {
+            "name": "MBHaxe-Platinum-Linux.tar.gz",
+            "url": "https://github.com/RandomityGuy/MBHaxe/releases/download/1.7.4/MBHaxe-Platinum-Linux.tar.gz",
+            "size": 262790497
+          },
+          {
+            "name": "MBHaxe-Platinum-Mac.dmg",
+            "url": "https://github.com/RandomityGuy/MBHaxe/releases/download/1.7.4/MBHaxe-Platinum-Mac.dmg",
+            "size": 274361856
+          },
+          {
+            "name": "MBHaxe-Platinum-Win.zip",
+            "url": "https://github.com/RandomityGuy/MBHaxe/releases/download/1.7.4/MBHaxe-Platinum-Win.zip",
+            "size": 260908625
+          },
+          {
+            "name": "MBHaxe-Platinum.apk",
+            "url": "https://github.com/RandomityGuy/MBHaxe/releases/download/1.7.4/MBHaxe-Platinum.apk",
+            "size": 286234291
+          }
+        ]
+      },
+      {
         "tag": "1.4.2-mbu",
         "name": "1.4.2 Marble Blast Ultra",
         "date": "2026-11-26T21:16:40Z",
@@ -24019,45 +24053,6 @@
             "name": "MBHaxe-PlatinumQuest.apk",
             "url": "https://github.com/RandomityGuy/MBHaxe/releases/download/2.0.4/MBHaxe-PlatinumQuest.apk",
             "size": 670123637
-          }
-        ]
-      },
-      {
-        "tag": "1.3.2-mbu",
-        "name": "1.3.2 Marble Blast Ultra",
-        "date": "2026-10-18T17:54:05Z",
-        "page": "https://github.com/RandomityGuy/MBHaxe/releases/tag/1.3.2-mbu",
-        "notes": "- Fixed a critical regression where the marble didn't move as fast.",
-        "assets": [
-          {
-            "name": "MBHaxe-Ultra-iOS.ipa",
-            "url": "https://github.com/RandomityGuy/MBHaxe/releases/download/1.3.2-mbu/MBHaxe-Ultra-iOS.ipa",
-            "size": 59613250
-          },
-          {
-            "name": "MBHaxe-Ultra-Linux.tar.gz",
-            "url": "https://github.com/RandomityGuy/MBHaxe/releases/download/1.3.2-mbu/MBHaxe-Ultra-Linux.tar.gz",
-            "size": 57876762
-          },
-          {
-            "name": "MBHaxe-Ultra-Mac.dmg",
-            "url": "https://github.com/RandomityGuy/MBHaxe/releases/download/1.3.2-mbu/MBHaxe-Ultra-Mac.dmg",
-            "size": 66917265
-          },
-          {
-            "name": "MBHaxe-Ultra-UWP-Xbox.msix",
-            "url": "https://github.com/RandomityGuy/MBHaxe/releases/download/1.3.2-mbu/MBHaxe-Ultra-UWP-Xbox.msix",
-            "size": 64444184
-          },
-          {
-            "name": "MBHaxe-Ultra-Win.zip",
-            "url": "https://github.com/RandomityGuy/MBHaxe/releases/download/1.3.2-mbu/MBHaxe-Ultra-Win.zip",
-            "size": 56699402
-          },
-          {
-            "name": "MBHaxe-Ultra.apk",
-            "url": "https://github.com/RandomityGuy/MBHaxe/releases/download/1.3.2-mbu/MBHaxe-Ultra.apk",
-            "size": 66410101
           }
         ]
       }
@@ -31371,6 +31366,55 @@
     ],
     "uzdoom/uzdoom": [
       {
+        "tag": "5.0.5",
+        "name": "UZDoom 5.0.5",
+        "date": "2026-12-27T23:20:15Z",
+        "page": "https://github.com/UZDoom/UZDoom/releases/tag/5.0.5",
+        "notes": "This is the official release build for UZDoom 5.0.5\r\n\r\n[Forum thread]\r\n\r\n**Bugfixes**: \r\n- Fix critical bug causing application to crash during startup on some systems\r\n- Fix regression in rendering portals\r\n- Fix oversight allowing incompatible demos to be played\r\n- Fix -timedemo not working as intended\r\n\r\n[Source Code] - [Manifest] - [Logs] - [Artifacts]\r\n\r\n<table>\r\n<tr><td></td><td><strong>Download</strong></td><td><strong>Notes</strong></td></tr>\r\n<tr><td><strong>Windows</strong></td><td>\r\n\r\n[Release (x86_64)]\r\n\r\n<td>\r\n\r\n</td>\r\n</td></tr>\r\n<tr><td><strong>Linux</strong></td><td>\r\n\r\n[AppImage (x86)]\r\n[Flatpak (via FlatHub)]\r\n\r\n</td><td>\r\n\r\n</td></tr>\r\n<tr><td><strong>Mac OS</strong></td><td>\r\n\r\n[DMG installer (ARM)]\r\n[Universal (via MSP)]\r\n\r\n</td><td>\r\n\r\n\\- Release is not notarized, so it must be allowed through security settings\r\n\\- Mac Source Ports build is provided by a third-party\r\n\r\n</td></tr>\r\n</table>\r\n\r\n[Forum thread]: https://forum.zdoom.org/viewtopic.php?t=81662\r\n[Flatpak (via FlatHub)]: https://flathub.org/en/apps/org.zdoom.UZDoom\r\n[Universal (via MSP)]: https://www.macsourceports.com/sourceport/uzdoom\r\n[logs]: https://github.com/UZDoom/UZDoom/actions/runs/52057938043\r\n[artifacts]: https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/52057938043\r\n\r\n[source code]: https://github.com/UZDoom/UZDoom/releases/download/5.0.5/source.tar.lz\r\n[manifest]: https://github.com/UZDoom/UZDoom/releases/download/5.0.5/_release.json\r\n[Release (x86_64)]: https://github.com/UZDoom/UZDoom/releases/download/5.0.5/Windows-UZDoom-Release-x86_64.zip\r\n[AppImage (x86)]: https://github.com/UZDoom/UZDoom/releases/download/5.0.5/Linux-UZDoom-Release-x86_64.AppImage\r\n[DMG installer (ARM)]: https://github.com/UZDoom/UZDoom/releases/download/5.0.5/MacOS-UZDoom-Release-ARM64.dmg",
+        "assets": [
+          {
+            "name": "Linux-UZDoom-Release-x86_64.AppImage",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.5/Linux-UZDoom-Release-x86_64.AppImage",
+            "size": 40561144
+          },
+          {
+            "name": "Linux-UZDoom-Release-x86_64.AppImage.zsync",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.5/Linux-UZDoom-Release-x86_64.AppImage.zsync",
+            "size": 138857
+          },
+          {
+            "name": "MacOS-UZDoom-Release-ARM64.dmg",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.5/MacOS-UZDoom-Release-ARM64.dmg",
+            "size": 31941632
+          },
+          {
+            "name": "source.tar.lz",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.5/source.tar.lz",
+            "size": 43414840
+          },
+          {
+            "name": "Windows-UZDoom-Release-x86_64.pdb.zip",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.5/Windows-UZDoom-Release-x86_64.pdb.zip",
+            "size": 36156387
+          },
+          {
+            "name": "Windows-UZDoom-Release-x86_64.zip",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.5/Windows-UZDoom-Release-x86_64.zip",
+            "size": 29657491
+          },
+          {
+            "name": "_release.json",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.5/_release.json",
+            "size": 1456
+          },
+          {
+            "name": "_release.json.asc",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.5/_release.json.asc",
+            "size": 228
+          }
+        ]
+      },
+      {
         "tag": "x-preview",
         "name": "UZDoom Preview",
         "date": "2026-12-27T05:19:07Z",
@@ -31584,45 +31628,6 @@
             "size": 228
           }
         ]
-      },
-      {
-        "tag": "5.0.0",
-        "name": "UZDoom 5.0.0",
-        "date": "2026-08-28T23:24:51Z",
-        "page": "https://github.com/UZDoom/UZDoom/releases/tag/5.0.0",
-        "notes": "This is the official release build for UZDoom 5.0.0. See the changelog for more details.\r\n\r\n[Forum thread](https://forum.zdoom.org/viewtopic.php?t=81662)\r\n[Changelog](https://zdoom.org/w/index.php?title=UZDoom_version_history/5.x#5.0)\r\n\r\n**Version:** `5.0.0`\r\n**Workflow:** [Logs](https://github.com/UZDoom/UZDoom/actions/runs/33217023096) - [Artifacts](https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/33217023096)",
-        "assets": [
-          {
-            "name": "Linux-UZDoom-Release-x86_64.AppImage",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.0/Linux-UZDoom-Release-x86_64.AppImage",
-            "size": 34548216
-          },
-          {
-            "name": "Linux-UZDoom-Release-x86_64.AppImage.zsync",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.0/Linux-UZDoom-Release-x86_64.AppImage.zsync",
-            "size": 118305
-          },
-          {
-            "name": "MacOS-UZDoom-Release-ARM64.dmg",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.0/MacOS-UZDoom-Release-ARM64.dmg",
-            "size": 32218416
-          },
-          {
-            "name": "Windows-UZDoom-Release-x86_64.zip",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.0/Windows-UZDoom-Release-x86_64.zip",
-            "size": 29329137
-          },
-          {
-            "name": "_release.json",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.0/_release.json",
-            "size": 1160
-          },
-          {
-            "name": "_release.json.asc",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.0/_release.json.asc",
-            "size": 228
-          }
-        ]
       }
     ],
     "vancevcs/vcspc": [
@@ -31808,6 +31813,60 @@
       }
     ],
     "vyanhursky/defjamffny-recomp": [
+      {
+        "tag": "v1.4.0",
+        "name": "Def Jam: Fight for NY — Recompiled v1.4.0",
+        "date": "2026-12-28T04:11:50Z",
+        "page": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/tag/v1.4.0",
+        "notes": "# v1.4.0\r\n\r\n## Music and audio\r\n\r\n- Number of custom songs that can be enabled is increased to 95, from 27. 127 songs can be added to beatbox, from 35. [#381](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/381)\r\n- New separate support for in-battle \"Stage\" Music, as well as custom Blazin tracks. You can add instrumental-only music to play during battles, and original songs in the Beatbox - same as the native songs on-disk. [#380](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/380), [#381](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/381)\r\n- Optional 5.1 PCM Surround Sound support on Windows with a compatible playback endpoint. Stereo remains the default. [#349](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/349)\r\n\r\n## Story Randomizer\r\n\r\n- Start an experimental **Randomizer** campaign with a new Story User ID. All Story mode battles will use seeded and randomized opponents. The launcher includes a separate option to randomize major playable Story and girlfriend fights. [#369](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/369)\r\n- Randomized Story fights use the native story mode handicapped stats by default. This can be turned off under Cheats → Story Randomizer **if you want a more challenging early-game**. [#395](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/395)\r\n\r\n## CPU vs CPU support\r\n- Hand Player 1 over to the CPU via Cheats menu, and allow any CPU to control created fighters. Options can be found in **Cheats** menu[#376](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/376),** [#393](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/393)\r\n\r\n## Choose Random Fighter in Fighter Select. \r\n- Choose Random on the Battle roster. Grid icon to select a fighter at random, or press Y to select Random fighter.  [#376](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/376), [#393](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/393)\r\n\r\n## Fighter and clothing mods\r\n\r\n- Import FFNY Studio fighters and export native Fighter ZIPs, via Game Launcher mod menu. [#372](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/372), [#375](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/375), [#386](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/386)\r\n- Additional custom fighter optimization and compatibility fixes.  [#388](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/388), [#377](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/377), [#389](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/389), [#390](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/390), [#391](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/391)\r\n- Install custom clothing packs for the Story fighter. The wardrobe and shops can display pack items, while the save retains the corresponding retail items and stores custom selections alongside the profile. [#276](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/276)\r\n\r\n\r\n## Launcher and setup\r\n\r\n- Open Cheats directly from **Cheats+Hacks** on the launcher. Use **Logs + Fix** for logs, repairs and saves. [#401](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/401)\r\n- Browse mod cards with Thunderstore thumbnails and descriptions. [#401](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/401)\r\n- Windows Setup enables compiler caching by default for repeat builds and can retry uncached if the cache launcher fails. [#392](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/392)\r\n\r\n\r\n\r\nUse the [installation guide](../install-guide.md) with your own supported USA Xbox ISO or extracted folder. Open tracking includes the [reported Deck startup delay](https://github.com/vyanhursky/DefJamFFNY-recomp/issues/292) and [remaining review items](https://github.com/vyanhursky/DefJamFFNY-recomp/issues/247).",
+        "assets": [
+          {
+            "name": "DefJamRecompiled-1.4.0-linux-x86_64.AppImage",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.4.0/DefJamRecompiled-1.4.0-linux-x86_64.AppImage",
+            "size": 205339128
+          },
+          {
+            "name": "DefJamRecompiled-1.4.0-linux-x86_64.provenance.json",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.4.0/DefJamRecompiled-1.4.0-linux-x86_64.provenance.json",
+            "size": 1314174
+          },
+          {
+            "name": "DefJamRecompiled-1.4.0-linux-x86_64.sha256",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.4.0/DefJamRecompiled-1.4.0-linux-x86_64.sha256",
+            "size": 111
+          },
+          {
+            "name": "DefJamRecompiled-1.4.0-macos-arm64.provenance.json",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.4.0/DefJamRecompiled-1.4.0-macos-arm64.provenance.json",
+            "size": 739439
+          },
+          {
+            "name": "DefJamRecompiled-1.4.0-macos-arm64.sha256",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.4.0/DefJamRecompiled-1.4.0-macos-arm64.sha256",
+            "size": 105
+          },
+          {
+            "name": "DefJamRecompiled-1.4.0-macos-arm64.zip",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.4.0/DefJamRecompiled-1.4.0-macos-arm64.zip",
+            "size": 72533700
+          },
+          {
+            "name": "DefJamRecompiled-1.4.0-windows-x64.exe",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.4.0/DefJamRecompiled-1.4.0-windows-x64.exe",
+            "size": 157976576
+          },
+          {
+            "name": "DefJamRecompiled-1.4.0-windows-x64.provenance.json",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.4.0/DefJamRecompiled-1.4.0-windows-x64.provenance.json",
+            "size": 1550604
+          },
+          {
+            "name": "DefJamRecompiled-1.4.0-windows-x64.sha256",
+            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.4.0/DefJamRecompiled-1.4.0-windows-x64.sha256",
+            "size": 106
+          }
+        ]
+      },
       {
         "tag": "v1.4.0-beta.1",
         "name": "Def Jam: Fight for NY — Recompiled v1.4.0-beta.1",
@@ -32074,60 +32133,6 @@
           {
             "name": "DefJamRecompiled-1.3.2-windows-x64.sha256",
             "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.2/DefJamRecompiled-1.3.2-windows-x64.sha256",
-            "size": 106
-          }
-        ]
-      },
-      {
-        "tag": "v1.3.1",
-        "name": "Def Jam: Fight for NY — Recompiled v1.3.1",
-        "date": "2026-12-04T16:25:47Z",
-        "page": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/tag/v1.3.1",
-        "notes": "# v1.3.1 — Quick Rematch\n\nAny player can hold **R3 + L1 + R1** for **one second** during an active or paused Story or Battle fight to open **REMATCH?**. **Yes** restarts the matchup and replays the fighter entrances. **No** returns to the pause menu in the same fight. If the Blazin' tint is active or fading, confirming the rematch restores the venue's colors for the new fight.\n\nThanks to **@jjalles-dev** for contributing Quick Rematch in [PR #262](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/262). See the [controller guide](../10-input.md) for button names and [issue #120](https://github.com/vyanhursky/DefJamFFNY-recomp/issues/120) for the original request.\n\n## Installation\n\nUse the app for your platform and your own supported USA Xbox dump. The app verifies your copy and builds the game locally. See the [install guide](../install-guide.md), [Windows source build guide](../build-and-play.md), and [macOS/Linux source build guide](../build-macos-linux.md). Source builds use the recursive `v1.3.1` tag and toolkit pin `372b899`.\n\n## Candidate verification\n\n- macOS arm64 Quick Rematch feature build `f68c842` passed the live Blazin' and controller timing checks, quick regression 5/5, two-controller Versus 27/27, and consecutive matches 36/36. The earlier Story and two-player checks covered the native confirmation and both choices. The Ice-T Story retry matched the game's post-fight retry on starting max health.\n- The owner playtested candidate `13a9d44` with a physical controller on macOS. The one-second hold felt good, **No** returned to pause, and **Yes** cleared the Blazin' tint.\n- The macOS arm64 candidate has passing evidence for all 21 default regression checks. The first run passed 19/21. Its replay matched the first 76 golden records, and the rapid-input audit lost taps in its second phase. Focused retries with the preserved native Options fixture matched all 80 golden records over 1,800 steps and registered all 20 presses per phase in both input modes.\n- Hosted CI covered Windows, macOS, and Linux. The owner waived the Windows and Steam Deck/Linux native checks and Windows install and Clean Update for this hotfix. The previous release's platform evidence remains in the [v1.3.0 notes](v1.3.0.md).\n- A fresh build from the candidate macOS app payload installed using the owner's verified dump and reached Press Start. The install and Clean Update receipts are tracked in [release PR #335](https://github.com/vyanhursky/DefJamFFNY-recomp/pull/335).",
-        "assets": [
-          {
-            "name": "DefJamRecompiled-1.3.1-linux-x86_64.AppImage",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.1/DefJamRecompiled-1.3.1-linux-x86_64.AppImage",
-            "size": 205138424
-          },
-          {
-            "name": "DefJamRecompiled-1.3.1-linux-x86_64.provenance.json",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.1/DefJamRecompiled-1.3.1-linux-x86_64.provenance.json",
-            "size": 1309948
-          },
-          {
-            "name": "DefJamRecompiled-1.3.1-linux-x86_64.sha256",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.1/DefJamRecompiled-1.3.1-linux-x86_64.sha256",
-            "size": 111
-          },
-          {
-            "name": "DefJamRecompiled-1.3.1-macos-arm64.provenance.json",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.1/DefJamRecompiled-1.3.1-macos-arm64.provenance.json",
-            "size": 735213
-          },
-          {
-            "name": "DefJamRecompiled-1.3.1-macos-arm64.sha256",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.1/DefJamRecompiled-1.3.1-macos-arm64.sha256",
-            "size": 105
-          },
-          {
-            "name": "DefJamRecompiled-1.3.1-macos-arm64.zip",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.1/DefJamRecompiled-1.3.1-macos-arm64.zip",
-            "size": 72312259
-          },
-          {
-            "name": "DefJamRecompiled-1.3.1-windows-x64.exe",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.1/DefJamRecompiled-1.3.1-windows-x64.exe",
-            "size": 155460608
-          },
-          {
-            "name": "DefJamRecompiled-1.3.1-windows-x64.provenance.json",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.1/DefJamRecompiled-1.3.1-windows-x64.provenance.json",
-            "size": 1545926
-          },
-          {
-            "name": "DefJamRecompiled-1.3.1-windows-x64.sha256",
-            "url": "https://github.com/vyanhursky/DefJamFFNY-recomp/releases/download/v1.3.1/DefJamRecompiled-1.3.1-windows-x64.sha256",
             "size": 106
           }
         ]
@@ -34082,10 +34087,10 @@
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
         "tag": "devel-build",
-        "name": "Development build (devel @ b037533, 2026-12-27)",
-        "date": "2026-12-27T18:24:53Z",
+        "name": "Development build (devel @ 989cd02, 2026-12-28)",
+        "date": "2026-12-28T04:07:01Z",
         "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ b037533: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(b037533) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **New Settings layout.** Settings now sort every option by what you want to do: Quick setup, Game, Controls,\n  Picture, Performance, Sound, System, Mods and Help, with folding sections, a search over all options and their help\n  texts, a dot on options changed from their default, **Reset section** on each section and a Show advanced switch per\n  page. The menu has a new look: page tabs on L and R, one row per option with its help line and its control on the right,\n  and the community mods as cards with their descriptions. **Quick setup** has four presets, **Performance**, **Balanced**, **Quality** and **Original**, plus **Custom**, which\n  lights up when your settings match none of them and brings your own settings back after you try a preset. Every\n  option keeps its saved value. The old tabs stay for one more release: turn off\n  **System › Menu › New Settings layout** (or start with `WWHD_SETTINGS2=0`).\n- **Move, resize or hide parts of the HUD** (#937, thanks wazerxo). **Settings › Game › HUD** has a **HUD\n  part** list: hearts, rupees, magic, buttons and d-pad icons. Each can be moved, made 50 to 200% of its size or always\n  hidden, and put back with **Reset this part** or **Reset all HUD parts**. The buttons move together. Everything starts\n  as the game draws it.\n  In the new Settings the controls are rows like the rest, with the changed dot and **Reset section**.\n- **Names for save state slots** (#1097, thanks wazerxo). **Rename** in **Settings › Saves** gives slot 1-5 a name of\n  up to 32 characters. The name stays with the slot when you save over it, and is not copied by Save states sync.\n- **Android touch controls: stick clicks, pinned buttons and Show HUD** (#1129). There is now an **R3** button (first\n  person); hold the controller button to edit the layout, where you can also add **L3** and a **HUD** button that b...",
+        "notes": "**Development build of devel @ 989cd02: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(989cd02) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **New Settings layout.** Settings now sort every option by what you want to do: Quick setup, Game, Controls,\n  Picture, Performance, Sound, System, Mods and Help, with folding sections, a search over all options and their help\n  texts, a dot on options changed from their default, **Reset section** on each section and a Show advanced switch per\n  page. The menu has a new look: page tabs on L and R, one row per option with its help line and its control on the right,\n  and the community mods as cards with their descriptions. **Quick setup** has four presets, **Performance**, **Balanced**, **Quality** and **Original**, plus **Custom**, which\n  lights up when your settings match none of them and brings your own settings back after you try a preset. Every\n  option keeps its saved value. The old tabs stay for one more release: turn off\n  **System › Menu › New Settings layout** (or start with `WWHD_SETTINGS2=0`).\n- **Move, resize or hide parts of the HUD** (#937, thanks wazerxo). **Settings › Game › HUD** has a **HUD\n  part** list: hearts, rupees, magic, buttons and d-pad icons. Each can be moved, made 50 to 200% of its size or always\n  hidden, and put back with **Reset this part** or **Reset all HUD parts**. The buttons move together. Everything starts\n  as the game draws it.\n  In the new Settings the controls are rows like the rest, with the changed dot and **Reset section**.\n- **Names for save state slots** (#1097, thanks wazerxo). **Rename** in **Settings › Saves** gives slot 1-5 a name of\n  up to 32 characters. The name stays with the slot when you save over it, and is not copied by Save states sync.\n- **Android touch controls: stick clicks, pinned buttons and Show HUD** (#1129). There is now an **R3** button (first\n  person); hold the controller button to edit the layout, where you can also add **L3** and a **HUD** button that b...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -34093,49 +34098,49 @@
             "size": 1070
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.b0375336-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-android-arm64.apk",
-            "size": 179881972
+            "name": "WindWakerHD-v0.6.2-devel.989cd02d-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-android-arm64.apk",
+            "size": 179882864
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.b0375336-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-android-x86_64.apk",
-            "size": 183322573
+            "name": "WindWakerHD-v0.6.2-devel.989cd02d-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-android-x86_64.apk",
+            "size": 183323433
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.b0375336-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-linux-aarch64.AppImage",
-            "size": 383773192
+            "name": "WindWakerHD-v0.6.2-devel.989cd02d-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-linux-aarch64.AppImage",
+            "size": 383777288
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.b0375336-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-linux-aarch64.zip",
-            "size": 452038505
+            "name": "WindWakerHD-v0.6.2-devel.989cd02d-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-linux-aarch64.zip",
+            "size": 452042069
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.b0375336-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-linux-x86_64.AppImage",
-            "size": 378776056
+            "name": "WindWakerHD-v0.6.2-devel.989cd02d-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-linux-x86_64.AppImage",
+            "size": 378784248
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.b0375336-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-linux-x86_64.zip",
-            "size": 441649001
+            "name": "WindWakerHD-v0.6.2-devel.989cd02d-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-linux-x86_64.zip",
+            "size": 441653932
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.b0375336-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-macos-arm64.zip",
-            "size": 41369899
+            "name": "WindWakerHD-v0.6.2-devel.989cd02d-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-macos-arm64.zip",
+            "size": 41370985
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.b0375336-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-windows-arm64.zip",
-            "size": 66577277
+            "name": "WindWakerHD-v0.6.2-devel.989cd02d-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-windows-arm64.zip",
+            "size": 66578648
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.b0375336-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.b0375336-windows-x86_64.zip",
-            "size": 91355395
+            "name": "WindWakerHD-v0.6.2-devel.989cd02d-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-windows-x86_64.zip",
+            "size": 91356787
           }
         ]
       },
