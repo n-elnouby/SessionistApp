@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:28:08Z",
+  "updatedAt": "2026-12-28T22:27:16Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -812,6 +812,104 @@
     ],
     "artemnikonov/hpengine": [
       {
+        "tag": "v1.5.6",
+        "name": "HPEngine 1.5.6",
+        "date": "2026-12-28T19:39:19Z",
+        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.5.6",
+        "notes": "- **Chamber of Secrets:** the game can be installed from a disc on Linux and Steam Deck (#48).\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
+        "assets": [
+          {
+            "name": "HPEngine-Launcher-macOS.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.6/HPEngine-Launcher-macOS.zip",
+            "size": 128371120
+          },
+          {
+            "name": "HPEngine-Launcher-macOS.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.6/HPEngine-Launcher-macOS.zip.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.6/HPEngine-linux-x64.tar.gz",
+            "size": 114055532
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.6/HPEngine-linux-x64.tar.gz.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-osx-arm64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.6/HPEngine-osx-arm64.tar.gz",
+            "size": 53555921
+          },
+          {
+            "name": "HPEngine-osx-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.6/HPEngine-osx-x64.tar.gz",
+            "size": 58142488
+          },
+          {
+            "name": "HPEngine-win-x64.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.6/HPEngine-win-x64.zip",
+            "size": 117081999
+          },
+          {
+            "name": "HPEngine-win-x64.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.6/HPEngine-win-x64.zip.sig",
+            "size": 88
+          }
+        ]
+      },
+      {
+        "tag": "v1.5.5",
+        "name": "HPEngine 1.5.5",
+        "date": "2026-12-28T17:26:21Z",
+        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.5.5",
+        "notes": "- **Philosopher's Stone and Chamber of Secrets:** character shadows no longer blink and move with the platform they are on. The sky\n  no longer cuts off trees and hedges. Light rays, webs and ghosts are always drawn over what is behind them.\n- **Chamber of Secrets:** in the final scene drops no longer show over Tom Riddle, and the ink from the diary looks as in the original.\n  The stray coloured pixels on the loading screen are gone.\n- **Chamber of Secrets:** a Czech copy can be installed (#44).\n- **Prisoner of Azkaban:** frames no longer keep waiting for the display once its queue has filled up. The other two games already\n  had this (#21).\n- **Launcher (Windows, Linux):** starting it a second time no longer leaves two of them running.\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
+        "assets": [
+          {
+            "name": "HPEngine-Launcher-macOS.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.5/HPEngine-Launcher-macOS.zip",
+            "size": 128370854
+          },
+          {
+            "name": "HPEngine-Launcher-macOS.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.5/HPEngine-Launcher-macOS.zip.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.5/HPEngine-linux-x64.tar.gz",
+            "size": 114055124
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.5/HPEngine-linux-x64.tar.gz.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-osx-arm64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.5/HPEngine-osx-arm64.tar.gz",
+            "size": 53556010
+          },
+          {
+            "name": "HPEngine-osx-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.5/HPEngine-osx-x64.tar.gz",
+            "size": 58142231
+          },
+          {
+            "name": "HPEngine-win-x64.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.5/HPEngine-win-x64.zip",
+            "size": 117081861
+          },
+          {
+            "name": "HPEngine-win-x64.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.5/HPEngine-win-x64.zip.sig",
+            "size": 88
+          }
+        ]
+      },
+      {
         "tag": "v1.5.4",
         "name": "HPEngine 1.5.4",
         "date": "2026-12-27T17:04:23Z",
@@ -1003,104 +1101,6 @@
           {
             "name": "HPEngine-win-x64.zip.sig",
             "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-win-x64.zip.sig",
-            "size": 88
-          }
-        ]
-      },
-      {
-        "tag": "v1.5.0",
-        "name": "HPEngine 1.5.0",
-        "date": "2026-12-25T10:17:15Z",
-        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.5.0",
-        "notes": "# HPEngine 1.5.0\n\nA new place for your data, and smoother play in all three games.\n\nNew:\n\n- Launcher: you can choose the folder that holds the installed games, saves and settings (Settings → Data Folder), for example on another drive. The launcher moves what is there, checks the copy and only then removes the old one.\n- Launcher: portable mode — everything is kept in a folder next to the launcher, so the whole thing can live on a USB drive.\n\nSmoother play:\n\n- All three games: the picture is always built between two logic steps, on 60 Hz displays too, so a late logic step no longer holds a frame back. On a 60 Hz display the picture answers the controls about 20 ms later than before; `SmoothMotion=False` under `[HPEngine]` in the game's settings file gives the old behaviour (see settings.md).\n- All three games: much less is created for the first time while playing (textures, sounds, shader states, compiled code): a level prepares what it can need while it loads. Levels take a little longer to load and the games use more memory.\n- Prisoner of Azkaban on the Steam Deck: no more stalls in the middle of play (about one a minute before), no wait at the start of a cutscene, and a character's line heard for the first time no longer waits for a drive that had gone idle.\n- Philosopher's Stone and Chamber of Secrets: fewer and shorter pauses of the memory collector.\n\nFixed:\n\n- Philosopher's Stone and Chamber of Secrets, displays faster than 60 Hz: turning the camera next to a wall or a pillar could show a wall from behind for a single frame.\n- Prisoner of Azkaban: a save made in the Hogwarts grounds could stop loading (\"runaway loop\") after a student that the game itself removes (#27). Such saves load again.\n- Prisoner of Azkaban: memory kept growing through a long session because levels that had been left stayed in memory (5.4 GB after 33 levels, now 2.6 GB).\n- Philosopher's Stone: movement bound to the d-pad of a gamepad (#24).\n- Windows: the game did not start from a folder whose path is longer than 260 characters.\n\nKnown: moving the data folder to a FAT/exFAT USB stick from a Mac may not finish. Nothing is lost when that happens — the old folder stays in use — and the fix comes in the next update.\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
-        "assets": [
-          {
-            "name": "HPEngine-Launcher-macOS.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-Launcher-macOS.zip",
-            "size": 128509310
-          },
-          {
-            "name": "HPEngine-Launcher-macOS.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-Launcher-macOS.zip.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-linux-x64.tar.gz",
-            "size": 114147141
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-linux-x64.tar.gz.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-osx-arm64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-osx-arm64.tar.gz",
-            "size": 53629415
-          },
-          {
-            "name": "HPEngine-osx-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-osx-x64.tar.gz",
-            "size": 58243566
-          },
-          {
-            "name": "HPEngine-win-x64.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-win-x64.zip",
-            "size": 117109043
-          },
-          {
-            "name": "HPEngine-win-x64.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.0/HPEngine-win-x64.zip.sig",
-            "size": 88
-          }
-        ]
-      },
-      {
-        "tag": "v1.4.5",
-        "name": "HPEngine 1.4.5",
-        "date": "2026-12-22T19:38:20Z",
-        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.4.5",
-        "notes": "# HPEngine 1.4.5\n\nSmoother play in all three games, mostly on the Steam Deck and other handhelds. Nothing in the games' logic changes.\n\n- Prisoner of Azkaban and Chamber of Secrets: no more short freeze at the start of a cutscene the first time it plays (the cutscene's script was read from the disk at that moment; a drive that had gone idle took 35 ms to answer on the Steam Deck).\n- All three games: the first dialogue line, song, menu picture or spell effect of a session no longer waits for the disk; the game's files are read in the background at start.\n- Prisoner of Azkaban: memory no longer grows by about 200 MB with every level visited.\n- Prisoner of Azkaban: characters' mouths move again for a line heard a second time after a level change or a load.\n- Prisoner of Azkaban: shorter level starts and fewer stalls in play (first spell, first subtitle, student spawns, a new sound), and much less graphics work per frame in large scenes.\n- Philosopher's Stone and Chamber of Secrets: a save stalls the game for less time, frame steps are even, and the 30 Hz logic fallback no longer switches on because of a level's first seconds.\n- Chamber of Secrets on the Steam Deck: steadier play in the hubs, a shorter stall when a chest throws out its cards.\n- Windows (Direct3D 12): draws with many textures in one frame could overrun a driver table (all three games).\n- The run log names what a slow tick or frame created for the first time and the machine's load, which makes performance reports easier to read.\n\nSome stutters remain on the Steam Deck (short garbage-collection pauses, an occasional late frame); I am working on them for the next version.\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
-        "assets": [
-          {
-            "name": "HPEngine-Launcher-macOS.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-Launcher-macOS.zip",
-            "size": 120396877
-          },
-          {
-            "name": "HPEngine-Launcher-macOS.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-Launcher-macOS.zip.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-linux-x64.tar.gz",
-            "size": 109917626
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-linux-x64.tar.gz.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-osx-arm64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-osx-arm64.tar.gz",
-            "size": 49938883
-          },
-          {
-            "name": "HPEngine-osx-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-osx-x64.tar.gz",
-            "size": 54042847
-          },
-          {
-            "name": "HPEngine-win-x64.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-win-x64.zip",
-            "size": 113028093
-          },
-          {
-            "name": "HPEngine-win-x64.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.4.5/HPEngine-win-x64.zip.sig",
             "size": 88
           }
         ]
@@ -5467,6 +5467,20 @@
     ],
     "devzer0d4y/mcx360-edition": [
       {
+        "tag": "R4",
+        "name": "MCX360 Edition 3.0",
+        "date": "2026-12-28T20:34:25Z",
+        "page": "https://github.com/DevZer0D4Y/MCX360-EDITION/releases/tag/R4",
+        "notes": "## MCX360 Edition 3.0: Android\n\nMCX360 Edition now runs on **Android** phones and gaming handhelds. You still need your own disc and Title Update 9 (see the README).\n\n### Download\n- **Android** (10 or later, arm64, Vulkan): `MCX360-Android.apk`\n\nWindows, macOS, Linux and iPhone builds are unchanged. Get them from the earlier releases.\n\n### Install\n1. Install the APK, open it and allow **All files access**.\n2. Copy your `game` and `tu` folders into `MCX360` in the internal storage.\n3. Open the app again.\n\n### Features\n- Touch controls, which hide while a controller is connected.\n- **Two screens (AYN Thor):** the second screen shows your health, hunger, hotbar, coordinates and a live map, with buttons for the inventory, crafting and pause. The same APK works on devices with one screen.\n- Fills the whole screen by default.\n\n### Notes\n- Tested on an AYN Thor at about 60 fps in the tutorial world. Slower devices will run below that.\n- Logs are in `MCX360/logs`. Please attach `mc360.log` to bug reports.",
+        "assets": [
+          {
+            "name": "MCX360-Android.apk",
+            "url": "https://github.com/DevZer0D4Y/MCX360-EDITION/releases/download/R4/MCX360-Android.apk",
+            "size": 26612888
+          }
+        ]
+      },
+      {
         "tag": "R3",
         "name": "MCX360 Edition 2.0",
         "date": "2026-12-26T15:43:51Z",
@@ -8054,6 +8068,70 @@
     ],
     "fizl0/openmx": [
       {
+        "tag": "v0.36.0",
+        "name": "openMX 0.36.0",
+        "date": "2026-12-28T07:24:38Z",
+        "page": "https://github.com/FIZL0/openmx/releases/tag/v0.36.0",
+        "notes": "openMX is *MX Unleashed* (PS2, 2004) rewritten from scratch: the original's physics, tricks and timing, proved\ntick for tick, on today's screens at any resolution, with split screen, online play and mods.\n\n## Download\n\n| Platform | File | How to play |\n|---|---|---|\n| **Windows** 10/11 | [`openmx-windows-x86_64.zip`](https://github.com/FIZL0/openmx/releases/download/v0.36.0/openmx-windows-x86_64.zip) | Unzip, then drop your ISO on `openmx.exe` once; start `openmx.exe` after |\n| **Mac** (Apple Silicon: M1 and later, macOS 11+) | [`openmx-macos-arm64.dmg`](https://github.com/FIZL0/openmx/releases/download/v0.36.0/openmx-macos-arm64.dmg) | Open it and drag openMX onto Applications. It isn't notarized, so the first time: right-click it → Open; on macOS 15 and later, open it once, then System Settings → Privacy & Security → Open Anyway. It asks for your ISO on first start; the game's update notice opens the release page |\n| **Linux** / **Steam Deck** | [`openmx-linux-x86_64.tar.gz`](https://github.com/FIZL0/openmx/releases/download/v0.36.0/openmx-linux-x86_64.tar.gz) | Unpack, run `./openmx your.iso` (or drop the ISO on it) once; `./openmx` after. For Steam (with artwork): run `add-to-steam.sh` |\n| **iPhone** / **iPad** (iOS 15+) | [add the source in one tap](https://openmx.dev/ios.html) | Easiest: add the source in one tap (Feather, AltStore, SideStore), or add `https://fizl0.github.io/apps/source.json` under Sources by hand; install openMX from it and updates arrive there. Then put your ISO in Files → On My iPhone → openMX. Touch controls or a controller. Signing it yourself instead: [`openmx-ios.ipa`](https://github.com/FIZL0/openmx/releases/download/v0.36.0/openmx-ios.ipa) (unsigned; Sideloadly, AltStore…) |\n| **Android** 8+ | [`openmx-android.apk`](https://github.com/FIZL0/openmx/releases/download/v0.36.0/openmx-android.apk) | Install it (allow unknown apps), then pick your ISO on first start. Touch controls or a controller; the game offers its updates |\n| **Browser** | [openmx.dev](https://openmx.dev/) | Nothing to install |\n\nEvery download above runs the **native sim**: the original's physics on your machine's plain floats, faster\nthan the PS2's arithmetic and not bit-for-bit with it;\nonline, it meets every other native build of 0.36.0. (The exact, PS2-arithmetic build is `tools/build.sh --exact-sim`.)\n\n## What you need\n\nYour own disc image of *MX Unleashed* (USA, SLUS-20767). **No game data is included**, and the game reads\nyour ISO on your own machine: nothing is uploaded.\n\n## New in 0.36.0\n\n- Uploading a mod to the mod store works again. Hugging Face, which hosts the store, changed how uploads must be sent, so uploads from most players were refused.\n- When a mod upload fails near the end, Upload again skips the parts that are already on the store. If the store refuses an upload, you see its reason in plain words.\n- MXA Track Studio tracks now come with their ground texture, props and stadium, and solid props stop the bike. Models you imported in Track Studio show their PNG or JPEG pictures. Tracks you already have in `mods/tracks` are updated by themselves. Stadiums and many props take their looks from the MX vs. ATV track mods you have installed; without them you get plain stand-ins.\n- MX vs. ATV stadium camera flashes now burst as a stunt starts, landed or not, and for AI riders' stunts too, as in the original. Rivals who finish after the last player no longer set them off.\n- After a crash, the rider's arms settle back on the bars as in the original.\n- MX vs. ATV and Untamed quads crash more like the original: the riding controls let go at the moment of the crash, and the quad's weight shifts as it should.\n\n## Verify the download\n\n`SHA256SUMS` is signed with the project's [minisign](https://jedisct1.github.io/minisign/) key:\n\n```\nminisign -Vm SHA256SUMS -x SHA256SUMS.sig -P RWR5k+YX2ExPu+K20wH/sYFDvspA24up2ppnqRox43r5olE12STps2Xe && sha256sum -c --ignore-missing SHA256SUMS\n```",
+        "assets": [
+          {
+            "name": "altstore-source.json",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.36.0/altstore-source.json",
+            "size": 56868
+          },
+          {
+            "name": "openmx-android.apk",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.36.0/openmx-android.apk",
+            "size": 37804524
+          },
+          {
+            "name": "openmx-ios.ipa",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.36.0/openmx-ios.ipa",
+            "size": 15116786
+          },
+          {
+            "name": "openmx-linux-x86_64",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.36.0/openmx-linux-x86_64",
+            "size": 47919880
+          },
+          {
+            "name": "openmx-linux-x86_64.tar.gz",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.36.0/openmx-linux-x86_64.tar.gz",
+            "size": 21656130
+          },
+          {
+            "name": "openmx-macos-arm64.dmg",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.36.0/openmx-macos-arm64.dmg",
+            "size": 16163254
+          },
+          {
+            "name": "openmx-windows-x86_64.exe",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.36.0/openmx-windows-x86_64.exe",
+            "size": 51387904
+          },
+          {
+            "name": "openmx-windows-x86_64.zip",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.36.0/openmx-windows-x86_64.zip",
+            "size": 21579995
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.36.0/SHA256SUMS",
+            "size": 695
+          },
+          {
+            "name": "SHA256SUMS.sig",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.36.0/SHA256SUMS.sig",
+            "size": 276
+          },
+          {
+            "name": "web.tar.gz",
+            "url": "https://github.com/FIZL0/openmx/releases/download/v0.36.0/web.tar.gz",
+            "size": 8624392
+          }
+        ]
+      },
+      {
         "tag": "v0.35.0",
         "name": "openMX 0.35.0",
         "date": "2026-12-26T00:07:30Z",
@@ -8370,70 +8448,6 @@
             "name": "web.tar.gz",
             "url": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/web.tar.gz",
             "size": 8574460
-          }
-        ]
-      },
-      {
-        "tag": "v0.30.0",
-        "name": "openMX 0.30.0",
-        "date": "2026-12-11T16:32:25Z",
-        "page": "https://github.com/FIZL0/openmx/releases/tag/v0.30.0",
-        "notes": "openMX is *MX Unleashed* (PS2, 2004) rewritten from scratch: the original's physics, tricks and timing, proved\ntick for tick, on today's screens at any resolution, with split screen, online play and mods.\n\n## Download\n\n| Platform | File | How to play |\n|---|---|---|\n| **Windows** 10/11 | [`openmx-windows-x86_64.zip`](https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-windows-x86_64.zip) | Unzip, then drop your ISO on `openmx.exe` once; start `openmx.exe` after |\n| **Mac** (Apple Silicon: M1 and later, macOS 11+) | [`openmx-macos-arm64.dmg`](https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-macos-arm64.dmg) | Open it and drag openMX onto Applications. It isn't notarized, so the first time: right-click it → Open; on macOS 15 and later, open it once, then System Settings → Privacy & Security → Open Anyway. It asks for your ISO on first start; the game's update notice opens the release page |\n| **Linux** / **Steam Deck** | [`openmx-linux-x86_64.tar.gz`](https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-linux-x86_64.tar.gz) | Unpack, run `./openmx your.iso` (or drop the ISO on it) once; `./openmx` after. For Steam (with artwork): run `add-to-steam.sh` |\n| **iPhone** / **iPad** (iOS 15+) | [add the source in one tap](https://openmx.dev/ios.html) | Easiest: add the source in one tap (Feather, AltStore, SideStore), or add `https://fizl0.github.io/apps/source.json` under Sources by hand; install openMX from it and updates arrive there. Then put your ISO in Files → On My iPhone → openMX. Touch controls or a controller. Signing it yourself instead: [`openmx-ios.ipa`](https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-ios.ipa) (unsigned; Sideloadly, AltStore…) |\n| **Android** 8+ | [`openmx-android.apk`](https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-android.apk) | Install it (allow unknown apps), then pick your ISO on first start. Touch controls or a controller; the game offers its updates |\n| **Browser** | [openmx.dev](https://openmx.dev/) | Nothing to install |\n\nEvery download above runs the **native sim**: the original's physics on your machine's plain floats, faster\nthan the PS2's arithmetic and not bit-for-bit with it;\nonline, it meets every other native build of 0.30.0. (The exact, PS2-arithmetic build is `tools/build.sh --exact-sim`.)\n\n## What you need\n\nYour own disc image of *MX Unleashed* (USA, SLUS-20767). **No game data is included**, and the game reads\nyour ISO on your own machine: nothing is uploaded.\n\n## New in 0.30.0\n\n- New \"16-Bit Colour\" setting in Graphics brings back the original's dithered 16-bit look. It is off by default.\n- MX vs. ATV stadium camera flashes are back: about 10 at a time from each track's crowd, with bursts at a top-3 finish and when you land a trick. They no longer wash out SX04's crowd in software rendering.\n- The sun flare is now as bright as the original's.\n- MX vs. ATV plants and bushes look like the original: they are lit the same way, their cut-out edges match, and Glamis' bushes use their full-size texture on the GPU.\n- Sharper picture when the render size is larger than the window, and models keep their detail above 448 lines.\n- Auto render scale climbs back to the device's best scale instead of staying at an older, lower one.\n- Fewer stutters at the start of a ride, because the renderer prepares its copy shaders up front.\n- Disc maps placed in an open world now look the same on the GPU as when ridden alone, and ground paint layers turn correctly on the GPU.\n- If a sound device never opens, the game no longer hangs. It gives up on the device after 5 seconds.\n\n## Verify the download\n\n`SHA256SUMS` is signed with the project's [minisign](https://jedisct1.github.io/minisign/) key:\n\n```\nminisign -Vm SHA256SUMS -x SHA256SUMS.sig -P RWR5k+YX2ExPu+K20wH/sYFDvspA24up2ppnqRox43r5olE12STps2Xe && sha256sum -c --ignore-missing SHA256SUMS\n```",
-        "assets": [
-          {
-            "name": "altstore-source.json",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/altstore-source.json",
-            "size": 51696
-          },
-          {
-            "name": "openmx-android.apk",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-android.apk",
-            "size": 37030380
-          },
-          {
-            "name": "openmx-ios.ipa",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-ios.ipa",
-            "size": 14688302
-          },
-          {
-            "name": "openmx-linux-x86_64",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-linux-x86_64",
-            "size": 47277528
-          },
-          {
-            "name": "openmx-linux-x86_64.tar.gz",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-linux-x86_64.tar.gz",
-            "size": 21276797
-          },
-          {
-            "name": "openmx-macos-arm64.dmg",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-macos-arm64.dmg",
-            "size": 15832785
-          },
-          {
-            "name": "openmx-windows-x86_64.exe",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-windows-x86_64.exe",
-            "size": 50549760
-          },
-          {
-            "name": "openmx-windows-x86_64.zip",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-windows-x86_64.zip",
-            "size": 21184234
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/SHA256SUMS",
-            "size": 695
-          },
-          {
-            "name": "SHA256SUMS.sig",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/SHA256SUMS.sig",
-            "size": 276
-          },
-          {
-            "name": "web.tar.gz",
-            "url": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/web.tar.gz",
-            "size": 8560606
           }
         ]
       }
@@ -11822,6 +11836,154 @@
     ],
     "ignusloki/pt-pc": [
       {
+        "tag": "v1.1.8",
+        "name": "P.T. PC Port 1.1.8",
+        "date": "2026-12-28T18:09:17Z",
+        "page": "https://github.com/ignusloki/pt-pc/releases/tag/v1.1.8",
+        "notes": "# P.T. PC Port 1.1.8\n\nThis release brings [LoreanXavier’s DirectX 12 fixes](https://github.com/LoreanXavier/pt-pc/releases/tag/v1.1.7) to Windows and improves **Survive the Night** on iPhone and iPad.\n\n## What changed on iPhone and iPad\n\n- Fixed missed **RELOAD** taps on all five guns, including taps immediately after firing or during a shove. The larger button shows when a reload is queued, in progress or unavailable.\n- Added **HOUSE** beside **RETRY** and **HUB** after defeat. During a wave, open **II** or **PC**, tap **HOUSE** and confirm with **X**. The street pause menu now labels **QUIT** separately.\n- Fixed missed quick taps on menu buttons and reduced memory use on devices with up to 4 GB of RAM to help prevent crashes when returning to the house.\n\n## What changed on Windows\n\n- Fixed a DirectX 12 crash when starting **Concept Movie (TGS 2014)**, even with ray tracing turned off.\n- Fixed a second crash when restarting the loop in the same session. The renderer now clears references to the previous run’s animation buffers before freeing them.\n- Improved `pt.log` reporting when the graphics device stops responding at the start of a frame.\n\nIf you switched to Vulkan to avoid these crashes, you can try DirectX 12 again.\n\n## Updating\n\nKeep your game files, saves and settings. Each player supplies their own game archives. See the [asset credits and license exceptions](https://github.com/ignusloki/pt-pc/blob/v1.1.8/NOTICE).\n\n- **Windows x64** — Extract the portable ZIP and run `pt.exe`.\n- **[Mac](https://github.com/ignusloki/pt-pc/blob/v1.1.8/docs/macos.md)** — Choose `arm64` for Apple silicon or `x64` for Intel. Use the Setup ZIP for installation or the portable ZIP or DMG for the app. Mac builds are ad hoc signed.\n- **[iPhone and iPad](https://github.com/ignusloki/pt-pc/blob/v1.1.8/docs/mobile.md)** — The unsigned IPA requires sideloading and device signing.\n- **[Android](https://github.com/ignusloki/pt-pc/blob/v1.1.8/docs/android-installation.md)** — Install the signed arm64 APK over the existing beta to keep your data. Leave the existing app installed.\n\n[Built on Hallway Engine by LoreanXavier](https://github.com/LoreanXavier/pt-pc).",
+        "assets": [
+          {
+            "name": "LibOrbisPkg-Android-source.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.8/LibOrbisPkg-Android-source.zip",
+            "size": 222042
+          },
+          {
+            "name": "P.T.PC.Port-iOS-1.1.8.ipa",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.8/P.T.PC.Port-iOS-1.1.8.ipa",
+            "size": 635495430
+          },
+          {
+            "name": "P.T.PC.Port-macOS-arm64.dmg",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.8/P.T.PC.Port-macOS-arm64.dmg",
+            "size": 836411953
+          },
+          {
+            "name": "P.T.PC.Port-macOS-arm64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.8/P.T.PC.Port-macOS-arm64.zip",
+            "size": 827466048
+          },
+          {
+            "name": "P.T.PC.Port-macOS-x64.dmg",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.8/P.T.PC.Port-macOS-x64.dmg",
+            "size": 843603364
+          },
+          {
+            "name": "P.T.PC.Port-macOS-x64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.8/P.T.PC.Port-macOS-x64.zip",
+            "size": 833770428
+          },
+          {
+            "name": "P.T.PC.Port-Windows-x64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.8/P.T.PC.Port-Windows-x64.zip",
+            "size": 987102895
+          },
+          {
+            "name": "P.T.PC.Port.Setup-macOS-arm64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.8/P.T.PC.Port.Setup-macOS-arm64.zip",
+            "size": 837807162
+          },
+          {
+            "name": "P.T.PC.Port.Setup-macOS-x64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.8/P.T.PC.Port.Setup-macOS-x64.zip",
+            "size": 844920127
+          },
+          {
+            "name": "PT-1.1.8-arm64.apk",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.8/PT-1.1.8-arm64.apk",
+            "size": 943213548
+          },
+          {
+            "name": "RELEASE-BUILD.json",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.8/RELEASE-BUILD.json",
+            "size": 7782
+          },
+          {
+            "name": "RELEASE-NOTES.md",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.8/RELEASE-NOTES.md",
+            "size": 2188
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.8/SHA256SUMS",
+            "size": 1106
+          }
+        ]
+      },
+      {
+        "tag": "v1.1.7",
+        "name": "P.T. PC Port 1.1.7",
+        "date": "2026-12-28T11:26:52Z",
+        "page": "https://github.com/ignusloki/pt-pc/releases/tag/v1.1.7",
+        "notes": "# P.T. PC Port 1.1.7\n\n- **Survive the Night on iPhone and iPad** now has dedicated **AIM** and **FIRE** buttons. Hold AIM to raise the gun or tap to toggle the sights. Drag to track your target and tap FIRE once per shot.\n- **More touch controls** let you reload, switch weapons, shove, use objects, choose upgrades and retry. The hallway keeps its usual ZOOM button.\n- **Concept Movie (TGS 2014)** uses less memory while loading. This fixes a crash reported on iPhone 13 when starting the loop from the Loop Browser. On iOS devices with 4 GB of RAM or less, some textures use a lower resolution.\n- **Survival cleanup** fixes a crash that could occur when quitting the game after playing Survive the Night.\n\nA tester confirmed the TGS fix on an iPhone 13. The new touch controls passed simulated gameplay tests. Physical device testing of the release builds is still pending.\n\n## Updating\n\nKeep your game files, saves and settings. Each player supplies their own game archives. See the [asset credits and license exceptions](https://github.com/ignusloki/pt-pc/blob/v1.1.7/NOTICE).\n\n- **Windows x64** — Extract the portable ZIP and run `pt.exe`.\n- **[Mac](https://github.com/ignusloki/pt-pc/blob/v1.1.7/docs/macos.md)** — Choose `arm64` for Apple silicon or `x64` for Intel. Use the Setup ZIP for installation or the portable ZIP or DMG for the app. Mac builds are ad hoc signed.\n- **[iPhone and iPad](https://github.com/ignusloki/pt-pc/blob/v1.1.7/docs/mobile.md)** — The unsigned IPA requires sideloading and device signing.\n- **[Android](https://github.com/ignusloki/pt-pc/blob/v1.1.7/docs/android-installation.md)** — Install the signed arm64 APK over the existing beta to keep your data. Leave the existing app installed.\n\n[Built on Hallway Engine by LoreanXavier](https://github.com/LoreanXavier/pt-pc).",
+        "assets": [
+          {
+            "name": "LibOrbisPkg-Android-source.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.7/LibOrbisPkg-Android-source.zip",
+            "size": 222042
+          },
+          {
+            "name": "P.T.PC.Port-iOS-1.1.7.ipa",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.7/P.T.PC.Port-iOS-1.1.7.ipa",
+            "size": 635489876
+          },
+          {
+            "name": "P.T.PC.Port-macOS-arm64.dmg",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.7/P.T.PC.Port-macOS-arm64.dmg",
+            "size": 836353214
+          },
+          {
+            "name": "P.T.PC.Port-macOS-arm64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.7/P.T.PC.Port-macOS-arm64.zip",
+            "size": 827461003
+          },
+          {
+            "name": "P.T.PC.Port-macOS-x64.dmg",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.7/P.T.PC.Port-macOS-x64.dmg",
+            "size": 843599067
+          },
+          {
+            "name": "P.T.PC.Port-macOS-x64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.7/P.T.PC.Port-macOS-x64.zip",
+            "size": 833767470
+          },
+          {
+            "name": "P.T.PC.Port-Windows-x64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.7/P.T.PC.Port-Windows-x64.zip",
+            "size": 987098365
+          },
+          {
+            "name": "P.T.PC.Port.Setup-macOS-arm64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.7/P.T.PC.Port.Setup-macOS-arm64.zip",
+            "size": 837803440
+          },
+          {
+            "name": "P.T.PC.Port.Setup-macOS-x64.zip",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.7/P.T.PC.Port.Setup-macOS-x64.zip",
+            "size": 844918690
+          },
+          {
+            "name": "PT-1.1.7-arm64.apk",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.7/PT-1.1.7-arm64.apk",
+            "size": 943160300
+          },
+          {
+            "name": "RELEASE-BUILD.json",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.7/RELEASE-BUILD.json",
+            "size": 6900
+          },
+          {
+            "name": "RELEASE-NOTES.md",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.7/RELEASE-NOTES.md",
+            "size": 1817
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.7/SHA256SUMS",
+            "size": 1106
+          }
+        ]
+      },
+      {
         "tag": "v1.1.6",
         "name": "P.T. PC Port 1.1.6 — Concept Movie loading and memory fixes",
         "date": "2026-12-27T09:32:52Z",
@@ -12114,129 +12276,6 @@
             "name": "SHA256SUMS",
             "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.3/SHA256SUMS",
             "size": 1106
-          }
-        ]
-      },
-      {
-        "tag": "v1.1.1",
-        "name": "P.T. PC Port 1.1.1 — Mac, iOS and Android",
-        "date": "2026-11-22T22:31:25Z",
-        "page": "https://github.com/ignusloki/pt-pc/releases/tag/v1.1.1",
-        "notes": "# P.T. PC Port 1.1.1 for Mac, iOS and Android\n\nThis release brings LoreanXavier’s 1.1.0 update and 1.1.1 hotfix to the Mac and mobile fork. It fixes the black frames that could flash over the intro and the opening hallway on Mac. Apple silicon and Intel Mac players can choose between Lorean’s Original HDR and the fork’s Enhanced rendering.\n\n## Gameplay validation\n\nA player tested **1.1.1-rc2 on an Apple silicon Mac** in the **standard part of the game** and confirmed that both Original and Enhanced HDR worked, including the intro and the first hallway lights. The release uses the rendering code from that candidate. Extras, New Game+ and Survive the Night were outside the scope of that playtest.\n\n**On-device gameplay validation is pending for Intel Mac, iPhone/iPad and Android.**\n\n## Mac rendering changes since 1.0.13\n\n- **Original** is the default. It now uses Lorean’s rebuilt floating-point HDR pipeline, display calibration and optional Rich look. The 1.1.1 hotfix preserves detail in bright lamp glass, softens the hard depth-of-field ring around nearby objects, and reduces HDR post-processing work.\n- **Enhanced** carries our Mac adaptation of hartapfel’s HDR work forward. It keeps its own colour grading, paper white and UI brightness, bloom and flare controls, perceptual film grain, object-only motion blur and live settings preview. Both shader families incorporate the upstream reflection fixes.\n- Choose **Options → PC Settings → Display → Rendering**, select **Original** or **Enhanced**, then restart. Each pipeline remembers its effect settings. Display and upscaling settings are shared. The selector is available on desktop Mac. Mobile builds use Original rendering.\n- **MetalFX frame generation** could present an empty frame when interpolation first started or restarted. The Mac renderer now uses the newly created interpolator, waits for a usable result and displays the rendered frame when interpolation is unavailable. Static startup screens bypass interpolation, and changing the window or returning from settings resets frame history. Opening settings or switching apps is no longer needed to clear the black flashes seen in RC testing.\n- MetalFX preserves extended-range highlights and presents generated and rendered frames in order. The Mac output uses a consistent scRGB reference white, and the Original pipeline stabilizes lamp glass and flare occlusion under temporal upscaling.\n- The distributed Mac apps disable runtime logging and frame capture. Optional diagnostic builds remain available from source. The PKG extraction helpers use a smaller .NET runtime and include their corresponding source and notices. This release also incorporates the fork’s dependency and duplicate-code cleanup.\n\n## Gameplay and engine changes from Lorean\n\n- **Survive the Night** unlocks after NG+4. It adds street survival in first or third person, daily seeded runs, five difficulties, mid-wave objectives and an armory.\n- **New Game+** now records the finish count and unlock as soon as the ending completes. The hotfix can recover affected 1.1.0 saves that had unlocked Extras but lost their Game+ progress.\n- Custom keyboard bindings, layout-aware prompts, optional sprinting in the house, adjustable motion blur and a resolution picker are included. Visual changes cover flashlight orientation and glare, eye adaptation, colour grading and the restored jacket and sink-baby simulations.\n- The shared engine includes Lorean’s path-tracing performance hotfix and refinements to glass, floor reflections and reflected effects on supported renderers. Hardware ray tracing and path tracing require a compatible backend.\n\nFull upstream changelogs and rendering credits are available in [Lorean’s 1.1.0 release](https://github.com/LoreanXavier/pt-pc/releases/tag/v1.1.0), [Lorean’s 1.1.1 hotfix](https://github.com/LoreanXavier/pt-pc/releases/tag/v1.1.1) and [hartapfel’s HDR fork](https://github.com/hartapfel/pt-pc-hdr/tree/dd90825c060722b9c0cbc90fe5f79ad7c302550e). Th...",
-        "assets": [
-          {
-            "name": "LibOrbisPkg-Android-source.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.1/LibOrbisPkg-Android-source.zip",
-            "size": 222041
-          },
-          {
-            "name": "P.T.PC.Port-iOS-1.1.1.ipa",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.1/P.T.PC.Port-iOS-1.1.1.ipa",
-            "size": 258285170
-          },
-          {
-            "name": "P.T.PC.Port-macOS-arm64.dmg",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.1/P.T.PC.Port-macOS-arm64.dmg",
-            "size": 467418347
-          },
-          {
-            "name": "P.T.PC.Port-macOS-arm64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.1/P.T.PC.Port-macOS-arm64.zip",
-            "size": 459843340
-          },
-          {
-            "name": "P.T.PC.Port-macOS-x64.dmg",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.1/P.T.PC.Port-macOS-x64.dmg",
-            "size": 474559311
-          },
-          {
-            "name": "P.T.PC.Port-macOS-x64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.1/P.T.PC.Port-macOS-x64.zip",
-            "size": 466119693
-          },
-          {
-            "name": "P.T.PC.Port.Setup-macOS-arm64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.1/P.T.PC.Port.Setup-macOS-arm64.zip",
-            "size": 471731842
-          },
-          {
-            "name": "P.T.PC.Port.Setup-macOS-x64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.1/P.T.PC.Port.Setup-macOS-x64.zip",
-            "size": 478894504
-          },
-          {
-            "name": "PT-1.1.1-arm64.apk",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.1/PT-1.1.1-arm64.apk",
-            "size": 559036618
-          },
-          {
-            "name": "RELEASE-BUILD.json",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.1/RELEASE-BUILD.json",
-            "size": 5878
-          },
-          {
-            "name": "RELEASE-NOTES.md",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.1/RELEASE-NOTES.md",
-            "size": 5729
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.1.1/SHA256SUMS",
-            "size": 1012
-          }
-        ]
-      },
-      {
-        "tag": "v1.0.13",
-        "name": "P.T. PC Port 1.0.13 — Original and Enhanced rendering",
-        "date": "2026-11-05T22:30:52Z",
-        "page": "https://github.com/ignusloki/pt-pc/releases/tag/v1.0.13",
-        "notes": "# P.T. PC Port 1.0.13 — Original and Enhanced rendering\n\nMac players can now choose between **Original** rendering and an optional\n**Enhanced** pipeline with more control over HDR, colour and image effects.\nOriginal remains the default for both new and existing installations.\n\n## What Enhanced adds\n\n- **Better preservation of bright lighting and colour.** Floating-point scene\n  and post-processing buffers carry highlight range through bloom, blur, colour\n  grading and upscaling, reducing clipping along the rendering chain.\n- **Separate game and interface brightness.** Calibrate game white and peak\n  highlights, then adjust menus and subtitles independently with HDR UI\n  brightness. A brighter scene no longer requires equally bright interface text.\n- **HDR colour customization.** Adjust exposure, contrast, highlights, shadows,\n  saturation and highlight saturation. Wide-gamut colour handling preserves\n  colours beyond the SDR palette. Neutral and HDR-look presets, a grayscale\n  blend and a reset option make it easy to experiment or return to neutral.\n- **Control over dark tones.** Choose sRGB, Gamma 2.2 or Gamma 2.4 SDR-response\n  emulation to tune the reference shadow and midtone response in HDR.\n- **Smoother bloom and lens effects.** Improved filtering and separate bloom,\n  flare and ghost intensity controls let you keep bright lights while reducing\n  their surrounding glow or displaced lens reflections.\n- **More flexible motion blur and grain.** Object-only motion blur keeps blur\n  on moving objects while leaving camera movement sharp. Perceptual film grain\n  adapts to brightness to better preserve black and highlight colour; the\n  original grain option is also available.\n- **A live settings preview.** See adjustments against the paused game through\n  the settings menu. The preview can be disabled.\n- **Mac HDR and MetalFX integration.** Enhanced works with native scRGB HDR,\n  MetalFX temporal upscaling and supported MetalFX frame generation, carrying\n  extended colour and highlight range through the Mac presentation path.\n\nEnhanced can also be used with SDR output. HDR calibration and colour-grading\ncontrols require HDR output to be available and enabled. Performance depends on\nthe Mac and selected effects; the additional floating-point buffers use more GPU\nmemory than Original.\n\n## Choosing a pipeline\n\nOpen **Options → PC Settings → Display → Rendering**, choose **Original** or\n**Enhanced**, then restart the game. The menu shows a restart notice when needed.\nEach pipeline remembers its own effect settings, so trying Enhanced does not\noverwrite your Original configuration. Display and upscaling settings are shared.\n\nIn Enhanced, HDR calibration and colour controls are under **Display**, with\neffect controls under **Graphics**. Controls that support live adjustment show\ntheir effect immediately; changing the rendering pipeline requires a restart.\n\n## Mac downloads\n\n| Mac | Installer | Portable app |\n| --- | --- | --- |\n| Apple silicon (M1 or newer) | `P.T.PC.Port.Setup-macOS-arm64.zip` | `P.T.PC.Port-macOS-arm64.zip` or `.dmg` |\n| Intel | `P.T.PC.Port.Setup-macOS-x64.zip` | `P.T.PC.Port-macOS-x64.zip` or `.dmg` |\n\nRequires macOS 14+ and a compatible Metal GPU. Both the installer and portable\napp include the PKG extraction helper. Packages are signed ad hoc; follow the\n[Mac opening instructions](https://github.com/ignusloki/pt-pc/blob/v1.0.13/docs/macos.md#running). MetalFX frame generation remains\nexperimental and requires supported Apple silicon hardware and macOS 26+.\n\nThis release's new rendering choice is **Mac only**. Android and iOS retain\nOriginal. No new Android APK, iOS IPA or Windows build is included; the existing\n[iOS Beta 2 download](https://github.com/ignusloki/pt-pc/releases/tag/v1.0.12)\nremains available.\n\n## Validation\n\nThe implementation passed 58 Mac regression suites, the eight-case\nOriginal/Enhanced × SDR/HDR × native/MetalFX matrix, both full gameplay routes\nwith 27 milestones each, and native HDR/Met...",
-        "assets": [
-          {
-            "name": "P.T.PC.Port-macOS-arm64.dmg",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.13/P.T.PC.Port-macOS-arm64.dmg",
-            "size": 320079769
-          },
-          {
-            "name": "P.T.PC.Port-macOS-arm64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.13/P.T.PC.Port-macOS-arm64.zip",
-            "size": 311228682
-          },
-          {
-            "name": "P.T.PC.Port-macOS-x64.dmg",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.13/P.T.PC.Port-macOS-x64.dmg",
-            "size": 328267285
-          },
-          {
-            "name": "P.T.PC.Port-macOS-x64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.13/P.T.PC.Port-macOS-x64.zip",
-            "size": 319018938
-          },
-          {
-            "name": "P.T.PC.Port.Setup-macOS-arm64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.13/P.T.PC.Port.Setup-macOS-arm64.zip",
-            "size": 347463402
-          },
-          {
-            "name": "P.T.PC.Port.Setup-macOS-x64.zip",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.13/P.T.PC.Port.Setup-macOS-x64.zip",
-            "size": 357590454
-          },
-          {
-            "name": "RELEASE-BUILD.json",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.13/RELEASE-BUILD.json",
-            "size": 4429
-          },
-          {
-            "name": "RELEASE-NOTES.md",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.13/RELEASE-NOTES.md",
-            "size": 5061
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/ignusloki/pt-pc/releases/download/v1.0.13/SHA256SUMS",
-            "size": 738
           }
         ]
       }
@@ -12601,79 +12640,79 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-27T21:49:54Z",
+        "date": "2026-12-28T20:41:19Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/52171652013",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/52366237376",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 14011709
+            "size": 14014737
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12923197
+            "size": 12926396
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23727433
+            "size": 23728264
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24235932
+            "size": 24232798
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2466619
+            "size": 2467397
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1073849
+            "size": 1074214
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3577640
+            "size": 3579863
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2494323
+            "size": 2494938
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4310608
+            "size": 4312054
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2285520
+            "size": 2286262
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20221140
+            "size": 20222214
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21452388
+            "size": 21453129
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1446414
+            "size": 1447609
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2341584
+            "size": 2342196
           },
           {
             "name": "isle-assets.zip",
@@ -12688,12 +12727,12 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3123212
+            "size": 3124504
           },
           {
             "name": "isle.cia",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-            "size": 2238400
+            "size": 2238912
           },
           {
             "name": "isle.nro",
@@ -12703,7 +12742,7 @@
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7255439
+            "size": 7256994
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
@@ -12713,12 +12752,12 @@
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2510128
+            "size": 2522160
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2740400
+            "size": 2749920
           }
         ]
       }
@@ -15260,6 +15299,45 @@
     ],
     "livmaster-dev/hommare-public": [
       {
+        "tag": "v0.1-playable-583",
+        "name": "HommaRe 0.1-playable-583 (Mac, iOS, Android)",
+        "date": "2026-12-28T13:49:01Z",
+        "page": "https://github.com/livmaster-dev/HommaRe-public/releases/tag/v0.1-playable-583",
+        "notes": "Heroes of Might and Magic V, Hammers of Fate and Tribes of the East in one app for Macs with Apple silicon (macOS 14 or later), and experimental builds for iPad, iPhone and Android.\n\n**You need your own copy of the game from GOG.** No game files are included: sign in to GOG.com in the launcher and it downloads the games you own, or give it your GOG offline installers or your installed game. See [Quick start](../../#quick-start).\n\n### New since 0.1-playable-457\n\n- **Android and Chromebook, experimental:** one APK for the three games, by [DigitalCyberSoft](https://github.com/DigitalCyberSoft) and us, with the launcher, the installation from GOG, the touch controls and the native menus, for phones, tablets, foldables and Chromebooks with a 64-bit ARM processor.\n- **Faster on Mac, iPhone and iPad.** On a Mac a battle asks 20 % less of the processor for a frame (83 → 100 frames a second), one full of spells 36-46 % less, the map 8-11 % less. The picture is the same.\n- **Softer shadows on a Mac, if you like:** *Settings → Shadows* in the launcher: *Original* (the default), *Soft*, or *Soft, detailed*.\n- **Arena in the original game** gives its +2 to Attack or Defence ([#66](../../issues/66)).\n- **Compiled shaders kept on disk are brought up to date** on Mac, iPhone and iPad, so later starts do not compile them again ([#72](../../issues/72)).\n- **With a frame limit an unchanged picture is not sent to the screen twice** ([#62](../../issues/62)).\n\nAll changes: [CHANGELOG.md](../../blob/main/CHANGELOG.md).\n\n**Mac, first start:** macOS can't verify the app's developer and refuses the first time. Open *System Settings → Privacy & Security*, scroll down and press *Open Anyway* next to HommaRe.\n\n**iPad and iPhone (experimental):** `HommaRe-0.1-playable-583-iOS.ipa`, iOS 17 or later. It is not signed for any developer: install it with Sideloadly, AltStore or SideStore, which sign it with your Apple ID (turn on Developer Mode on the device). Then press *Install from GOG…* in the launcher and sign in to GOG, or copy your GOG offline installer (setup_….exe with its …-1.bin) to the device and choose *Use installer files…*. With a free Apple ID the app must be signed again every 7 days; your games and saves stay. The game needs more memory than iOS gives by default: if your signing tool drops the app's memory entitlements, the game may close while loading. You can also build it from source (see the README).\n\n**Android (experimental):** `HommaRe-0.1-playable-583-android-arm64.apk`, Android 10 or later, 64-bit ARM, Vulkan 1.1. Open the file on the device and allow the installation from this source. Then press *Install from GOG…* in the launcher. A later version installs over this one, and your games and saves stay. See [Android](../../#android) in the README.\n\n`HommaRe-0.1-playable-583-macOS.dmg` SHA-256: `dbe77c5a3cf13a0943be3a475ee11996e263e11ff9dbdb7f13e2f1d073afa4f0`\n\n`HommaRe-0.1-playable-583-iOS.ipa` SHA-256: `fac9e7992753141419088f07354e9bb62b875cdf310f4724c1723d920a137703`\n\n`HommaRe-0.1-playable-583-android-arm64.apk` SHA-256: `cfec88dc0676fccccb8f6f202c62c93ea515798b1623f1123c06eaf029f0f067`\n\n---\n\nHeroes of Might and Magic V, «Владыки Севера» и «Повелители Орды» в одном приложении для Mac на Apple silicon (macOS 14 и новее) и экспериментальные сборки для iPad, iPhone и Android.\n\n**Нужна своя копия игры из GOG.** Файлов игры здесь нет: войдите в GOG.com в лаунчере, и он скачает купленные игры, или дайте ему офлайн-инсталляторы GOG либо установленную игру. См. [быстрый старт](../../blob/main/README.ru.md#быстрый-старт).\n\n### Новое после 0.1-playable-457\n\n- **Android и Chromebook, экспериментально:** один APK для трёх игр, его сделали [DigitalCyberSoft](https://github.com/DigitalCyberSoft) и мы. В нём лаунчер, установка из GOG, сенсорное управление и нативные меню; работает на телефонах, планшетах, складных устройствах и Chromebook с 64-битным процессором ARM.\n- **Быстрее на Mac, iPhone и iPad.** На Mac кадр боя требует от процессора на 20...",
+        "assets": [
+          {
+            "name": "HommaRe-0.1-playable-583-android-arm64.apk",
+            "url": "https://github.com/livmaster-dev/HommaRe-public/releases/download/v0.1-playable-583/HommaRe-0.1-playable-583-android-arm64.apk",
+            "size": 166697023
+          },
+          {
+            "name": "HommaRe-0.1-playable-583-android-arm64.apk.sha256",
+            "url": "https://github.com/livmaster-dev/HommaRe-public/releases/download/v0.1-playable-583/HommaRe-0.1-playable-583-android-arm64.apk.sha256",
+            "size": 109
+          },
+          {
+            "name": "HommaRe-0.1-playable-583-iOS.ipa",
+            "url": "https://github.com/livmaster-dev/HommaRe-public/releases/download/v0.1-playable-583/HommaRe-0.1-playable-583-iOS.ipa",
+            "size": 246838370
+          },
+          {
+            "name": "HommaRe-0.1-playable-583-iOS.ipa.sha256",
+            "url": "https://github.com/livmaster-dev/HommaRe-public/releases/download/v0.1-playable-583/HommaRe-0.1-playable-583-iOS.ipa.sha256",
+            "size": 99
+          },
+          {
+            "name": "HommaRe-0.1-playable-583-macOS.dmg",
+            "url": "https://github.com/livmaster-dev/HommaRe-public/releases/download/v0.1-playable-583/HommaRe-0.1-playable-583-macOS.dmg",
+            "size": 274726071
+          },
+          {
+            "name": "HommaRe-0.1-playable-583-macOS.dmg.sha256",
+            "url": "https://github.com/livmaster-dev/HommaRe-public/releases/download/v0.1-playable-583/HommaRe-0.1-playable-583-macOS.dmg.sha256",
+            "size": 101
+          }
+        ]
+      },
+      {
         "tag": "v0.1-playable-457",
         "name": "HommaRe 0.1-playable-457 (Mac, iOS)",
         "date": "2026-11-12T08:43:59Z",
@@ -15403,35 +15481,6 @@
             "size": 101
           }
         ]
-      },
-      {
-        "tag": "v0.1-playable-433",
-        "name": "HommaRe 0.1-playable-433 (Mac, iOS)",
-        "date": "2026-11-05T13:23:32Z",
-        "page": "https://github.com/livmaster-dev/HommaRe-public/releases/tag/v0.1-playable-433",
-        "notes": "Heroes of Might and Magic V, Hammers of Fate and Tribes of the East in one app for Macs with Apple silicon (macOS 14 or later), and an experimental build for iPad and iPhone.\n\n**You need your own copy of the game from GOG.** No game files are included: sign in to GOG.com in the launcher and it downloads the games you own, or give it your GOG offline installers or your installed game. See [Quick start](../../#quick-start).\n\n### New since 0.1-playable-421\n\n- **A command panel on iPad and iPhone,** in all three games: the camera buttons' panel now also carries the game's hotkeys for the screen you are on: on the map the kingdom overview, objectives, heroes' mana, sleep, dig, the underground, the Tear of Asha map, quick save and load; in battle creature info, the initiative bar, wait, Ctrl's melee attack and Shift's split. Its blue arrow opens all of them with names; hold a button and drag it to reorder. The panel keeps clear of the game's own buttons and uses the keys your profile binds. *Command buttons* in the launcher turns it off.\n- **Native touch (new, off by default):** *Touch: Native* in the launcher hands a finger's taps to the game at their point, with no cursor to steer. Rest a finger on a creature or a hero for its short card, with a light tick of the phone; tap the card for the full one. In battle the first tap shows the move or the attack with its damage, a second tap acts.\n- **iPhone:** the jog dial's hidden disc no longer catches a finger beside the button rows (Tribes of the East could close after a long press there), and a foldable iPhone no longer fills its log with safe-area changes.\n\nAll changes: [CHANGELOG.md](../../blob/main/CHANGELOG.md).\n\n**Mac, first start:** macOS can't verify the app's developer and refuses the first time. Open *System Settings → Privacy & Security*, scroll down and press *Open Anyway* next to HommaRe.\n\n**iPad and iPhone (experimental):** `HommaRe-0.1-playable-433-iOS.ipa`, iOS 17 or later. It is not signed for any developer: install it with Sideloadly, AltStore or SideStore, which sign it with your Apple ID (turn on Developer Mode on the device). Then press *Install from GOG…* in the launcher and sign in to GOG, or copy your GOG offline installer (setup_….exe with its …-1.bin) to the device and choose *Use installer files…*. With a free Apple ID the app must be signed again every 7 days; your games and saves stay. The game needs more memory than iOS gives by default: if your signing tool drops the app's memory entitlements, the game may close while loading. You can also build it from source (see the README).\n\n`HommaRe-0.1-playable-433-macOS.dmg` SHA-256: `d58f7e9710012163df328058c725a681abdd794d69f0d80bc7a1a38e67766021`\n\n`HommaRe-0.1-playable-433-iOS.ipa` SHA-256: `abcb01c2c3ac2521a3986d6d3ddb188e1383c6de8c393ec63acd5fd8bea8a3a8`\n\n---\n\nHeroes of Might and Magic V, «Владыки Севера» и «Повелители Орды» в одном приложении для Mac на Apple silicon (macOS 14 и новее) и экспериментальная сборка для iPad и iPhone.\n\n**Нужна своя копия игры из GOG.** Файлов игры здесь нет: войдите в GOG.com в лаунчере, и он скачает купленные игры, или дайте ему офлайн-инсталляторы GOG либо установленную игру. См. [быстрый старт](../../blob/main/README.ru.md#быстрый-старт).\n\n### Новое после 0.1-playable-421\n\n- **Панель команд на iPad и iPhone** во всех трёх играх: в панели кнопок камеры теперь есть и горячие клавиши игры для текущего экрана. На карте — обзор королевства, задания, мана героев, сон, раскопки, подземелье, карта Слезы Асхи, быстрое сохранение и загрузка. В бою — сведения о существе, шкала инициативы, ожидание, удар вблизи (Ctrl) и разделение отряда (Shift). Синяя стрелка раскрывает их все с подписями; удержите кнопку и перетащите, чтобы поменять порядок. Панель не заслоняет кнопки игры и нажимает клавиши, назначенные в вашем профиле. Выключается пунктом *«Кнопки команд»* в лаунчере.\n- **Нативное касание (новое, по умолчанию выключено):** *«Касания: Нативные»* в лаунчере передаёт касания игре прям...",
-        "assets": [
-          {
-            "name": "HommaRe-0.1-playable-433-iOS.ipa",
-            "url": "https://github.com/livmaster-dev/HommaRe-public/releases/download/v0.1-playable-433/HommaRe-0.1-playable-433-iOS.ipa",
-            "size": 239233350
-          },
-          {
-            "name": "HommaRe-0.1-playable-433-iOS.ipa.sha256",
-            "url": "https://github.com/livmaster-dev/HommaRe-public/releases/download/v0.1-playable-433/HommaRe-0.1-playable-433-iOS.ipa.sha256",
-            "size": 99
-          },
-          {
-            "name": "HommaRe-0.1-playable-433-macOS.dmg",
-            "url": "https://github.com/livmaster-dev/HommaRe-public/releases/download/v0.1-playable-433/HommaRe-0.1-playable-433-macOS.dmg",
-            "size": 266245276
-          },
-          {
-            "name": "HommaRe-0.1-playable-433-macOS.dmg.sha256",
-            "url": "https://github.com/livmaster-dev/HommaRe-public/releases/download/v0.1-playable-433/HommaRe-0.1-playable-433-macOS.dmg.sha256",
-            "size": 101
-          }
-        ]
       }
     ],
     "lostartefacts/trx": [
@@ -15440,27 +15489,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **1cb3e28189c82c3451366a4a7dcc469398b04bbe** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added mod settings: options that a `mod.txt` declares show in the gameplay settings, with the name of the mod in the language of the player, and can switch the mod on or off\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a mod to add to the strings of every game it builds on, instead of only the first one\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older custom levels that used incorrect wall portals (#7379 / TRX2277)\n- Fixed potential crashes in older custom levels that have doors placed beyond their room's bounds (#7378 / TRX2276)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation controllers showing each other's names in the controls menu (#7080 / TRX1970)\n\n**Lua**\n- Added `trx.files`, which reads the game files and lists a folder from the mod, the games it builds on and the configuration directory together, and writes files in the folders that the game writes to\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n- Added `trx.events.on_fmv_end`, which happens once a movie has finished or been skipped (TRX2152)\n- Added `trx.game.Level.hub_levels`, which lists the levels of the hub a level belongs to (TRX2269)\n- Added `trx.game.Level.hub_title`, which names the hub that a level starts (TRX2269)\n- Added a `hub_title` field to the level entries of the game strings, which names the hub that the level starts (TRX2269)\n- Changed `trx.lara.head_rot` and `trx.lara.torso_rot` to be writable (TRX2152)\n- Changed `trx.path.config_dir`, `trx.path.cache_dir`, `trx.path.saves_dir` and `trx.path.screenshots_dir` to be `trx.path.cfg`, `trx.path.cache`, `trx.path.saves` and `trx.path.screenshots`, which name a folder in the game tree instead of a folder on the disk\n- Changed the file methods of `trx.path.Path` to be functions of `trx.files`, so that `trx.path` only works with the text of a path:\n  - `Path:read_text()` → `trx.files.read(path)`\n  -...",
+        "notes": "**Unreleased** – **2e6db3585ed10e0ac98d2d9ad59bf55d8e69a92a** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added mod settings: options that a `mod.txt` declares show in the gameplay settings, with the name of the mod in the language of the player, and can switch the mod on or off\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a mod to add to the strings of every game it builds on, instead of only the first one\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the `--mod` command-line option to `--game`, and the `/mod` console command to `/game`\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older custom levels that used incorrect wall portals (#7379 / TRX2277)\n- Fixed potential crashes in older custom levels that have doors placed beyond their room's bounds (#7378 / TRX2276)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation controllers showing each other's names in the controls menu (#7080 / TRX1970)\n\n**Lua**\n- Added `trx.files`, which reads the game files and lists a folder from the mod, the games it builds on and the configuration directory together, and writes files in the folders that the game writes to\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n- Added `trx.events.on_fmv_end`, which happens once a movie has finished or been skipped (TRX2152)\n- Added `trx.game.Level.hub_levels`, which lists the levels of the hub a level belongs to (TRX2269)\n- Added `trx.game.Level.hub_title`, which names the hub that a level starts (TRX2269)\n- Added a `hub_title` field to the level entries of the game strings, which names the hub that the level starts (TRX2269)\n- Changed `trx.mod` to be `trx.games`, which lists the games and switches between them\n- Changed `trx.lara.head_rot` and `trx.lara.torso_rot` to be writable (TRX2152)\n- Changed `trx.path.config_dir`, `trx.path.cache_dir`, `trx.path.saves_dir` and `trx.path.screenshots_dir` to be `trx.path.cfg`, `trx.path.cache`, `trx.path.saves` and `trx.path.screenshots`, which name a folder in the game tree instead of a folder on the disk\n...",
         "assets": [
           {
-            "name": "TRX-1.13-85-g1cb3e28-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-85-g1cb3e28-Windows.zip",
-            "size": 88740482
+            "name": "TRX-1.13-92-g2e6db35-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-92-g2e6db35-Windows.zip",
+            "size": 88838073
           },
           {
-            "name": "TRX-1.13-85-g1cb3e28-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-85-g1cb3e28-Windows_32-bit.zip",
-            "size": 83440782
+            "name": "TRX-1.13-92-g2e6db35-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-92-g2e6db35-TombEditor.zip",
+            "size": 80995608
           },
           {
-            "name": "TRX-1.13-85-g1cb3e28-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-85-g1cb3e28-Linux.zip",
-            "size": 67685994
+            "name": "TRX-1.13-92-g2e6db35-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-92-g2e6db35-Windows_32-bit.zip",
+            "size": 83536721
           },
           {
-            "name": "TRX-1.13-85-g1cb3e28-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-85-g1cb3e28-TombEditor.zip",
-            "size": 80900993
+            "name": "TRX-1.13-92-g2e6db35-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-92-g2e6db35-Linux.zip",
+            "size": 67739478
           }
         ]
       },
@@ -17679,10 +17728,10 @@
     "misteralex95/xrecomp": [
       {
         "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (0cd9a1dd)",
-        "date": "2026-12-28T02:01:18Z",
+        "name": "XRecomp, latest main (acf8c74d)",
+        "date": "2026-12-28T15:32:21Z",
         "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at 0cd9a1dd: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-0cd9a1dd.apk on the device, or adb install -r xrecomp-0cd9a1dd.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "notes": "XRecomp for Android built by CI from main at acf8c74d: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-acf8c74d.apk on the device, or adb install -r xrecomp-acf8c74d.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
         "assets": [
           {
             "name": "ffmpeg-7.0.2.tar.xz",
@@ -17690,9 +17739,9 @@
             "size": 10795332
           },
           {
-            "name": "xrecomp-0cd9a1dd.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-0cd9a1dd.apk",
-            "size": 64781825
+            "name": "xrecomp-acf8c74d.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-acf8c74d.apk",
+            "size": 64781685
           }
         ]
       },
@@ -26737,6 +26786,104 @@
     ],
     "speedbreakerproject/speedbreaker": [
       {
+        "tag": "v0.2.10",
+        "name": "SpeedBreaker v0.2.10",
+        "date": "2026-12-28T17:49:32Z",
+        "page": "https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.10",
+        "notes": "## What's new\n\n- **Faster on Intel's built-in graphics, with the same picture**: on a laptop with Intel UHD 620 graphics (Windows), the career's first race runs at about 37 fps at 1x instead of 30, and a busier Quick Race at 34 to 37 instead of 20 to 22. Every object was drawn with steps that only flat rectangles need, and Intel's chips paid most for them. Other graphics chips have less work too: in that Quick Race about 15% less on a Steam Frame, and 8% on an M1 Pro Mac at 2x.\n- **A shorter wait before the first race after installing or updating**: the game builds its shaders then, once. That now takes about 12 seconds instead of 24 on the same laptop, 1 instead of 2 on a Steam Machine, and 7 instead of 8 on an M1 Pro Mac.\n- **Internal Resolution 0.75x**: Settings > Graphics > Internal Resolution has a step below 1x, for slow graphics chips. The picture is a little softer. On the same laptop it makes the menus about 25% faster and races about 15%; on an iPhone 18 Pro Max the graphics chip has 20% less work.\n- **Android: Back opens the settings** (GitHub issue #150, asked for by EFIShell0): the phone's Back button or gesture opens SpeedBreaker's settings and closes them again. With the gesture it takes two swipes: the first only brings up Android's own bars. Tapping with three fingers still works.\n\n## Fixed\n\n- **A rare freeze as a race loads**: about one race in 2,500 in our tests never started. The game stopped for good on the way into it and had to be closed. The cause is in the original game's own file loading: now and then it missed that a file was ready, and waited for it forever. Every earlier version could do this, on every system.\n- **Android: the game closed when Internal Resolution was set to 1x or higher.** It happened every time on the Pixel 7 Pro: the phone's graphics driver crashed on a shader that sharpens the menus and movies.\n- **Android: the game closed or froze as it started on a Moto g55 5G** (GitHub issue #154, reported by MadDevilBR). The driver of its PowerVR graphics chip fails when the game hands over textures in the usual way, and it can hang once the game has loaded the finished shaders saved at an earlier start. On PowerVR chips SpeedBreaker now hands over textures in an older way and prepares its shaders anew at each start, which takes a little longer. With both done by hand, the game started five times in a row on MadDevilBR's phone.\n- **Android: some controllers weren't recognized** (GitHub issue #154, reported by MadDevilBR). Android may list a controller as a keyboard if it can also send a keyboard's keys. SpeedBreaker ignored such a controller: its A button acted as Start, and its sticks did nothing. Now every device with A, B, X and Y buttons and a stick counts as a controller, and triggers that are plain buttons work too. So far we've tested this with simulated controllers, not with MadDevilBR's.\n- **The World Map on 16:10 and 4:3 screens** (GitHub issue #137, reported by SecularSteve): its dark background stopped short of the top and bottom of the screen, which left a bright strip at both. It now covers the whole screen.\n- **The mini-map's roads meet** (GitHub issue #145, found by TheDomTron): where two pieces of the mini-map join, roads jumped by up to one and a half pixels at 720p, and more at higher resolutions. The original game trims half a pixel of texture off each piece's edges. SpeedBreaker now draws the pieces whole.\n- **RecompLauncher on Linux** (GitHub issues #144 and #148, reported by alexhuendemon and Zillaspok038): it started the program in `lib/`, which can't run on its own. The Linux downloads now tell it to start `speedbreaker.sh`.\n\n## How to update\n\n- Mac: drag the new SpeedBreaker into Applications and choose Replace, then allow it once more with Open Anyway (System Settings > Privacy & Security).\n- Steam Deck, Steam Machine, Steam Frame and Linux: unpack the new download over the old folder (`~/Games/SpeedBreaker`). Your Steam shortcut keeps working.\n- Android: open t...",
+        "assets": [
+          {
+            "name": "SpeedBreaker-0.2.10-ios.ipa",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10/SpeedBreaker-0.2.10-ios.ipa",
+            "size": 27845459
+          },
+          {
+            "name": "SpeedBreaker-0.2.10-ios.ipa.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10/SpeedBreaker-0.2.10-ios.ipa.sha256",
+            "size": 94
+          },
+          {
+            "name": "SpeedBreaker-0.2.10-third-party-source.tar.xz",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10/SpeedBreaker-0.2.10-third-party-source.tar.xz",
+            "size": 213560320
+          },
+          {
+            "name": "SpeedBreaker-0.2.10-third-party-source.tar.xz.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10/SpeedBreaker-0.2.10-third-party-source.tar.xz.sha256",
+            "size": 112
+          },
+          {
+            "name": "SpeedBreaker-android-arm64.apk",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10/SpeedBreaker-android-arm64.apk",
+            "size": 69962912
+          },
+          {
+            "name": "SpeedBreaker-android-arm64.apk.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10/SpeedBreaker-android-arm64.apk.sha256",
+            "size": 97
+          },
+          {
+            "name": "SpeedBreaker-macos.dmg",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10/SpeedBreaker-macos.dmg",
+            "size": 32629139
+          },
+          {
+            "name": "SpeedBreaker-macos.dmg.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10/SpeedBreaker-macos.dmg.sha256",
+            "size": 89
+          },
+          {
+            "name": "SpeedBreaker-steamos-arm64.tar.xz",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10/SpeedBreaker-steamos-arm64.tar.xz",
+            "size": 16920428
+          },
+          {
+            "name": "SpeedBreaker-steamos-arm64.tar.xz.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10/SpeedBreaker-steamos-arm64.tar.xz.sha256",
+            "size": 100
+          },
+          {
+            "name": "SpeedBreaker-steamos-x86_64.tar.xz",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10/SpeedBreaker-steamos-x86_64.tar.xz",
+            "size": 20087572
+          },
+          {
+            "name": "SpeedBreaker-steamos-x86_64.tar.xz.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10/SpeedBreaker-steamos-x86_64.tar.xz.sha256",
+            "size": 101
+          }
+        ]
+      },
+      {
+        "tag": "v0.2.10-windows-beta.13",
+        "name": "SpeedBreaker v0.2.10 for Windows (beta 13)",
+        "date": "2026-12-28T17:49:43Z",
+        "page": "https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.10-windows-beta.13",
+        "notes": "# SpeedBreaker v0.2.10 for Windows: beta 13\n\n**This is a beta.** It's the same v0.2.10 as the Mac and SteamOS downloads. Please try it and [tell us how it runs](#reporting-a-problem), especially if you have an AMD or NVIDIA graphics card.\n\n## Download\n\n[`SpeedBreaker-0.2.10-windows-x64-beta.zip`](https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10-windows-beta.13/SpeedBreaker-0.2.10-windows-x64-beta.zip). It's also at the bottom of this page, under Assets, with its `.sha256` checksum file.\n\n## What's new since beta 12\n\nv0.2.10's changes (the game shows them once, under \"What's new\", the first time it starts):\n\n- **Faster on Intel's built-in graphics, with the same picture**: on a laptop with Intel UHD 620 graphics (Windows), the career's first race runs at about 37 fps at 1x instead of 30, and a busier Quick Race at 34 to 37 instead of 20 to 22. Every object was drawn with steps that only flat rectangles need, and Intel's chips paid most for them. Other graphics chips have less work too: in that Quick Race about 15% less on a Steam Frame, and 8% on an M1 Pro Mac at 2x.\n- **A shorter wait before the first race after installing or updating**: the game builds its shaders then, once. That now takes about 12 seconds instead of 24 on the same laptop, 1 instead of 2 on a Steam Machine, and 7 instead of 8 on an M1 Pro Mac.\n- **Internal Resolution 0.75x**: Settings > Graphics > Internal Resolution has a step below 1x, for slow graphics chips. The picture is a little softer. On the same laptop it makes the menus about 25% faster and races about 15%; on an iPhone 18 Pro Max the graphics chip has 20% less work.\n- **A rare freeze as a race loads**: about one race in 2,500 in our tests never started. The game stopped for good on the way into it and had to be closed. The cause is in the original game's own file loading: now and then it missed that a file was ready, and waited for it forever. Every earlier version could do this, on every system.\n- **The World Map on 16:10 and 4:3 screens** (GitHub issue #137, reported by SecularSteve): its dark background stopped short of the top and bottom of the screen, which left a bright strip at both. It now covers the whole screen.\n- **The mini-map's roads meet** (GitHub issue #145, found by TheDomTron): where two pieces of the mini-map join, roads jumped by up to one and a half pixels at 720p, and more at higher resolutions. The original game trims half a pixel of texture off each piece's edges. SpeedBreaker now draws the pieces whole.\n\n**On our test laptop** (Intel UHD Graphics 620, Core i5-10210U): the career's first race runs at about 37 fps at 1280x720 (beta 12: 30, on the same day), and a busier Quick Race at 34 to 35 (beta 12: 20 to 22). With Internal Resolution 0.75x the first race runs at about 43 fps. The first race after installing takes about 12 seconds longer to load, once, with a note that says why (beta 12: about 24). Internal Resolution 2x is too heavy for it.\n\n**NVIDIA and AMD cards aren't measured here.** That's what we'd like your help with, especially how Shadow Edges (Smooth) and Internal Resolution 2x and above run on yours.\n\n**If your game closes after a GPU reset**, please run it once with `NFSMW_GPU_MARKERS=1` (see below) until it happens again, and attach the bug report: its crash report then says which part of the picture the GPU had finished and which it was drawing. The markers are off by default because on Intel graphics they cost about 0.5 to 1.5 ms of GPU time a frame.\n\n## If something looks or runs worse\n\nOpen a Command Prompt in the game's folder, set one of these, then run `SpeedBreaker.exe` from the same window:\n\n```\nset NFSMW_VERTEX_WORDS=0         (this and the next line: everything drawn the way beta 12 drew it;\nset NFSMW_PLAIN_VERTICES=0        slower, the same picture)\nset NFSMW_SHADOW_COPY=0          (the shadows drawn the way beta 10 and earlier drew them; the same picture)\nset NFSMW_GPU_MARKERS=1          (not a fix: the GPU's prog...",
+        "assets": [
+          {
+            "name": "SpeedBreaker-0.2.10-windows-third-party-source.tar.xz",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10-windows-beta.13/SpeedBreaker-0.2.10-windows-third-party-source.tar.xz",
+            "size": 11434896
+          },
+          {
+            "name": "SpeedBreaker-0.2.10-windows-third-party-source.tar.xz.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10-windows-beta.13/SpeedBreaker-0.2.10-windows-third-party-source.tar.xz.sha256",
+            "size": 120
+          },
+          {
+            "name": "SpeedBreaker-0.2.10-windows-x64-beta.zip",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10-windows-beta.13/SpeedBreaker-0.2.10-windows-x64-beta.zip",
+            "size": 24873922
+          },
+          {
+            "name": "SpeedBreaker-0.2.10-windows-x64-beta.zip.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.10-windows-beta.13/SpeedBreaker-0.2.10-windows-x64-beta.zip.sha256",
+            "size": 107
+          }
+        ]
+      },
+      {
         "tag": "v0.2.9",
         "name": "SpeedBreaker v0.2.9",
         "date": "2026-12-26T03:54:03Z",
@@ -26921,94 +27068,6 @@
             "size": 106
           }
         ]
-      },
-      {
-        "tag": "v0.2.7",
-        "name": "SpeedBreaker v0.2.7",
-        "date": "2026-11-25T13:25:32Z",
-        "page": "https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.7",
-        "notes": "## What's new\n\n- **Black Edition content** (GitHub issue #100): Settings > Game > Black Edition (off by default)\n  turns on the Black Edition content the original disc already holds, with no mod: ten more bonus\n  cars, a circuit, two sprints and the Black Edition Challenge. It takes effect the next time the\n  game starts. A save made with it on still loads with it off; that content is hidden again.\n  Thanks to tuhana, whose research and Xenia patch found the switch.\n- **Steam Frame: faster drawing.** The launcher asks the Frame's graphics driver to draw straight\n  to memory instead of through the chip's tile memory: on our Frame about 1 ms less GPU time a\n  frame at the default size and 3 ms at 2x, with the same picture. To leave the driver its own\n  choice, start the game with `NFSMW_TURNIP_SYSMEM=0`.\n\n## Fixed\n\n- **The bloom's dark fringe beside thin poles and wires** (GitHub issue #106, reported by\n  krittinen): at Internal Resolution 2x and up it showed as blocky patches, and in motion it\n  flickered on and off as things moved. The game draws its bloom into small pictures that stay\n  at the Xbox 360's size, and the first of them sampled only a quarter of the scene. It now reads\n  the whole scene everywhere, so the fringe holds steady, and from 2x up the small pictures are\n  read through a smoother filter, so the fringe is smooth instead of blocky. The glow keeps the\n  360's size and softness. A Steam Deck gets the steady fringe without the smoother filter, which\n  would cost it 2 to 3 fps at 1080p. To see the old picture, start the game with `NFSMW_BLOOM=off`.\n- **The installer says when a file isn't the disc** (GitHub issue #108): an .iso that isn't an\n  Xbox 360 game's image was left out of the installer's list without a word. When the installer\n  finds nothing it can install, it now lists such a file in grey, as \"Not an Xbox 360 disc\" or\n  \"Unsupported format\", and says which disc SpeedBreaker needs: the USA or the European (PAL,\n  Spanish) Xbox 360 disc of Need for Speed: Most Wanted. A file picked with Browse for image gets\n  the same sentence.\n- **The update dialog's download address**: the address of a Windows beta numbered 10 or higher\n  didn't fit beside \"Download page:\" and was cut off at the dialog's edge. From this version on it\n  goes on a line of its own when it doesn't fit, and shows whole.\n- **What's new breaks lines only between words**: this note could break a line inside a folder's\n  path, between a number and its unit, or between a setting's name and its value in parentheses.\n  It now keeps those together.\n- **The World Map's cursor at the Xbox 360's speed** (GitHub issue #14, reported by telmotrooper):\n  the game moves the cursor a fixed step every frame, and the Xbox 360 runs it at 30 frames a\n  second, so at Frame Rate 60 it moved twice as fast. The step is now halved at 60, so the cursor\n  moves at the 360's speed and still moves every frame. To get the old speed back, start the game\n  with `NFSMW_MAP_CURSOR=0`.\n\n## How to update\n\n- Mac: drag the new SpeedBreaker into Applications and choose Replace, then allow it once more with Open Anyway (System Settings > Privacy & Security).\n- Steam Deck, Steam Machine, Steam Frame and Linux: unpack the new download over the old folder (`~/Games/SpeedBreaker`). Your Steam shortcut keeps working.\n- Everywhere: your saves, settings and the installed game are kept, and no disc image is needed.\n\nThe full list of changes is in [CHANGELOG.md](https://github.com/SpeedBreakerProject/speedbreaker/blob/main/CHANGELOG.md).\n\n## Which file is for my device?\n\n| Device | Download | Setup |\n|---|---|---|\n| **Steam Deck**, **Steam Machine** and **Linux PCs** (x86-64) | `SpeedBreaker-steamos-x86_64.tar.xz` | [Steam Deck and Steam Machine](https://github.com/SpeedBreakerProject/speedbreaker#steam-deck-and-steam-machine), [Linux](https://github.com/SpeedBreakerProject/speedbreaker#linux) |\n| **Steam Frame** (arm64) | `SpeedBreaker-steamos-arm64.tar.xz` | [Steam Frame](https://g...",
-        "assets": [
-          {
-            "name": "SpeedBreaker-0.2.7-ios.ipa",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7/SpeedBreaker-0.2.7-ios.ipa",
-            "size": 27580872
-          },
-          {
-            "name": "SpeedBreaker-0.2.7-ios.ipa.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7/SpeedBreaker-0.2.7-ios.ipa.sha256",
-            "size": 93
-          },
-          {
-            "name": "SpeedBreaker-0.2.7-third-party-source.tar.xz",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7/SpeedBreaker-0.2.7-third-party-source.tar.xz",
-            "size": 213558056
-          },
-          {
-            "name": "SpeedBreaker-0.2.7-third-party-source.tar.xz.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7/SpeedBreaker-0.2.7-third-party-source.tar.xz.sha256",
-            "size": 111
-          },
-          {
-            "name": "SpeedBreaker-macos.dmg",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7/SpeedBreaker-macos.dmg",
-            "size": 32190357
-          },
-          {
-            "name": "SpeedBreaker-macos.dmg.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7/SpeedBreaker-macos.dmg.sha256",
-            "size": 89
-          },
-          {
-            "name": "SpeedBreaker-steamos-arm64.tar.xz",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7/SpeedBreaker-steamos-arm64.tar.xz",
-            "size": 16808856
-          },
-          {
-            "name": "SpeedBreaker-steamos-arm64.tar.xz.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7/SpeedBreaker-steamos-arm64.tar.xz.sha256",
-            "size": 100
-          },
-          {
-            "name": "SpeedBreaker-steamos-x86_64.tar.xz",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7/SpeedBreaker-steamos-x86_64.tar.xz",
-            "size": 19834500
-          },
-          {
-            "name": "SpeedBreaker-steamos-x86_64.tar.xz.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7/SpeedBreaker-steamos-x86_64.tar.xz.sha256",
-            "size": 101
-          }
-        ]
-      },
-      {
-        "tag": "v0.2.7-windows-beta.10",
-        "name": "SpeedBreaker v0.2.7 for Windows (beta 10)",
-        "date": "2026-11-25T13:26:00Z",
-        "page": "https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.7-windows-beta.10",
-        "notes": "# SpeedBreaker v0.2.7 for Windows: beta 10\n\n**This is a beta.** It's the same v0.2.7 as the Mac and SteamOS downloads. Please try it and\n[tell us how it runs](#reporting-a-problem), especially if you have an AMD or NVIDIA graphics card.\n\n## Download\n\n`SpeedBreaker-0.2.7-windows-x64-beta.zip`, below, with its `.sha256` checksum file.\n\n## What's new since beta 9\n\nv0.2.7's changes (the game shows them once, under \"What's new\", the first time it starts):\n\n- **Black Edition content** (GitHub issue #100): Settings > Game > Black Edition (off by default)\n  turns on the Black Edition content the original disc already holds, with no mod: ten more bonus\n  cars, a circuit, two sprints and the Black Edition Challenge. It takes effect the next time the\n  game starts. A save made with it on still loads with it off; that content is hidden again.\n  Thanks to tuhana, whose research and Xenia patch found the switch.\n- **The bloom's dark fringe beside thin poles and wires** (GitHub issue #106, reported by\n  krittinen): at Internal Resolution 2x and up it showed as blocky patches, and in motion it\n  flickered on and off as things moved. The game draws its bloom into small pictures that stay\n  at the Xbox 360's size, and the first of them sampled only a quarter of the scene. It now reads\n  the whole scene everywhere, so the fringe holds steady, and from 2x up the small pictures are\n  read through a smoother filter, so the fringe is smooth instead of blocky. The glow keeps the\n  360's size and softness. A Steam Deck gets the steady fringe without the smoother filter, which\n  would cost it 2 to 3 fps at 1080p. To see the old picture, start the game with `NFSMW_BLOOM=off`.\n- **The installer says when a file isn't the disc** (GitHub issue #108): an .iso that isn't an\n  Xbox 360 game's image was left out of the installer's list without a word. When the installer\n  finds nothing it can install, it now lists such a file in grey, as \"Not an Xbox 360 disc\" or\n  \"Unsupported format\", and says which disc SpeedBreaker needs: the USA or the European (PAL,\n  Spanish) Xbox 360 disc of Need for Speed: Most Wanted. A file picked with Browse for image gets\n  the same sentence.\n- **The update dialog's download address**: the address of a Windows beta numbered 10 or higher\n  didn't fit beside \"Download page:\" and was cut off at the dialog's edge. From this version on it\n  goes on a line of its own when it doesn't fit, and shows whole.\n- **What's new breaks lines only between words**: this note could break a line inside a folder's\n  path, between a number and its unit, or between a setting's name and its value in parentheses.\n  It now keeps those together.\n- **The World Map's cursor at the Xbox 360's speed** (GitHub issue #14, reported by telmotrooper):\n  the game moves the cursor a fixed step every frame, and the Xbox 360 runs it at 30 frames a\n  second, so at Frame Rate 60 it moved twice as fast. The step is now halved at 60, so the cursor\n  moves at the 360's speed and still moves every frame. To get the old speed back, start the game\n  with `NFSMW_MAP_CURSOR=0`.\n\n**On our test laptop** (Intel UHD Graphics 620, Core i5-10210U): the main menu runs at about 35 fps, as in beta 9, and\na Quick Race at about 25.5 fps at 1024x576, about 0.8 fps under beta 9 in the same session (the laptop ran both about\n2 fps slower than on beta 9's test day). That is the bloom's steadier fringe: it costs about 1 ms of GPU time a race\nframe there. With `NFSMW_BLOOM=off` beta 10 runs as beta 9 did, with beta 9's bloom. Internal Resolution 2x is still\nfar too heavy for this GPU (7 to 8 fps).\n\n**NVIDIA and AMD cards aren't measured here.** That's what we'd like your help with, especially how\nShadow Edges (Smooth) and Internal Resolution 2x and above run on yours.\n\n**If your game closes after a GPU reset**, please run it once with `NFSMW_GPU_MARKERS=1` (see below)\nuntil it happens again, and attach the bug report: its crash report then says which part of the picture\nthe GPU had finished an...",
-        "assets": [
-          {
-            "name": "SpeedBreaker-0.2.7-windows-third-party-source.tar.xz",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7-windows-beta.10/SpeedBreaker-0.2.7-windows-third-party-source.tar.xz",
-            "size": 11434912
-          },
-          {
-            "name": "SpeedBreaker-0.2.7-windows-third-party-source.tar.xz.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7-windows-beta.10/SpeedBreaker-0.2.7-windows-third-party-source.tar.xz.sha256",
-            "size": 119
-          },
-          {
-            "name": "SpeedBreaker-0.2.7-windows-x64-beta.zip",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7-windows-beta.10/SpeedBreaker-0.2.7-windows-x64-beta.zip",
-            "size": 24527589
-          },
-          {
-            "name": "SpeedBreaker-0.2.7-windows-x64-beta.zip.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.7-windows-beta.10/SpeedBreaker-0.2.7-windows-x64-beta.zip.sha256",
-            "size": 106
-          }
-        ]
       }
     ],
     "speedbreakerproject/speedbreaker-carbon": [
@@ -27017,7 +27076,7 @@
         "name": "SpeedBreaker: Carbon v0.1.4",
         "date": "2026-12-05T00:55:10Z",
         "page": "https://github.com/SpeedBreakerProject/speedbreaker-carbon/releases/tag/v0.1.4",
-        "notes": "## What's new\n\n- **Controller remapping**: Settings > Controls > Controller has a row for each driving action,\n  named as Carbon's own Options > Controls names them (Brake/Reverse, Handbrake, Change View, SMS,\n  Activate Crew Member and the rest). Press A on a row, then the button you want for it; the action\n  that had that button takes the row's old one. Start cancels, X puts a row back, and Reset to\n  Default puts them all back to the game's Configuration 1. A change applies at once, even in a\n  race, and the game's own controls screen shows your buttons. Steering stays on the left stick,\n  the menus keep A and B, and the keyboard and a racing wheel keep the game's own bindings. It's\n  the remapping of SpeedBreaker for Most Wanted v0.2.8, first asked for there (its GitHub\n  issue #27), and builds on feelbadinc's work.\n\n## Fixes\n\n- Windows: the game no longer sometimes closes by itself as it starts, before its window\n  appears. On our test laptop it happened in about 4 launches in 100, and v0.1.3 did it too.\n- Steam Frame on SteamOS 0.5.11: the game crashed about 15 seconds after it started, right after\n  the intro movie, and v0.1.3 does too. The graphics driver that came with that update fails on\n  the way the game's shaders write the Xbox 360's multiply. On the Frame, SpeedBreaker now writes\n  it another way, with the same picture. Other devices are unchanged.\n\n## How to update\n\n- Mac: drag the new SpeedBreaker Carbon into Applications and choose Replace, then allow it once\n  more with Open Anyway (System Settings > Privacy & Security).\n- Steam Deck, Steam Machine, Steam Frame and Linux: unpack the new download over the old folder\n  (`~/Games/SpeedBreaker-Carbon`). Your Steam shortcut keeps working.\n- Windows (beta): extract the new zip and use it instead of the old folder.\n- Everywhere: your saves, settings and the installed game are kept, and no disc image is needed.\n  The game shows what's new once, the first time v0.1.4 starts.\n\n## More about it\n\n- Until you change a row, the game uses its own controls exactly as in v0.1.3.\n- Our tests checked the Controller rows, but didn't remap a button in a race.\n- With a real controller: in an earlier build of this version with the same remapping code, a Backbone Pro on an\n  iPhone 18 Pro Max started Speedbreaker on X, then on B once it was remapped there, and on X again after a reset to the\n  game's own layout.\n- The Windows fix was tested with 130 starts on our test laptop (100 on an earlier build of this version), and the game\n  never closed by itself.\n- Nothing else changes: single player plays and looks as in v0.1.3.\n- Still not in Carbon: Smooth Motion and the Language option of SpeedBreaker for Most Wanted.\n\nThe full list of changes is in [CHANGELOG.md](https://github.com/SpeedBreakerProject/speedbreaker-carbon/blob/main/CHANGELOG.md).\n\n## Which file is for my device?\n\n| Device | Download | Setup |\n|---|---|---|\n| **Steam Deck**, **Steam Machine** and **Linux PCs** (x86-64) | `SpeedBreaker-Carbon-steamos-x86_64.tar.xz` | [Steam Deck and Steam Machine](https://github.com/SpeedBreakerProject/speedbreaker-carbon#steam-deck-and-steam-machine), [Linux](https://github.com/SpeedBreakerProject/speedbreaker-carbon#linux) |\n| **Steam Frame** (arm64) | `SpeedBreaker-Carbon-steamos-arm64.tar.xz` | [Steam Frame](https://github.com/SpeedBreakerProject/speedbreaker-carbon#steam-frame) |\n| **Mac** with Apple silicon, macOS 15 or later | `SpeedBreaker-Carbon-macos.dmg` | [Mac](https://github.com/SpeedBreakerProject/speedbreaker-carbon#mac) |\n| **iPhone** and **iPad** (experimental) | `SpeedBreaker-Carbon-0.1.4-ios.ipa`, or build it yourself with Xcode | [iPhone and iPad](https://github.com/SpeedBreakerProject/speedbreaker-carbon#iphone-and-ipad) |\n| **Windows** (beta) | `SpeedBreaker-Carbon-0.1.4-windows-x64-beta.zip`, on its own [v0.1.4 Windows beta 5](https://github.com/SpeedBreakerProject/speedbreaker-carbon/releases) pre-release page | [Windows (beta)](https://github.com/SpeedBreakerP...",
+        "notes": "## What's new\n\n- **Controller remapping**: Settings > Controls > Controller has a row for each driving action,\n  named as Carbon's own Options > Controls names them (Brake/Reverse, Handbrake, Change View, SMS,\n  Activate Crew Member and the rest). Press A on a row, then the button you want for it; the action\n  that had that button takes the row's old one. Start cancels, X puts a row back, and Reset to\n  Default puts them all back to the game's Configuration 1. A change applies at once, even in a\n  race, and the game's own controls screen shows your buttons. Steering stays on the left stick,\n  the menus keep A and B, and the keyboard and a racing wheel keep the game's own bindings. It's\n  the remapping of SpeedBreaker for Most Wanted v0.2.8, first asked for there (its GitHub\n  issue #27), and builds on feelbadinc's work.\n\n## Fixes\n\n- Windows: the game no longer sometimes closes by itself as it starts, before its window\n  appears. On our test laptop it happened in about 4 launches in 100, and v0.1.3 did it too.\n- Steam Frame on SteamOS 0.5.11: the game crashed about 15 seconds after it started, right after\n  the intro movie, and v0.1.3 does too. The graphics driver that came with that update fails on\n  the way the game's shaders write the Xbox 360's multiply. On the Frame, SpeedBreaker now writes\n  it another way, with the same picture. Other devices are unchanged.\n\n## How to update\n\n- Mac: drag the new SpeedBreaker Carbon into Applications and choose Replace, then allow it once\n  more with Open Anyway (System Settings > Privacy & Security).\n- Steam Deck, Steam Machine, Steam Frame and Linux: unpack the new download over the old folder\n  (`~/Games/SpeedBreaker-Carbon`). Your Steam shortcut keeps working.\n- Windows (beta): extract the new zip and use it instead of the old folder.\n- Everywhere: your saves, settings and the installed game are kept, and no disc image is needed.\n  The game shows what's new once, the first time v0.1.4 starts.\n\n## More about it\n\n- Until you change a row, the game uses its own controls exactly as in v0.1.3.\n- Our tests checked the Controller rows, but didn't remap a button in a race.\n- With a real controller: in an earlier build of this version with the same remapping code, a Backbone Pro on an\n  iPhone 18 Pro Max started Speedbreaker on X, then on B once it was remapped there, and on X again after a reset to the\n  game's own layout.\n- The Windows fix was tested with 130 starts on our test laptop (100 on an earlier build of this version), and the game\n  never closed by itself.\n- Nothing else changes: single player plays and looks as in v0.1.3.\n- Still not in Carbon: Smooth Motion and the Language option of SpeedBreaker for Most Wanted.\n\nThe full list of changes is in [CHANGELOG.md](https://github.com/SpeedBreakerProject/speedbreaker-carbon/blob/main/CHANGELOG.md).\n\n## Which file is for my device?\n\n| Device | Download | Setup |\n|---|---|---|\n| **Steam Deck**, **Steam Machine** and **Linux PCs** (x86-64) | `SpeedBreaker-Carbon-steamos-x86_64.tar.xz` | [Steam Deck and Steam Machine](https://github.com/SpeedBreakerProject/speedbreaker-carbon#steam-deck-and-steam-machine), [Linux](https://github.com/SpeedBreakerProject/speedbreaker-carbon#linux) |\n| **Steam Frame** (arm64) | `SpeedBreaker-Carbon-steamos-arm64.tar.xz` | [Steam Frame](https://github.com/SpeedBreakerProject/speedbreaker-carbon#steam-frame) |\n| **Mac** with Apple silicon, macOS 15 or later | `SpeedBreaker-Carbon-macos.dmg` | [Mac](https://github.com/SpeedBreakerProject/speedbreaker-carbon#mac) |\n| **iPhone** and **iPad** (experimental) | `SpeedBreaker-Carbon-0.1.4-ios.ipa`, or build it yourself with Xcode | [iPhone and iPad](https://github.com/SpeedBreakerProject/speedbreaker-carbon#iphone-and-ipad) |\n| **Windows** (beta) | [`SpeedBreaker-Carbon-0.1.4-windows-x64-beta.zip`](https://github.com/SpeedBreakerProject/speedbreaker-carbon/releases/download/v0.1.4-windows-beta.5/SpeedBreaker-Carbon-0.1.4-windows-x64-beta.zip), on its own [v0.1.4 Wind...",
         "assets": [
           {
             "name": "SpeedBreaker-Carbon-0.1.4-ios.ipa",
@@ -28216,6 +28275,20 @@
     ],
     "talhamudo/nfsu2recomp": [
       {
+        "tag": "v2.10-2026.12.29",
+        "name": "Closing the lid no longer crashes (2026-12-29)",
+        "date": "2026-12-28T21:45:24Z",
+        "page": "https://github.com/TalhaMudo/NFSU2Recomp/releases/tag/v2.10-2026.12.29",
+        "notes": "Native Apple Silicon build of Need for Speed: Underground 2. No Wine, no emulator.\n\n**Game files are not included.** On first launch, point the app to the folder that contains your own `SPEED2.EXE`. Two versions of it work:\n\n| `SPEED2.EXE` | Size | SHA-256 |\n|---|---|---|\n| North American v1.2, no CD check | 4,800,512 bytes | `f9dd86c054878ce6276beb07c1fd61874f7a1e4bf1f241b084c65b73e24168a7` |\n| European v1.2, no CD check | 4,788,224 bytes | `8f6a9ae2c4cfa01181d2fd755d99c6f4b7103f60273908ea1de1e719dfe2a297` |\n\nCheck your file with `shasum -a 256 SPEED2.EXE` in Terminal.\n\n### What's new\n- **Closing the lid no longer crashes the game.** When a MacBook went to sleep with the game open, the game kept restarting its sound, filled its memory within seconds and crashed. It now waits until the sound comes back. Tested by making the sound output stop for 8 seconds, not yet by really closing the lid. Thanks to the contributor who found and fixed it on an M5.\n\nSaves and settings carry over from earlier releases.\n\n### Download\n- `NFSU2.zip`: one app with all engines (standard and HD, for both executables). Choose Original or HD in the app's window.\n\n### Install\n1. Unzip and move `NFSU2.app` to your Applications folder.\n2. The app is not notarized, so run this once in Terminal:\n   ```\n   xattr -dr com.apple.quarantine /Applications/NFSU2.app\n   ```\n3. Open the app and choose your game folder. The choice is remembered.\n\n### Requirements\nApple Silicon Mac (M1 or later), macOS 11 or later.\n\n### License\nPersonal, non-commercial use only. Publishing or redistributing this build requires permission; see `LICENSE`. The mod installer inside the app uses Endscript, Darius (Nikki) and CoreExtensions under the MIT license, and Footman by 379Felipe and nlgxzef (`Contents/Resources/modinstall/LICENSES`).",
+        "assets": [
+          {
+            "name": "NFSU2.zip",
+            "url": "https://github.com/TalhaMudo/NFSU2Recomp/releases/download/v2.10-2026.12.29/NFSU2.zip",
+            "size": 102293289
+          }
+        ]
+      },
+      {
         "tag": "v2.9-2026.12.27",
         "name": "NFSU2 Unlimiter 4.0.0.1000 (2026-12-27)",
         "date": "2026-12-26T21:58:53Z",
@@ -28282,20 +28355,6 @@
             "name": "NFSU2.zip",
             "url": "https://github.com/TalhaMudo/NFSU2Recomp/releases/download/v2.5-2026.11.08/NFSU2.zip",
             "size": 63719293
-          }
-        ]
-      },
-      {
-        "tag": "v2.4-2026.11.04",
-        "name": "XtendedInput controller layout (2026-11-04)",
-        "date": "2026-11-03T21:37:54Z",
-        "page": "https://github.com/TalhaMudo/NFSU2Recomp/releases/tag/v2.4-2026.11.04",
-        "notes": "Native Apple Silicon build of Need for Speed: Underground 2. No Wine, no emulator.\n\n**Game files are not included.** On first launch, point the app to the folder that contains your own `SPEED2.EXE`. Two versions of it work:\n\n| `SPEED2.EXE` | Size | SHA-256 |\n|---|---|---|\n| North American v1.2, no CD check | 4,800,512 bytes | `f9dd86c054878ce6276beb07c1fd61874f7a1e4bf1f241b084c65b73e24168a7` |\n| European v1.2, no CD check | 4,788,224 bytes | `8f6a9ae2c4cfa01181d2fd755d99c6f4b7103f60273908ea1de1e719dfe2a297` |\n\nCheck your file with `shasum -a 256 SPEED2.EXE` in Terminal.\n\n### What's new\n- **XtendedInput controller layout (North American v1.2).** In **Settings… › Controls**, with the controller on, switch on **XtendedInput layout**: RT and LT become separate analog throttle and brake, and every button, in races and in the menus, works as with the [NFSU-XtendedInput](https://github.com/xan1242/NFSU-XtendedInput) mod on Windows. A `scripts/NFSU_XtendedInput.ini` in the game folder is used if there is one; otherwise the mod's stock settings. Off by default; with it off the controller works as before. Not available for the European executable.\n- Includes the audio dropout fixes from 2026-11-03.\n\nSaves and settings carry over from earlier releases.\n\n### Thanks\nThanks to Yury Luneff (@koolkhel) for the XtendedInput layout, a port of xan1242's NFSU-XtendedInput (MIT license).\n\n### Download\n- `NFSU2.zip`: one app with all engines (standard and HD, for both executables). Choose Original or HD in the app's window.\n\n### Install\n1. Unzip and move `NFSU2.app` to your Applications folder.\n2. The app is not notarized, so run this once in Terminal:\n   ```\n   xattr -dr com.apple.quarantine /Applications/NFSU2.app\n   ```\n3. Open the app and choose your game folder. The choice is remembered.\n\n### Requirements\nApple Silicon Mac (M1 or later), macOS 11 or later.\n\n### License\nPersonal, non-commercial use only. Publishing or redistributing this build requires permission; see `LICENSE`.",
-        "assets": [
-          {
-            "name": "NFSU2.zip",
-            "url": "https://github.com/TalhaMudo/NFSU2Recomp/releases/download/v2.4-2026.11.04/NFSU2.zip",
-            "size": 63610710
           }
         ]
       }
