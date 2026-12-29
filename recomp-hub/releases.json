@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:27:16Z",
+  "updatedAt": "2026-12-29T07:04:55Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -3862,6 +3862,40 @@
     ],
     "chrissotraidis/padmint": [
       {
+        "tag": "v0.6.18",
+        "name": "PadMint 0.6.18",
+        "date": "2026-12-29T01:51:17Z",
+        "page": "https://github.com/chrissotraidis/padmint/releases/tag/v0.6.18",
+        "notes": "**My games** now shows both the copy you built on your Mac and the version PadMint last saw on an iPhone or iPad it can’t reach. Each shows how long ago PadMint built or saw it.\n\nIf you built KartPad 0.8.16 and PadMint last saw 0.8.11 on your iPad, that old entry won’t ask you to build 0.8.16 again. Once the iPad is reachable, **Check again** refreshes the installed version. Thanks to @jstack01 for tracking this down in [#328](https://github.com/chrissotraidis/padmint/issues/328). Fixed in [#329](https://github.com/chrissotraidis/padmint/pull/329).\n\nUpdate PadMint on your Mac or extract the ZIP for your computer into a new folder and open its launcher. Leave `devices.json` in place. You don’t need to rebuild or reinstall your games for this fix.\n\nThe optional iPhone/iPad library is 0.6.18, build 24. Its features are unchanged. Use `SHA256SUMS` to verify the four downloads.",
+        "assets": [
+          {
+            "name": "PadMint-ios-unsigned.ipa",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.18/PadMint-ios-unsigned.ipa",
+            "size": 1137574
+          },
+          {
+            "name": "PadMint-linux.zip",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.18/PadMint-linux.zip",
+            "size": 4589894
+          },
+          {
+            "name": "PadMint-macos.zip",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.18/PadMint-macos.zip",
+            "size": 4590438
+          },
+          {
+            "name": "PadMint-windows.zip",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.18/PadMint-windows.zip",
+            "size": 15601616
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.18/SHA256SUMS",
+            "size": 345
+          }
+        ]
+      },
+      {
         "tag": "v0.6.17",
         "name": "PadMint 0.6.17",
         "date": "2026-12-17T13:33:49Z",
@@ -4027,40 +4061,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.13/SHA256SUMS",
-            "size": 345
-          }
-        ]
-      },
-      {
-        "tag": "v0.6.12",
-        "name": "PadMint 0.6.12 — MeleePad on its native engine",
-        "date": "2026-12-01T10:20:30Z",
-        "page": "https://github.com/chrissotraidis/padmint/releases/tag/v0.6.12",
-        "notes": "PadMint 0.6.12 moves MeleePad to its native engine.\n\n- **MeleePad 0.4.1:** [Super Smash Bros. Melee on iPhone and iPad](https://github.com/chrissotraidis/meleepad/releases/tag/v0.4.1) now runs Original Melee on USA v1.02 through a native engine built from melee-pc, the completed decompilation of Melee. On an iPhone 14 and an iPad Pro, a 10-minute four-player match on Big Blue held 60 FPS. On an Apple Silicon Mac, choose MeleePad and your disc and PadMint builds the game module, the engine and Slippi's game module, then adds them to the published app. MeleePad's Slippi follows Slippi 3.7.0, so Slippi's servers accept it again. Installing over MeleePad 0.4.0 with the same signing setup keeps your saves, settings and Slippi account.\n- **One-time setup for MeleePad:** `brew install ripgrep gcc` (GCC compiles the engine), then rustup with `rustup toolchain install 1.88.0 --target aarch64-apple-ios`. MeleePad's card now asks for 12 GB of free space and shows MeleePad's new icon.\n- **Windows (experimental):** PadMint still builds MeleePad on Windows PCs. The native engine is built only on a Mac, so a Windows-built copy plays on the translated engine.\n\nDownload the ZIP for your computer, extract it into a new folder and open its launcher. Keep your existing game files, personal builds, caches and saves. The optional iPhone/iPad library is `PadMint-ios-unsigned.ipa` (build 18).\n\nMeleePad 0.4.1's player check passed against its clean checkout before tagging and, from PadMint 0.6.12's main, against the published release, with Apple's Python 3.9 and an empty PadMint folder. The release files pass PadMint's audit and the private reference gate. The packaged Mac app starts natively and under Rosetta. The Python suite passes with three skips, and the catalog check reads every game's latest recipe with no problems. See `SHA256SUMS` for file hashes.",
-        "assets": [
-          {
-            "name": "PadMint-ios-unsigned.ipa",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.12/PadMint-ios-unsigned.ipa",
-            "size": 1106320
-          },
-          {
-            "name": "PadMint-linux.zip",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.12/PadMint-linux.zip",
-            "size": 4490292
-          },
-          {
-            "name": "PadMint-macos.zip",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.12/PadMint-macos.zip",
-            "size": 4490836
-          },
-          {
-            "name": "PadMint-windows.zip",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.12/PadMint-windows.zip",
-            "size": 15502014
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.12/SHA256SUMS",
             "size": 345
           }
         ]
@@ -6326,6 +6326,45 @@
     ],
     "duislingr/cr1-u": [
       {
+        "tag": "v0.8.3",
+        "name": "CR1-U v0.8.3",
+        "date": "2026-12-29T03:06:27Z",
+        "page": "https://github.com/DuIslingr/CR1-U/releases/tag/v0.8.3",
+        "notes": "# CR1-U v0.8.3\n\nSaves from the iPhone / iPad game, save import on Android, and easier-to-read Options. Everything in the\nv0.7.0 to v0.8.1 notes still applies.\n\n## What's new\n\n- **Saves from the iPhone / iPad game:** **Options > Game > Import Vita/iOS Saves** now takes the iOS game's own\n  save files (`data.dat`, `cont.dat`) as well as the Vita's. Your current saves are backed up first.\n  [docs/VITA_SAVES.md](https://github.com/DuIslingr/CR1-U/blob/platforms/docs/VITA_SAVES.md#ios-saves) says which\n  files to copy.\n- **Importing saves on Android:** Android can't pick a folder here, so the import now asks for a `.zip`, `.7z`\n  or `.rar` of your save folder (the button says *Choose Archive*). The Android\n  file picker hasn't been tried on a real phone yet; reports are welcome.\n- **FSR 4 is included:** the Linux and Windows downloads now come with AMD's FSR 4.1.2 files, so an AMD RX 6000\n  or later can use it straight away: **Options > Graphics > Upscaler > FSR 4**. The Windows driver file it used to\n  need is now optional. It is tested on Linux with an RX 7900 XTX.\n- **FSR 4 on the RX 9000 series, on Linux:** the game now turns on what these cards need and includes the fix for\n  their shaders. It hasn't been tried in this game on one of these cards yet; reports are welcome.\n- **Options are easier to read:** the highlighted value is light instead of dark on dark, disabled rows no longer\n  fade into the background, and the row labels' white outline is softer.\n- **The import's result box:** its OK button has its tick and sits by the box.\n\n### Known gap\n\nA black screen on Android with all three copies (iOS, Android and Vita) still hasn't been reproduced.\nAndroid writes `chaosrings.log` to `Android/data/local.preservation.chaosrings/files/`. If you get a black\nscreen, please attach that log to [#10](https://github.com/DuIslingr/CR1-U/issues/10).\n\n## Before you go back to an older version\n\n- **A Vita setup cut short:** start this version once before going back to v0.7.5 or older. It puts the\n  shared `vita/PCSG00457/` right; an older version could delete the other ports' copies kept there.\n- **`vita/PCSG00457.old`** is now the setups' own name for the copy they set aside. Don't keep a folder of\n  your own by that name: a start may put it back or remove it.\n- **Archives already unpacked:** move the archives and bundles this version has unpacked out of\n  `translation/`, `android/`, `vita/` and `ios/` before going back to an older build. An older build doesn't\n  read this version's record of them and would unpack them again.\n- **Reserved names:** folders under `ios/`, `vita/` and `translation/` whose names end in `.part`, `.old`\n  or `.cr1` belong to the setups. Don't use those endings for your own folders.\n- **Vita save import:** it recovers from the game being closed, crashing or being killed, not from a power\n  loss.\n- **Where phones keep your settings and saves:** on Android, the app's private storage,\n  `/data/user/0/local.preservation.chaosrings/files/` (not reachable by a file manager or USB; uninstalling\n  removes it). `Android/data/local.preservation.chaosrings/files/` is the game folder, not the save folder.\n  On iOS, the app's private `Library/Application Support/preservation/ChaosRingsHD/` (not in the Files\n  app). The README's \"Where things are stored\" has the rest.\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR1-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR1-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR1-U-x86_64.AppImage` / `CR1-U-linux-x86_64.tar.gz` | Linux x86-64 |\n| `CR1-U-android.apk` | Android 7+ |\n| `CR1-U-ios-unsigned.ipa` | iPhone / iPad, iOS 15+ (sideload) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `chaosrings`. If it can't find your copy of the game, it asks you for one and sets it up\n   (on Android and iOS too).\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `c...",
+        "assets": [
+          {
+            "name": "CR1-U-android.apk",
+            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.3/CR1-U-android.apk",
+            "size": 16162725
+          },
+          {
+            "name": "CR1-U-ios-unsigned.ipa",
+            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.3/CR1-U-ios-unsigned.ipa",
+            "size": 4529663
+          },
+          {
+            "name": "CR1-U-linux-x86_64.tar.gz",
+            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.3/CR1-U-linux-x86_64.tar.gz",
+            "size": 39347048
+          },
+          {
+            "name": "CR1-U-macos-universal.zip",
+            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.3/CR1-U-macos-universal.zip",
+            "size": 15073091
+          },
+          {
+            "name": "CR1-U-windows-x64.zip",
+            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.3/CR1-U-windows-x64.zip",
+            "size": 49318914
+          },
+          {
+            "name": "CR1-U-x86_64.AppImage",
+            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.8.3/CR1-U-x86_64.AppImage",
+            "size": 37005816
+          }
+        ]
+      },
+      {
         "tag": "v0.8.1",
         "name": "CR1-U v0.8.1",
         "date": "2026-12-24T05:23:44Z",
@@ -6519,48 +6558,48 @@
             "size": 4557304
           }
         ]
-      },
-      {
-        "tag": "v0.7.2",
-        "name": "CR1-U v0.7.2",
-        "date": "2026-11-15T21:37:36Z",
-        "page": "https://github.com/DuIslingr/CR1-U/releases/tag/v0.7.2",
-        "notes": "# CR1-U v0.7.2\n\nA fix release for [v0.7.1](https://github.com/DuIslingr/CR1-U/releases/tag/v0.7.1): Flydigi controllers on\nWindows, take two, and battle models that could look speckled on some graphics cards. Everything in\nv0.7.0's and v0.7.1's notes still applies.\n\n## Fixed\n\n- **Flydigi controllers on Windows, take two:** v0.7.1's fix didn't bring the Vader 4 Pro back. The\n  Windows build now uses SDL's development version from 2026-11-14, which has SDL's later Flydigi\n  fixes. That's the setup metastigma's fork uses, and its user confirmed it works with this\n  controller, wired and through its receiver. v0.7.1's workaround is gone. Other platforms keep\n  SDL 3.4.20.\n- **Battle models no longer turn speckled and see-through on some graphics cards.** A battle model\n  draws parts of itself twice, and the second copy only keeps pixels that are fully opaque. CR1-U\n  checked that with an exact comparison, while the original allows for rounding. On GPUs that land\n  a hair short, scattered pixels were dropped and the sky showed through. The check now matches the\n  original's, in both the Vulkan and the OpenGL renderer. (Found in the Omega port, CRO-U #5; CR1-U\n  had the same check.)\n- **Android fonts:** when CR1-U reads the phone's own font list (new in v0.7.1), a font family the\n  phone maker commented out is no longer used, and the font folders are searched in name order, so\n  the same phone always picks the same font.\n\n### Thanks to metastigma\n\n[metastigma](https://github.com/metastigma) worked out the Windows SDL setup in their fork\n([CRO-U-metastigma#42](https://github.com/metastigma/CRO-U-metastigma/pull/42)) and reported the\nspeckled battle models in the Omega port.\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR1-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR1-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR1-U-x86_64.AppImage` / `CR1-U-linux-x86_64.tar.gz` | Linux x86-64 |\n| `CR1-U-android.apk` | Android 7+ |\n| `CR1-U-ios-unsigned.ipa` | iPhone / iPad, iOS 15+ (sideload) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `chaosrings`. If it can't find your copy of the game, it asks you for one and sets it up\n   (on Android and iOS too).\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `chaosrings.app` and choose *Open* (it isn't signed).\n- **Linux:** `chmod +x` the AppImage, then run it.\n- **Android:** install the APK and start it to pick your files, or copy them over USB into\n  `Android/data/local.preservation.chaosrings/files/`, in an `ios/`, `android/` or `vita/` folder.\n- **iPhone / iPad:** sideload the `.ipa` and start it to pick your files. Or copy them into the\n  app's folder in the Files app (or Finder's Files tab), in an `ios/`, `android/` or `vita/` folder,\n  then tap *Look again*.\n\nThe README's \"What you need\" lists which releases of the game work and what each one needs.\n\n## Good to know\n\n- **No game data is included.** You need your own copy; the port reads it at run time.\n- **Cheats** are saved in `settings.ini` with your other options, not in your saves.\n- **Tested on:**\n  - Linux: played.\n  - Windows: under Wine.\n  - iOS: an iPhone Duo (setup, Vita dump unpacking and decryption, both screens).\n  - macOS and Android: built by CI, not yet run on real hardware. Reports are welcome.\n- **DLSS** isn't in these builds (NVIDIA's library can't ship with GPL code); you can build it\n  yourself (README, Building from source).\n- Licence GPL-2.0-or-later (the macOS and iOS apps are GPL-3.0 because of MoltenVK). A fan\n  preservation project, not affiliated with Square Enix or Media.Vision.",
-        "assets": [
-          {
-            "name": "CR1-U-android.apk",
-            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.2/CR1-U-android.apk",
-            "size": 14494365
-          },
-          {
-            "name": "CR1-U-ios-unsigned.ipa",
-            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.2/CR1-U-ios-unsigned.ipa",
-            "size": 4244298
-          },
-          {
-            "name": "CR1-U-linux-x86_64.tar.gz",
-            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.2/CR1-U-linux-x86_64.tar.gz",
-            "size": 5956089
-          },
-          {
-            "name": "CR1-U-macos-universal.zip",
-            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.2/CR1-U-macos-universal.zip",
-            "size": 14337785
-          },
-          {
-            "name": "CR1-U-windows-x64.zip",
-            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.2/CR1-U-windows-x64.zip",
-            "size": 12601609
-          },
-          {
-            "name": "CR1-U-x86_64.AppImage",
-            "url": "https://github.com/DuIslingr/CR1-U/releases/download/v0.7.2/CR1-U-x86_64.AppImage",
-            "size": 4553208
-          }
-        ]
       }
     ],
     "duislingr/cr3-u": [
+      {
+        "tag": "v0.8.3",
+        "name": "CR3-U v0.8.3",
+        "date": "2026-12-29T03:41:44Z",
+        "page": "https://github.com/DuIslingr/CR3-U/releases/tag/v0.8.3",
+        "notes": "# CR3-U v0.8.3\n\nThe fighters speak in battle, copies from the Vita get their people, treasure boxes and sound effects back, and saves\nfrom the iPhone / iPad game can be imported. Since [v0.8.1](https://github.com/DuIslingr/CR3-U/releases/tag/v0.8.1);\neverything in its notes still applies.\n\n## New\n\n- **Battle voices:** party members and monsters now speak in battle, with their calls, cries and victory lines, by\n  the game's own rules for who speaks when. The result screen waits for the victory line\n  ([#21](https://github.com/DuIslingr/CR3-U/pull/21)).\n- **Saves from the iPhone / iPad game:** **Options > Other > Vita/iOS Saves** now takes the iOS game's own\n  save files (`data001.bin` to `data003.bin`) as well as the Vita's. Your current saves are backed up first.\n  [docs/VITA_SAVES.md](https://github.com/DuIslingr/CR3-U/blob/platforms/docs/VITA_SAVES.md#ios-saves) says which\n  files to copy.\n- **FSR 4 is included:** the Linux and Windows downloads now come with AMD's FSR 4.1.2 files, so an AMD RX 6000\n  or later can use it straight away: **Options > Graphics > Upscaler > FSR 4**. The Windows driver file it used to\n  need is now optional. It is tested on Linux with an RX 7900 XTX.\n- **FSR 4 on the RX 9000 series, on Linux:** the game now turns on what these cards need and includes the fix for\n  their shaders. It hasn't been tried in this game on one of these cards yet; reports are welcome.\n\n## Fixed\n\nPlaying from a Vita copy of the game:\n\n- **People, treasure boxes and minimap marks** were missing from the field. They are there now.\n- **Sound effects** were silent in v0.8.0 and v0.8.1. They play again.\n- **VS wildcards** are read, and the status effects' lines in battle show properly.\n\nWith any copy, the arrow keys no longer load the model browser's figures in an area.\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR3-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR3-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR3-U-linux-x86_64.tar.gz` | Linux x86-64: portable, the main download |\n| `CR3-U-x86_64.AppImage` | Linux x86-64: one file (saves in the per-user folder) |\n| `CR3-U-android.apk` | Android 7+ (64-bit) |\n| `CR3-U-ios-unsigned.ipa` | iOS 15+ (sideload; not signed) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `cr3view`. If it can't find your copy of the game, it asks you for one and sets it up.\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `cr3view.app` and choose *Open* (it isn't signed).\n- **Linux:** unpack the `.tar.gz` anywhere you can write and run `cr3view`; your saves go in `user/` beside\n  it. Or `chmod +x` the AppImage and run it.\n- **Android:** install the APK and start it; the setup asks for your game files. Or copy them over\n  USB into `Android/data/local.preservation.chaosrings3/files/`, in an `ios/`, `android/` or `vita/`\n  folder. An Android copy needs its asset packs: give the whole `.apks`, not the `base.apk` alone.\n- **iOS:** sideload the `.ipa` (AltStore, Sideloadly or similar) and start it; the setup asks for your\n  files. Or copy them into *On My iPhone > CR3-U* in the Files app (or the device's Files in Finder),\n  in an `ios/`, `android/` or `vita/` folder, and choose *Look again*.\n\nThe README's \"What you need\" section lists which releases of the game work and what each needs.\n\n## Good to know\n\n- **The first start with a repacked Android `.apks` takes a while** (about 1.3 GB unpacked once, with\n  a progress window); make sure there's room beside it.\n- **Android, updating:** installs over v0.4.0 and later.\n- **No game data is included.** You need your own copy; the port reads it at run time. The Vita\n  decryption uses console keys the Vita scene published years ago (`THIRD_PARTY.md`).\n- **The in-game pack picker** has been tried on Linux; on an Android phone and an iPhone it hasn't\n  been run yet. Reports are welcome.\n- **Tested on:** Linux (played), Windows (...",
+        "assets": [
+          {
+            "name": "CR3-U-android.apk",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.3/CR3-U-android.apk",
+            "size": 27474701
+          },
+          {
+            "name": "CR3-U-ios-unsigned.ipa",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.3/CR3-U-ios-unsigned.ipa",
+            "size": 6458371
+          },
+          {
+            "name": "CR3-U-linux-x86_64.tar.gz",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.3/CR3-U-linux-x86_64.tar.gz",
+            "size": 42675539
+          },
+          {
+            "name": "CR3-U-macos-universal.zip",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.3/CR3-U-macos-universal.zip",
+            "size": 21344273
+          },
+          {
+            "name": "CR3-U-windows-x64.zip",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.3/CR3-U-windows-x64.zip",
+            "size": 55207031
+          },
+          {
+            "name": "CR3-U-x86_64.AppImage",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.3/CR3-U-x86_64.AppImage",
+            "size": 39152120
+          }
+        ]
+      },
       {
         "tag": "v0.8.1",
         "name": "CR3-U v0.8.1",
@@ -6755,48 +6794,48 @@
             "size": 6412792
           }
         ]
-      },
-      {
-        "tag": "v0.7.2",
-        "name": "CR3-U v0.7.2",
-        "date": "2026-11-16T11:00:27Z",
-        "page": "https://github.com/DuIslingr/CR3-U/releases/tag/v0.7.2",
-        "notes": "# CR3-U v0.7.2\n\nA fix release for [v0.7.1](https://github.com/DuIslingr/CR3-U/releases/tag/v0.7.1): a controller that\nstill did nothing, and the player sliding in some scenes. Everything in v0.7.1's notes still applies.\n\n## Fixed\n\n- **Flydigi controllers, take three:** v0.7.1's SDL update found the Vader 4 Pro, but it shows up as\n  two \"Xbox 360 Controller\" devices and its input comes on the second, which CR3-U never opened. Now\n  every controller is opened, and the one you press or move takes over, with any make of controller.\n- **The player sliding in scenes:** when a scene walks the player to a spot (such as turning you back\n  at an area's edge), the player slid there in a standing pose. They now walk.\n\n### Thanks to metastigma\n\n[metastigma](https://github.com/metastigma) sent the log that showed the Vader 4 Pro's second device\n([CRO-U #4](https://github.com/DuIslingr/CRO-U/issues/4)).\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR3-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR3-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR3-U-x86_64.AppImage` / `CR3-U-linux-x86_64.tar.gz` | Linux x86-64 |\n| `CR3-U-android.apk` | Android 7+ (64-bit) |\n| `CR3-U-ios-unsigned.ipa` | iOS 15+ (sideload; not signed) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `cr3view`. If it can't find your copy of the game, it asks you for one and sets it up.\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `cr3view.app` and choose *Open* (it isn't signed).\n- **Linux:** `chmod +x` the AppImage, then run it.\n- **Android:** install the APK and start it; the setup asks for your game files. Or copy them over\n  USB into `Android/data/local.preservation.chaosrings3/files/`, in an `ios/`, `android/` or `vita/`\n  folder. An Android copy needs its asset packs: give the whole `.apks`, not the `base.apk` alone.\n- **iOS:** sideload the `.ipa` (AltStore, Sideloadly or similar) and start it; the setup asks for your\n  files. Or copy them into *On My iPhone > CR3-U* in the Files app (or the device's Files in Finder),\n  in an `ios/`, `android/` or `vita/` folder, and choose *Look again*.\n\nThe README's \"What you need\" section lists which releases of the game work and what each needs.\n\n## Good to know\n\n- **The first start with a repacked Android `.apks` takes a while** (about 1.3 GB unpacked once, with\n  a progress window); make sure there's room beside it.\n- **Android, updating:** installs over v0.4.0 and later.\n- **No game data is included.** You need your own copy; the port reads it at run time. The Vita\n  decryption uses console keys the Vita scene published years ago (`THIRD_PARTY.md`).\n- **Tested on:** Linux (played), Windows (under Wine), Android (the emulator), iOS on an iPhone Duo\n  (the companion ports' builds). The macOS build is made by CI but hasn't been run on real hardware.\n  Reports are welcome.\n- **DLSS** isn't in these builds (NVIDIA's library can't ship with GPL code); you can build it\n  yourself (README, Building from source).\n- Licence GPL-2.0-or-later (the macOS and iOS apps are GPL-3.0 because of MoltenVK). A fan\n  preservation project, not affiliated with Square Enix or Media.Vision.",
-        "assets": [
-          {
-            "name": "CR3-U-android.apk",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.2/CR3-U-android.apk",
-            "size": 24220565
-          },
-          {
-            "name": "CR3-U-ios-unsigned.ipa",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.2/CR3-U-ios-unsigned.ipa",
-            "size": 5964436
-          },
-          {
-            "name": "CR3-U-linux-x86_64.tar.gz",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.2/CR3-U-linux-x86_64.tar.gz",
-            "size": 7271136
-          },
-          {
-            "name": "CR3-U-macos-universal.zip",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.2/CR3-U-macos-universal.zip",
-            "size": 17466875
-          },
-          {
-            "name": "CR3-U-windows-x64.zip",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.2/CR3-U-windows-x64.zip",
-            "size": 15409616
-          },
-          {
-            "name": "CR3-U-x86_64.AppImage",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.2/CR3-U-x86_64.AppImage",
-            "size": 6339064
-          }
-        ]
       }
     ],
     "duislingr/cro-u": [
+      {
+        "tag": "v0.8.2",
+        "name": "CRO-U v0.8.2",
+        "date": "2026-12-29T04:03:36Z",
+        "page": "https://github.com/DuIslingr/CRO-U/releases/tag/v0.8.2",
+        "notes": "# CRO-U v0.8.2\n\nSaves from the iPhone / iPad game, animations without twitches, and easier-to-read Options. Everything in the\nv0.7.x and [v0.8.0](https://github.com/DuIslingr/CRO-U/releases/tag/v0.8.0) notes still applies.\n\n## New\n\n- **Saves from the iPhone / iPad game:** **Options > Game > Import Vita/iOS Saves** now takes the iOS game's own\n  save files (`data.dat`, `cont.dat`) as well as the Vita's. Your current saves are backed up first.\n  [docs/VITA_SAVES.md](https://github.com/DuIslingr/CRO-U/blob/platforms/docs/VITA_SAVES.md#ios-saves) says which\n  files to copy.\n- **FSR 4 is included:** the Linux and Windows downloads now come with AMD's FSR 4.1.2 files, so an AMD RX 6000\n  or later can use it straight away: **Options > Graphics > Upscaler > FSR 4**. The Windows driver file it used to\n  need is now optional. It is tested on Linux with an RX 7900 XTX.\n- **FSR 4 on the RX 9000 series, on Linux:** the game now turns on what these cards need and includes the fix for\n  their shaders. It hasn't been tried in this game on one of these cards yet; reports are welcome.\n- **Options are easier to read:** the highlighted value is light instead of dark on dark, and disabled rows\n  no longer fade into the background.\n\n## Fixed\n\n- **Animations:** heads, hands and other joints no longer flick round for a moment between frames. This only showed\n  on screens drawing faster than the game's 20 frames a second ([#37](https://github.com/DuIslingr/CRO-U/pull/37)).\n- **The Break badge:** when the Break changes sides, its label pops in as \"Player\" / \"Enemy\" instead of a piece of\n  the item icons ([#37](https://github.com/DuIslingr/CRO-U/pull/37)).\n- **The import's result box:** its OK button has its tick and sits by the box.\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CRO-U-windows-x64.zip` | Windows 10+ x64 |\n| `CRO-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel; Vulkan from macOS 12, OpenGL on 11) |\n| `CRO-U-x86_64.AppImage` / `CRO-U-linux-x86_64.tar.gz` | Linux x86-64 |\n| `CRO-U-android.apk` | Android 7+ |\n| `CRO-U-ios-unsigned.ipa` | iOS / iPadOS 15+ (sideload it) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `chaosrings`. If it can't find your copy of the game, it asks you for one and sets it up -\n   or drop your `.ipa`, `.xapk` or Vita dump into the matching folder and start it.\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `chaosrings.app` and choose *Open* (it isn't signed).\n- **Linux:** `chmod +x` the AppImage, then run it.\n- **Android:** install the APK. The setup can pick your files on the phone; folders go over USB into\n  `Android/data/local.preservation.chaosringsomega/files/`, in an `ios/`, `android/` or `vita/` folder.\n- **iPhone / iPad:** sideload the `.ipa` (AltStore, Sideloadly). The first start's picker finds your\n  files, or copy them into the app's folder in the Files app.\n\nThe README's \"What you need\" section lists which releases of the game work and what each needs.\n\n## Good to know\n\n- **No game data is included.** You need your own copy; the port reads it at run time.\n- **Tested on:** Linux (played), Windows (under Wine); the iOS build's screen handling was checked on\n  an iPhone Duo with CR1-U, which shares it. The macOS and Android builds are made by CI. Reports are\n  welcome.\n- **Android, updating:** releases install over each other since v0.5.0.\n- **DLSS** isn't in these builds (NVIDIA's library can't ship with GPL code); you can build it\n  yourself (README, Building from source).\n- Licence GPL-2.0-or-later (the macOS and iOS apps are GPL-3.0 because of MoltenVK). A fan\n  preservation project, not affiliated with Square Enix or Media.Vision.",
+        "assets": [
+          {
+            "name": "CRO-U-android.apk",
+            "url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.8.2/CRO-U-android.apk",
+            "size": 15966829
+          },
+          {
+            "name": "CRO-U-ios-unsigned.ipa",
+            "url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.8.2/CRO-U-ios-unsigned.ipa",
+            "size": 4471319
+          },
+          {
+            "name": "CRO-U-linux-x86_64.tar.gz",
+            "url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.8.2/CRO-U-linux-x86_64.tar.gz",
+            "size": 39703824
+          },
+          {
+            "name": "CRO-U-macos-universal.zip",
+            "url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.8.2/CRO-U-macos-universal.zip",
+            "size": 14955560
+          },
+          {
+            "name": "CRO-U-windows-x64.zip",
+            "url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.8.2/CRO-U-windows-x64.zip",
+            "size": 49252855
+          },
+          {
+            "name": "CRO-U-x86_64.AppImage",
+            "url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.8.2/CRO-U-x86_64.AppImage",
+            "size": 36977144
+          }
+        ]
+      },
       {
         "tag": "v0.8.0",
         "name": "CRO-U v0.8.0",
@@ -6989,45 +7028,6 @@
             "name": "CRO-U-x86_64.AppImage",
             "url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.2/CRO-U-x86_64.AppImage",
             "size": 4463096
-          }
-        ]
-      },
-      {
-        "tag": "v0.7.1",
-        "name": "CRO-U v0.7.1",
-        "date": "2026-11-15T17:00:54Z",
-        "page": "https://github.com/DuIslingr/CRO-U/releases/tag/v0.7.1",
-        "notes": "# CRO-U v0.7.1\n\nA fix release for [v0.7.0](https://github.com/DuIslingr/CRO-U/releases/tag/v0.7.0): two story battles\nthat ended the game, a controller Windows stopped finding, and missing text on some Android phones.\nEverything in v0.7.0's notes still applies.\n\n> **Hotfix (downloads replaced):** the downloads were rebuilt on the day of release with one more fix:\n> **Infinite HP no longer traps you in a battle the story has you lose.** Those fights go on from\n> your pair's defeat, which Infinite HP never let come, so some could go on with nothing to end\n> them. Infinite HP now holds in them as long as you can still bring a foe down (so a fight you can\n> win stays winnable), and lapses once no foe can fall: each one is at its last-stand HP or can't be\n> hurt, or three rounds pass with no foe losing HP. Then the defeat comes and the story goes on.\n> One-Hit Kills stays on everywhere (a foe the story keeps standing stays standing). If you\n> downloaded v0.7.1 before the hotfix, download it again.\n\n## Fixed\n\n- **The opening battle with the Agent, and its twin in the second scenario, no longer end in a game\n  over** ([#3](https://github.com/DuIslingr/CRO-U/issues/3)). These are battles you're meant to lose:\n  in the original, the pair falls in the first round and the story carries on, as the reference\n  recording shows. CRO-U only let the story go on from the second round, so the first-round defeat\n  sent you back to the title; only Infinite HP got past it.\n- **Flydigi controllers on Windows** ([#4](https://github.com/DuIslingr/CRO-U/issues/4)): a Vader 4\n  Pro, wired or through its receiver, wasn't found since v0.7.0's SDL update. SDL 3.4 added its own\n  Flydigi driver, which takes the controller and then gets no input from it; CRO-U now leaves that\n  driver off on Windows, so the controller is read through XInput as before. Setting the environment\n  variable `SDL_JOYSTICK_HIDAPI_FLYDIGI=1` turns SDL's driver back on. Every controller SDL finds is\n  now written to `chaosrings.log`, so if one still isn't picked up, the log shows why.\n- **No text on some Android phones:** phones whose maker ships its own fonts, without Android's usual\n  Noto fonts where CRO-U looked, showed the game's Japanese, Chinese and Korean text missing (and the\n  rest in a blocky fallback). CRO-U now reads the phone's own font list and uses the fonts it names\n  for those languages, then the phone's default font.\n\n### Thanks to metastigma\n\n[metastigma](https://github.com/metastigma) reported the Flydigi problem and investigated it in their\nfork ([CRO-U-metastigma#42](https://github.com/metastigma/CRO-U-metastigma/pull/42),\n[#43](https://github.com/metastigma/CRO-U-metastigma/pull/43)); CRO-U's controller events already work\nas their #43 does, and this release takes the narrower fix above instead of their development build of\nSDL.\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CRO-U-windows-x64.zip` | Windows 10+ x64 |\n| `CRO-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CRO-U-x86_64.AppImage` / `CRO-U-linux-x86_64.tar.gz` | Linux x86-64 |\n| `CRO-U-android.apk` | Android 7+ |\n| `CRO-U-ios-unsigned.ipa` | iOS / iPadOS 15+ (sideload it) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `chaosrings`. If it can't find your copy of the game, it asks you for one and sets it up -\n   or drop your `.ipa`, `.xapk` or Vita dump into the matching folder and start it.\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `chaosrings.app` and choose *Open* (it isn't signed).\n- **Linux:** `chmod +x` the AppImage, then run it.\n- **Android:** install the APK. The setup can pick your files on the phone; folders go over USB into\n  `Android/data/local.preservation.chaosringsomega/files/`, in an `ios/`, `android/` or `vita/` folder.\n- **iPhone / iPad:** sideload the `.ipa` (AltStore, Sideloadly). The first start's picker finds your\n  files, or copy t...",
-        "assets": [
-          {
-            "name": "CRO-U-android.apk",
-            "url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.1/CRO-U-android.apk",
-            "size": 14263497
-          },
-          {
-            "name": "CRO-U-ios-unsigned.ipa",
-            "url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.1/CRO-U-ios-unsigned.ipa",
-            "size": 4210925
-          },
-          {
-            "name": "CRO-U-linux-x86_64.tar.gz",
-            "url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.1/CRO-U-linux-x86_64.tar.gz",
-            "size": 5847479
-          },
-          {
-            "name": "CRO-U-macos-universal.zip",
-            "url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.1/CRO-U-macos-universal.zip",
-            "size": 14227739
-          },
-          {
-            "name": "CRO-U-windows-x64.zip",
-            "url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.1/CRO-U-windows-x64.zip",
-            "size": 12299707
-          },
-          {
-            "name": "CRO-U-x86_64.AppImage",
-            "url": "https://github.com/DuIslingr/CRO-U/releases/download/v0.7.1/CRO-U-x86_64.AppImage",
-            "size": 4459000
           }
         ]
       }
@@ -12640,79 +12640,79 @@
       {
         "tag": "continuous",
         "name": "Continuous build",
-        "date": "2026-12-28T20:41:19Z",
+        "date": "2026-12-28T22:59:49Z",
         "page": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
-        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/52366237376",
+        "notes": "GitHub Actions build log: https://github.com/isledecomp/isle-portable/actions/runs/52400172753",
         "assets": [
           {
             "name": "app-debug.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-debug.apk",
-            "size": 14014737
+            "size": 14015306
           },
           {
             "name": "app-release.apk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk",
-            "size": 12926396
+            "size": 12926715
           },
           {
             "name": "isle-0.1-Darwin-arm64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-arm64.dmg",
-            "size": 23728264
+            "size": 23728531
           },
           {
             "name": "isle-0.1-Darwin-x64.dmg",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Darwin-x64.dmg",
-            "size": 24232798
+            "size": 24233282
           },
           {
             "name": "isle-0.1-DOS-x86.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-DOS-x86.tar.gz",
-            "size": 2467397
+            "size": 2467337
           },
           {
             "name": "isle-0.1-Emscripten-emscripten.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Emscripten-emscripten.tar.gz",
-            "size": 1074214
+            "size": 1074236
           },
           {
             "name": "isle-0.1-FreeBSD-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-FreeBSD-x64.tar.gz",
-            "size": 3579863
+            "size": 3580070
           },
           {
             "name": "isle-0.1-iOS-arm64.ipa",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa",
-            "size": 2494938
+            "size": 2495180
           },
           {
             "name": "isle-0.1-Linux-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Linux-x64.tar.gz",
-            "size": 4312054
+            "size": 4312346
           },
           {
             "name": "isle-0.1-Windows-arm64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-arm64.zip",
-            "size": 2286262
+            "size": 2286380
           },
           {
             "name": "isle-0.1-Windows-x64.tar.gz",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.tar.gz",
-            "size": 20222214
+            "size": 20222360
           },
           {
             "name": "isle-0.1-Windows-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x64.zip",
-            "size": 21453129
+            "size": 21453317
           },
           {
             "name": "isle-0.1-Windows-x86.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Windows-x86.zip",
-            "size": 1447609
+            "size": 1447652
           },
           {
             "name": "isle-0.1-Xbox_One_Series_XS-x64.zip",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-Xbox_One_Series_XS-x64.zip",
-            "size": 2342196
+            "size": 2342091
           },
           {
             "name": "isle-assets.zip",
@@ -12727,12 +12727,12 @@
           {
             "name": "isle.3dsx",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.3dsx",
-            "size": 3124504
+            "size": 3124640
           },
           {
             "name": "isle.cia",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.cia",
-            "size": 2238912
+            "size": 2239424
           },
           {
             "name": "isle.nro",
@@ -12742,7 +12742,7 @@
           {
             "name": "isle.vpk",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle.vpk",
-            "size": 7256994
+            "size": 7256874
           },
           {
             "name": "Isle_Portable-x86_64.AppImage",
@@ -12752,12 +12752,12 @@
           {
             "name": "org.legoisland.Isle.aarch64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.aarch64.flatpak",
-            "size": 2522160
+            "size": 2525576
           },
           {
             "name": "org.legoisland.Isle.x86_64.flatpak",
             "url": "https://github.com/isledecomp/isle-portable/releases/download/continuous/org.legoisland.Isle.x86_64.flatpak",
-            "size": 2749920
+            "size": 2746208
           }
         ]
       }
@@ -15489,27 +15489,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **2e6db3585ed10e0ac98d2d9ad59bf55d8e69a92a** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added mod settings: options that a `mod.txt` declares show in the gameplay settings, with the name of the mod in the language of the player, and can switch the mod on or off\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a mod to add to the strings of every game it builds on, instead of only the first one\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the `--mod` command-line option to `--game`, and the `/mod` console command to `/game`\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older custom levels that used incorrect wall portals (#7379 / TRX2277)\n- Fixed potential crashes in older custom levels that have doors placed beyond their room's bounds (#7378 / TRX2276)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation controllers showing each other's names in the controls menu (#7080 / TRX1970)\n\n**Lua**\n- Added `trx.files`, which reads the game files and lists a folder from the mod, the games it builds on and the configuration directory together, and writes files in the folders that the game writes to\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n- Added `trx.events.on_fmv_end`, which happens once a movie has finished or been skipped (TRX2152)\n- Added `trx.game.Level.hub_levels`, which lists the levels of the hub a level belongs to (TRX2269)\n- Added `trx.game.Level.hub_title`, which names the hub that a level starts (TRX2269)\n- Added a `hub_title` field to the level entries of the game strings, which names the hub that the level starts (TRX2269)\n- Changed `trx.mod` to be `trx.games`, which lists the games and switches between them\n- Changed `trx.lara.head_rot` and `trx.lara.torso_rot` to be writable (TRX2152)\n- Changed `trx.path.config_dir`, `trx.path.cache_dir`, `trx.path.saves_dir` and `trx.path.screenshots_dir` to be `trx.path.cfg`, `trx.path.cache`, `trx.path.saves` and `trx.path.screenshots`, which name a folder in the game tree instead of a folder on the disk\n...",
+        "notes": "**Unreleased** – **32c7d1f384302ba23069eaa7b50850f39f57a19f** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added a switch for each mod to the gameplay settings, with the name of the mod in the language of the player\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed the mods that come with TRX to be zip files in `mods/`, so that a player can delete or replace each one\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a game to add to the strings of every game it builds on, instead of only the first one\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the `--mod` command-line option to `--game`, and the `/mod` console command to `/game`\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older custom levels that used incorrect wall portals (#7379 / TRX2277)\n- Fixed potential crashes in older custom levels that have doors placed beyond their room's bounds (#7378 / TRX2276)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation controllers showing each other's names in the controls menu (#7080 / TRX1970)\n\n**Lua**\n- Added `trx.files`, which reads the game files and lists a folder from the mod, the games it builds on and the configuration directory together, and writes files in the folders that the game writes to\n- Added `trx.mods`, which lists the mods\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n- Added `trx.events.on_fmv_end`, which happens once a movie has finished or been skipped (TRX2152)\n- Added `trx.events.on_secret_found`, which happens when Lara finds a secret she did not have\n- Added `trx.game.Level.hub_levels`, which lists the levels of the hub a level belongs to (TRX2269)\n- Added `trx.game.Level.hub_title`, which names the hub that a level starts (TRX2269)\n- Added a `hub_title` field to the level entries of the game strings, which names the hub that the level starts (TRX2269)\n- Changed `trx.mod` to be `trx.games`, which lists the games and switches between them\n- Changed `trx.lara.head_rot` and `trx.lara.torso_rot` to be writable (TRX2152)\n- Changed `trx.path.config_dir`, `trx.path.cache_dir`, `trx.path.saves_dir` ...",
         "assets": [
           {
-            "name": "TRX-1.13-92-g2e6db35-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-92-g2e6db35-Windows.zip",
-            "size": 88838073
+            "name": "TRX-1.13-102-g32c7d1f-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-102-g32c7d1f-Linux.zip",
+            "size": 67729439
           },
           {
-            "name": "TRX-1.13-92-g2e6db35-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-92-g2e6db35-TombEditor.zip",
-            "size": 80995608
+            "name": "TRX-1.13-102-g32c7d1f-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-102-g32c7d1f-TombEditor.zip",
+            "size": 81004344
           },
           {
-            "name": "TRX-1.13-92-g2e6db35-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-92-g2e6db35-Windows_32-bit.zip",
-            "size": 83536721
+            "name": "TRX-1.13-102-g32c7d1f-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-102-g32c7d1f-Windows.zip",
+            "size": 88834649
           },
           {
-            "name": "TRX-1.13-92-g2e6db35-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-92-g2e6db35-Linux.zip",
-            "size": 67739478
+            "name": "TRX-1.13-102-g32c7d1f-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-102-g32c7d1f-Windows_32-bit.zip",
+            "size": 83533748
           }
         ]
       },
@@ -15797,6 +15797,60 @@
     ],
     "matt-pulsipher/gt3-revisited": [
       {
+        "tag": "nightly",
+        "name": "GT3 Revisited nightly 0.11.2-nightly.20261228",
+        "date": "2026-12-29T01:35:45Z",
+        "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/nightly",
+        "notes": "Nightly build **0.11.2-nightly.20261228**, made automatically from master (271bc2ab31613ba12bce14f197d15a0644feb4c0) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.11.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.11.1\n- Moderate malicious replies on issues and pull requests (387640f)\n- Render: build the clip-range hash on 32-bit targets (b572618)\n- Build SDL and glslang without PCH under ccache (a0110a2)\n- Cache Apple Objective-C and Objective-C++ checks and report verbose cache stats (759f56e)\n- Limit the checkout path to five fixture-reading test sources (22bb210)\n- Build the 21 app sources shared by the game and tests once (2e45340)\n- Resolve glslang parser line directives for ccache under Ninja (b360b43)\n- Document the measured desktop build and cache tradeoffs (1dba55b)\n- Record the final Linux dependency rebuild and original GT3 suite (6f40584)\n- Tests: advance the relay join clock without sleeping for 130 seconds (#854) (88ffa44)\n- Merge pull request #855 from matt-pulsipher/perf/gt3-build (0165ccf)\n- Regenerate shader variants by source and leave identical headers untouched (d1922a9)\n- Wait for clock, fallback and report events in loopback tests (b793e5f)\n- Provide a cached desktop preset for repeat worktree builds (beb8fba)\n- Open the disc once for multiple folder and menu queries (f4f94a8)\n- Synchronize the Discord test on delivered activities (28aa0b5)\n- Capture selected script frames in a single GT3 run (bf937ee)\n- Document the physical path needed for cache hits through symlinks (d54ea40)\n- Menus: remapped keys no longer also press their default buttons (9850621)\n- Host opt-in Lua overlays in the shared engine and GT3 race HUD (4654858)\n- Let hosts set race HUD access for approved Lua overlays (24d5a15)\n- Expose a host-filtered broadcast feed, events, graphics and offline results to approved HUDs (738095e)\n- Add portable TV timing, race report and director examples with fitted text (89623f4)\n- Let approved directors follow replay cars and choose covering course cameras (319a682)\n- Parse, validate and preserve per-race, entry, relief driver and corner rules (b7602d9)\n- Run optional offline event rules, record them with replays and snapshots, and expose classified results (8326a70)\n- Retain timed crossings for unlisted laps and identify both cars in contact events (2145953)\n- Keep presets title-specific, validate round references and preserve the live running order (96c014b)\n- Provide optional two-stint events for GT3 and GT4 and a TT sprint (8413b30)\n- Document the API 2 race HUD, offline camera and results permissions and event settings (00d2630)\n- Give display mods one switch named for what the player enables (ff95b0f)\n- Merge pull request #869 from matt-pulsipher/fix/keyboard-menu-fallback (d5e0865)\n- Ask for one problem or feature per issue and keep replies on topic (d607100)\n- Merge the public keyboard menu fix into the shared extension branch (203f3c7)\n- Validate event rules against the host game’s championship length (1109fd3)\n- Merge pull request #887 from matt-pulsipher/t3/one-request-per-issue (4e5cfd8)\n- Mod cars: reverse drives backwards whatever the donor's gearbox (d8e03ca)\n- Bigger fields: computer drivers keep their distance and stay on the road (9c1e048)\n- Bigger fields: a driver alone in a corner also takes a quarter of GT3's bonus (5694acf)\n- Run engine curve mods on the shared car and bike database charts (f68ef4c)\n- Share the custom event starting order across the three titles (618bbf3)\n- Expose timed race duration and include a six-rider TT championship (8d3e068)\n- Merge pull request #862 from matt-pulsipher/perf/cached-dev-build (b2955b4)\n- Merge pull request #859 from matt-pul...",
+        "assets": [
+          {
+            "name": "gt3r-android.apk",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-android.apk",
+            "size": 53861379
+          },
+          {
+            "name": "gt3r-linux-arm64-vr.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-arm64-vr.AppImage",
+            "size": 21293576
+          },
+          {
+            "name": "gt3r-linux-x86_64.tar.gz",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-x86_64.tar.gz",
+            "size": 23083119
+          },
+          {
+            "name": "gt3r-macos-arm64.zip",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-macos-arm64.zip",
+            "size": 17213355
+          },
+          {
+            "name": "gt3r-quest.apk",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-quest.apk",
+            "size": 27583179
+          },
+          {
+            "name": "gt3r-windows-x64-vr.zip",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64-vr.zip",
+            "size": 15298619
+          },
+          {
+            "name": "gt3r-windows-x64.zip",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64.zip",
+            "size": 14391349
+          },
+          {
+            "name": "gt3r-x86_64.AppImage",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-x86_64.AppImage",
+            "size": 22059512
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/SHA256SUMS",
+            "size": 701
+          }
+        ]
+      },
+      {
         "tag": "v0.11.1",
         "name": "GT3 Revisited v0.11.1",
         "date": "2026-12-27T01:13:57Z",
@@ -15846,60 +15900,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.11.1/SHA256SUMS",
-            "size": 701
-          }
-        ]
-      },
-      {
-        "tag": "nightly",
-        "name": "GT3 Revisited nightly 0.11.2-nightly.20261227",
-        "date": "2026-12-27T17:44:13Z",
-        "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.11.2-nightly.20261227**, made automatically from master (0165ccf501aabe0978fb3c8eb0ae6bc0a8692b87) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.11.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.11.1\n- Moderate malicious replies on issues and pull requests (387640f)\n- Build SDL and glslang without PCH under ccache (a0110a2)\n- Cache Apple Objective-C and Objective-C++ checks and report verbose cache stats (759f56e)\n- Limit the checkout path to five fixture-reading test sources (22bb210)\n- Build the 21 app sources shared by the game and tests once (2e45340)\n- Resolve glslang parser line directives for ccache under Ninja (b360b43)\n- Document the measured desktop build and cache tradeoffs (1dba55b)\n- Record the final Linux dependency rebuild and original GT3 suite (6f40584)\n- Tests: advance the relay join clock without sleeping for 130 seconds (#854) (88ffa44)\n- Merge pull request #855 from matt-pulsipher/perf/gt3-build (0165ccf)",
-        "assets": [
-          {
-            "name": "gt3r-android.apk",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-android.apk",
-            "size": 53052667
-          },
-          {
-            "name": "gt3r-linux-arm64-vr.AppImage",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-arm64-vr.AppImage",
-            "size": 21006856
-          },
-          {
-            "name": "gt3r-linux-x86_64.tar.gz",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-x86_64.tar.gz",
-            "size": 22774966
-          },
-          {
-            "name": "gt3r-macos-arm64.zip",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-macos-arm64.zip",
-            "size": 16997979
-          },
-          {
-            "name": "gt3r-quest.apk",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-quest.apk",
-            "size": 27173395
-          },
-          {
-            "name": "gt3r-windows-x64-vr.zip",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64-vr.zip",
-            "size": 15094724
-          },
-          {
-            "name": "gt3r-windows-x64.zip",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64.zip",
-            "size": 14181918
-          },
-          {
-            "name": "gt3r-x86_64.AppImage",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-x86_64.AppImage",
-            "size": 21793272
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/SHA256SUMS",
             "size": 701
           }
         ]
@@ -17933,6 +17933,74 @@
     ],
     "mr-finster/akmw40": [
       {
+        "tag": "v1.3.4",
+        "name": "Alex Kidd in Miracle World: 40 Year Edition v1.3.4",
+        "date": "2026-12-29T06:41:24Z",
+        "page": "https://github.com/mr-finster/akmw40/releases/tag/v1.3.4",
+        "notes": "**Miracle Run: fairer jumps and flames that behave, all from your reports.**\n\n- **Flames stay in their own room.** In castles, the ones that fly in circles could follow you into the next room. Others never showed up at all, so expect to meet a few more of them.\n- **No more brutal lava jumps.** Some lava pits had blocks hanging so low over them that you could barely jump.\n- **Fairer spikes in castles.** There's room to jump every new spike pit, and room to land after it.\n- **No more dead ends in castle rooms.** Some had a piece of ladder hanging in the air, or a part you could see but never reach.\n- **Water stages keep their tune** when you pause or lose a life. Some play the peticopter music for a change, and it used to switch.\n\n**In your browser:** the Fullscreen button no longer covers your money. It hides while you play and comes back when you move the mouse or tap near the top of the screen.\n\nA seed you know still has the same stages in the same order, with these changes in them.\n\n**Also new since v1.3.2:** harder castles, Janken the Great is different in every run, and the 40 Year backgrounds are right in 4:3.\n\nNew in 1.3: the picture takes 2 to 9 times less graphics work, and Controls has **Touch size** and **Touch opacity**.\n\n**You'll need your own ROM**, *Alex Kidd in Miracle World (USA, Europe) (Rev 1)*, a `.sms` file, or a `.zip` with it inside (SHA-1 `6d052e0cca3f2712434efd856f733c03011be41c`). No game files are included.\n\n| Download | For |\n| --- | --- |\n| `AlexKidd-mac.zip` | macOS 10.13 or later, Apple silicon and Intel. Unzip it and move the AlexKidd folder out of Downloads (to Applications, say) with Finder before you open the app the first time. It isn't notarized, so the first time, right-click the app and choose Open. On macOS 15 or later, open it once, then go to System Settings > Privacy & Security > Open Anyway. |\n| `AlexKidd-windows.zip` | Windows 10 (1903) or 11, 64-bit. It isn't signed, so if SmartScreen stops it, hit More info, then Run anyway. |\n| `AlexKidd-linux-x86_64.tar.gz` | Linux x86-64 and the Steam Deck (glibc 2.35+, so Ubuntu 22.04, Debian 12, SteamOS 3 or newer) |\n| `AlexKidd-linux-arm64.tar.gz` | Linux on ARM64, like a Raspberry Pi 5 or ARM laptops and boards (glibc 2.35+) |\n| `AlexKidd-android.apk` | Android 8.0 or later, 64-bit and 32-bit phones. Open it on your phone or tablet and allow installs from your browser when asked. |\n\nAlready playing? Unzip the new version over your AlexKidd folder: your settings and saves are kept. This is an unofficial fan project, not affiliated with or endorsed by Sega.",
+        "assets": [
+          {
+            "name": "AlexKidd-android.apk",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.4/AlexKidd-android.apk",
+            "size": 7492072
+          },
+          {
+            "name": "AlexKidd-linux-arm64.tar.gz",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.4/AlexKidd-linux-arm64.tar.gz",
+            "size": 4436608
+          },
+          {
+            "name": "AlexKidd-linux-x86_64.tar.gz",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.4/AlexKidd-linux-x86_64.tar.gz",
+            "size": 4710481
+          },
+          {
+            "name": "AlexKidd-mac.zip",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.4/AlexKidd-mac.zip",
+            "size": 7046556
+          },
+          {
+            "name": "AlexKidd-windows.zip",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.4/AlexKidd-windows.zip",
+            "size": 5094333
+          }
+        ]
+      },
+      {
+        "tag": "v1.3.3",
+        "name": "Alex Kidd in Miracle World: 40 Year Edition v1.3.3",
+        "date": "2026-12-29T00:48:05Z",
+        "page": "https://github.com/mr-finster/akmw40/releases/tag/v1.3.3",
+        "notes": "**Miracle Run: harder castles and a lot of fixes, all from your reports.**\n\n- **Castles are more of a challenge.** There are more spike pits to jump, and more flames, including ones that fly in circles. The final castle now has close to as many enemies and spikes as the original.\n- **Janken the Great is different in every run.** The same two moves used to win every time. Now it depends on your seed, and the Telepathy Ball still shows you what's coming.\n- **The blue castle's first room isn't empty any more.**\n- **Money bags in castles stay gone** once you've taken them, so there's no more endless money.\n- **You can get into question mark boxes again.** Flames no longer sit on top of them. In castles, some fly around the box instead, so you have to time it.\n- **The peticopter fits.** In stages where the shop sells one, there's always a clear way along the top.\n- **The peticopter tune plays from the start** in stages where you begin in one.\n- **Right-to-left stages on foot:** when you lose a life, you carry on where you were instead of going back to the start.\n- **Mt. Eternal stages have the pink skull tiles too,** and the ones that had no enemies now have some.\n- **No more crawling to get through.** Some stages could only be finished by squeezing under a one-block gap.\n- **Looks:** no more tree roots hanging in the air, flames at the top of the screen don't jump around, and the 40 Year art now has just one volcano behind the Village of Namui, like the map.\n\n**4:3 with the 40 Year art:** the backgrounds are right in every level. The sky turned into a cave as soon as you dropped off the first ledge, and other levels were wrong too.\n\n**Classic, Janken's castle:**\n\n- **The background stays** when you pause in the room with the falling spike trap.\n- **The Power Bracelet works on the pink fish block** when you stand right next to it, so you can't get stuck there. In the 1986 game its shot vanished before it hit.\n\nA seed you know still has the same stages in the same order, with these changes in them. After updating, the game makes its 40 Year art again the first time you start it.\n\nNew in 1.3: the picture takes 2 to 9 times less graphics work, and Controls has **Touch size** and **Touch opacity**.\n\n**You'll need your own ROM**, *Alex Kidd in Miracle World (USA, Europe) (Rev 1)*, a `.sms` file, or a `.zip` with it inside (SHA-1 `6d052e0cca3f2712434efd856f733c03011be41c`). No game files are included.\n\n| Download | For |\n| --- | --- |\n| `AlexKidd-mac.zip` | macOS 10.13 or later, Apple silicon and Intel. Unzip it and move the AlexKidd folder out of Downloads (to Applications, say) with Finder before you open the app the first time. It isn't notarized, so the first time, right-click the app and choose Open. On macOS 15 or later, open it once, then go to System Settings > Privacy & Security > Open Anyway. |\n| `AlexKidd-windows.zip` | Windows 10 (1903) or 11, 64-bit. It isn't signed, so if SmartScreen stops it, hit More info, then Run anyway. |\n| `AlexKidd-linux-x86_64.tar.gz` | Linux x86-64 and the Steam Deck (glibc 2.35+, so Ubuntu 22.04, Debian 12, SteamOS 3 or newer) |\n| `AlexKidd-linux-arm64.tar.gz` | Linux on ARM64, like a Raspberry Pi 5 or ARM laptops and boards (glibc 2.35+) |\n| `AlexKidd-android.apk` | Android 8.0 or later, 64-bit and 32-bit phones. Open it on your phone or tablet and allow installs from your browser when asked. |\n\nAlready playing? Unzip the new version over your AlexKidd folder: your settings and saves are kept. This is an unofficial fan project, not affiliated with or endorsed by Sega.",
+        "assets": [
+          {
+            "name": "AlexKidd-android.apk",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.3/AlexKidd-android.apk",
+            "size": 7484420
+          },
+          {
+            "name": "AlexKidd-linux-arm64.tar.gz",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.3/AlexKidd-linux-arm64.tar.gz",
+            "size": 4431953
+          },
+          {
+            "name": "AlexKidd-linux-x86_64.tar.gz",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.3/AlexKidd-linux-x86_64.tar.gz",
+            "size": 4709729
+          },
+          {
+            "name": "AlexKidd-mac.zip",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.3/AlexKidd-mac.zip",
+            "size": 7042324
+          },
+          {
+            "name": "AlexKidd-windows.zip",
+            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.3/AlexKidd-windows.zip",
+            "size": 5089025
+          }
+        ]
+      },
+      {
         "tag": "v1.3.2",
         "name": "Alex Kidd in Miracle World: 40 Year Edition v1.3.2",
         "date": "2026-12-27T05:50:48Z",
@@ -18065,74 +18133,6 @@
             "name": "AlexKidd-windows.zip",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.2.1/AlexKidd-windows.zip",
             "size": 5028531
-          }
-        ]
-      },
-      {
-        "tag": "v1.2.0",
-        "name": "Alex Kidd in Miracle World: 40 Year Edition v1.2.0",
-        "date": "2026-12-12T07:45:00Z",
-        "page": "https://github.com/mr-finster/akmw40/releases/tag/v1.2.0",
-        "notes": "**Older PCs, more phones, and a smoother browser.**\n\n- **Older graphics cards start now.** On a card too old for the 40 Year art (some 2010-era laptops), the game starts with the original 1986 art and says why, instead of closing.\n- **Your phone vibrates** with the game's rumble, and a little tick when you press a touch button (Android, and Android's browsers). Turn it off in the menu: Controls > Rumble.\n- **More Android phones.** Older and budget phones with a 32-bit system can install it now.\n- **The browser runs at your screen's full rate** on 120 Hz screens, and adjusts the picture size by itself on slower machines.\n- **Load your ROM from a Dropbox link** in the browser, handy on an Xbox: open `akmw40.pages.dev/play/?rom=` with your Dropbox share link pasted on the end.\n- **The browser's sound runs on its own thread** now, so it should stutter less on slower machines.\n- **iPhone: a long press on the D-pad no longer gets stuck.**\n- **1986 art on wide screens:** the scenery beside the screen now carries on properly at Mt Eternal, its lake, the castle gate and Cragg Lake.\n- **Very old graphics cards:** the game now lowers its picture size by itself to keep full speed.\n\nNew in 1.1: Alex Kidd 40 is on **Android**, and you can **play in your browser** at [akmw40.pages.dev/play](https://akmw40.pages.dev/play/). The downloads still run smoother on older or low-power machines.\n\n**You'll need your own ROM**, *Alex Kidd in Miracle World (USA, Europe) (Rev 1)*, a `.sms` file, or a `.zip` with it inside (SHA-1 `6d052e0cca3f2712434efd856f733c03011be41c`). No game files are included.\n\n| Download | For |\n| --- | --- |\n| `AlexKidd-mac.zip` | macOS 10.13 or later, Apple silicon and Intel. Unzip it and move the AlexKidd folder out of Downloads (to Applications, say) with Finder before you open the app the first time. It isn't notarized, so the first time, right-click the app and choose Open. On macOS 15 or later, open it once, then go to System Settings > Privacy & Security > Open Anyway. |\n| `AlexKidd-windows.zip` | Windows 10 (1903) or 11, 64-bit. It isn't signed, so if SmartScreen stops it, hit More info, then Run anyway. |\n| `AlexKidd-linux-x86_64.tar.gz` | Linux x86-64 and the Steam Deck (glibc 2.35+, so Ubuntu 22.04, Debian 12, SteamOS 3 or newer) |\n| `AlexKidd-linux-arm64.tar.gz` | Linux on ARM64, like a Raspberry Pi 5 or ARM laptops and boards (glibc 2.35+) |\n| `AlexKidd-android.apk` | Android 8.0 or later, 64-bit and 32-bit phones. Open it on your phone or tablet and allow installs from your browser when asked. |\n\nAlready playing? Unzip the new version over your AlexKidd folder: your settings and saves are kept. This is an unofficial fan project, not affiliated with or endorsed by Sega.",
-        "assets": [
-          {
-            "name": "AlexKidd-android.apk",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.2.0/AlexKidd-android.apk",
-            "size": 6986260
-          },
-          {
-            "name": "AlexKidd-linux-arm64.tar.gz",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.2.0/AlexKidd-linux-arm64.tar.gz",
-            "size": 4360156
-          },
-          {
-            "name": "AlexKidd-linux-x86_64.tar.gz",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.2.0/AlexKidd-linux-x86_64.tar.gz",
-            "size": 4632535
-          },
-          {
-            "name": "AlexKidd-mac.zip",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.2.0/AlexKidd-mac.zip",
-            "size": 6896424
-          },
-          {
-            "name": "AlexKidd-windows.zip",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.2.0/AlexKidd-windows.zip",
-            "size": 5014853
-          }
-        ]
-      },
-      {
-        "tag": "v1.1.1",
-        "name": "Alex Kidd in Miracle World: 40 Year Edition v1.1.1",
-        "date": "2026-12-09T08:36:19Z",
-        "page": "https://github.com/mr-finster/akmw40/releases/tag/v1.1.1",
-        "notes": "**A quick update for phones and the browser.**\n\n- **Rewind and fast forward on touch.** Two buttons in the top corner, held like the keys.\n- **Touch buttons follow your setup.** Swap Punch and Jump and the labels swap too. The round buttons are drawn smoother.\n- **The HUD and the Arena's markers are the right size on phones**, held upright too.\n- **Smoother in the browser on iPhones and 120 Hz screens**, Low Power Mode included.\n- **Loading and ROM screens fit a phone held upright.**\n\nNew in 1.1: Alex Kidd 40 is on **Android**, and you can **play in your browser** at [akmw40.pages.dev/play](https://akmw40.pages.dev/play/). The downloads still run smoother on older or low-power machines.\n\n**You'll need your own ROM**, *Alex Kidd in Miracle World (USA, Europe) (Rev 1)*, a `.sms` file, or a `.zip` with it inside (SHA-1 `6d052e0cca3f2712434efd856f733c03011be41c`). No game files are included.\n\n| Download | For |\n| --- | --- |\n| `AlexKidd-mac.zip` | macOS 10.13 or later, Apple silicon and Intel. Unzip it and move the AlexKidd folder out of Downloads (to Applications, say) with Finder before you open the app the first time. It isn't notarized, so the first time, right-click the app and choose Open. On macOS 15 or later, open it once, then go to System Settings > Privacy & Security > Open Anyway. |\n| `AlexKidd-windows.zip` | Windows 10 (1903) or 11, 64-bit. It isn't signed, so if SmartScreen stops it, hit More info, then Run anyway. |\n| `AlexKidd-linux-x86_64.tar.gz` | Linux x86-64 and the Steam Deck (glibc 2.35+, so Ubuntu 22.04, Debian 12, SteamOS 3 or newer) |\n| `AlexKidd-linux-arm64.tar.gz` | Linux on ARM64, like a Raspberry Pi 5 or ARM laptops and boards (glibc 2.35+) |\n| `AlexKidd-android.apk` | Android 8.0 or later. Open it on your phone or tablet and allow installs from your browser when asked. |\n\nAlready playing? Unzip the new version over your AlexKidd folder: your settings and saves are kept. This is an unofficial fan project, not affiliated with or endorsed by Sega.",
-        "assets": [
-          {
-            "name": "AlexKidd-android.apk",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.1.1/AlexKidd-android.apk",
-            "size": 3615856
-          },
-          {
-            "name": "AlexKidd-linux-arm64.tar.gz",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.1.1/AlexKidd-linux-arm64.tar.gz",
-            "size": 4348815
-          },
-          {
-            "name": "AlexKidd-linux-x86_64.tar.gz",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.1.1/AlexKidd-linux-x86_64.tar.gz",
-            "size": 4624426
-          },
-          {
-            "name": "AlexKidd-mac.zip",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.1.1/AlexKidd-mac.zip",
-            "size": 6882160
-          },
-          {
-            "name": "AlexKidd-windows.zip",
-            "url": "https://github.com/mr-finster/akmw40/releases/download/v1.1.1/AlexKidd-windows.zip",
-            "size": 5003926
           }
         ]
       }
@@ -18675,6 +18675,45 @@
     ],
     "nautaro/dbz-bt4-tag-team-decomp": [
       {
+        "tag": "v1.0.0",
+        "name": "BT4decomp 1.0.0",
+        "date": "2026-12-29T03:04:54Z",
+        "page": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v1.0.0",
+        "notes": "## Download\r\n\r\n- [Windows x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0/BT4decomp-windows-x64.zip)\r\n- [Linux x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0/BT4decomp-linux-x64.zip)\r\n- [macOS Apple Silicon](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0/BT4decomp-macos-arm64.zip)\r\n\r\n**B14 Rev2** · [R5 2.1](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R5.4) · Back up your saves before updating. / Respaldá tus partidas antes de actualizar. / Faça backup dos saves antes de atualizar.\r\n\r\n- Added five Daima forms for Goku (End), new music and widescreen menus.\r\n- Added Adaptive CPU and Ultimate Warrior for local duels.\r\n- Updated dodge timing during cinematics and after heavy hits.\r\n- Improved Z Warriors customization, online form selection and Tag Team stability.\r\n- Improved sign-in error handling and recovery after interrupted updates.\r\n\r\n### Español\r\n\r\n- Goku (Fin) incorpora cinco formas Daima. Nuevos menús panorámicos y música.\r\n- Duelos locales con CPU adaptativa y Guerrero Definitivo.\r\n- Ajustes al esquive durante cinemáticas y después de golpes fuertes.\r\n- Mejoras en Z Warriors, la selección de formas online y la sincronización de Tag Team.\r\n- Mensajes de conexión más precisos y recuperación de actualizaciones interrumpidas.\r\n\r\n### Português\r\n\r\n- Goku (Fim) ganha cinco formas Daima. Novos menus panorâmicos e músicas.\r\n- Duelos locais com CPU adaptativa e Guerreiro Supremo.\r\n- Ajustes na esquiva durante cenas e após golpes fortes.\r\n- Melhorias no Z Warriors, na seleção de formas online e na sincronização do Tag Team.\r\n- Mensagens de conexão mais claras e recuperação de atualizações interrompidas.\r\n\r\n<!-- bt4-update:en\r\nGoku (End) gains five Daima forms. Try new local CPU modes, updated dodge timing and widescreen menus.\r\n-->\r\n\r\n<!-- bt4-update:es\r\nGoku (Fin) suma cinco formas Daima. Probá los nuevos modos de CPU local, los ajustes de esquive y los menús panorámicos.\r\n-->\r\n\r\n<!-- bt4-update:pt\r\nGoku (Fim) ganha cinco formas Daima. Experimente os novos modos de CPU local, os ajustes de esquiva e os menus panorâmicos.\r\n-->\r\n\r\n## Optional downloads\r\n\r\n- [Texture packs](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/bt4-hd-textures-v1.0-light)\r\n- [Language packs](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/bt4-language-packs-b14rev2-v1)",
+        "assets": [
+          {
+            "name": "BT4decomp-linux-x64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0/BT4decomp-linux-x64.zip",
+            "size": 806658623
+          },
+          {
+            "name": "BT4decomp-linux-x64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0/BT4decomp-linux-x64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "BT4decomp-macos-arm64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0/BT4decomp-macos-arm64.zip",
+            "size": 792388932
+          },
+          {
+            "name": "BT4decomp-macos-arm64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0/BT4decomp-macos-arm64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "BT4decomp-windows-x64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0/BT4decomp-windows-x64.zip",
+            "size": 808152155
+          },
+          {
+            "name": "BT4decomp-windows-x64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0/BT4decomp-windows-x64.zip.sig",
+            "size": 129
+          }
+        ]
+      },
+      {
         "tag": "v0.1.40.0-R5.4",
         "name": "BT4decomp 0.1.40.0 R5 2.1",
         "date": "2026-12-21T01:47:30Z",
@@ -18865,45 +18904,6 @@
           {
             "name": "BT4decomp-windows-x64.zip.sig",
             "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.5/BT4decomp-windows-x64.zip.sig",
-            "size": 129
-          }
-        ]
-      },
-      {
-        "tag": "v0.1.40.0-R4.4",
-        "name": "BT4decomp 0.1.40.0 R4 3.0",
-        "date": "2026-12-09T04:39:31Z",
-        "page": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R4.4",
-        "notes": "## Download\r\n\r\n- [Windows x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-windows-x64.zip)\r\n- [Linux x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-linux-x64.zip)\r\n- [macOS Apple Silicon](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-macos-arm64.zip)\r\n\r\n**Required base for this update:** [BT4decomp 0.1.40.0 R4 2.0](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R4.2).\r\n\r\n- Restored the native-style Z Warriors menu label and fitted the reserve fighter portrait to its HUD frame.\r\n- Z Warriors retain their clean outfit and palette through damage and status effects. Old generated packs are rebuilt from the saved warrior recipe.\r\n- Ranked badges now follow the requested thresholds. Bronze starts at 0, Silver at 1000, Gold at 2500, Diamond at 3000, and Kacchin Steel at 5000.\r\n- Restored the Dragon Homing follow-up and Tag Team behavior from the R3 1.5 release.\r\n- Practice clears the previous online session before loading its fighter selector.\r\n- Local battles and the character reference use the selected Z Warrior costume. Composed models retain their texture layout when a battle requests a damaged variant.\r\n- Workshop resolves dependencies from the shared warrior library in both game editions. BT3 appearances stay in the custom roster.\r\n- The character preview can zoom out past its starting position. The fighter selector bounds the crop used to construct the small portrait.\r\n- The modern HUD uses the standard fighter portrait outside Tag Team. Compatible quick matches can retry with the standard roster if the shared fighters differ.\r\n- On Windows, F1 Performance includes a Stuttering Fix that disables DirectInput after restarting the game.\r\n\r\n<!-- bt4-update:en\r\nRestores the Z Warriors menu label, fits reserve portraits, keeps Z Warriors in their clean outfit during battle, and updates the Ranked badge thresholds. Restores the Dragon Homing follow-up and the previous Tag Team behavior. Updates Practice, Z Warriors, Workshop, the modern HUD and quick match. Adds a Windows Stuttering Fix in F1.\r\n-->\r\n\r\n<!-- bt4-update:es\r\nRestaura el rótulo de Z Warriors, encuadra los retratos de relevo, conserva el traje limpio en combate y actualiza los rangos de Clasificatorias. Restaura la acometida dragón y el comportamiento anterior de Tag Team. Actualiza Práctica, Z Warriors, Workshop, el HUD moderno y partida rápida. Añade Stuttering Fix en F1 para Windows.\r\n-->\r\n\r\n<!-- bt4-update:pt\r\nRestaura o título de Z Warriors, enquadra os retratos de reserva, mantém o traje intacto em combate e atualiza os limites das ranqueadas. Restaura a perseguição do dragão e o comportamento anterior do Tag Team. Atualiza Treino, Z Warriors, Workshop, HUD moderno e partida rápida. Adiciona Stuttering Fix no F1 para Windows.\r\n-->\r\n\r\n## Optional downloads\r\n\r\n- [Texture packs](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/bt4-hd-textures-v1.0-light)\r\n- [Language packs](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/bt4-language-packs-b14rev2-v1)",
-        "assets": [
-          {
-            "name": "BT4decomp-linux-x64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-linux-x64.zip",
-            "size": 118063693
-          },
-          {
-            "name": "BT4decomp-linux-x64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-linux-x64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-macos-arm64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-macos-arm64.zip",
-            "size": 104331525
-          },
-          {
-            "name": "BT4decomp-macos-arm64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-macos-arm64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-windows-x64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-windows-x64.zip",
-            "size": 120026137
-          },
-          {
-            "name": "BT4decomp-windows-x64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-windows-x64.zip.sig",
             "size": 129
           }
         ]
@@ -31425,6 +31425,55 @@
     ],
     "uzdoom/uzdoom": [
       {
+        "tag": "x-preview",
+        "name": "UZDoom Preview",
+        "date": "2026-12-29T05:09:31Z",
+        "page": "https://github.com/UZDoom/UZDoom/releases/tag/x-preview",
+        "notes": "These builds are automatically generated based on the latest commit to `trunk`.\n\nThey are development builds, so they may be unstable and have issues. Please report any problems you find.\n\n**Version:** `5.1.0-pre.439+b3a66d0`\n**Message:** Removing old commented-out code to avoid future confusion.\n**Workflow:** [Logs](https://github.com/UZDoom/UZDoom/actions/runs/52450452438) - [Artifacts](https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/52450452438)",
+        "assets": [
+          {
+            "name": "Linux-UZDoom-Preview-x86_64.AppImage",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Linux-UZDoom-Preview-x86_64.AppImage",
+            "size": 51202552
+          },
+          {
+            "name": "Linux-UZDoom-Preview-x86_64.AppImage.zsync",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Linux-UZDoom-Preview-x86_64.AppImage.zsync",
+            "size": 175229
+          },
+          {
+            "name": "MacOS-UZDoom-Preview-ARM64.dmg",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/MacOS-UZDoom-Preview-ARM64.dmg",
+            "size": 44316672
+          },
+          {
+            "name": "source.tar.lz",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/source.tar.lz",
+            "size": 54533425
+          },
+          {
+            "name": "Windows-UZDoom-Preview-x86_64.pdb.zip",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Windows-UZDoom-Preview-x86_64.pdb.zip",
+            "size": 40155744
+          },
+          {
+            "name": "Windows-UZDoom-Preview-x86_64.zip",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Windows-UZDoom-Preview-x86_64.zip",
+            "size": 39118315
+          },
+          {
+            "name": "_release.json",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/_release.json",
+            "size": 1525
+          },
+          {
+            "name": "_release.json.asc",
+            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/_release.json.asc",
+            "size": 228
+          }
+        ]
+      },
+      {
         "tag": "5.0.5",
         "name": "UZDoom 5.0.5",
         "date": "2026-12-27T23:20:15Z",
@@ -31469,55 +31518,6 @@
           {
             "name": "_release.json.asc",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/5.0.5/_release.json.asc",
-            "size": 228
-          }
-        ]
-      },
-      {
-        "tag": "x-preview",
-        "name": "UZDoom Preview",
-        "date": "2026-12-27T05:19:07Z",
-        "page": "https://github.com/UZDoom/UZDoom/releases/tag/x-preview",
-        "notes": "These builds are automatically generated based on the latest commit to `trunk`.\n\nThey are development builds, so they may be unstable and have issues. Please report any problems you find.\n\n**Version:** `5.1.0-pre.427+0a74dbd`\n**Message:** Bumped the demo versions\n**Workflow:** [Logs](https://github.com/UZDoom/UZDoom/actions/runs/52058755873) - [Artifacts](https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/52058755873)",
-        "assets": [
-          {
-            "name": "Linux-UZDoom-Preview-x86_64.AppImage",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Linux-UZDoom-Preview-x86_64.AppImage",
-            "size": 51198456
-          },
-          {
-            "name": "Linux-UZDoom-Preview-x86_64.AppImage.zsync",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Linux-UZDoom-Preview-x86_64.AppImage.zsync",
-            "size": 175215
-          },
-          {
-            "name": "MacOS-UZDoom-Preview-ARM64.dmg",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/MacOS-UZDoom-Preview-ARM64.dmg",
-            "size": 44311552
-          },
-          {
-            "name": "source.tar.lz",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/source.tar.lz",
-            "size": 54529709
-          },
-          {
-            "name": "Windows-UZDoom-Preview-x86_64.pdb.zip",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Windows-UZDoom-Preview-x86_64.pdb.zip",
-            "size": 40046784
-          },
-          {
-            "name": "Windows-UZDoom-Preview-x86_64.zip",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Windows-UZDoom-Preview-x86_64.zip",
-            "size": 39115976
-          },
-          {
-            "name": "_release.json",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/_release.json",
-            "size": 1491
-          },
-          {
-            "name": "_release.json.asc",
-            "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/_release.json.asc",
             "size": 228
           }
         ]
@@ -34146,10 +34146,10 @@
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
         "tag": "devel-build",
-        "name": "Development build (devel @ 989cd02, 2026-12-28)",
-        "date": "2026-12-28T04:07:01Z",
+        "name": "Development build (devel @ 8e8dfe4, 2026-12-29)",
+        "date": "2026-12-29T06:44:12Z",
         "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ 989cd02: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(989cd02) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **New Settings layout.** Settings now sort every option by what you want to do: Quick setup, Game, Controls,\n  Picture, Performance, Sound, System, Mods and Help, with folding sections, a search over all options and their help\n  texts, a dot on options changed from their default, **Reset section** on each section and a Show advanced switch per\n  page. The menu has a new look: page tabs on L and R, one row per option with its help line and its control on the right,\n  and the community mods as cards with their descriptions. **Quick setup** has four presets, **Performance**, **Balanced**, **Quality** and **Original**, plus **Custom**, which\n  lights up when your settings match none of them and brings your own settings back after you try a preset. Every\n  option keeps its saved value. The old tabs stay for one more release: turn off\n  **System › Menu › New Settings layout** (or start with `WWHD_SETTINGS2=0`).\n- **Move, resize or hide parts of the HUD** (#937, thanks wazerxo). **Settings › Game › HUD** has a **HUD\n  part** list: hearts, rupees, magic, buttons and d-pad icons. Each can be moved, made 50 to 200% of its size or always\n  hidden, and put back with **Reset this part** or **Reset all HUD parts**. The buttons move together. Everything starts\n  as the game draws it.\n  In the new Settings the controls are rows like the rest, with the changed dot and **Reset section**.\n- **Names for save state slots** (#1097, thanks wazerxo). **Rename** in **Settings › Saves** gives slot 1-5 a name of\n  up to 32 characters. The name stays with the slot when you save over it, and is not copied by Save states sync.\n- **Android touch controls: stick clicks, pinned buttons and Show HUD** (#1129). There is now an **R3** button (first\n  person); hold the controller button to edit the layout, where you can also add **L3** and a **HUD** button that b...",
+        "notes": "**Development build of devel @ 8e8dfe4: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(8e8dfe4) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **New Settings layout.** Settings now sort every option by what you want to do: Quick setup, Game, Controls,\n  Picture, Performance, Sound, System, Mods and Help, with folding sections, a search over all options and their help\n  texts, a dot on options changed from their default, **Reset section** on each section and a Show advanced switch per\n  page. The menu has a new look: page tabs on L and R, one row per option with its help line and its control on the right,\n  and the community mods as cards with their descriptions. **Quick setup** has four presets, **Performance**, **Balanced**, **Quality** and **Original**, plus **Custom**, which\n  lights up when your settings match none of them and brings your own settings back after you try a preset. Every\n  option keeps its saved value. The old tabs stay for one more release: turn off\n  **System › Menu › New Settings layout** (or start with `WWHD_SETTINGS2=0`).\n- **Move, resize or hide parts of the HUD** (#937, thanks wazerxo). **Settings › Game › HUD** has a **HUD\n  part** list: hearts, rupees, magic, buttons and d-pad icons. Each can be moved, made 50 to 200% of its size or always\n  hidden, and put back with **Reset this part** or **Reset all HUD parts**. The buttons move together. Everything starts\n  as the game draws it.\n  In the new Settings the controls are rows like the rest, with the changed dot and **Reset section**.\n- **Names for save state slots** (#1097, thanks wazerxo). **Rename** in **Settings › Saves** gives slot 1-5 a name of\n  up to 32 characters. The name stays with the slot when you save over it, and is not copied by Save states sync.\n- **Android touch controls: stick clicks, pinned buttons and Show HUD** (#1129). There is now an **R3** button (first\n  person); hold the controller button to edit the layout, where you can also add **L3** and a **HUD** button that b...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -34157,49 +34157,49 @@
             "size": 1070
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.989cd02d-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-android-arm64.apk",
-            "size": 179882864
+            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-android-arm64.apk",
+            "size": 179882920
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.989cd02d-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-android-x86_64.apk",
-            "size": 183323433
+            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-android-x86_64.apk",
+            "size": 183323733
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.989cd02d-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-linux-aarch64.AppImage",
-            "size": 383777288
+            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-linux-aarch64.AppImage",
+            "size": 383781384
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.989cd02d-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-linux-aarch64.zip",
-            "size": 452042069
+            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-linux-aarch64.zip",
+            "size": 452042897
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.989cd02d-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-linux-x86_64.AppImage",
-            "size": 378784248
+            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-linux-x86_64.AppImage",
+            "size": 378788344
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.989cd02d-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-linux-x86_64.zip",
-            "size": 441653932
+            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-linux-x86_64.zip",
+            "size": 441654634
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.989cd02d-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-macos-arm64.zip",
-            "size": 41370985
+            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-macos-arm64.zip",
+            "size": 41384951
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.989cd02d-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-windows-arm64.zip",
-            "size": 66578648
+            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-windows-arm64.zip",
+            "size": 66578540
           },
           {
-            "name": "WindWakerHD-v0.6.2-devel.989cd02d-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.989cd02d-windows-x86_64.zip",
-            "size": 91356787
+            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-windows-x86_64.zip",
+            "size": 91357202
           }
         ]
       },
