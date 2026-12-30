@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:57:02Z",
+  "updatedAt": "2026-12-30T06:23:00Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -812,6 +812,55 @@
     ],
     "artemnikonov/hpengine": [
       {
+        "tag": "v1.5.7",
+        "name": "HPEngine 1.5.7",
+        "date": "2026-12-29T21:18:14Z",
+        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.5.7",
+        "notes": "- **Prisoner of Azkaban:** the menus can be used with a gamepad: the D-pad or stick moves between items, LB/RB switch tabs, LT/RT switch the Options pages, A takes a slider and B goes one step back.\n- **Prisoner of Azkaban:** smooth edges (anti-aliasing), on by default. Options → Advanced has an **Anti-aliasing** row: Off, 2x, 4x, 8x; a change applies at the next start.\n- **Prisoner of Azkaban:** **Restore Default Settings** is at the bottom left of every Options page.\n- **Philosopher's Stone, keyboard:** W, A, S, D move and turn like the arrow keys. Jump is on Space and the right mouse button; Ctrl no longer jumps. The broom boost moved from A to Shift. Keys you changed yourself stay as you set them.\n- **Launcher:** the **Language** row of a game is shown only when there is a choice.\n- **Windows:** a level's saved state was deleted right after it was written when the save folder was given with `/` in its path. By dore0062 (#50).\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
+        "assets": [
+          {
+            "name": "HPEngine-Launcher-macOS.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.7/HPEngine-Launcher-macOS.zip",
+            "size": 128538755
+          },
+          {
+            "name": "HPEngine-Launcher-macOS.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.7/HPEngine-Launcher-macOS.zip.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.7/HPEngine-linux-x64.tar.gz",
+            "size": 114146476
+          },
+          {
+            "name": "HPEngine-linux-x64.tar.gz.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.7/HPEngine-linux-x64.tar.gz.sig",
+            "size": 88
+          },
+          {
+            "name": "HPEngine-osx-arm64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.7/HPEngine-osx-arm64.tar.gz",
+            "size": 53643327
+          },
+          {
+            "name": "HPEngine-osx-x64.tar.gz",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.7/HPEngine-osx-x64.tar.gz",
+            "size": 58222252
+          },
+          {
+            "name": "HPEngine-win-x64.zip",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.7/HPEngine-win-x64.zip",
+            "size": 117177916
+          },
+          {
+            "name": "HPEngine-win-x64.zip.sig",
+            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.7/HPEngine-win-x64.zip.sig",
+            "size": 88
+          }
+        ]
+      },
+      {
         "tag": "v1.5.6",
         "name": "HPEngine 1.5.6",
         "date": "2026-12-28T19:39:19Z",
@@ -1052,55 +1101,6 @@
           {
             "name": "HPEngine-win-x64.zip.sig",
             "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.2/HPEngine-win-x64.zip.sig",
-            "size": 88
-          }
-        ]
-      },
-      {
-        "tag": "v1.5.1",
-        "name": "HPEngine 1.5.1",
-        "date": "2026-12-25T12:51:47Z",
-        "page": "https://github.com/artemnikonov/hpengine/releases/tag/v1.5.1",
-        "notes": "# HPEngine 1.5.1\n\nA quick fix for a freeze in Philosopher's Stone.\n\n- Philosopher's Stone: picking up a chocolate frog or fire seeds, or killing a pixie, could freeze the game, from a moment to many seconds (#34). The original's pickup script asks for a move of millions of units on its last step when the logic runs at an even 60 steps a second; the collision check now takes the same time whatever the length of the move. Found and fixed by Jeroen Evens (#33).\n\nEverything else is as in 1.5.0. Known: moving the data folder to a FAT/exFAT USB stick from a Mac may not finish; nothing is lost when that happens, and the fix comes in the next update.\n\nFull changes: CHANGELOG.md. The builds are not signed (see the README for the first launch).",
-        "assets": [
-          {
-            "name": "HPEngine-Launcher-macOS.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-Launcher-macOS.zip",
-            "size": 128514415
-          },
-          {
-            "name": "HPEngine-Launcher-macOS.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-Launcher-macOS.zip.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-linux-x64.tar.gz",
-            "size": 114147320
-          },
-          {
-            "name": "HPEngine-linux-x64.tar.gz.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-linux-x64.tar.gz.sig",
-            "size": 88
-          },
-          {
-            "name": "HPEngine-osx-arm64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-osx-arm64.tar.gz",
-            "size": 53632079
-          },
-          {
-            "name": "HPEngine-osx-x64.tar.gz",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-osx-x64.tar.gz",
-            "size": 58243325
-          },
-          {
-            "name": "HPEngine-win-x64.zip",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-win-x64.zip",
-            "size": 117108281
-          },
-          {
-            "name": "HPEngine-win-x64.zip.sig",
-            "url": "https://github.com/artemnikonov/hpengine/releases/download/v1.5.1/HPEngine-win-x64.zip.sig",
             "size": 88
           }
         ]
@@ -4068,6 +4068,234 @@
     ],
     "chupathingyce/chupathingyce": [
       {
+        "tag": "v0.9.3a",
+        "name": "Chupathingy v0.9.3a",
+        "date": "2026-12-29T23:52:49Z",
+        "page": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.3a",
+        "notes": "Halo CE: Ported for Everyone. Bring your own copy of the game.\n\n## Download\n\n[Windows](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/Chupathingy-0.9.3a-Windows-x64.zip) · [Mac](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/Chupathingy-0.9.3a-macOS.zip) · [Linux](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/Chupathingy-0.9.3a-Linux-x86_64.AppImage) · [FreeBSD](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/Chupathingy-0.9.3a-FreeBSD-x86_64.zip) · [Android](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/Chupathingy-0.9.3a-Android-arm64.apk)\n\nAlso: [Linux zip](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/Chupathingy-0.9.3a-Linux-x86_64.zip) · [Steam Deck (test build)](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/Chupathingy-0.9.3a-SteamDeck.zip)\n\nOn a 32-bit PC? Stay on [0.9.3](https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.3) for now. Chupathingy32 will have the 32-bit builds.\n\n**Chupathingy 0.9.3a: Halo 2 co-op and the full main menu, Halo 3 co-op and dual wielding, Halo 2 and Halo 3 matchmaking for the Xbox and Xbox 360 files, Halo 2 and Halo 3 Steam Workshop maps, Gun Game and Infection, and many fixes.**\n\nHalo 2 and Halo 3 are still in beta: expect rough edges, and tell us what you find in #bug-reports.\n\n### Downloads\n\n- **64-bit only.** 0.9.3a has no 32-bit Windows or Linux game download. On a 32-bit system, stay on 0.9.3: its updater offers 0.9.3a, then stops without changing anything. The 32-bit Linux dedicated server still ships.\n- **Linux:** the AppImage is the main download. The 64-bit zip stays for the updater and for anyone who wants a plain folder.\n- **Android:** the signed APK is on the release page, and the updater hands it to Android's installer. No more zip.\n- **Steam Deck:** the Deck's own test build is on the release page, with its own defaults. The AppImage still runs on the Deck.\n- Game downloads are named `Chupathingy-0.9.3a-<system>`, with the chip where there is more than one (`Windows-x64`, `Linux-x86_64`). The server downloads keep their names. Debug builds and symbols moved to their own release.\n- The updater shows what's new before you update, offers nothing when there is no build for your system, and restarts safely.\n- RecompLauncher can install and run Chupathingy, with Easy Setup and settings. Under RecompLauncher our own updater stays out of the way.\n\n### Compatibility\n\n- Halo CE plays with Legacy players (OpenCE-compatible clients) in both directions, on Legacy networks 44, 45 and 46. The nightly build runs a wire test for each, and a game against a real OpenCE build.\n- Halo 2 and Halo 3: play on the same version as the host. Matchmaking on the Xbox and Xbox 360 files needs 0.9.3a.\n- Your saves, profiles and settings carry over.\n\n### Steam Workshop\n\n- Halo 2: play the Workshop maps and campaigns you subscribe to on Steam. Campaigns show in SELECT LEVEL after the stock levels.\n- Halo 3: play Workshop multiplayer maps, including maps built with the Editing Kit, with their own weapons, HUD and skies.\n- Join a game on a Workshop map you don't have and it downloads first, then is checked in full before you join.\n- A custom map is never mixed up with a stock map of the same name.\n- Your Workshop items show in the Delta Guide, and one Steam sign-in fetches many items.\n\n### The setup screen\n\n- The Play list shows every game. In 0.9.3 it had room for eight, so with enough map packs Halo 3 fell off the end (#4232).\n- PLAY has one row for Halo 2 and one for Halo 3. Each plays the files you have, MCC's or the Xbox's.\n- Halo 3's row shows up with only the Xbox 360 files too.\n- Halo 3 and ODST start when SPV3 is installed in the same folder.\n- GET HALO CE FROM YOUR MCC says Ready once MCC's install is found, instead of asking you to link Steam.\n- When a disc import or an MCC download goes wrong, it says...",
+        "assets": [
+          {
+            "name": "Chupathingy-0.9.3a-Android-arm64.apk",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/Chupathingy-0.9.3a-Android-arm64.apk",
+            "size": 68036922
+          },
+          {
+            "name": "Chupathingy-0.9.3a-FreeBSD-x86_64.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/Chupathingy-0.9.3a-FreeBSD-x86_64.zip",
+            "size": 111393509
+          },
+          {
+            "name": "Chupathingy-0.9.3a-Linux-x86_64.AppImage",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/Chupathingy-0.9.3a-Linux-x86_64.AppImage",
+            "size": 56728056
+          },
+          {
+            "name": "Chupathingy-0.9.3a-Linux-x86_64.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/Chupathingy-0.9.3a-Linux-x86_64.zip",
+            "size": 124570037
+          },
+          {
+            "name": "Chupathingy-0.9.3a-macOS.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/Chupathingy-0.9.3a-macOS.zip",
+            "size": 58299715
+          },
+          {
+            "name": "Chupathingy-0.9.3a-SteamDeck.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/Chupathingy-0.9.3a-SteamDeck.zip",
+            "size": 125251765
+          },
+          {
+            "name": "Chupathingy-0.9.3a-Windows-x64.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/Chupathingy-0.9.3a-Windows-x64.zip",
+            "size": 55740095
+          },
+          {
+            "name": "chupathingyce-server-linux-arm64.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/chupathingyce-server-linux-arm64.zip",
+            "size": 25367552
+          },
+          {
+            "name": "chupathingyce-server-linux-arm64.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/chupathingyce-server-linux-arm64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-server-linux-x64.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/chupathingyce-server-linux-x64.zip",
+            "size": 25643208
+          },
+          {
+            "name": "chupathingyce-server-linux-x64.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/chupathingyce-server-linux-x64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-server-linux-x86.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/chupathingyce-server-linux-x86.zip",
+            "size": 25428360
+          },
+          {
+            "name": "chupathingyce-server-linux-x86.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/chupathingyce-server-linux-x86.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-server-windows-x64.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/chupathingyce-server-windows-x64.zip",
+            "size": 25032438
+          },
+          {
+            "name": "chupathingyce-server-windows-x64.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/chupathingyce-server-windows-x64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/SHA256SUMS",
+            "size": 1715
+          },
+          {
+            "name": "SHA256SUMS.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/SHA256SUMS.sig",
+            "size": 129
+          },
+          {
+            "name": "updates.json",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/updates.json",
+            "size": 6320
+          },
+          {
+            "name": "updates.json.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a/updates.json.sig",
+            "size": 129
+          }
+        ]
+      },
+      {
+        "tag": "v0.9.3a-debug",
+        "name": "Chupathingy v0.9.3a: debug builds and symbols",
+        "date": "2026-12-29T23:54:17Z",
+        "page": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.3a-debug",
+        "notes": "Debug builds and symbols for Chupathingy 0.9.3a, for testing and crash reports. Players want the release: https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.3a\n\nThe debug builds stop at the first failed assertion and log it. The symbols zips read crash reports (docs/crash-symbols.md). chupathingyce-android64-release.zip is for the Android app's updater from 0.9.3. SHA256SUMS and its signature cover these and the release's files. Commit: 273268a15d2ac705d204d6904a687f504f640412",
+        "assets": [
+          {
+            "name": "chupathingyce-android64-debug.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-android64-debug.zip",
+            "size": 69870679
+          },
+          {
+            "name": "chupathingyce-android64-debug.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-android64-debug.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-android64-release.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-android64-release.zip",
+            "size": 68309734
+          },
+          {
+            "name": "chupathingyce-android64-release.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-android64-release.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-freebsd64-debug.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-freebsd64-debug.zip",
+            "size": 109057125
+          },
+          {
+            "name": "chupathingyce-freebsd64-debug.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-freebsd64-debug.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-linux64-debug.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-linux64-debug.zip",
+            "size": 124082381
+          },
+          {
+            "name": "chupathingyce-linux64-debug.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-linux64-debug.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-linux64-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-linux64-release-symbols.zip",
+            "size": 58287812
+          },
+          {
+            "name": "chupathingyce-macos-debug.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-macos-debug.zip",
+            "size": 58678460
+          },
+          {
+            "name": "chupathingyce-macos-debug.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-macos-debug.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-macos-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-macos-release-symbols.zip",
+            "size": 64089219
+          },
+          {
+            "name": "chupathingyce-server-linux-arm64-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-server-linux-arm64-release-symbols.zip",
+            "size": 28328832
+          },
+          {
+            "name": "chupathingyce-server-linux-x64-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-server-linux-x64-release-symbols.zip",
+            "size": 28439571
+          },
+          {
+            "name": "chupathingyce-server-linux-x86-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-server-linux-x86-release-symbols.zip",
+            "size": 28565020
+          },
+          {
+            "name": "chupathingyce-server-windows-x64-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-server-windows-x64-release-symbols.zip",
+            "size": 26904462
+          },
+          {
+            "name": "chupathingyce-windows64-debug.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-windows64-debug.zip",
+            "size": 55072959
+          },
+          {
+            "name": "chupathingyce-windows64-debug.zip.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-windows64-debug.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "chupathingyce-windows64-release-symbols.zip",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/chupathingyce-windows64-release-symbols.zip",
+            "size": 60666878
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/SHA256SUMS",
+            "size": 1715
+          },
+          {
+            "name": "SHA256SUMS.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/SHA256SUMS.sig",
+            "size": 129
+          },
+          {
+            "name": "updates.json",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/updates.json",
+            "size": 6320
+          },
+          {
+            "name": "updates.json.sig",
+            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.3a-debug/updates.json.sig",
+            "size": 129
+          }
+        ]
+      },
+      {
         "tag": "v0.9.3",
         "name": "Chupathingy v0.9.3",
         "date": "2026-12-25T04:31:45Z",
@@ -4624,254 +4852,6 @@
           {
             "name": "updates.json.sig",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c/updates.json.sig",
-            "size": 129
-          }
-        ]
-      },
-      {
-        "tag": "v0.9.2c-debug",
-        "name": "Chupathingy v0.9.2c (debug builds)",
-        "date": "2026-12-03T22:13:32Z",
-        "page": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.2c-debug",
-        "notes": "Debug builds of Chupathingy 0.9.2c, for testing and bug reports: they stop at the first failed assertion and log it. Players want the release: https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.2c\n\nSHA256SUMS and its signature cover these and the release's files. Commit: 23a3d432cc95b567c6b6f7161be22cfd574b4a03",
-        "assets": [
-          {
-            "name": "chupathingyce-android64-debug.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/chupathingyce-android64-debug.zip",
-            "size": 45176126
-          },
-          {
-            "name": "chupathingyce-android64-debug.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/chupathingyce-android64-debug.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-freebsd64-debug.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/chupathingyce-freebsd64-debug.zip",
-            "size": 102922374
-          },
-          {
-            "name": "chupathingyce-freebsd64-debug.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/chupathingyce-freebsd64-debug.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-linux-debug.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/chupathingyce-linux-debug.zip",
-            "size": 78341569
-          },
-          {
-            "name": "chupathingyce-linux-debug.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/chupathingyce-linux-debug.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-linux64-debug.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/chupathingyce-linux64-debug.zip",
-            "size": 92221410
-          },
-          {
-            "name": "chupathingyce-linux64-debug.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/chupathingyce-linux64-debug.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-macos-debug.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/chupathingyce-macos-debug.zip",
-            "size": 47166132
-          },
-          {
-            "name": "chupathingyce-macos-debug.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/chupathingyce-macos-debug.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-windows-debug.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/chupathingyce-windows-debug.zip",
-            "size": 35115478
-          },
-          {
-            "name": "chupathingyce-windows-debug.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/chupathingyce-windows-debug.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-windows64-debug.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/chupathingyce-windows64-debug.zip",
-            "size": 43918653
-          },
-          {
-            "name": "chupathingyce-windows64-debug.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/chupathingyce-windows64-debug.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/SHA256SUMS",
-            "size": 1903
-          },
-          {
-            "name": "SHA256SUMS.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/SHA256SUMS.sig",
-            "size": 129
-          },
-          {
-            "name": "updates.json",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/updates.json",
-            "size": 5251
-          },
-          {
-            "name": "updates.json.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2c-debug/updates.json.sig",
-            "size": 129
-          }
-        ]
-      },
-      {
-        "tag": "v0.9.2b",
-        "name": "Chupathingy v0.9.2b",
-        "date": "2026-11-28T01:58:42Z",
-        "page": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.2b",
-        "notes": "Halo CE: Ported for Everyone. Bring your own copy of the game.\n\n## Download\n\n[Windows](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-windows64-release.zip) · [Mac](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-macos-release.zip) · [Linux](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-linux64-release.AppImage) · [FreeBSD](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-freebsd64-release.zip) · [Android](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-android64-release.zip)\n\nAlso: [Linux 64-bit zip](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-linux64-release.zip) · 32-bit builds: [Windows 32-bit](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-windows-release.zip) (needs 64-bit Windows) · [Linux 32-bit](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-linux-release.zip)\n\nOn a 32-bit Windows PC, use [Chupathingy32](https://github.com/ChupathingyCE/chupathingy32/releases).\n\n**Chupathingy 0.9.2b: your settings back, and a question for Mac players on Metal.**\n\n### Fixes\n\n- **Settings kept on update.** 0.9.2a's Windows and Linux 64-bit downloads had a blank config.toml in them. Updating put it over your settings and kept yours as config.toml.old. 0.9.2b puts your old settings back on its own, and updates never touch config.toml again.\n- **Mac:** if you picked Metal in 0.9.1, the game asks once whether to go back to OpenGL. Metal is still in testing. It has a bug where some models, the HUD and overlays go missing.\n\nEverything else is the same as 0.9.2a. Its notes are on the [0.9.2a release](https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.2a).\n\nFound a bug? Post it in #bug-reports on our Discord (or #reportes in Spanish), with your debug.txt from [dump.chupathingy.org](https://dump.chupathingy.org).\n\n**Full changelog:** [everything since 0.9.2a](https://github.com/ChupathingyCE/chupathingyce/blob/v0.9.2b/docs/release-notes/0.9.2b-changes.md)\n\n**What's next:** 0.9.3 at Christmas.\n\n<details><summary>Running a server</summary>\n\n- [Linux x64](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-server-linux-x64.zip): most VPSes\n- [Linux arm64](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-server-linux-arm64.zip): Oracle free tier, Raspberry Pi 4/5, Ampere\n- [Linux x86](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-server-linux-x86.zip): 32-bit systems\n- [Windows x64](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-server-windows-x64.zip): Windows 10/11 and Windows Server, with start-server.bat\n\nHalo PC (Custom Edition) and HaloMD maps need the x64 or arm64 server; the x86 one is for the Xbox maps.\n\nHow to set one up: [the server's guide](https://github.com/ChupathingyCE/chupathingyce/blob/v0.9.2b/server/README.md)\n\nCompatibility: plays with OpenCE build-355 (network version 44).\n\n</details>\n\n<details><summary>Debug builds, checksums, signatures</summary>\n\n- Debug builds, which stop at the first failed assertion and log it: [v0.9.2b-debug](https://github.com/ChupathingyCE/chupathingyce/releases/tag/v0.9.2b-debug)\n- Commit: [5b0049528004](https://github.com/ChupathingyCE/chupathingyce/commit/5b0049528004eb22343f5b64bf77e3266d2523ec)\n- [SHA256SUMS](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/SHA256SUMS) lists every download's SHA-256 (the debug builds' too), and [SHA256SUMS.sig](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/SHA256SUMS.sig) signs it. Each zip and the AppImage has its own signature beside it (.sig).\n- [updates.json](https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2...",
-        "assets": [
-          {
-            "name": "chupathingyce-android64-release.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-android64-release.zip",
-            "size": 38570752
-          },
-          {
-            "name": "chupathingyce-android64-release.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-android64-release.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-freebsd64-release.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-freebsd64-release.zip",
-            "size": 90485758
-          },
-          {
-            "name": "chupathingyce-freebsd64-release.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-freebsd64-release.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-linux-release.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-linux-release.zip",
-            "size": 80732438
-          },
-          {
-            "name": "chupathingyce-linux-release.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-linux-release.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-linux64-release.AppImage",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-linux64-release.AppImage",
-            "size": 40614392
-          },
-          {
-            "name": "chupathingyce-linux64-release.AppImage.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-linux64-release.AppImage.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-linux64-release.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-linux64-release.zip",
-            "size": 88364831
-          },
-          {
-            "name": "chupathingyce-linux64-release.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-linux64-release.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-macos-release.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-macos-release.zip",
-            "size": 46623305
-          },
-          {
-            "name": "chupathingyce-macos-release.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-macos-release.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-server-linux-arm64.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-server-linux-arm64.zip",
-            "size": 22829263
-          },
-          {
-            "name": "chupathingyce-server-linux-arm64.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-server-linux-arm64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-server-linux-x64.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-server-linux-x64.zip",
-            "size": 23049559
-          },
-          {
-            "name": "chupathingyce-server-linux-x64.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-server-linux-x64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-server-linux-x86.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-server-linux-x86.zip",
-            "size": 22847295
-          },
-          {
-            "name": "chupathingyce-server-linux-x86.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-server-linux-x86.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-server-windows-x64.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-server-windows-x64.zip",
-            "size": 22562421
-          },
-          {
-            "name": "chupathingyce-server-windows-x64.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-server-windows-x64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-windows-release.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-windows-release.zip",
-            "size": 35949527
-          },
-          {
-            "name": "chupathingyce-windows-release.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-windows-release.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "chupathingyce-windows64-release.zip",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-windows64-release.zip",
-            "size": 42663090
-          },
-          {
-            "name": "chupathingyce-windows64-release.zip.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/chupathingyce-windows64-release.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/SHA256SUMS",
-            "size": 1903
-          },
-          {
-            "name": "SHA256SUMS.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/SHA256SUMS.sig",
-            "size": 129
-          },
-          {
-            "name": "updates.json",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/updates.json",
-            "size": 5249
-          },
-          {
-            "name": "updates.json.sig",
-            "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/v0.9.2b/updates.json.sig",
             "size": 129
           }
         ]
@@ -6562,6 +6542,45 @@
     ],
     "duislingr/cr3-u": [
       {
+        "tag": "v0.8.4",
+        "name": "CR3-U v0.8.4",
+        "date": "2026-12-30T03:24:11Z",
+        "page": "https://github.com/DuIslingr/CR3-U/releases/tag/v0.8.4",
+        "notes": "# CR3-U v0.8.4\n\nFixes for the problems reported in [#23](https://github.com/DuIslingr/CR3-U/issues/23): areas that broke with files from\nthe iPhone / iPad game or the Vita, finishers on a black background, and the party screen. Since\n[v0.8.3](https://github.com/DuIslingr/CR3-U/releases/tag/v0.8.3); everything in its notes still applies.\n\n## Fixed\n\nWith any copy of the game:\n\n- **Finishers have their backgrounds and effects back.** The prologue's last skill, for one, played on plain black.\n- **Attacks make their swing sounds**, and effects that belong to a character's movements show, such as the light on\n  one character's staff.\n- **The party screen:** each character's card fills its panel instead of ending halfway, and a character without a gene\n  shows HP and MP.\n\nPlaying from an iPhone / iPad or a Vita copy:\n\n- **Broken areas:** outside the house at night, early in the story, the camera ended up inside the scenery (iPhone /\n  iPad) or the ground was missing (Vita). That area, three dungeon areas and some menu graphics were loaded from\n  unfinished versions left in the game's files; the finished ones are used now.\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR3-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR3-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR3-U-linux-x86_64.tar.gz` | Linux x86-64: portable, the main download |\n| `CR3-U-x86_64.AppImage` | Linux x86-64: one file (saves in the per-user folder) |\n| `CR3-U-android.apk` | Android 7+ (64-bit) |\n| `CR3-U-ios-unsigned.ipa` | iOS 15+ (sideload; not signed) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `cr3view`. If it can't find your copy of the game, it asks you for one and sets it up.\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `cr3view.app` and choose *Open* (it isn't signed).\n- **Linux:** unpack the `.tar.gz` anywhere you can write and run `cr3view`; your saves go in `user/` beside\n  it. Or `chmod +x` the AppImage and run it.\n- **Android:** install the APK and start it; the setup asks for your game files. Or copy them over\n  USB into `Android/data/local.preservation.chaosrings3/files/`, in an `ios/`, `android/` or `vita/`\n  folder. An Android copy needs its asset packs: give the whole `.apks`, not the `base.apk` alone.\n- **iOS:** sideload the `.ipa` (AltStore, Sideloadly or similar) and start it; the setup asks for your\n  files. Or copy them into *On My iPhone > CR3-U* in the Files app (or the device's Files in Finder),\n  in an `ios/`, `android/` or `vita/` folder, and choose *Look again*.\n\nThe README's \"What you need\" section lists which releases of the game work and what each needs.\n\n## Good to know\n\n- **The first start with a repacked Android `.apks` takes a while** (about 1.3 GB unpacked once, with\n  a progress window); make sure there's room beside it.\n- **Android, updating:** installs over v0.4.0 and later.\n- **No game data is included.** You need your own copy; the port reads it at run time. The Vita\n  decryption uses console keys the Vita scene published years ago (`THIRD_PARTY.md`).\n- **The in-game pack picker** has been tried on Linux; on an Android phone and an iPhone it hasn't\n  been run yet. Reports are welcome.\n- **Tested on:** Linux (played), Windows (under Wine), Android (the emulator and a Pixel 9), iOS on an iPhone Duo\n  (the companion ports' builds). The macOS build is made by CI but hasn't been run on real hardware.\n  Reports are welcome.\n- **DLSS** isn't in these builds (NVIDIA's library can't ship with GPL code); you can build it\n  yourself (docs/DEVELOPMENT.md, Building from source).\n- Licence GPL-2.0-or-later (the macOS and iOS apps are GPL-3.0 because of MoltenVK). A fan\n  preservation project, not affiliated with Square Enix or Media.Vision.",
+        "assets": [
+          {
+            "name": "CR3-U-android.apk",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.4/CR3-U-android.apk",
+            "size": 27509517
+          },
+          {
+            "name": "CR3-U-ios-unsigned.ipa",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.4/CR3-U-ios-unsigned.ipa",
+            "size": 6468590
+          },
+          {
+            "name": "CR3-U-linux-x86_64.tar.gz",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.4/CR3-U-linux-x86_64.tar.gz",
+            "size": 42704080
+          },
+          {
+            "name": "CR3-U-macos-universal.zip",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.4/CR3-U-macos-universal.zip",
+            "size": 21380915
+          },
+          {
+            "name": "CR3-U-windows-x64.zip",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.4/CR3-U-windows-x64.zip",
+            "size": 55271956
+          },
+          {
+            "name": "CR3-U-x86_64.AppImage",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.4/CR3-U-x86_64.AppImage",
+            "size": 39164408
+          }
+        ]
+      },
+      {
         "tag": "v0.8.3",
         "name": "CR3-U v0.8.3",
         "date": "2026-12-29T03:41:44Z",
@@ -6753,45 +6772,6 @@
             "name": "CR3-U-x86_64.AppImage",
             "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.4/CR3-U-x86_64.AppImage",
             "size": 6498808
-          }
-        ]
-      },
-      {
-        "tag": "v0.7.3",
-        "name": "CR3-U v0.7.3",
-        "date": "2026-11-17T20:07:48Z",
-        "page": "https://github.com/DuIslingr/CR3-U/releases/tag/v0.7.3",
-        "notes": "# CR3-U v0.7.3\n\nTouch play in battle as the original has it, the port's own menus in nine languages, and fan\ntranslations as loose files. Since [v0.7.2](https://github.com/DuIslingr/CR3-U/releases/tag/v0.7.2);\neverything in its notes still applies.\n\n## New\n\n- **Menu Language** (Options > Other): the port's own text - its Options rows and help lines, the first\n  start's setup, the Vita save import - in English, Japanese, French, German, Spanish, Simplified or\n  Traditional Chinese, Korean or Russian. *Auto* follows the game text's language; until you pick one,\n  your system's language is used. The game's own text still comes from your copy. The translations are\n  machine translations (the Russian Options wording is metastigma's), not yet reviewed by native\n  speakers: corrections are welcome, and a `lang/<code>.po` beside the game can be tried without\n  building (`engine/lang/README.md`).\n- **Fan translations as loose files:** a translation's files now also work taken out of its\n  `.psp2.mvgl` archives, in `translation/<code>/` - its message files straight in the folder, or in the\n  archives' own folders (`message/`, `images/` ...). Beside the archives, loose files are read over\n  the archives' copies, so a few corrected files can sit beside the whole patch.\n\n## Fixed\n\n- **Battle by touch:** tapping a skill or item that isn't highlighted now highlights it and shows its\n  description; a second tap uses it, as in the original. Before, the first tap used it, so the\n  descriptions couldn't be read.\n- **A back button in battle:** while choosing commands, skills or targets, the original's back button is\n  in the bottom-right corner. From the targets it goes back to the skill list with that skill still\n  highlighted, from the list to the commands, from the commands to the previous character or the first\n  menu. Backspace, the Android back key and the pad's × now go back the same way.\n- **Long descriptions:** a help line too long for its box no longer runs off the screen; after a\n  moment it scrolls sideways inside the box, as the original's do.\n- **Linux, AMD graphics:** FSR 4 is a little faster at 4K (about 0.3 ms a frame).\n\n### Thanks\n\n- [ferrervicente14-creator](https://github.com/ferrervicente14-creator) reported the battle's skill\n  descriptions and the missing back button ([#7](https://github.com/DuIslingr/CR3-U/issues/7)).\n- [metastigma](https://github.com/metastigma) asked for the menus in every language\n  ([CRO-U #10](https://github.com/DuIslingr/CRO-U/issues/10)) and for loose translation files\n  ([CRO-U #11](https://github.com/DuIslingr/CRO-U/issues/11)), and wrote the Russian Options wording.\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR3-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR3-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR3-U-x86_64.AppImage` / `CR3-U-linux-x86_64.tar.gz` | Linux x86-64 |\n| `CR3-U-android.apk` | Android 7+ (64-bit) |\n| `CR3-U-ios-unsigned.ipa` | iOS 15+ (sideload; not signed) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `cr3view`. If it can't find your copy of the game, it asks you for one and sets it up.\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `cr3view.app` and choose *Open* (it isn't signed).\n- **Linux:** `chmod +x` the AppImage, then run it.\n- **Android:** install the APK and start it; the setup asks for your game files. Or copy them over\n  USB into `Android/data/local.preservation.chaosrings3/files/`, in an `ios/`, `android/` or `vita/`\n  folder. An Android copy needs its asset packs: give the whole `.apks`, not the `base.apk` alone.\n- **iOS:** sideload the `.ipa` (AltStore, Sideloadly or similar) and start it; the setup asks for your\n  files. Or copy them into *On My iPhone > CR3-U* in the Files app (or the device's Files in Finder),\n  in an `ios/`, `android/` or `vita/` folder, and choose *Look again*.\n\nThe README's \"What you need\" sect...",
-        "assets": [
-          {
-            "name": "CR3-U-android.apk",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.3/CR3-U-android.apk",
-            "size": 25006165
-          },
-          {
-            "name": "CR3-U-ios-unsigned.ipa",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.3/CR3-U-ios-unsigned.ipa",
-            "size": 6075060
-          },
-          {
-            "name": "CR3-U-linux-x86_64.tar.gz",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.3/CR3-U-linux-x86_64.tar.gz",
-            "size": 7391947
-          },
-          {
-            "name": "CR3-U-macos-universal.zip",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.3/CR3-U-macos-universal.zip",
-            "size": 17698163
-          },
-          {
-            "name": "CR3-U-windows-x64.zip",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.3/CR3-U-windows-x64.zip",
-            "size": 17874948
-          },
-          {
-            "name": "CR3-U-x86_64.AppImage",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.3/CR3-U-x86_64.AppImage",
-            "size": 6412792
           }
         ]
       }
@@ -7592,6 +7572,85 @@
     ],
     "ff-on-anything/xi-on-anything": [
       {
+        "tag": "v0.4.33",
+        "name": "XI on Anything 0.4.33",
+        "date": "2026-12-30T01:15:43Z",
+        "page": "https://github.com/ff-on-anything/xi-on-anything/releases/tag/v0.4.33",
+        "notes": "## Highlights\n\n**Play several accounts at once** (Windows, macOS, Linux)\n\n- The launcher runs a game for each account, and accounts can start together as a group.\n- Your characters can follow each other, over zone lines too, in four formations: Default, Classic, Triangle and Rows.\n- They can invite each other to a party and join by themselves. On the September to December 2026 game versions they also walk through each other.\n- Type `/mb` in chat for the commands. Windower's `send` addon works between the games.\n- Several PlayOnline accounts can stay signed in together. This is new, so please report any sign-in trouble.\n\n**All games in one window** (macOS, early version)\n\n- One large game with the others small beside it. Click one to play it. Only the large one is heard.\n- Cmd+B sends your keyboard and mouse to every game.\n- Tick **Show all games in one window** under your accounts. Gamepads do not work in it yet.\n\n**Mods you can switch on and off while you play**\n\n- Turn them on in Config > Addons, or in the launcher's new Mods tab. Each mod with settings has its own window.\n- New: **Minimap**, **TParty** (party TP and target HP %), **Auto-target** and **Multi-box**.\n- New: **Touch UI**, 15 touch controls and menus for phones and tablets. Switch them all at once or one by one. Off by default.\n- **Changed:** Map box is now off unless you turn it on. Before, it was on.\n\n**Japanese**\n\n- Choose English or Japanese for the launcher and the game's text, in Settings.\n- You can type Japanese in chat.\n- Addons show Chinese, Japanese and Korean text.\n\n## Fixes\n\n**Graphics**\n\n- The world no longer flickers in and out of the fog.\n- Fog and moonlight stay steady as the camera turns.\n- No more bright outlines around distant buildings.\n- No more stray tick on every 0 in menus.\n- New options for the game's own fonts and status icons, in Config > Interface > Text.\n\n**Android**\n\n- Unpacking the game no longer crashes the app.\n- Fixed menus vanishing at some screen sizes, the shrunken picture and the black bar.\n- The game recovers from one kind of frozen picture by itself.\n\n**Launcher and installing**\n\n- An install that stopped while unpacking can be continued.\n- A lighter launcher background on Steam Deck.\n\n**Other**\n\n- Linux: the game no longer keeps running after you close it.\n- macOS: far fewer stalls while the game is in the background.\n- Buttons no longer come unbound in Config > Gamepad, and you can reset them.\n- Windower addons: fixed blank menus, ignored keys and `ssl` errors.\n\nThanks to rdbell, MQ1995, hasanzainul10 and ArtOfSettling for their changes, and to nano nano for the Android reports.\n\n## Install\n\n**macOS** (Apple silicon): paste into Terminal\n\n```bash\ncurl -fsSL https://raw.githubusercontent.com/ff-on-anything/xi-on-anything/main/install.sh | bash\n```\n\n**Windows**: download and run [XI-on-Anything-windows-x64-setup.exe](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Anything-windows-x64-setup.exe). If Windows says it protected your PC, click *More info*, then *Run anyway*.\n\n**Linux and the Steam Deck**: download [XI-on-Anything-linux-x86_64.AppImage](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Anything-linux-x86_64.AppImage) (or [the aarch64 one](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Anything-linux-aarch64.AppImage) for arm64), make it executable and run it.\n\nInstalled desktop launchers update themselves. On phones, install the new app by hand. Built from commit `b56f7cdb`.",
+        "assets": [
+          {
+            "name": "latest.json",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/latest.json",
+            "size": 2526
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/SHA256SUMS",
+            "size": 1219
+          },
+          {
+            "name": "XI-on-Anything-android-arm64.apk",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Anything-android-arm64.apk",
+            "size": 553774455
+          },
+          {
+            "name": "XI-on-Anything-android-arm64.apk.idsig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Anything-android-arm64.apk.idsig",
+            "size": 4372901
+          },
+          {
+            "name": "XI-on-Anything-ios.ipa",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Anything-ios.ipa",
+            "size": 178651307
+          },
+          {
+            "name": "XI-on-Anything-linux-aarch64.AppImage",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Anything-linux-aarch64.AppImage",
+            "size": 679442952
+          },
+          {
+            "name": "XI-on-Anything-linux-aarch64.AppImage.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Anything-linux-aarch64.AppImage.sig",
+            "size": 432
+          },
+          {
+            "name": "XI-on-Anything-linux-x86_64.AppImage",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Anything-linux-x86_64.AppImage",
+            "size": 697539064
+          },
+          {
+            "name": "XI-on-Anything-linux-x86_64.AppImage.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Anything-linux-x86_64.AppImage.sig",
+            "size": 428
+          },
+          {
+            "name": "XI-on-Anything-windows-x64-setup.exe",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Anything-windows-x64-setup.exe",
+            "size": 160915621
+          },
+          {
+            "name": "XI-on-Anything-windows-x64-setup.exe.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Anything-windows-x64-setup.exe.sig",
+            "size": 448
+          },
+          {
+            "name": "XI-on-Mac-macos-arm64.app.tar.gz",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Mac-macos-arm64.app.tar.gz",
+            "size": 298932876
+          },
+          {
+            "name": "XI-on-Mac-macos-arm64.app.tar.gz.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Mac-macos-arm64.app.tar.gz.sig",
+            "size": 424
+          },
+          {
+            "name": "XI-on-Mac-macos-arm64.zip",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.33/XI-on-Mac-macos-arm64.zip",
+            "size": 299889173
+          }
+        ]
+      },
+      {
         "tag": "v0.4.31",
         "name": "XI on Anything 0.4.31",
         "date": "2026-12-23T05:20:59Z",
@@ -7983,85 +8042,6 @@
             "name": "XI-on-Mac-macos-arm64.zip",
             "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Mac-macos-arm64.zip",
             "size": 241930968
-          }
-        ]
-      },
-      {
-        "tag": "v0.4.24",
-        "name": "XI on Anything 0.4.24",
-        "date": "2026-12-17T08:31:22Z",
-        "page": "https://github.com/ff-on-anything/xi-on-anything/releases/tag/v0.4.24",
-        "notes": "**macOS** (Apple silicon): paste into Terminal\n\n```bash\ncurl -fsSL https://raw.githubusercontent.com/ff-on-anything/xi-on-anything/main/install.sh | bash\n```\n\n**Windows**: download and run [XI-on-Anything-windows-x64-setup.exe](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Anything-windows-x64-setup.exe). If Windows says it protected your PC, click *More info*, then *Run anyway*.\n\n**Linux and the Steam Deck**: download [XI-on-Anything-linux-x86_64.AppImage](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Anything-linux-x86_64.AppImage) (or [the aarch64 one](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Anything-linux-aarch64.AppImage) for arm64), make it executable and run it.\n\nInstalled launchers update themselves. Built from commit `3270f3bf69ee`.",
-        "assets": [
-          {
-            "name": "latest.json",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/latest.json",
-            "size": 2526
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/SHA256SUMS",
-            "size": 1219
-          },
-          {
-            "name": "XI-on-Anything-android-arm64.apk",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Anything-android-arm64.apk",
-            "size": 482004262
-          },
-          {
-            "name": "XI-on-Anything-android-arm64.apk.idsig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Anything-android-arm64.apk.idsig",
-            "size": 3807653
-          },
-          {
-            "name": "XI-on-Anything-ios.ipa",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Anything-ios.ipa",
-            "size": 142895993
-          },
-          {
-            "name": "XI-on-Anything-linux-aarch64.AppImage",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Anything-linux-aarch64.AppImage",
-            "size": 576977416
-          },
-          {
-            "name": "XI-on-Anything-linux-aarch64.AppImage.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Anything-linux-aarch64.AppImage.sig",
-            "size": 432
-          },
-          {
-            "name": "XI-on-Anything-linux-x86_64.AppImage",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Anything-linux-x86_64.AppImage",
-            "size": 592509432
-          },
-          {
-            "name": "XI-on-Anything-linux-x86_64.AppImage.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Anything-linux-x86_64.AppImage.sig",
-            "size": 428
-          },
-          {
-            "name": "XI-on-Anything-windows-x64-setup.exe",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Anything-windows-x64-setup.exe",
-            "size": 132441814
-          },
-          {
-            "name": "XI-on-Anything-windows-x64-setup.exe.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Anything-windows-x64-setup.exe.sig",
-            "size": 448
-          },
-          {
-            "name": "XI-on-Mac-macos-arm64.app.tar.gz",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Mac-macos-arm64.app.tar.gz",
-            "size": 240980829
-          },
-          {
-            "name": "XI-on-Mac-macos-arm64.app.tar.gz.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Mac-macos-arm64.app.tar.gz.sig",
-            "size": 424
-          },
-          {
-            "name": "XI-on-Mac-macos-arm64.zip",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.24/XI-on-Mac-macos-arm64.zip",
-            "size": 241931329
           }
         ]
       }
@@ -9654,6 +9634,105 @@
     ],
     "fridinator1/safehouse": [
       {
+        "tag": "v0.5.517",
+        "name": "SafeHouse 0.5.517",
+        "date": "2026-12-30T02:09:48Z",
+        "page": "https://github.com/FridiNaTor1/SafeHouse/releases/tag/v0.5.517",
+        "notes": "SafeHouse 0.5.517, built 2026-12-30 from 036e4e5e.\n\nThis update brings together the work of many contributors: over 40 fixes for Sly 3, its PS3 HD textures, and mods with program code on every platform.\n\n## Highlights\n- **PS3 HD textures for Sly 3:** import them from your own copy of The Sly Collection, as in Sly 1 and Sly 2\n- **Sly 3 plays much closer to the PS2 original**, with over 40 fixes for missions, gadgets, guards and cameras\n- **Mods with program code** no longer need Windows\n- **Nintendo Switch:** discs over 4 GB install on FAT32 cards (the European Sly 3), and Bentley's Hackpack is back in the launcher\n\n## Sly 3\n- **Bentley:** the Hover Pack, Adrenaline Burst, Size Destabilizer and Insanity Strike work, and one sleep dart puts a guard to sleep\n- **Murray:** he can slam and throw the guard he carries, his Temporal Lock starts, and his fire power-ups show their flames\n- **Missions:** the darts work on the giant Carmelita, Bentley's screens in episode 3 show, and Sly can no longer get stuck in the crawl at the Venice police station\n- **Cameras:** Camera Options apply to the binocucom, turrets and swimming, and the camera no longer stays on Dimitri after a wrong answer\n- **World:** bending poles throw Sly again, crates and boats float on the waves, rain falls at the right slant, and the treasure map leaves its trail\n- **Two-player games:** you can go back from the controller page with only one controller\n- **New settings:** brightness (not on Mac, iPhone or iPad) and stick dead zone, in the launcher\n- The HD texture import also adds missing French and Spanish lines from the PS3 disc\n\n## Mods for Sly 3\n- Every mod shows what it may do before you switch it on, and nothing runs until you allow it\n- **Astra Jetpack Pro** comes along as an example mod. It is off until you enable it, and it stays away once you remove it\n- Large texture packs import from the Mods page\n- Make your own mods with [SlyForge Studio](https://mr-shakos.github.io/SafeHouse/slyforge/)\n\n## Launcher and platforms\n- **Gamepad:** Up and Down stay in their column, Right or A goes in, Left or B goes back\n- Scrolling the settings no longer changes them\n- **Android:** missing scenery on some Mali-G720 phones, and games can be moved to the phone's shared storage\n- **Switch:** the launcher always lists Bentley's Hackpack and says how to install it\n- **Sly 2 and Sly 3:** no more crash when some cutscenes play, such as the end of Sly 2's prologue\n- **RecompLauncher:** SafeHouse can be installed and started from it\n\n## Thanks\n- **Mr Shakos** for SlyForge, the mod support and many Sly 3 fixes\n- **eliasm4r** for the Sly 3 fixes, the launcher's gamepad controls and the Android and Switch fixes\n- **ridwanc12** for Sly 3's HD textures, **borjavelez** for the cutscene crash, and **Xarishark** for RecompLauncher\n- Everyone who reported bugs and tested\n\nYour saves, settings and installed games are kept.\n\n## Downloads\n\n| For | File |\n|---|---|\n| Windows, installer | `SafeHouse-Launcher-Windows-x86_64-Setup.exe` |\n| Windows, portable (unzip and open `SafeHouse.exe`) | `SafeHouse-Launcher-Windows-x86_64-Portable.zip` |\n| Windows on ARM, installer | `SafeHouse-Launcher-Windows-arm64-Setup.exe` |\n| Windows on ARM, portable | `SafeHouse-Launcher-Windows-arm64-Portable.zip` |\n| Linux and Steam Deck, AppImage | `SafeHouse-Launcher-Linux-x86_64.AppImage` |\n| Linux, archive | `SafeHouse-Launcher-Linux-x86_64.tar.gz` |\n| Linux on ARM (Steam Frame), AppImage | `SafeHouse-Launcher-Linux-aarch64.AppImage` |\n| Linux on ARM, archive | `SafeHouse-Launcher-Linux-aarch64.tar.gz` |\n| macOS, Apple silicon | `SafeHouse-Launcher-macOS-arm64.dmg` |\n| macOS, Intel | `SafeHouse-Launcher-macOS-x86_64.dmg` |\n| Nintendo Switch (homebrew, copy to `sdmc:/switch/SafeHouse/`) | `SafeHouse.nro` |\n| Nintendo Switch 2 (kaiHEN homebrew, copy to `sdmc:/switch/SafeHouse/`) | `SafeHouse-NX2.nro` |\n| Android and Meta Quest (preview) | `SafeHouse-Android-arm64-v8a.apk` |\n| iPhone and iPad (sideload with AltSto...",
+        "assets": [
+          {
+            "name": "SafeHouse-Android-arm64-v8a.apk",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-Android-arm64-v8a.apk",
+            "size": 43158615
+          },
+          {
+            "name": "SafeHouse-iOS.ipa",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-iOS.ipa",
+            "size": 62582498
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-aarch64.AppImage",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-Launcher-Linux-aarch64.AppImage",
+            "size": 55802376
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-aarch64.tar.gz",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-Launcher-Linux-aarch64.tar.gz",
+            "size": 58706012
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-x86_64.AppImage",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-Launcher-Linux-x86_64.AppImage",
+            "size": 56515064
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-x86_64.tar.gz",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-Launcher-Linux-x86_64.tar.gz",
+            "size": 59628877
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-arm64.dmg",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-Launcher-macOS-arm64.dmg",
+            "size": 44964366
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-arm64.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-Launcher-macOS-arm64.zip",
+            "size": 40990234
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-x86_64.dmg",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-Launcher-macOS-x86_64.dmg",
+            "size": 48336117
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-x86_64.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-Launcher-macOS-x86_64.zip",
+            "size": 43663840
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-arm64-Portable.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-Launcher-Windows-arm64-Portable.zip",
+            "size": 113419890
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-arm64-Setup.exe",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-Launcher-Windows-arm64-Setup.exe",
+            "size": 71453758
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-x86_64-Portable.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-Launcher-Windows-x86_64-Portable.zip",
+            "size": 123030383
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-x86_64-Setup.exe",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-Launcher-Windows-x86_64-Setup.exe",
+            "size": 81692784
+          },
+          {
+            "name": "SafeHouse-NX2.nro",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-NX2.nro",
+            "size": 63329931
+          },
+          {
+            "name": "SafeHouse-update.json",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse-update.json",
+            "size": 3653
+          },
+          {
+            "name": "SafeHouse.nro",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SafeHouse.nro",
+            "size": 62801547
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.517/SHA256SUMS",
+            "size": 1710
+          }
+        ]
+      },
+      {
         "tag": "v0.5.469",
         "name": "SafeHouse 0.5.469",
         "date": "2026-12-24T23:26:56Z",
@@ -10144,105 +10223,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.155/SHA256SUMS",
-            "size": 1710
-          }
-        ]
-      },
-      {
-        "tag": "v0.3.153",
-        "name": "SafeHouse 0.3.153",
-        "date": "2026-11-25T14:58:09Z",
-        "page": "https://github.com/FridiNaTor1/SafeHouse/releases/tag/v0.3.153",
-        "notes": "SafeHouse 0.3.153, built 2026-11-25 from ee00be5e.\n\nA big update: Sly 1 rebuilt on the latest ProjectCane and brought up to Sly 2's level on every platform, a round of Android improvements for all the games, and a lot of Sly 2 fixes. You still need your own copy of the games.\n\n## Highlights\n- **Sly 1 rebuilt** on ProjectCane 0.5.0 by theclub654, now on **every platform**: Windows, Linux, macOS, Android and Meta Quest, iOS / iPadOS, Nintendo Switch and Switch 2\n- **Native Vulkan** for Sly 1, like Sly 2, with OpenGL (and OpenGL ES on Android) as a fallback\n- Sly 1 gets Sly 2's quality-of-life features: keyboard and mouse, controller icons, high refresh rates, super ultrawide, a debug menu\n- **Every region's Sly 1 disc:** USA, Europe, Japan and Korea, and the **PS3 Sly Collection HD textures**\n- **Android:** Turnip drivers, updates inside the launcher, install and save locations like on PC, Meta Quest 2, older Android versions\n- **Freeze camera and time controls** in all three games' debug menus, for screenshots and videos\n\n## Sly 1\n- Rebuilt on ProjectCane 0.5.0 by theclub654, kept as its own repository so new ProjectCane updates come in easily\n- **Native Vulkan** with OpenGL fallback; Metal on macOS / iOS; the Switch renderer; OpenGL ES on Android when Vulkan isn't available\n- **Every region's disc** (USA, Europe, Japan, Korea), installed by the launcher, with every language of the disc\n- **PS3 Sly Collection HD textures** (colours matched, so eyes keep their colour)\n- **Keyboard and mouse** with the same layout as Sly 2 and Sly 3, remappable in the game and in the launcher\n- **Controller button icons:** Xbox, Steam Controller, Steam Deck, Nintendo Switch, PS5, PS4, PS3 or the original PS2 icons, switching with the device you use, including the rhythm game's notes and the tutorial's stick icons (WASD and the mouse on keyboard)\n- **Rhythm game keys** on keyboard: W, A, D and Space by default, remappable\n- **Frame rates:** 30, 60, 90, 120, 144, 240 FPS and uncapped\n- **Super ultrawide** up to 32:9 with **HUD Placement**; binocucom talk windows that use the wider screen\n- **Settings.ini** like Sly 2, with **Audio Output** device selection on desktop\n- **Hold to skip** cutscenes and binocucom talks (2 s with a ring), or **Instant Skip**\n- **Debug menu** like Sly 2's (Debug mode, F10): warps, noclip, free camera, teleports and more\n- Bigger option pages that scroll calmly with the mouse\n- Fixes:\n  - Title screen music\n  - Wrong sound effects on USA installs (episode sound banks mixed up), by razziedazzel; existing installs are fixed without reinstalling\n  - A crash when going through a door while a charm swirls (ProjectCane #57)\n  - A loud howl in High Class Heist's water section on Windows (ProjectCane #49)\n  - Crash reports and error messages instead of silent exits\n\n## Sly 2\n- Outlines stay solid in front of water and light (also in Sly 3)\n- Explosions from oil drums, crates and guards appear again (they went off far away)\n- Sly can no longer climb the invisible pipes the Contessa uses (Episodes 4 and 5)\n- Episode 7: job progress no longer goes back, and the bear cave's ice cracks make their noise again\n- Episode 3: the water bug alerts the guards again\n- Hacking: fire with the right stick again (advanced controls)\n- The Controls page animates the controller you use from the start\n\n## Android and Meta Quest\n- **Turnip drivers** for Adreno GPUs (import a driver package in the launcher); a game that shows no picture goes back to the system driver by itself\n- **Updates inside the launcher**, like on PC\n- **Install, save and disc image locations** like on PC\n- **Meta Quest 2** supported natively\n- **Older Android versions** (Android 5 and newer); phones without Vulkan use OpenGL ES\n- OpenGL ES works again for all three games, and the game no longer switches to OpenGL by mistake after being closed while starting\n- The Back button closes a game cleanly\n- Swipe to scroll in the launcher's pages\n\n## All games\n- **Freeze Camera** in th...",
-        "assets": [
-          {
-            "name": "SafeHouse-Android-arm64-v8a.apk",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-Android-arm64-v8a.apk",
-            "size": 32957562
-          },
-          {
-            "name": "SafeHouse-iOS.ipa",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-iOS.ipa",
-            "size": 51567078
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-aarch64.AppImage",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-Launcher-Linux-aarch64.AppImage",
-            "size": 45632008
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-aarch64.tar.gz",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-Launcher-Linux-aarch64.tar.gz",
-            "size": 47735694
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-x86_64.AppImage",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-Launcher-Linux-x86_64.AppImage",
-            "size": 45922808
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-x86_64.tar.gz",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-Launcher-Linux-x86_64.tar.gz",
-            "size": 48245779
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-arm64.dmg",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-Launcher-macOS-arm64.dmg",
-            "size": 36417292
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-arm64.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-Launcher-macOS-arm64.zip",
-            "size": 32885987
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-x86_64.dmg",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-Launcher-macOS-x86_64.dmg",
-            "size": 39022380
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-x86_64.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-Launcher-macOS-x86_64.zip",
-            "size": 34984847
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-arm64-Portable.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-Launcher-Windows-arm64-Portable.zip",
-            "size": 44311739
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-arm64-Setup.exe",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-Launcher-Windows-arm64-Setup.exe",
-            "size": 25632790
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-x86_64-Portable.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-Launcher-Windows-x86_64-Portable.zip",
-            "size": 46654470
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-x86_64-Setup.exe",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-Launcher-Windows-x86_64-Setup.exe",
-            "size": 27815238
-          },
-          {
-            "name": "SafeHouse-NX2.nro",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-NX2.nro",
-            "size": 52941855
-          },
-          {
-            "name": "SafeHouse-update.json",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse-update.json",
-            "size": 3651
-          },
-          {
-            "name": "SafeHouse.nro",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SafeHouse.nro",
-            "size": 52585503
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.153/SHA256SUMS",
             "size": 1710
           }
         ]
@@ -15489,27 +15469,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **311dc5b591bfe98d726d76de3cdef2c012a241e7** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added a switch for each mod to the gameplay settings, with the name of the mod in the language of the player\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed the mods that come with TRX to be zip files in `mods/`, so that a player can delete or replace each one\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a game to add to the strings of every game it builds on, instead of only the first one\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the `--mod` command-line option to `--game`, and the `/mod` console command to `/game`\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older custom levels that used incorrect wall portals (#7379 / TRX2277)\n- Fixed potential crashes in older custom levels that have doors placed beyond their room's bounds (#7378 / TRX2276)\n- Fixed a random crash when starting a level that has more than one injection (TRX2299)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation controllers showing each other's names in the controls menu (#7080 / TRX1970)\n\n**Lua**\n- Added `trx.files`, which reads the game files and lists a folder from the mod, the games it builds on and the configuration directory together, and writes files in the folders that the game writes to\n- Added `trx.mods`, which lists the mods\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n- Added `trx.events.on_fmv_end`, which happens once a movie has finished or been skipped (TRX2152)\n- Added `trx.events.on_secret_found`, which happens when Lara finds a secret she did not have\n- Added `trx.game.Level.hub_levels`, which lists the levels of the hub a level belongs to (TRX2269)\n- Added `trx.game.Level.hub_title`, which names the hub that a level starts (TRX2269)\n- Added a `hub_title` field to the level entries of the game strings, which names the hub that the level starts (TRX2269)\n- Changed `trx.mod` to be `trx.games`, which lists the games and switches between them\n- Changed `trx.lara.head_rot` and `trx.lara.torso_rot` to be writabl...",
+        "notes": "**Unreleased** – **824607fdb8ff0be319105b2892a77a7dc8935d0f** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added a switch for each mod to the gameplay settings, with the name of the mod in the language of the player\n- Added the `setting(tab=..., after=..., old=...)` call to `mod.txt`, which lets a mod place its switch on another settings tab and name the setting that the switch replaces\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed the layered secret music setting to be a mod, in the same place in the sound settings\n- Changed the mods that come with TRX to be zip files in `mods/`, so that a player can delete or replace each one\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a game to add to the strings of every game it builds on, instead of only the first one\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the `--mod` command-line option to `--game`, and the `/mod` console command to `/game`\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older custom levels that used incorrect wall portals (#7379 / TRX2277)\n- Fixed potential crashes in older custom levels that have doors placed beyond their room's bounds (#7378 / TRX2276)\n- Fixed a random crash when starting a level that has more than one injection (TRX2299)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation controllers showing each other's names in the controls menu (#7080 / TRX1970)\n\n**Lua**\n- Added `trx.files`, which reads the game files and lists a folder from the mod, the games it builds on and the configuration directory together, and writes files in the folders that the game writes to\n- Added `trx.mods`, which lists the mods\n- Added the `trx.rules.music.layer_secret` rule, which makes the secret music play over the level music\n- Added `trx.items.Item.include_in_kill_stats`, for leaving a spawned enemy out of the level kill statistics (TRX2206)\n- Added `trx.events.on_fmv_end`, which happens once a movie has finished or been skipped (TRX2152)\n- Added `trx.events.on_secret_found`, which happens when Lara finds a secret she did not have\n- Added `trx.game.Level.hub_levels`, which lists the levels of the hub a level belongs to...",
         "assets": [
           {
-            "name": "TRX-1.13-125-g311dc5b-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-125-g311dc5b-TombEditor.zip",
-            "size": 81223378
+            "name": "TRX-1.13-129-g824607f-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-129-g824607f-TombEditor.zip",
+            "size": 81244168
           },
           {
-            "name": "TRX-1.13-125-g311dc5b-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-125-g311dc5b-Linux.zip",
-            "size": 67826691
+            "name": "TRX-1.13-129-g824607f-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-129-g824607f-Linux.zip",
+            "size": 67841741
           },
           {
-            "name": "TRX-1.13-125-g311dc5b-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-125-g311dc5b-Windows.zip",
-            "size": 88999297
+            "name": "TRX-1.13-129-g824607f-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-129-g824607f-Windows_32-bit.zip",
+            "size": 83705039
           },
           {
-            "name": "TRX-1.13-125-g311dc5b-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-125-g311dc5b-Windows_32-bit.zip",
-            "size": 83694884
+            "name": "TRX-1.13-129-g824607f-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-129-g824607f-Windows.zip",
+            "size": 89021282
           }
         ]
       },
@@ -17897,32 +17877,32 @@
         "name": "Alex Kidd in Miracle World: 40 Year Edition v1.3.4",
         "date": "2026-12-29T06:41:24Z",
         "page": "https://github.com/mr-finster/akmw40/releases/tag/v1.3.4",
-        "notes": "**Miracle Run: fairer jumps and flames that behave, all from your reports.**\n\n- **Flames stay in their own room.** In castles, the ones that fly in circles could follow you into the next room. Others never showed up at all, so expect to meet a few more of them.\n- **No more brutal lava jumps.** Some lava pits had blocks hanging so low over them that you could barely jump.\n- **Fairer spikes in castles.** There's room to jump every new spike pit, and room to land after it.\n- **No more dead ends in castle rooms.** Some had a piece of ladder hanging in the air, or a part you could see but never reach.\n- **Water stages keep their tune** when you pause or lose a life. Some play the peticopter music for a change, and it used to switch.\n\n**In your browser:** the Fullscreen button no longer covers your money. It hides while you play and comes back when you move the mouse or tap near the top of the screen.\n\nA seed you know still has the same stages in the same order, with these changes in them.\n\n**Also new since v1.3.2:** harder castles, Janken the Great is different in every run, and the 40 Year backgrounds are right in 4:3.\n\nNew in 1.3: the picture takes 2 to 9 times less graphics work, and Controls has **Touch size** and **Touch opacity**.\n\n**You'll need your own ROM**, *Alex Kidd in Miracle World (USA, Europe) (Rev 1)*, a `.sms` file, or a `.zip` with it inside (SHA-1 `6d052e0cca3f2712434efd856f733c03011be41c`). No game files are included.\n\n| Download | For |\n| --- | --- |\n| `AlexKidd-mac.zip` | macOS 10.13 or later, Apple silicon and Intel. Unzip it and move the AlexKidd folder out of Downloads (to Applications, say) with Finder before you open the app the first time. It isn't notarized, so the first time, right-click the app and choose Open. On macOS 15 or later, open it once, then go to System Settings > Privacy & Security > Open Anyway. |\n| `AlexKidd-windows.zip` | Windows 10 (1903) or 11, 64-bit. It isn't signed, so if SmartScreen stops it, hit More info, then Run anyway. |\n| `AlexKidd-linux-x86_64.tar.gz` | Linux x86-64 and the Steam Deck (glibc 2.35+, so Ubuntu 22.04, Debian 12, SteamOS 3 or newer) |\n| `AlexKidd-linux-arm64.tar.gz` | Linux on ARM64, like a Raspberry Pi 5 or ARM laptops and boards (glibc 2.35+) |\n| `AlexKidd-android.apk` | Android 8.0 or later, 64-bit and 32-bit phones. Open it on your phone or tablet and allow installs from your browser when asked. |\n\nAlready playing? Unzip the new version over your AlexKidd folder: your settings and saves are kept. This is an unofficial fan project, not affiliated with or endorsed by Sega.",
+        "notes": "**Miracle Run: fairer jumps and flames that behave, all from your reports.**\n\n- **Flames stay in their own room.** In castles, the ones that fly in circles could follow you into the next room. Others never showed up at all, so expect to meet a few more of them.\n- **No more brutal lava jumps.** Some lava pits had blocks hanging so low over them that you could barely jump.\n- **Fairer spikes in castles.** There's room to jump every new spike pit, and room to land after it.\n- **No more dead ends in castle rooms.** Some had a piece of ladder hanging in the air, or a part you could see but never reach.\n- **Water stages keep their tune** when you pause or lose a life. Some play the peticopter music for a change, and it used to switch.\n\n**In your browser:** the Fullscreen button no longer covers your money. It hides while you play and comes back when you move the mouse or tap near the top of the screen.\n\nA seed you know still has the same stages in the same order, with these changes in them.\n\n**Also new since v1.3.2:** harder castles, Janken the Great is different in every run, and the 40 Year backgrounds are right in 4:3.\n\nNew in 1.3: the picture takes 2 to 9 times less graphics work, and Controls has **Touch size** and **Touch opacity**.\n\n**You'll need your own ROM**, *Alex Kidd in Miracle World (USA, Europe) (Rev 1)*, a `.sms` file, or a `.zip` with it inside (SHA-1 `6d052e0cca3f2712434efd856f733c03011be41c`). No game files are included.\n\n| Download | For |\n| --- | --- |\n| `AlexKidd-mac.zip` | macOS 10.13 or later, Apple silicon and Intel. Unzip it and move the AlexKidd folder out of Downloads (to Applications, say) with Finder before you open the app the first time. It isn't notarized, so the first time, right-click the app and choose Open. On macOS 15 or later, open it once, then go to System Settings > Privacy & Security > Open Anyway. |\n| `AlexKidd-windows.zip` | Windows 10 (1903) or 11, 64-bit. It isn't signed, so if SmartScreen stops it, hit More info, then Run anyway. |\n| `AlexKidd-linux-x86_64.tar.gz` | Linux x86-64 and the Steam Deck (glibc 2.35+, so Ubuntu 22.04, Debian 12, SteamOS 3 or newer) |\n| `AlexKidd-linux-arm64.tar.gz` | Linux on ARM64, like a Raspberry Pi 5 or ARM laptops and boards (glibc 2.35+) |\n| `AlexKidd-android.apk` | Android 8.0 or later, 64-bit and 32-bit phones. Open it on your phone or tablet and allow installs from your browser when asked. |\n\nAlready playing? Unzip the new version over your AlexKidd folder: your settings and saves are kept. This is an unofficial fan project, not affiliated with or endorsed by Sega.\n\n\n\n---\n\n**Updated (hotfix 1).** Same version, new downloads:\n\n- **Miracle Run: no more blocked rooms in the final castle.** Some side rooms had a gap too low for Alex to get through, or a way in he couldn't quite jump up to, so you couldn't reach the rest of the room. They're open now.\n- **Small sealed-off corners in castles are gone,** along with parts shut behind a block that's too high to reach.\n\nA seed you know still has the same stages in the same order. Some castles have rooms in a different layout.\n\nAlready playing? Download it again and unzip it over your AlexKidd folder: your settings and saves are kept. On Android, install the new APK over the old one.",
         "assets": [
           {
             "name": "AlexKidd-android.apk",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.4/AlexKidd-android.apk",
-            "size": 7492072
+            "size": 7502352
           },
           {
             "name": "AlexKidd-linux-arm64.tar.gz",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.4/AlexKidd-linux-arm64.tar.gz",
-            "size": 4436608
+            "size": 4442574
           },
           {
             "name": "AlexKidd-linux-x86_64.tar.gz",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.4/AlexKidd-linux-x86_64.tar.gz",
-            "size": 4710481
+            "size": 4716297
           },
           {
             "name": "AlexKidd-mac.zip",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.4/AlexKidd-mac.zip",
-            "size": 7046556
+            "size": 7063918
           },
           {
             "name": "AlexKidd-windows.zip",
             "url": "https://github.com/mr-finster/akmw40/releases/download/v1.3.4/AlexKidd-windows.zip",
-            "size": 5094333
+            "size": 5100964
           }
         ]
       },
@@ -18635,45 +18615,6 @@
     ],
     "nautaro/dbz-bt4-tag-team-decomp": [
       {
-        "tag": "v1.0.0.1",
-        "name": "BT4decomp 1.0.0.1",
-        "date": "2026-12-29T11:18:29Z",
-        "page": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v1.0.0.1",
-        "notes": "## What's new since R5 2.1\n\n**Online play requires version 1.0.0.1.** If automatic updates are enabled, stay at the main menu until the download finishes, then accept the restart.\n\n### Fighters and combat\n\n- **Goku (Daima)** joins the roster with five starting forms. Select Goku (End) and choose base form, Super Saiyan, Super Saiyan 2, 3 or 4.\n- **Combos and throws.** Several fighters have new finishers, step-in attacks and throws. Adult Gohan can now follow up his opening kick without stepping back.\n- **Dodging.** The game now registers a quick press of the guard button during a special move’s cinematic, even if you release it before the action resumes. Dodge timing after heavy hits has also changed.\n- **Balance.** Individual fighters received adjustments to attack damage, skill costs, consecutive ki blasts, flight speed and the time between character switches.\n\n### Local duels\n\n- **Adaptive CPU** adjusts its tactics as the fight unfolds. You can save what it learns for each matchup, practice without saving or reset its memory for a specific pair of fighters.\n- **Ultimate Warrior** adds a tougher CPU opponent for one-on-one duels.\n\n### Z Warriors and online play\n\n- Existing Z Warriors load from your usual mods folder again. The game keeps Daima forms separate from your custom fighters.\n- Duels, team battles and tournaments now group transformations under their base fighter.\n- Fixed form selection for custom fighters online and improved input synchronization in Tag Team.\n- Fixed a Windows crash when opening Online and made sign-in errors easier to understand.\n\n### Music and menus\n\n- Updated menu layouts for widescreen displays.\n- Added six tracks to the music selector, including *Awakening*, *Hidden Power*, *Jaka Jaan* and *Total War*.\n\n### Downloads\n\n[**Windows x64**](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0.1/BT4decomp-windows-x64.zip) · [**Linux x64**](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0.1/BT4decomp-linux-x64.zip) · [**macOS Apple Silicon**](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0.1/BT4decomp-macos-arm64.zip)\n\nInstall over [R5 2.1](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R5.4) or 1.0.0.\n\n<!-- bt4-update:en\nUpgrading from R5 2.1 adds five Goku (Daima) forms, two CPU options, six tracks and combat adjustments. Your Z Warriors are back. Online requires 1.0.0.1.\n-->\n\n<!-- bt4-update:es\nDesde R5 2.1 sumamos cinco formas de Goku (Daima), dos opciones de CPU, seis temas y ajustes de combate. Vuelven tus Z Warriors. Online requiere la 1.0.0.1.\n-->\n\n<!-- bt4-update:pt\nDesde a R5 2.1, adicionamos cinco formas de Goku (Daima), duas opções de CPU, seis músicas e ajustes de combate. Seus Z Warriors estão de volta. O modo online exige a versão 1.0.0.1.\n-->",
-        "assets": [
-          {
-            "name": "BT4decomp-linux-x64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0.1/BT4decomp-linux-x64.zip",
-            "size": 806675738
-          },
-          {
-            "name": "BT4decomp-linux-x64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0.1/BT4decomp-linux-x64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-macos-arm64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0.1/BT4decomp-macos-arm64.zip",
-            "size": 792315838
-          },
-          {
-            "name": "BT4decomp-macos-arm64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0.1/BT4decomp-macos-arm64.zip.sig",
-            "size": 129
-          },
-          {
-            "name": "BT4decomp-windows-x64.zip",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0.1/BT4decomp-windows-x64.zip",
-            "size": 808153907
-          },
-          {
-            "name": "BT4decomp-windows-x64.zip.sig",
-            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v1.0.0.1/BT4decomp-windows-x64.zip.sig",
-            "size": 129
-          }
-        ]
-      },
-      {
         "tag": "v0.1.40.0-R5.4",
         "name": "BT4decomp 0.1.40.0 R5 2.1",
         "date": "2026-12-21T01:47:30Z",
@@ -18864,6 +18805,45 @@
           {
             "name": "BT4decomp-windows-x64.zip.sig",
             "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.5/BT4decomp-windows-x64.zip.sig",
+            "size": 129
+          }
+        ]
+      },
+      {
+        "tag": "v0.1.40.0-R4.4",
+        "name": "BT4decomp 0.1.40.0 R4 3.0",
+        "date": "2026-12-09T04:39:31Z",
+        "page": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R4.4",
+        "notes": "## Download\r\n\r\n- [Windows x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-windows-x64.zip)\r\n- [Linux x64](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-linux-x64.zip)\r\n- [macOS Apple Silicon](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-macos-arm64.zip)\r\n\r\n**Required base for this update:** [BT4decomp 0.1.40.0 R4 2.0](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/v0.1.40.0-R4.2).\r\n\r\n- Restored the native-style Z Warriors menu label and fitted the reserve fighter portrait to its HUD frame.\r\n- Z Warriors retain their clean outfit and palette through damage and status effects. Old generated packs are rebuilt from the saved warrior recipe.\r\n- Ranked badges now follow the requested thresholds. Bronze starts at 0, Silver at 1000, Gold at 2500, Diamond at 3000, and Kacchin Steel at 5000.\r\n- Restored the Dragon Homing follow-up and Tag Team behavior from the R3 1.5 release.\r\n- Practice clears the previous online session before loading its fighter selector.\r\n- Local battles and the character reference use the selected Z Warrior costume. Composed models retain their texture layout when a battle requests a damaged variant.\r\n- Workshop resolves dependencies from the shared warrior library in both game editions. BT3 appearances stay in the custom roster.\r\n- The character preview can zoom out past its starting position. The fighter selector bounds the crop used to construct the small portrait.\r\n- The modern HUD uses the standard fighter portrait outside Tag Team. Compatible quick matches can retry with the standard roster if the shared fighters differ.\r\n- On Windows, F1 Performance includes a Stuttering Fix that disables DirectInput after restarting the game.\r\n\r\n<!-- bt4-update:en\r\nRestores the Z Warriors menu label, fits reserve portraits, keeps Z Warriors in their clean outfit during battle, and updates the Ranked badge thresholds. Restores the Dragon Homing follow-up and the previous Tag Team behavior. Updates Practice, Z Warriors, Workshop, the modern HUD and quick match. Adds a Windows Stuttering Fix in F1.\r\n-->\r\n\r\n<!-- bt4-update:es\r\nRestaura el rótulo de Z Warriors, encuadra los retratos de relevo, conserva el traje limpio en combate y actualiza los rangos de Clasificatorias. Restaura la acometida dragón y el comportamiento anterior de Tag Team. Actualiza Práctica, Z Warriors, Workshop, el HUD moderno y partida rápida. Añade Stuttering Fix en F1 para Windows.\r\n-->\r\n\r\n<!-- bt4-update:pt\r\nRestaura o título de Z Warriors, enquadra os retratos de reserva, mantém o traje intacto em combate e atualiza os limites das ranqueadas. Restaura a perseguição do dragão e o comportamento anterior do Tag Team. Atualiza Treino, Z Warriors, Workshop, HUD moderno e partida rápida. Adiciona Stuttering Fix no F1 para Windows.\r\n-->\r\n\r\n## Optional downloads\r\n\r\n- [Texture packs](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/bt4-hd-textures-v1.0-light)\r\n- [Language packs](https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/tag/bt4-language-packs-b14rev2-v1)",
+        "assets": [
+          {
+            "name": "BT4decomp-linux-x64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-linux-x64.zip",
+            "size": 118063693
+          },
+          {
+            "name": "BT4decomp-linux-x64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-linux-x64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "BT4decomp-macos-arm64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-macos-arm64.zip",
+            "size": 104331525
+          },
+          {
+            "name": "BT4decomp-macos-arm64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-macos-arm64.zip.sig",
+            "size": 129
+          },
+          {
+            "name": "BT4decomp-windows-x64.zip",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-windows-x64.zip",
+            "size": 120026137
+          },
+          {
+            "name": "BT4decomp-windows-x64.zip.sig",
+            "url": "https://github.com/NauTaro/DBZ-BT4-Tag-Team-Decomp/releases/download/v0.1.40.0-R4.4/BT4decomp-windows-x64.zip.sig",
             "size": 129
           }
         ]
@@ -25224,11 +25204,6 @@
         "notes": "Older automatic builds. The newest build of each platform is on [Realtime builds](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime).\n\n- Windows: the last 30 builds, `SHPC_rt-<version>.zip`. The launcher's **Build Settings → Realtime updates** can roll back to any of them for you.\n- Linux, macOS, iOS, Android: the last 15 builds of each, named `<platform>_<date>-<commit>`.\n\nThese are untested builds. Back up `gamedata/save` before going back to an older one.",
         "assets": [
           {
-            "name": "SHPC-linux-x64_2026.12.15-adac360f7.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.15-adac360f7.tar.gz",
-            "size": 28846742
-          },
-          {
             "name": "SHPC-linux-x64_2026.12.16-25c7024fb.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.16-25c7024fb.tar.gz",
             "size": 28848062
@@ -25299,9 +25274,9 @@
             "size": 29347790
           },
           {
-            "name": "SHPC-macos-arm64_2026.12.15-adac360f7.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.15-adac360f7.zip",
-            "size": 15088649
+            "name": "SHPC-linux-x64_2026.12.29-42ee5bfec.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.29-42ee5bfec.tar.gz",
+            "size": 31963670
           },
           {
             "name": "SHPC-macos-arm64_2026.12.16-25c7024fb.zip",
@@ -25374,9 +25349,9 @@
             "size": 15565246
           },
           {
-            "name": "SHPC_rt-2026.12.12.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.12.2.zip",
-            "size": 46255485
+            "name": "SHPC-macos-arm64_2026.12.29-42ee5bfec.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.29-42ee5bfec.zip",
+            "size": 15565145
           },
           {
             "name": "SHPC_rt-2026.12.13.1.zip",
@@ -25522,6 +25497,11 @@
             "name": "SHPC_rt-2026.12.26.1.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.26.1.zip",
             "size": 46797053
+          },
+          {
+            "name": "SHPC_rt-2026.12.29.1.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.29.1.zip",
+            "size": 46798473
           },
           {
             "name": "SilentHill-android_2026.12.15-784d725d3.apk",
@@ -25840,11 +25820,6 @@
         "notes": "Older automatic builds. The newest build of each platform is on [Realtime builds](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime).\n\n- Windows: the last 30 builds, `SHPC_rt-<version>.zip`. The launcher's **Build Settings → Realtime updates** can roll back to any of them for you.\n- Linux, macOS, iOS, Android: the last 15 builds of each, named `<platform>_<date>-<commit>`.\n\nThese are untested builds. Back up `gamedata/save` before going back to an older one.",
         "assets": [
           {
-            "name": "SHPC-linux-x64_2026.12.15-adac360f7.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.15-adac360f7.tar.gz",
-            "size": 28846742
-          },
-          {
             "name": "SHPC-linux-x64_2026.12.16-25c7024fb.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.16-25c7024fb.tar.gz",
             "size": 28848062
@@ -25915,9 +25890,9 @@
             "size": 29347790
           },
           {
-            "name": "SHPC-macos-arm64_2026.12.15-adac360f7.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.15-adac360f7.zip",
-            "size": 15088649
+            "name": "SHPC-linux-x64_2026.12.29-42ee5bfec.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.29-42ee5bfec.tar.gz",
+            "size": 31963670
           },
           {
             "name": "SHPC-macos-arm64_2026.12.16-25c7024fb.zip",
@@ -25990,9 +25965,9 @@
             "size": 15565246
           },
           {
-            "name": "SHPC_rt-2026.12.12.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.12.2.zip",
-            "size": 46255485
+            "name": "SHPC-macos-arm64_2026.12.29-42ee5bfec.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.29-42ee5bfec.zip",
+            "size": 15565145
           },
           {
             "name": "SHPC_rt-2026.12.13.1.zip",
@@ -26138,6 +26113,11 @@
             "name": "SHPC_rt-2026.12.26.1.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.26.1.zip",
             "size": 46797053
+          },
+          {
+            "name": "SHPC_rt-2026.12.29.1.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.29.1.zip",
+            "size": 46798473
           },
           {
             "name": "SilentHill-android_2026.12.15-784d725d3.apk",
@@ -30100,6 +30080,70 @@
     ],
     "tmcleroy/cps2recomp": [
       {
+        "tag": "v2.9.0",
+        "name": "v2.9.0",
+        "date": "2026-12-30T01:16:59Z",
+        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/v2.9.0",
+        "notes": "**Thirteen more arcade games, Hyper Street Fighter II EX, the newest arcadepatches releases, and smoother online play.**\nCapcom World 2, Quiz Nanairo Dreams, Pnickies, Gulun.Pa!, Street Fighter Zero for the CPS Changer, Mega Man: The Power Battle's\nCPS-2 version and seven more Japanese quizzes, puzzles, medal games and rides join the collection, all early: tell us what you find.\nstrygo's releases of 27 December play, and most of what a patched version changes is now translated ahead of time. A hitch on one computer\nno longer slows both players' games, the fighting games have more training aids, and all the text over the game has new letters.\nThe new games and patched versions were checked by the program playing itself, not yet by hand.\n**Online, both players need this version.**\n\nUnofficial native ports of Capcom's CPS-2 (and CPS-1) arcade games, in one download with one launcher. **No game\nis included: you need your own ROM sets** ([which ones](https://github.com/tmcleroy/cps2recomp#what-you-need)).\nEach download includes `cps2recomp.dat` for this version, for a ROM manager (**clrmamepro**, **ROMVault**) to check\nand rebuild your sets; see [MAME's guide to ROM sets](https://docs.mamedev.org/usingmame/aboutromsets.html) for how\nsplit, merged and non-merged sets work and why files may be missing.\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 10.15 Catalina or later, Apple silicon or Intel | **CPS2Recomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **CPS2Recomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **CPS2Recomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64: ARM handhelds, single-board computers) | **CPS2Recomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM phones and tablets | **CPS2Recomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **CPS-2 Recomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"CPS-2 Recomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `CPS2Recomp` folder, open **cps2recomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**. If Windows Security takes a game\n   away as `Program:Win32/Wacapew.A!ml` (its guess about new programs, not something it found in it), restore it\n   from **Protection history**; the programs are built in public from this repository.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf CPS2Recomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `CPS2Recomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/CPS2Recomp/cps2recomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a\n   game.\n\n### Android\n1. Download the APK on your phone or tablet and open it to install it (allow installs from your browser or file\n   manager when asked).\n2. Copy your ROM sets to the phone (USB, or any file manager). In the ap...",
+        "assets": [
+          {
+            "name": "CPS2Recomp-android.apk",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.9.0/CPS2Recomp-android.apk",
+            "size": 644181033
+          },
+          {
+            "name": "CPS2Recomp-linux-arm64.tar.gz",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.9.0/CPS2Recomp-linux-arm64.tar.gz",
+            "size": 841917341
+          },
+          {
+            "name": "CPS2Recomp-linux-x86_64.tar.gz",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.9.0/CPS2Recomp-linux-x86_64.tar.gz",
+            "size": 845507216
+          },
+          {
+            "name": "CPS2Recomp-macOS.zip",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.9.0/CPS2Recomp-macOS.zip",
+            "size": 1420748145
+          },
+          {
+            "name": "CPS2Recomp-windows-x64.zip",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.9.0/CPS2Recomp-windows-x64.zip",
+            "size": 690490551
+          },
+          {
+            "name": "csl-patcher.html",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.9.0/csl-patcher.html",
+            "size": 153926
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.9.0/SHA256SUMS.txt",
+            "size": 462
+          },
+          {
+            "name": "update-linux-arm64.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.9.0/update-linux-arm64.txt",
+            "size": 24549
+          },
+          {
+            "name": "update-linux-x86_64.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.9.0/update-linux-x86_64.txt",
+            "size": 24551
+          },
+          {
+            "name": "update-macos.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.9.0/update-macos.txt",
+            "size": 28587
+          },
+          {
+            "name": "update-windows-x64.txt",
+            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/v2.9.0/update-windows-x64.txt",
+            "size": 25367
+          }
+        ]
+      },
+      {
         "tag": "test-2026-12-27-windows",
         "name": "Test build 2026-12-27 (Windows, Hyper Fighting): online slowdown and freezes",
         "date": "2026-12-27T06:09:39Z",
@@ -30216,20 +30260,6 @@
             "name": "CPS2Recomp-SuperTurbo-test-windows-x64.zip",
             "url": "https://github.com/tmcleroy/cps2recomp/releases/download/test-2026-12-22-windows/CPS2Recomp-SuperTurbo-test-windows-x64.zip",
             "size": 22405150
-          }
-        ]
-      },
-      {
-        "tag": "test-2026-12-19-windows",
-        "name": "Test build 2026-12-19 (Windows): online joins that drop",
-        "date": "2026-12-19T18:48:36Z",
-        "page": "https://github.com/tmcleroy/cps2recomp/releases/tag/test-2026-12-19-windows",
-        "notes": "A test build for Windows: version 2.7.0 plus one fix for online play ([#820](https://github.com/tmcleroy/cps2recomp/pull/820)), and nothing else new. It plays online with the normal 2.7.0, and no launcher offers it as an update.\n\n**What to try:** inviting each other, several times, with each player hosting. The fix is for joins that drop just after the two find each other (\"Lost the connection to the host\", or the host back to waiting). Both players need this build for the fix to count.\n\n**To install:** close the launcher and the games, then unpack the zip over your copy (or into a new folder).\n\n**If a join still fails:** please send the log from **both** players. It now says which way each side was heard.",
-        "assets": [
-          {
-            "name": "CPS2Recomp-windows-x64.zip",
-            "url": "https://github.com/tmcleroy/cps2recomp/releases/download/test-2026-12-19-windows/CPS2Recomp-windows-x64.zip",
-            "size": 375662811
           }
         ]
       }
@@ -33215,11 +33245,25 @@
     ],
     "yorgunkral31/unleashedrecomp": [
       {
+        "tag": "metal-20261230",
+        "name": "Unofficial macOS Build (Apple Silicon, Native Metal) — 2026-12-30",
+        "date": "2026-12-30T01:22:58Z",
+        "page": "https://github.com/yorgunkral31/UnleashedRecomp/releases/tag/metal-20261230",
+        "notes": "# Unleashed Recompiled — Unofficial macOS Build (Apple Silicon, Native Metal)\n\n> **Unofficial community build.** Not affiliated with hedge-dev or SEGA. Report problems to [this fork's issues](https://github.com/yorgunkral31/UnleashedRecomp/issues), not to the upstream project.\n\nA macOS (Apple Silicon) build of [Unleashed Recompiled](https://github.com/hedge-dev/UnleashedRecomp) using the **native Metal rendering backend** from [hedge-dev/UnleashedRecomp#1648](https://github.com/hedge-dev/UnleashedRecomp/pull/1648) by [@squidbus](https://github.com/squidbus).\n\n## What's fixed since the 2026-11-10 build\n\n- **Crash at launch with Metal on macOS older than 27, for real this time.** The November build fixed the game's 1,385 shaders but I missed the app's own 23 shaders, which were still built for macOS 27 only, so Metal kept crashing at startup on older versions. All of them are now built for macOS 13 and later. Thanks to [@EccentricFalcon](https://github.com/EccentricFalcon) for the clear report in [#1](https://github.com/yorgunkral31/UnleashedRecomp/issues/1).\n- **Builds can be told apart.** Every build used to report itself as v1.0.3. This one has build number `20261230` (Finder → Get Info, or the crash report's version line shows `v1.0.3 (20261230)`).\n\nIf you switched to Vulkan to work around the crash, you can set `GraphicsAPI` back to `\"Auto\"` or `\"Metal\"`.\n\n<details><summary>How this was tested</summary>\n\n- On a macOS 15.8.3 machine (GitHub's `macos-15` runner), every Metal library inside the app was loaded with the system Metal API: all 1,409 load in this build. With the September build on macOS 26, all but one are rejected with \"This library is using language version 4.1 which is not supported on this device\", which is the crash.\n- On that same machine the app now gets through creating the Metal device and starts its first frame. It can't go further there because the runner is a virtual machine whose GPU driver doesn't implement a feature the renderer uses, so I couldn't play it on macOS 15 myself.\n- Played on an M4 Pro (macOS 27).\n\nIf you're on macOS 13 to 26, I'd really appreciate a short note in the issues saying whether it starts for you.\n</details>\n\n## Requirements\n\n- Apple Silicon Mac (M1 or newer). There's no Intel build.\n- macOS 13 Ventura or newer\n- **Your own legally dumped copy of Sonic Unleashed (Xbox 360).** PS2, PS3 and Wii copies won't work. This build contains **no game files**; see the [official dumping guide](https://github.com/hedge-dev/UnleashedRecomp/blob/main/docs/DUMPING-en.md).\n\n## Install\n\n1. Download and extract `UnleashedRecomp-macOS-arm64-metal-20261230.tar.gz`\n2. Move `Unleashed Recompiled.app` to `/Applications`, replacing the old one\n3. The app is ad-hoc signed (not notarized), so on first launch **right-click it → Open → Open**, or run `xattr -dr com.apple.quarantine \"/Applications/Unleashed Recompiled.app\"` in Terminal.\n4. Your existing installation in `~/Library/Application Support/UnleashedRecomp` (game data, saves, settings) is picked up automatically, so there is no setup to redo.\n\n## Troubleshooting\n\n- **Can't find the `Library` folder:** it's hidden by default. In Finder press **Cmd + Shift + G** and paste `~/Library/Application Support/UnleashedRecomp`\n- **Still crashing at launch:** set `GraphicsAPI = \"Vulkan\"` in `config.toml` in that folder, and please open an issue with your Mac model, macOS version and the crash report.\n- **Controller:** connect it before launching the game. Plugging one in while the game runs can crash it ([hedge-dev#1771](https://github.com/hedge-dev/UnleashedRecomp/issues/1771)).\n- Known upstream issue: white screen in the first Gaia Temple cutscene ([hedge-dev#1737](https://github.com/hedge-dev/UnleashedRecomp/issues/1737)).\n\n## Source & credits\n\nGPL-3.0. Source: [`metal` branch](https://github.com/yorgunkral31/UnleashedRecomp/tree/metal), commit `10fef76`. Built with Xcode 27.3, CMake preset `macos-release`, arm64.\n\nCredit to [hedge-dev](https://github.c...",
+        "assets": [
+          {
+            "name": "UnleashedRecomp-macOS-arm64-metal-20261230.tar.gz",
+            "url": "https://github.com/yorgunkral31/UnleashedRecomp/releases/download/metal-20261230/UnleashedRecomp-macOS-arm64-metal-20261230.tar.gz",
+            "size": 56318367
+          }
+        ]
+      },
+      {
         "tag": "metal-20261110",
         "name": "Unofficial macOS Build (Apple Silicon, Native Metal) — 2026-11-10",
         "date": "2026-11-09T22:25:22Z",
         "page": "https://github.com/yorgunkral31/UnleashedRecomp/releases/tag/metal-20261110",
-        "notes": "# Unleashed Recompiled — Unofficial macOS Build (Apple Silicon, Native Metal)\n\n> **Unofficial community build.** Not affiliated with hedge-dev or SEGA. Report problems to [this fork's issues](https://github.com/yorgunkral31/UnleashedRecomp/issues), not to the upstream project.\n\nA macOS (Apple Silicon) build of [Unleashed Recompiled](https://github.com/hedge-dev/UnleashedRecomp) using the **native Metal rendering backend** from [hedge-dev/UnleashedRecomp#1648](https://github.com/hedge-dev/UnleashedRecomp/pull/1648) by [@squidbus](https://github.com/squidbus).\n\n## What's fixed since the 2026-09-20 build\n\n- **Crash right after launch on macOS older than 27.** The previous build's Metal shaders were compiled only for macOS 27, so on older versions the Metal renderer couldn't load them. All 1,385 shaders are now built for macOS 13 and later, matching the app's minimum. If you switched to Vulkan to work around the crash, you can set `GraphicsAPI` back to `\"Auto\"`.\n\nI verified the fix by checking the target of every shader in the build and by playing it on an M4 Pro (macOS 27). I don't have an older macOS to test on, so if you were seeing the crash, please let me know in the issues whether it's gone.\n\n## Requirements\n\n- Apple Silicon Mac (M1 or newer). There's no Intel build.\n- macOS 13 Ventura or newer\n- **Your own legally dumped copy of Sonic Unleashed (Xbox 360).** PS2, PS3 and Wii copies won't work. This build contains **no game files**; see the [official dumping guide](https://github.com/hedge-dev/UnleashedRecomp/blob/main/docs/DUMPING-en.md).\n\n## Install\n\n1. Download and extract `UnleashedRecomp-macOS-arm64-metal-20261110.tar.gz`\n2. Move `Unleashed Recompiled.app` to `/Applications`\n3. The app is ad-hoc signed (not notarized), so on first launch **right-click it → Open → Open**, or run `xattr -dr com.apple.quarantine \"/Applications/Unleashed Recompiled.app\"` in Terminal.\n4. An existing installation in `~/Library/Application Support/UnleashedRecomp` (game data, saves, settings) is picked up automatically.\n\n## Troubleshooting\n\n- **Can't find the `Library` folder:** it's hidden by default. In Finder press **Cmd + Shift + G** and paste `~/Library/Application Support/UnleashedRecomp`\n- **Still crashing at launch:** set `GraphicsAPI = \"Vulkan\"` in `config.toml` in that folder to use the MoltenVK renderer, and please open an issue with your Mac model and macOS version.\n- **Controller:** connect it before launching the game. Plugging one in while the game runs can crash it ([hedge-dev#1771](https://github.com/hedge-dev/UnleashedRecomp/issues/1771)).\n- Known upstream issue: white screen in the first Gaia Temple cutscene ([hedge-dev#1737](https://github.com/hedge-dev/UnleashedRecomp/issues/1737)).\n\n## Source & credits\n\nGPL-3.0. Source: [`metal` branch](https://github.com/yorgunkral31/UnleashedRecomp/tree/metal), commit `cf57aee`. Built with Xcode 27.2, CMake preset `macos-release`, arm64.\n\nCredit to [hedge-dev](https://github.com/hedge-dev) for Unleashed Recompiled, [@squidbus](https://github.com/squidbus) for the Metal backend and macOS support, and [@Markos-Th09](https://github.com/Markos-Th09) for the XenosRecomp option that sets the shaders' minimum macOS version.\n\nAlso available: an [iOS build](https://github.com/yorgunkral31/UnleashedRecomp/releases/tag/ios-20261102) for iPhone 15 Pro / 16 series and newer.\n\nSHA-256 (`UnleashedRecomp-macOS-arm64-metal-20261110.tar.gz`): `8196f16322b5c1e82f0c75035d38cae707116c97edbd3b2f050ac1dd0f8497dd`",
+        "notes": "> [!WARNING]\n> **Superseded.** This build can still crash at launch with Metal on macOS older than 27. Use the [2026-12-30 build](https://github.com/yorgunkral31/UnleashedRecomp/releases/tag/metal-20261230) instead.\n\n# Unleashed Recompiled — Unofficial macOS Build (Apple Silicon, Native Metal)\n\n> **Unofficial community build.** Not affiliated with hedge-dev or SEGA. Report problems to [this fork's issues](https://github.com/yorgunkral31/UnleashedRecomp/issues), not to the upstream project.\n\nA macOS (Apple Silicon) build of [Unleashed Recompiled](https://github.com/hedge-dev/UnleashedRecomp) using the **native Metal rendering backend** from [hedge-dev/UnleashedRecomp#1648](https://github.com/hedge-dev/UnleashedRecomp/pull/1648) by [@squidbus](https://github.com/squidbus).\n\n## What's fixed since the 2026-09-20 build\n\n- **Crash right after launch on macOS older than 27.** The previous build's Metal shaders were compiled only for macOS 27, so on older versions the Metal renderer couldn't load them. All 1,385 shaders are now built for macOS 13 and later, matching the app's minimum. If you switched to Vulkan to work around the crash, you can set `GraphicsAPI` back to `\"Auto\"`.\n\nI verified the fix by checking the target of every shader in the build and by playing it on an M4 Pro (macOS 27). I don't have an older macOS to test on, so if you were seeing the crash, please let me know in the issues whether it's gone.\n\n## Requirements\n\n- Apple Silicon Mac (M1 or newer). There's no Intel build.\n- macOS 13 Ventura or newer\n- **Your own legally dumped copy of Sonic Unleashed (Xbox 360).** PS2, PS3 and Wii copies won't work. This build contains **no game files**; see the [official dumping guide](https://github.com/hedge-dev/UnleashedRecomp/blob/main/docs/DUMPING-en.md).\n\n## Install\n\n1. Download and extract `UnleashedRecomp-macOS-arm64-metal-20261110.tar.gz`\n2. Move `Unleashed Recompiled.app` to `/Applications`\n3. The app is ad-hoc signed (not notarized), so on first launch **right-click it → Open → Open**, or run `xattr -dr com.apple.quarantine \"/Applications/Unleashed Recompiled.app\"` in Terminal.\n4. An existing installation in `~/Library/Application Support/UnleashedRecomp` (game data, saves, settings) is picked up automatically.\n\n## Troubleshooting\n\n- **Can't find the `Library` folder:** it's hidden by default. In Finder press **Cmd + Shift + G** and paste `~/Library/Application Support/UnleashedRecomp`\n- **Still crashing at launch:** set `GraphicsAPI = \"Vulkan\"` in `config.toml` in that folder to use the MoltenVK renderer, and please open an issue with your Mac model and macOS version.\n- **Controller:** connect it before launching the game. Plugging one in while the game runs can crash it ([hedge-dev#1771](https://github.com/hedge-dev/UnleashedRecomp/issues/1771)).\n- Known upstream issue: white screen in the first Gaia Temple cutscene ([hedge-dev#1737](https://github.com/hedge-dev/UnleashedRecomp/issues/1737)).\n\n## Source & credits\n\nGPL-3.0. Source: [`metal` branch](https://github.com/yorgunkral31/UnleashedRecomp/tree/metal), commit `cf57aee`. Built with Xcode 27.2, CMake preset `macos-release`, arm64.\n\nCredit to [hedge-dev](https://github.com/hedge-dev) for Unleashed Recompiled, [@squidbus](https://github.com/squidbus) for the Metal backend and macOS support, and [@Markos-Th09](https://github.com/Markos-Th09) for the XenosRecomp option that sets the shaders' minimum macOS version.\n\nAlso available: an [iOS build](https://github.com/yorgunkral31/UnleashedRecomp/releases/tag/ios-20261102) for iPhone 15 Pro / 16 series and newer.\n\nSHA-256 (`UnleashedRecomp-macOS-arm64-metal-20261110.tar.gz`): `8196f16322b5c1e82f0c75035d38cae707116c97edbd3b2f050ac1dd0f8497dd`",
         "assets": [
           {
             "name": "UnleashedRecomp-macOS-arm64-metal-20261110.tar.gz",
@@ -33275,7 +33319,7 @@
         "name": "Unofficial macOS Build (Apple Silicon, Native Metal) — 2026-09-20",
         "date": "2026-09-20T15:22:48Z",
         "page": "https://github.com/yorgunkral31/UnleashedRecomp/releases/tag/metal-20260920",
-        "notes": "> [!WARNING]\n> **Superseded.** This build crashes at launch on macOS versions older than 27. Use the [2026-11-10 build](https://github.com/yorgunkral31/UnleashedRecomp/releases/tag/metal-20261110) instead.\n\n# Unleashed Recompiled — Unofficial macOS Build (Apple Silicon, Native Metal)\n\n> **Unofficial community build.** Not affiliated with hedge-dev or SEGA. Use at your own risk.\n\nThis is a macOS (Apple Silicon) build of [Unleashed Recompiled](https://github.com/hedge-dev/UnleashedRecomp) using the **native Metal rendering backend** from [hedge-dev/UnleashedRecomp#1648](https://github.com/hedge-dev/UnleashedRecomp/pull/1648) by @squidbus. Metal is the default renderer in this build (MoltenVK/Vulkan remains available as an option).\n\n- **Source:** the [`metal` branch of this fork](https://github.com/yorgunkral31/UnleashedRecomp/tree/metal), commit `97193c6d526f8c7c1b8f462403acf50d3276fc4a` (mirrors `squidbus/UnleashedRecomp:metal`, 2026-05-25) — GPL-3.0\n- **Built with:** Xcode 27 / macOS 27, CMake preset `macos-release` (Release + LTO), `arm64`\n- **Credits:** hedge-dev for Unleashed Recompiled, @squidbus for the Metal backend, macOS support, and XenosRecomp MSL support\n\n## Requirements\n\n- Apple Silicon Mac (M1 or newer) — **no Intel build**\n- **macOS 15 or above** recommended for optimal performance (per the PR)\n- **Your own legally dumped copy of Sonic Unleashed (Xbox 360).** This build contains **no game files**. On first launch the installer asks for your game dump — see the [official dumping guide](https://github.com/hedge-dev/UnleashedRecomp/blob/main/docs/DUMPING-en.md).\n\n## Install\n\n1. Download and extract `UnleashedRecomp-macOS-arm64-metal-20260920.tar.gz`\n2. Move `Unleashed Recompiled.app` to `/Applications`\n3. The app is ad-hoc signed (not notarized), so on first launch:\n   - **Right-click the app → Open → Open**, or\n   - run `xattr -dr com.apple.quarantine \"/Applications/Unleashed Recompiled.app\"` in Terminal\n4. If you already had a previous Unleashed Recompiled installation, your game data, saves, and settings in `~/Library/Application Support/UnleashedRecomp` are picked up automatically.\n\n## Testing status\n\n- Verified on an M4 Pro (macOS 27): builds clean, boots, renders via the native Metal backend, picks up an existing installation.\n- The source is squidbus's `metal` branch, which they report as tested with a full playthrough (see the PR).\n- Known open macOS issues inherited from upstream: [#1771](https://github.com/hedge-dev/UnleashedRecomp/issues/1771) (crash when plugging in a controller), [#1737](https://github.com/hedge-dev/UnleashedRecomp/issues/1737) (white screen in the first Gaia Temple cutscene).\n\n## Notes\n\n- Report Metal-specific issues to [PR #1648](https://github.com/hedge-dev/UnleashedRecomp/pull/1648) only after confirming they don't happen on other backends.\n- To switch back to Vulkan/MoltenVK: set `GraphicsAPI = \"Vulkan\"` in `~/Library/Application Support/UnleashedRecomp/config.toml`.",
+        "notes": "> [!WARNING]\n> **Superseded.** This build crashes at launch on macOS versions older than 27. Use the [2026-12-30 build](https://github.com/yorgunkral31/UnleashedRecomp/releases/tag/metal-20261230) instead.\n\n# Unleashed Recompiled — Unofficial macOS Build (Apple Silicon, Native Metal)\n\n> **Unofficial community build.** Not affiliated with hedge-dev or SEGA. Use at your own risk.\n\nThis is a macOS (Apple Silicon) build of [Unleashed Recompiled](https://github.com/hedge-dev/UnleashedRecomp) using the **native Metal rendering backend** from [hedge-dev/UnleashedRecomp#1648](https://github.com/hedge-dev/UnleashedRecomp/pull/1648) by @squidbus. Metal is the default renderer in this build (MoltenVK/Vulkan remains available as an option).\n\n- **Source:** the [`metal` branch of this fork](https://github.com/yorgunkral31/UnleashedRecomp/tree/metal), commit `97193c6d526f8c7c1b8f462403acf50d3276fc4a` (mirrors `squidbus/UnleashedRecomp:metal`, 2026-05-25) — GPL-3.0\n- **Built with:** Xcode 27 / macOS 27, CMake preset `macos-release` (Release + LTO), `arm64`\n- **Credits:** hedge-dev for Unleashed Recompiled, @squidbus for the Metal backend, macOS support, and XenosRecomp MSL support\n\n## Requirements\n\n- Apple Silicon Mac (M1 or newer) — **no Intel build**\n- **macOS 15 or above** recommended for optimal performance (per the PR)\n- **Your own legally dumped copy of Sonic Unleashed (Xbox 360).** This build contains **no game files**. On first launch the installer asks for your game dump — see the [official dumping guide](https://github.com/hedge-dev/UnleashedRecomp/blob/main/docs/DUMPING-en.md).\n\n## Install\n\n1. Download and extract `UnleashedRecomp-macOS-arm64-metal-20260920.tar.gz`\n2. Move `Unleashed Recompiled.app` to `/Applications`\n3. The app is ad-hoc signed (not notarized), so on first launch:\n   - **Right-click the app → Open → Open**, or\n   - run `xattr -dr com.apple.quarantine \"/Applications/Unleashed Recompiled.app\"` in Terminal\n4. If you already had a previous Unleashed Recompiled installation, your game data, saves, and settings in `~/Library/Application Support/UnleashedRecomp` are picked up automatically.\n\n## Testing status\n\n- Verified on an M4 Pro (macOS 27): builds clean, boots, renders via the native Metal backend, picks up an existing installation.\n- The source is squidbus's `metal` branch, which they report as tested with a full playthrough (see the PR).\n- Known open macOS issues inherited from upstream: [#1771](https://github.com/hedge-dev/UnleashedRecomp/issues/1771) (crash when plugging in a controller), [#1737](https://github.com/hedge-dev/UnleashedRecomp/issues/1737) (white screen in the first Gaia Temple cutscene).\n\n## Notes\n\n- Report Metal-specific issues to [PR #1648](https://github.com/hedge-dev/UnleashedRecomp/pull/1648) only after confirming they don't happen on other backends.\n- To switch back to Vulkan/MoltenVK: set `GraphicsAPI = \"Vulkan\"` in `~/Library/Application Support/UnleashedRecomp/config.toml`.",
         "assets": [
           {
             "name": "UnleashedRecomp-macOS-arm64-metal-20260920.tar.gz",
