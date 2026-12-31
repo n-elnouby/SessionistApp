@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:30:12Z",
+  "updatedAt": "2026-12-31T06:18:39Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -3882,6 +3882,40 @@
     ],
     "chrissotraidis/padmint": [
       {
+        "tag": "v0.6.19",
+        "name": "PadMint 0.6.19",
+        "date": "2026-12-30T20:31:03Z",
+        "page": "https://github.com/chrissotraidis/padmint/releases/tag/v0.6.19",
+        "notes": "The **iPhone and iPad library** now keeps game covers and Play buttons on screen when you increase the text size. Controller hints wrap into a second row when needed.\n\n- In landscape, the carousel shows the game and its controls side by side. This works with both 3D boxes and flat covers.\n- You can scroll through the full cover prompt and installation instructions. Game pages have clearer text over bright artwork and more room for long labels.\n- With a controller connected, tap the game count to close Search.\n\nTo update the library, install **PadMint-ios-unsigned.ipa** (0.6.19, build 25) over your existing copy using the same signing identity. You can keep your games and desktop builder as they are.\n\nThe [Quick start guide](https://github.com/chrissotraidis/padmint#quick-start) also explains how to reclaim space after building games. The Windows, Mac and Linux ZIPs include the updated guide. Use `SHA256SUMS` to verify the four downloads.\n\nChecked on the iPhone 18 Pro Max simulator in portrait and landscape. Physical iPad and external TV checks are still pending.",
+        "assets": [
+          {
+            "name": "PadMint-ios-unsigned.ipa",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.19/PadMint-ios-unsigned.ipa",
+            "size": 1161765
+          },
+          {
+            "name": "PadMint-linux.zip",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.19/PadMint-linux.zip",
+            "size": 4590353
+          },
+          {
+            "name": "PadMint-macos.zip",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.19/PadMint-macos.zip",
+            "size": 4590897
+          },
+          {
+            "name": "PadMint-windows.zip",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.19/PadMint-windows.zip",
+            "size": 15602075
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.19/SHA256SUMS",
+            "size": 345
+          }
+        ]
+      },
+      {
         "tag": "v0.6.18",
         "name": "PadMint 0.6.18",
         "date": "2026-12-29T01:51:17Z",
@@ -4047,40 +4081,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.14/SHA256SUMS",
-            "size": 345
-          }
-        ]
-      },
-      {
-        "tag": "v0.6.13",
-        "name": "PadMint 0.6.13 — rustup's Rust from the Mac app",
-        "date": "2026-12-03T09:45:25Z",
-        "page": "https://github.com/chrissotraidis/padmint/releases/tag/v0.6.13",
-        "notes": "PadMint 0.6.13 finds rustup's Rust from the Mac app and stops asking for setup steps that are already done.\n\n- **Rust from rustup:** started from the Mac app or Finder, PadMint now finds `cargo` in `~/.cargo/bin`, so games that need Rust no longer say it's missing. The Homebrew line no longer asks for `brew install rust` when `cargo` already works, which installed a second Rust beside rustup's ([#265](https://github.com/chrissotraidis/padmint/issues/265)). Thanks to DoubleGate for the report.\n- **Setup lines that go away once done:** a `cargo install …` line shows only until its program is on `PATH`, and the Metal Toolchain line only until `xcrun metal` runs.\n- **SnapPad:** its setup lines add `cargo install pigment64 --locked`; without it a first build stopped at the asset step ([snappad#14](https://github.com/chrissotraidis/snappad/issues/14)). [SnapPad 0.2.4](https://github.com/chrissotraidis/snappad/releases/tag/v0.2.4) gives the Mac app its icon, and SnapPad's and Ottsel's help links point to their READMEs' current sections.\n- **Ottsel:** [Ottsel 0.1.3](https://github.com/chrissotraidis/ottsel/releases/tag/v0.1.3) keeps the previous session's logs for Share Logs. PadMint builds it the next time you make your copy.\n- **For local recipes:** a recipe can declare an `n64` cartridge target for private builds on Apple Silicon Macs. No catalog game offers it.\n\nDownload the ZIP for your computer, extract it into a new folder and open its launcher. Keep your existing game files, personal builds, caches and saves. The optional iPhone/iPad library is `PadMint-ios-unsigned.ipa` (build 19).\n\nThe release files pass PadMint's audit and the private reference gate. The packaged Mac app starts natively and under Rosetta. The Python suite passes with three skips, and the catalog check reads every game's latest recipe with no problems. SnapPad 0.2.4's and Ottsel 0.1.3's player checks passed against their clean checkouts before tagging with Apple's Python 3.9 and an empty PadMint folder. See `SHA256SUMS` for file hashes.",
-        "assets": [
-          {
-            "name": "PadMint-ios-unsigned.ipa",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.13/PadMint-ios-unsigned.ipa",
-            "size": 1106317
-          },
-          {
-            "name": "PadMint-linux.zip",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.13/PadMint-linux.zip",
-            "size": 4491643
-          },
-          {
-            "name": "PadMint-macos.zip",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.13/PadMint-macos.zip",
-            "size": 4492187
-          },
-          {
-            "name": "PadMint-windows.zip",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.13/PadMint-windows.zip",
-            "size": 15503365
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.13/SHA256SUMS",
             "size": 345
           }
         ]
@@ -5535,6 +5535,135 @@
     ],
     "diasurgical/devilutionx": [
       {
+        "tag": "1.5.6",
+        "name": "1.5.6",
+        "date": "2026-12-31T05:09:07Z",
+        "page": "https://github.com/diasurgical/DevilutionX/releases/tag/1.5.6",
+        "notes": "### Features\r\n\r\n#### Platforms\r\n\r\n- Android: Size the game correctly when the on-screen keyboard is hidden\r\n\r\n### Bug Fixes\r\n\r\n#### Gameplay\r\n\r\n- Diablo: Correct Diablo's armor class\r\n- Diablo: Monsters on Nightmare and Hell gets half the health bonus in Single Player\r\n- Hellfire: Crypt decorations are no longer placed over doors and set pieces\r\n- Hellfire: Quick and Fast Attack now also speed up bow attacks\r\n- Hellfire: Use Hellfire's own default quick messages\r\n- Spawn: Items no longer roll affixes and unique items that are not in the shareware version\r\n- Fix Cost of Wisdom shrine resetting base mana to 0\r\n- Fix crash when loading a save with invalid light sources\r\n\r\n#### Multiplayer\r\n\r\n- Fix potential item deletion when dropping a large amount of items and leaving the level\r\n- Fix Resurrect beams appearing on levels it wasn't cast on\r\n- Fix Resurrect leaving players in an invalid state\r\n- Fix crash when a remote player changes equipment mid-action\r\n- Fix connection issues during the ZeroTier handshake\r\n- Fix crash when reopening the chat box after closing it with text selected\r\n- Fix crashes and memory corruption caused by malformed network messages from other players\r\n- Fix golems being invisible to joining players if an earlier golem had died on the level\r\n\r\n#### Graphics / Audio\r\n\r\n- Bring back the Upscale option in the settings menu\r\n- Fix the screen freezing when changing the resolution\r\n- Fix crash when Integer Scaling is enabled and the resolution is larger than the display\r\n- Fix stray pixels in some player animations\r\n- Fix music not unmuting after a level transition while unfocused with Auto Pause On Focus Lost disabled\r\n- Fix a broken wall tile in the Catacombs\r\n\r\n#### Platforms\r\n\r\n- Amiga: Fix crash on startup\r\n- Amiga: Fix missing info panel text and broken progress bar\r\n- Android: Bring back the options to quit the game\r\n\r\n#### Controls\r\n\r\n- Gamepad: Fix the wrong item being used or moved when pressing two action buttons at once with the stash open\r\n\r\n#### Stability / Performance / System\r\n\r\n- Fix game freezing while generating some Catacombs levels\r\n- Fix crash when a level has no regular monsters to place\r\n- Fix undefined behavior when processing network packets\r\n- Fix crash when assigning stat points while dead\r\n- Validate player indices, player names, echo packets and level data received over the network\r\n- Validate spell IDs when loading save games\r\n- Fix saves being wiped or damaged when saving fails or is interrupted\r\n- Show a message when the game could not be saved\r\n- Hide \"New Hero\" when there is no room for more heroes\r\n- Fix crash when showing staff charges in Greek\r\n\r\n### Known issues\r\n\r\n#### Platforms\r\n\r\n- PS4 and Xbox (original) builds are not available for this release\r\n\r\n## New Contributors\r\n* @harmathy made their first contribution in https://github.com/diasurgical/DevilutionX/pull/8760",
+        "assets": [
+          {
+            "name": "devilutionx-3ds.3dsx",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-3ds.3dsx",
+            "size": 13953392
+          },
+          {
+            "name": "devilutionx-3ds.cia",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-3ds.cia",
+            "size": 13214656
+          },
+          {
+            "name": "devilutionx-amiga-m68k",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-amiga-m68k",
+            "size": 3188156
+          },
+          {
+            "name": "devilutionx-android.apk",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-android.apk",
+            "size": 18908436
+          },
+          {
+            "name": "devilutionx-iOS.ipa",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-iOS.ipa",
+            "size": 8507624
+          },
+          {
+            "name": "devilutionx-lepus.opk",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-lepus.opk",
+            "size": 6840320
+          },
+          {
+            "name": "devilutionx-linux-aarch64.tar.xz",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-linux-aarch64.tar.xz",
+            "size": 21800220
+          },
+          {
+            "name": "devilutionx-linux-i386.tar.xz",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-linux-i386.tar.xz",
+            "size": 22511616
+          },
+          {
+            "name": "devilutionx-linux-x86_64.appimage",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-linux-x86_64.appimage",
+            "size": 14174712
+          },
+          {
+            "name": "devilutionx-linux-x86_64.tar.xz",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-linux-x86_64.tar.xz",
+            "size": 28557036
+          },
+          {
+            "name": "devilutionx-macOS-universal.dmg",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-macOS-universal.dmg",
+            "size": 27936002
+          },
+          {
+            "name": "devilutionx-macOS-x86_64.dmg",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-macOS-x86_64.dmg",
+            "size": 10315310
+          },
+          {
+            "name": "devilutionx-miyoo-mini-miniui.zip",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-miyoo-mini-miniui.zip",
+            "size": 6002463
+          },
+          {
+            "name": "devilutionx-miyoo-mini-onion-os.zip",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-miyoo-mini-onion-os.zip",
+            "size": 6610187
+          },
+          {
+            "name": "devilutionx-retrofw.opk",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-retrofw.opk",
+            "size": 6094848
+          },
+          {
+            "name": "devilutionx-rg350.opk",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-rg350.opk",
+            "size": 6897664
+          },
+          {
+            "name": "devilutionx-src-fully-vendored.tar.xz",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-src-fully-vendored.tar.xz",
+            "size": 34672524
+          },
+          {
+            "name": "devilutionx-src.tar.xz",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-src.tar.xz",
+            "size": 22570016
+          },
+          {
+            "name": "devilutionx-switch.nro",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-switch.nro",
+            "size": 20863247
+          },
+          {
+            "name": "devilutionx-vita.vpk",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-vita.vpk",
+            "size": 7863004
+          },
+          {
+            "name": "devilutionx-windows-i386.zip",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-windows-i386.zip",
+            "size": 10174886
+          },
+          {
+            "name": "devilutionx-windows-x86_64.zip",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-windows-x86_64.zip",
+            "size": 10236841
+          },
+          {
+            "name": "devilutionx-windows-xp-32bit.zip",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-windows-xp-32bit.zip",
+            "size": 8526714
+          },
+          {
+            "name": "devilutionx-xbox-one-series.zip",
+            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.6/devilutionx-xbox-one-series.zip",
+            "size": 8426539
+          }
+        ]
+      },
+      {
         "tag": "1.5.5",
         "name": "1.5.5",
         "date": "2025-10-30T17:00:17Z",
@@ -6193,135 +6322,6 @@
             "size": 6426101
           }
         ]
-      },
-      {
-        "tag": "1.5.0",
-        "name": "1.5.0",
-        "date": "2023-06-13T19:43:34Z",
-        "page": "https://github.com/diasurgical/DevilutionX/releases/tag/1.5.0",
-        "notes": "### Features\r\n#### Gameplay\r\n- Floating damage numbers\r\n- Option to auto-pick up oils\r\n- Quest items now drop based on difficulty\r\n#### Multiplayer\r\n- All quests can now be played, enabled from settings menu\r\n- Add chat commands, use `/help` for options\r\n- Add PvP arenas that can be accessed via `/arena #`\r\n- Inspect other players' items using `/inspect <name>`\r\n- Hellfire: Disabled The Cornerstone of the World\r\n- Draw hostile players' names in red in the chat panel\r\n#### Platforms\r\n- Added support for the original Xbox\r\n- Added support for Android TV\r\n- Added (experimental) support for RG99\r\n- Provide virtual resolutions for systems with only one native resolution\r\n- Android: Support loading data from external storage\r\n- Android: Do not speed up game after suspending if playing alone\r\n- Windows: Digitally signed executable\r\n- Support demo playback on SDL1 versions\r\n#### Graphics / Audio\r\n- Option to show item graphics in stores\r\n- More fluid lighting updates when moving\r\n- Added map in town\r\n- Add widescreen load screens (thanks to @Chance4us)\r\n- Durability icon gradually changing to red\r\n- Provide sound cue when gold is auto-placed into the open inventory\r\n- Color inventory slot based on item quality\r\n- Show cast animation in town\r\n- Monsters end their invisibility on death\r\n- Make the ground color of small rejuvenation potions distinct\r\n- Add setting for choosing a different audio resampler\r\n- Support for recoloring heroes using trn-files\r\n- Indicate on which difficulty a hero has defeated Diablo\r\n- Use decimal separators for gold and XP\r\n- Improve the monster HP bar for some edge cases\r\n- Only display resolution height when FitToScreen is enabled\r\n- Various text rendering improvements\r\n#### Controls\r\n- Do not target monster when casting Heal Other and Resurrect\r\n- Improve logic for belt auto-refill\r\n- Adjust the info panel descriptions based on the input device\r\n- keyboard/mouse: Additional mapping options\r\n- keyboard/mouse: Support back button in menus\r\n- gamepad/touch: Improve menu navigation\r\n- gamepad: Controls can now be mapped\r\n- gamepad: Autodetect button layout\r\n#### Translations\r\n- Update French translation\r\n- Update Italian translation\r\n- Update Japanese translation\r\n- Update Polish translation\r\n- Update Spanish translation\r\n- Update Ukrainian translation\r\n- Synchronize names of existing items with the current game language\r\n- Xbox One/Series: Include translations\r\n- Add `--lang` for specifying the language\r\n#### Stability / Performance / System\r\n- Create submenus for setting groups\r\n- Date based screenshot names\r\n- Performance improvement\r\n- Reduce RAM usage\r\n- Frame skipping on low end systems\r\n- Setting for picking audio device\r\n\r\n### Bugfixes\r\n#### Gameplay\r\n- Attack speed not always being accurate for specific combinations of effects and actions\r\n- Hellfire: Books from Adria's shop morphing\r\n- Petrified monsters shifting position when hit after loading a save game\r\n- Don't consume mana when double casting Mana Shield\r\n- Telekinesis respects the Disable Crippling Shrines setting\r\n#### Multiplayer\r\n- Items held by cursor lost due to lag cursor\r\n- Items lost due to various desync issues\r\n- Fix multiple desync issues\r\n- Don't show hostile players on the map\r\n- Player animations sometimes not being in sync\r\n- Better handling of latency\r\n#### Platforms\r\n- Windows: Fix ZeroTier always failing for Unicode usernames\r\n- Vita: Items lost when tapping outside the inventory\r\n- Fix gold withdrawal on SDL1 versions\r\n- macOS/iOS translate system texts\r\n- Translation support on BE systems\r\n#### Graphics / Audio\r\n- Top of screen not being rendered at some resolutions\r\n- Correct alignment of lightning and inferno\r\n- Make item labels take UI into consideration\r\n- Adria's \"you have nothing to recharge\" being misalignment on an empty list\r\n- Monsters sometimes not being rendered\r\n- Lighting missing for some areas after loading a saved game\r\n- Hellfire quests being removed from the quest log when completed\r\n#### Controls\r\n- Her...",
-        "assets": [
-          {
-            "name": "devilutionx-3ds.3dsx",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-3ds.3dsx",
-            "size": 13545168
-          },
-          {
-            "name": "devilutionx-3ds.cia",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-3ds.cia",
-            "size": 12809152
-          },
-          {
-            "name": "devilutionx-amiga-m68k.zip",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-amiga-m68k.zip",
-            "size": 6652944
-          },
-          {
-            "name": "devilutionx-android.apk",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-android.apk",
-            "size": 18042380
-          },
-          {
-            "name": "devilutionx-iOS.ipa",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-iOS.ipa",
-            "size": 7874127
-          },
-          {
-            "name": "devilutionx-lepus.opk",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-lepus.opk",
-            "size": 6656000
-          },
-          {
-            "name": "devilutionx-linux-aarch64.tar.xz",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-linux-aarch64.tar.xz",
-            "size": 20998016
-          },
-          {
-            "name": "devilutionx-linux-i386.tar.xz",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-linux-i386.tar.xz",
-            "size": 21468228
-          },
-          {
-            "name": "devilutionx-linux-x86_64.appimage",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-linux-x86_64.appimage",
-            "size": 13329600
-          },
-          {
-            "name": "devilutionx-linux-x86_64.tar.xz",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-linux-x86_64.tar.xz",
-            "size": 26598816
-          },
-          {
-            "name": "devilutionx-macOS-x86_64.dmg",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-macOS-x86_64.dmg",
-            "size": 9346039
-          },
-          {
-            "name": "devilutionx-miyoo-mini-miniui.zip",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-miyoo-mini-miniui.zip",
-            "size": 5806915
-          },
-          {
-            "name": "devilutionx-miyoo-mini-onion-os.zip",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-miyoo-mini-onion-os.zip",
-            "size": 6010716
-          },
-          {
-            "name": "devilutionx-ps4.pkg",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-ps4.pkg",
-            "size": 14155776
-          },
-          {
-            "name": "devilutionx-retrofw.opk",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-retrofw.opk",
-            "size": 5922816
-          },
-          {
-            "name": "devilutionx-rg350.opk",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-rg350.opk",
-            "size": 6692864
-          },
-          {
-            "name": "devilutionx-src-fully-vendored.tar.xz",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-src-fully-vendored.tar.xz",
-            "size": 34868672
-          },
-          {
-            "name": "devilutionx-src.tar.xz",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-src.tar.xz",
-            "size": 21951316
-          },
-          {
-            "name": "devilutionx-switch.zip",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-switch.zip",
-            "size": 9064657
-          },
-          {
-            "name": "devilutionx-vita.vpk",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-vita.vpk",
-            "size": 7604766
-          },
-          {
-            "name": "devilutionx-windows-i386.zip",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-windows-i386.zip",
-            "size": 9914602
-          },
-          {
-            "name": "devilutionx-windows-x86_64.zip",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-windows-x86_64.zip",
-            "size": 10097136
-          },
-          {
-            "name": "devilutionx-xbox-one-series.zip",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-xbox-one-series.zip",
-            "size": 8123575
-          },
-          {
-            "name": "devilutionx-xbox.zip",
-            "url": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.0/devilutionx-xbox.zip",
-            "size": 6435650
-          }
-        ]
       }
     ],
     "duislingr/cr1-u": [
@@ -6562,6 +6562,45 @@
     ],
     "duislingr/cr3-u": [
       {
+        "tag": "v0.8.6",
+        "name": "CR3-U v0.8.6",
+        "date": "2026-12-30T21:40:56Z",
+        "page": "https://github.com/DuIslingr/CR3-U/releases/tag/v0.8.6",
+        "notes": "# CR3-U v0.8.6\n\nFixes for what was reported after v0.8.5 in [#23](https://github.com/DuIslingr/CR3-U/issues/23): Chinese text cut off at\nthe bottom, and a bright streak of light on the grass. Since\n[v0.8.5](https://github.com/DuIslingr/CR3-U/releases/tag/v0.8.5); everything in its notes still applies.\n\n## Fixed\n\nWith any copy of the game:\n\n- **Effects meant for the whole screen are on the screen.** The sunbeams outside the house lay on the grass as a\n  small bright streak; they now fall across the picture from the top left corner. The detector's \"SEARCH\" sweep and the\n  red \"ERROR\" of a blocked warp were drawn out of sight; both now show.\n\nPlaying with the Chinese translation for the Vita:\n\n- **The text is drawn in the translation's own font**, whole. CR3-U took an empty stand-in from its font file, so the\n  text came out in the device's font with the bottom of every line cut off.\n\n## New\n\n- **The Simplified Chinese fan translation is a language of its own**, as the English and Spanish ones are: *简体中文* in\n  Options > Other > Language, together with the others if you have them. CR3-U took it for the English one before. It\n  goes into `translation/zh/` (one the setup has put into `translation/en/` keeps working), or can be patched into the\n  Vita copy itself. With Menu Language on *Auto*, CR3-U's own menus are in Chinese with it.\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR3-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR3-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR3-U-linux-x86_64.tar.gz` | Linux x86-64: portable, the main download |\n| `CR3-U-x86_64.AppImage` | Linux x86-64: one file (saves in the per-user folder) |\n| `CR3-U-android.apk` | Android 7+ (64-bit) |\n| `CR3-U-ios-unsigned.ipa` | iOS 15+ (sideload; not signed) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `cr3view`. If it can't find your copy of the game, it asks you for one and sets it up.\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `cr3view.app` and choose *Open* (it isn't signed).\n- **Linux:** unpack the `.tar.gz` anywhere you can write and run `cr3view`; your saves go in `user/` beside\n  it. Or `chmod +x` the AppImage and run it.\n- **Android:** install the APK and start it; the setup asks for your game files. Or copy them over\n  USB into `Android/data/local.preservation.chaosrings3/files/`, in an `ios/`, `android/` or `vita/`\n  folder. An Android copy needs its asset packs: give the whole `.apks`, not the `base.apk` alone.\n- **iOS:** sideload the `.ipa` (AltStore, Sideloadly or similar) and start it; the setup asks for your\n  files. Or copy them into *On My iPhone > CR3-U* in the Files app (or the device's Files in Finder),\n  in an `ios/`, `android/` or `vita/` folder, and choose *Look again*.\n\nThe README's \"What you need\" section lists which releases of the game work and what each needs.\n\n## Good to know\n\n- **The first start with a repacked Android `.apks` takes a while** (about 1.3 GB unpacked once, with\n  a progress window); make sure there's room beside it.\n- **Android, updating:** installs over v0.4.0 and later.\n- **No game data is included.** You need your own copy; the port reads it at run time. The Vita\n  decryption uses console keys the Vita scene published years ago (`THIRD_PARTY.md`).\n- **The in-game pack picker** has been tried on Linux; on an Android phone and an iPhone it hasn't\n  been run yet. Reports are welcome.\n- **Tested on:** Linux (played), Windows (under Wine), Android (the emulator and a Pixel 9), iOS on an iPhone Duo\n  (the companion ports' builds). The macOS build is made by CI but hasn't been run on real hardware.\n  Reports are welcome.\n- **DLSS** isn't in these builds (NVIDIA's library can't ship with GPL code); you can build it\n  yourself (docs/DEVELOPMENT.md, Building from source).\n- Licence GPL-2.0-or-later (the macOS and iOS apps are GPL-3.0 because of MoltenVK). A fan\n  preservat...",
+        "assets": [
+          {
+            "name": "CR3-U-android.apk",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.6/CR3-U-android.apk",
+            "size": 27540301
+          },
+          {
+            "name": "CR3-U-ios-unsigned.ipa",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.6/CR3-U-ios-unsigned.ipa",
+            "size": 6476718
+          },
+          {
+            "name": "CR3-U-linux-x86_64.tar.gz",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.6/CR3-U-linux-x86_64.tar.gz",
+            "size": 42711018
+          },
+          {
+            "name": "CR3-U-macos-universal.zip",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.6/CR3-U-macos-universal.zip",
+            "size": 21400785
+          },
+          {
+            "name": "CR3-U-windows-x64.zip",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.6/CR3-U-windows-x64.zip",
+            "size": 55313638
+          },
+          {
+            "name": "CR3-U-x86_64.AppImage",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.6/CR3-U-x86_64.AppImage",
+            "size": 39172600
+          }
+        ]
+      },
+      {
         "tag": "v0.8.5",
         "name": "CR3-U v0.8.5",
         "date": "2026-12-30T13:35:27Z",
@@ -6753,45 +6792,6 @@
             "name": "CR3-U-x86_64.AppImage",
             "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.0/CR3-U-x86_64.AppImage",
             "size": 6711800
-          }
-        ]
-      },
-      {
-        "tag": "v0.7.5",
-        "name": "CR3-U v0.7.5",
-        "date": "2026-12-13T09:38:42Z",
-        "page": "https://github.com/DuIslingr/CR3-U/releases/tag/v0.7.5",
-        "notes": "# CR3-U v0.7.5\n\nRecompLauncher support, a portable install by default, a command-line flag for every setting, and\nsafer setup. Since [v0.7.4](https://github.com/DuIslingr/CR3-U/releases/tag/v0.7.4); everything in its\nnotes still applies.\n\n## New\n\n- **RecompLauncher:** CR3-U is listed on [RecompLauncher](https://recomplauncher.com/game/cr3-u).\n  Its Easy Setup prepares your copy of the game, and its settings page has the port's settings.\n  Started from it, the port keeps your copy, saves, settings and log in the launcher's data folder.\n  Every download carries `recomplauncher.json` at its top, as does the AppImage.\n- **Portable by default:** saves, `settings.ini` and the log go in `user/` beside the program (Windows'\n  ZIP and the Linux `.tar.gz`), so the game's folder holds everything. The AppImage, the macOS app, a\n  folder you can't write to, and phones use the per-user folder as before. The first portable start\n  copies an earlier install's saves and settings from the per-user folder and leaves the originals\n  where they were. `--portable`, `--per-user` and `--user-dir <folder>` choose where they go.\n- **Command line:** `--help` (or `-h`) lists the flags. New flags: `--fullscreen`, `--borderless`,\n  `--windowed`, `--width` and `--height`, and `--set <key>=<value>` for any `settings.ini` setting.\n  A `--set` value lasts for that run only and isn't saved into your settings.\n- **`--prepare`** (for launchers) sets up a copy of the game with no window. It exits with 0 when set\n  up, 1 when it failed, 2 for bad arguments and 3 when cancelled. A copy set up earlier is kept until\n  the new one reads, and is put back if the setup fails or is cut short.\n\n## Fixed\n\n- **A broken or fake `.ipa`, `.apks` or archive** no longer crashes the setup.\n- **The setup's cleanup** never follows a symbolic link out of the game's folder. Before, it could\n  delete the files the link pointed to.\n- **`--prepare` with an iOS folder** finds the `.app` inside it. On Linux and macOS it searched\n  without end.\n- **The Frame Rate setting's help** now says the game runs at 30 a second, not 20.\n- **`--help`** lists every cheat.\n- **The README** is shorter and easier to follow. The feature list is in `docs/FEATURES.md`, and the\n  build and test notes are in `docs/DEVELOPMENT.md`.\n\n### Thanks\n\n- [Xarishark](https://github.com/Xarishark) for RecompLauncher support\n  ([#13](https://github.com/DuIslingr/CR3-U/pull/13)).\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR3-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR3-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR3-U-linux-x86_64.tar.gz` | Linux x86-64: portable, the main download |\n| `CR3-U-x86_64.AppImage` | Linux x86-64: one file (saves in the per-user folder) |\n| `CR3-U-android.apk` | Android 7+ (64-bit) |\n| `CR3-U-ios-unsigned.ipa` | iOS 15+ (sideload; not signed) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `cr3view`. If it can't find your copy of the game, it asks you for one and sets it up.\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `cr3view.app` and choose *Open* (it isn't signed).\n- **Linux:** unpack the `.tar.gz` anywhere you can write and run `cr3view`; your saves go in `user/` beside\n  it. Or `chmod +x` the AppImage and run it.\n- **Android:** install the APK and start it; the setup asks for your game files. Or copy them over\n  USB into `Android/data/local.preservation.chaosrings3/files/`, in an `ios/`, `android/` or `vita/`\n  folder. An Android copy needs its asset packs: give the whole `.apks`, not the `base.apk` alone.\n- **iOS:** sideload the `.ipa` (AltStore, Sideloadly or similar) and start it; the setup asks for your\n  files. Or copy them into *On My iPhone > CR3-U* in the Files app (or the device's Files in Finder),\n  in an `ios/`, `android/` or `vita/` folder, and choose *Look again*.\n\nThe README's \"What you need\" section lists which releases of th...",
-        "assets": [
-          {
-            "name": "CR3-U-android.apk",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.5/CR3-U-android.apk",
-            "size": 25295701
-          },
-          {
-            "name": "CR3-U-ios-unsigned.ipa",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.5/CR3-U-ios-unsigned.ipa",
-            "size": 6129576
-          },
-          {
-            "name": "CR3-U-linux-x86_64.tar.gz",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.5/CR3-U-linux-x86_64.tar.gz",
-            "size": 7505618
-          },
-          {
-            "name": "CR3-U-macos-universal.zip",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.5/CR3-U-macos-universal.zip",
-            "size": 17863978
-          },
-          {
-            "name": "CR3-U-windows-x64.zip",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.5/CR3-U-windows-x64.zip",
-            "size": 17921502
-          },
-          {
-            "name": "CR3-U-x86_64.AppImage",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.7.5/CR3-U-x86_64.AppImage",
-            "size": 6515192
           }
         ]
       }
@@ -9654,6 +9654,105 @@
     ],
     "fridinator1/safehouse": [
       {
+        "tag": "v0.6.529",
+        "name": "SafeHouse 0.6.529",
+        "date": "2026-12-31T01:28:31Z",
+        "page": "https://github.com/FridiNaTor1/SafeHouse/releases/tag/v0.6.529",
+        "notes": "SafeHouse 0.6.529, built 2026-12-31 from 4d1e23bd.\n\nSafeHouse 0.6 brings a much improved Bentley's Hackpack and Sly 1, and a big update for Sly 3. You still need your own copy of the games.\n\n## Highlights\n- **Bentley's Hackpack** on a new engine: closer to the PlayStation 3 original in all three games, with trophies\n- **Sly 1** is up to date again on every platform\n- **Sly 3:** hundreds of fixes from the prologue to the last boss, a graphics page and a much bigger debug menu\n- **Import your saves** for Sly 2 and Sly 3 from PlayStation 2 memory cards\n- **Trophies for Sly 1, 2 and 3:** the sets of The Sly Collection on PlayStation 3, for progress in your old saves too\n- **An optional ShadowNet account:** cloud saves for every game and online leaderboards for Bentley's Hackpack\n\n## Trophies\n- 36 each for Sly 1, Sly 2 and Sly 3, with their pictures and in 15 languages. What a save already proves is counted when you load it\n- They work offline, with cheats and mods too. With a ShadowNet account they follow you to your other devices\n- A small line shows a new trophy, without a sound and never over films or conversations. It can be switched off\n- The **Trophies** page in each game's pause menu and title options shows every trophy with its picture and date, by pad, keyboard, mouse and touch. The launcher lists them too\n\n## Bentley's Hackpack\n- Alter Ego, System Cracker and Spark Runner checked against the original again: enemies, damage, collision and scores\n- The 15 trophies, kept on your device and, if you sign in, with your account\n- The game no longer asks you to sign in when it starts\n- Online scores need debug mode to be off. The leaderboard says so when it is on\n\n## Sly 1\n- Hold the button for two seconds to skip a cutscene, by touch too\n- Films of the Japanese disc in the right order, talk windows in the right place on wide screens, and the Korean game over text inside its box\n- Sound banks of discs that kept their silent parts, a crash with certain ropes, and more\n\n## Sly 3\n- Fixes in every episode: retries and checkpoints, vehicles, turrets, the RC car, biplanes and ships, disguises, the Grapple-Cam and the bosses\n- **Graphics** on the pause wheel and in the launcher: presets from Low to Ultra, outline thickness, water and shaders\n- **The debug menu:** previews, vehicles, characters, guards and lighting on two panes\n- Leaving a two-player game or a challenge really ends it, and neither can be saved over your story progress any more\n- New control options for the Binocucom, strafing and the dive tunnel. The PlayStation 2's controls stay the default\n- **Android:** installing needs less memory, films play during conversion without filling it, and shaders work\n\n## Sly 2\n- Coins: no limit any more, as in the original (the counter stopped at 9,999). Sly 3 keeps up to 999,999\n- Rings drawn on the screen are round (also in Sly 3)\n\n## Launcher\n- **Import save** for Sly 2 and Sly 3, see [Import a save](https://github.com/FridiNaTor1/SafeHouse/blob/main/docs/SAVE-IMPORT.md)\n- Laptops with two graphics chips use the fast one, and a start-up log helps when the window stays white\n\n## ShadowNet\n- Quitting while a save goes up gives it a few seconds to arrive. A score or trophy that finds no connection goes up another time\n\n## Switch\n- A ShadowNet page in the launcher: account, cloud saves, leaderboards and trophies\n- Trophies, cloud saves and the Hackpack's saves replace their older file on the SD card, which could fail before\n- Times are in the console's time zone\n- The new parts are tested on computers and not yet on a console: please report what you find\n\n## Phones and tablets\n- Android's Back button pauses a game (on Android 16 it ended Sly 1, 2 and 3 at once), and the pause menus say Quit to Launcher\n- The Graphics, controls and debug pages of Sly 2 and Sly 3 stand between the on-screen buttons\n- No empty bar at the bottom of the launcher on touch screens\n\n## SlyForge Studio\n- Logic Studio, a HUD builder and multi-pass shaders for S...",
+        "assets": [
+          {
+            "name": "SafeHouse-Android-arm64-v8a.apk",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-Android-arm64-v8a.apk",
+            "size": 52197639
+          },
+          {
+            "name": "SafeHouse-iOS.ipa",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-iOS.ipa",
+            "size": 72753769
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-aarch64.AppImage",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-Launcher-Linux-aarch64.AppImage",
+            "size": 63105544
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-aarch64.tar.gz",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-Launcher-Linux-aarch64.tar.gz",
+            "size": 66318107
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-x86_64.AppImage",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-Launcher-Linux-x86_64.AppImage",
+            "size": 70207992
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-x86_64.tar.gz",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-Launcher-Linux-x86_64.tar.gz",
+            "size": 74009829
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-arm64.dmg",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-Launcher-macOS-arm64.dmg",
+            "size": 51420155
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-arm64.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-Launcher-macOS-arm64.zip",
+            "size": 47275464
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-x86_64.dmg",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-Launcher-macOS-x86_64.dmg",
+            "size": 54893696
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-x86_64.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-Launcher-macOS-x86_64.zip",
+            "size": 50173576
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-arm64-Portable.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-Launcher-Windows-arm64-Portable.zip",
+            "size": 121391628
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-arm64-Setup.exe",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-Launcher-Windows-arm64-Setup.exe",
+            "size": 78241915
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-x86_64-Portable.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-Launcher-Windows-x86_64-Portable.zip",
+            "size": 131259299
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-x86_64-Setup.exe",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-Launcher-Windows-x86_64-Setup.exe",
+            "size": 90134468
+          },
+          {
+            "name": "SafeHouse-NX2.nro",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-NX2.nro",
+            "size": 69387915
+          },
+          {
+            "name": "SafeHouse-update.json",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse-update.json",
+            "size": 3653
+          },
+          {
+            "name": "SafeHouse.nro",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SafeHouse.nro",
+            "size": 68810379
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.529/SHA256SUMS",
+            "size": 1710
+          }
+        ]
+      },
+      {
         "tag": "v0.5.519",
         "name": "SafeHouse 0.5.519",
         "date": "2026-12-30T13:18:45Z",
@@ -10144,105 +10243,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.165/SHA256SUMS",
-            "size": 1710
-          }
-        ]
-      },
-      {
-        "tag": "v0.3.157",
-        "name": "SafeHouse 0.3.157",
-        "date": "2026-11-26T18:12:43Z",
-        "page": "https://github.com/FridiNaTor1/SafeHouse/releases/tag/v0.3.157",
-        "notes": "SafeHouse 0.3.157, built 2026-11-26 from 9b230611.\n\n## Changes\n\n- Fix Sly 2 installs on the Switch failing with \"status: Invalid argument\"\n\n## Downloads\n\n| For | File |\n|---|---|\n| Windows, installer | `SafeHouse-Launcher-Windows-x86_64-Setup.exe` |\n| Windows, portable (unzip and open `SafeHouse.exe`) | `SafeHouse-Launcher-Windows-x86_64-Portable.zip` |\n| Windows on ARM, installer | `SafeHouse-Launcher-Windows-arm64-Setup.exe` |\n| Windows on ARM, portable | `SafeHouse-Launcher-Windows-arm64-Portable.zip` |\n| Linux and Steam Deck, AppImage | `SafeHouse-Launcher-Linux-x86_64.AppImage` |\n| Linux, archive | `SafeHouse-Launcher-Linux-x86_64.tar.gz` |\n| Linux on ARM (Steam Frame), AppImage | `SafeHouse-Launcher-Linux-aarch64.AppImage` |\n| Linux on ARM, archive | `SafeHouse-Launcher-Linux-aarch64.tar.gz` |\n| macOS, Apple silicon | `SafeHouse-Launcher-macOS-arm64.dmg` |\n| macOS, Intel | `SafeHouse-Launcher-macOS-x86_64.dmg` |\n| Nintendo Switch (homebrew, copy to `sdmc:/switch/SafeHouse/`) | `SafeHouse.nro` |\n| Nintendo Switch 2 (kaiHEN homebrew, copy to `sdmc:/switch/SafeHouse/`) | `SafeHouse-NX2.nro` |\n| Android and Meta Quest (preview) | `SafeHouse-Android-arm64-v8a.apk` |\n| iPhone and iPad (sideload with AltStore, SideStore or Sideloadly; in testing) | `SafeHouse-iOS.ipa` |\n\nThe launcher updates itself (Settings > Launcher > Check for updates). SHA-256 checksums are in `SHA256SUMS`.\nOn macOS, open the app with right-click > Open the first time. The packages contain no game data.",
-        "assets": [
-          {
-            "name": "SafeHouse-Android-arm64-v8a.apk",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-Android-arm64-v8a.apk",
-            "size": 32989493
-          },
-          {
-            "name": "SafeHouse-iOS.ipa",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-iOS.ipa",
-            "size": 51600228
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-aarch64.AppImage",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-Launcher-Linux-aarch64.AppImage",
-            "size": 45660680
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-aarch64.tar.gz",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-Launcher-Linux-aarch64.tar.gz",
-            "size": 47766052
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-x86_64.AppImage",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-Launcher-Linux-x86_64.AppImage",
-            "size": 45955576
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-x86_64.tar.gz",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-Launcher-Linux-x86_64.tar.gz",
-            "size": 48277989
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-arm64.dmg",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-Launcher-macOS-arm64.dmg",
-            "size": 36466664
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-arm64.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-Launcher-macOS-arm64.zip",
-            "size": 32917210
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-x86_64.dmg",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-Launcher-macOS-x86_64.dmg",
-            "size": 39087809
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-x86_64.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-Launcher-macOS-x86_64.zip",
-            "size": 35019791
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-arm64-Portable.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-Launcher-Windows-arm64-Portable.zip",
-            "size": 44346913
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-arm64-Setup.exe",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-Launcher-Windows-arm64-Setup.exe",
-            "size": 25649763
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-x86_64-Portable.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-Launcher-Windows-x86_64-Portable.zip",
-            "size": 46691765
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-x86_64-Setup.exe",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-Launcher-Windows-x86_64-Setup.exe",
-            "size": 27836588
-          },
-          {
-            "name": "SafeHouse-NX2.nro",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-NX2.nro",
-            "size": 52941855
-          },
-          {
-            "name": "SafeHouse-update.json",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse-update.json",
-            "size": 3651
-          },
-          {
-            "name": "SafeHouse.nro",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SafeHouse.nro",
-            "size": 52585503
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.3.157/SHA256SUMS",
             "size": 1710
           }
         ]
@@ -11467,6 +11467,30 @@
       }
     ],
     "harbourmasters/paperboat": [
+      {
+        "tag": "1.0.4",
+        "name": "Mulberry Echo 1.0.4",
+        "date": "2026-12-30T21:39:47Z",
+        "page": "https://github.com/HarbourMasters/PaperBoat/releases/tag/1.0.4",
+        "notes": "# Download\r\n<a href=\"https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.4/Paperboat-Mulberry-Echo-Win64.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/8e99955a-03a6-4663-97f2-39704f50a57f\">\r\n    <img alt=\"Windows\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/57cdd3c0-ac25-4909-ac40-edaa68c2c698\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.4/Paperboat-Mulberry-Echo-Linux.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/32dad2f8-2669-406f-afb4-7264d7257f79\">\r\n    <img alt=\"Linux / Steam Deck\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/74c2ec80-f769-4f54-a1b8-c9bc27e2473a\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.4/Paperboat-Mulberry-Echo-Mac.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/adacf7bf-19fd-4bdc-b7eb-59a69c52d8b5\">\r\n    <img alt=\"macOS\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/73759976-597b-46c8-8d71-9dc9a2b0e1e3\">\r\n  </picture>\r\n</a>\r\n\r\n  ## New Features & QoL Enhancements\r\n  - Show hidden blocks option: with Watt out, once Watt is unlocked, or always\r\n  - Option to mute the I Spy notification sound\r\n  - Option for Chuck Quizmo to always appear when a quiz is available\r\n  - Sprint now works while riding Lakilester and Sushie\r\n  - Key Items tab in the save editor\r\n  - `.n64` ROMs can now be used for extraction\r\n\r\n  ## Bug Fixes\r\n  - Crash involving the Munchlesia plants in Jade Jungle\r\n  - Memory corruption in the Huff N. Puff, Koopa Bros. and Bandit battles\r\n  - Scripts carrying over after a soft reset\r\n  - Misplaced \"not enough FP\" messages in battles\r\n\r\n## Important\r\n  - **the Linux build now requires glibc 2.43 or newer** (SteamOS 3.9+, Ubuntu 26.04+) -> Update your OS\r\n\r\n## What's Changed\r\n* Fixed builds for other platforms by @KiritoDv in https://github.com/HarbourMasters/PaperBoat/pull/262\r\n* fix popup text offset reading uninit msgID (clang-cl) by @bass3l in https://github.com/HarbourMasters/PaperBoat/pull/263\r\n* Added enhancement to show hidden blocks based on multiple factors by @bluexephops in https://github.com/HarbourMasters/PaperBoat/pull/264\r\n* Restore web build and GitHub Pages deploy; fix wasm link/runtime traps, size pthread pool per device, add title and disclaimer to web shell by @bass3l in https://github.com/HarbourMasters/PaperBoat/pull/266\r\n* fix UAF crash in GfxSpVertex of Munchlesia by freeing animator DL/vertex copies once per drawn frame instead of per animator update by @bass3l in https://github.com/HarbourMasters/PaperBoat/pull/269\r\n* Add Enhancement to Mute ISpy notification sound by @bluexephops in https://github.com/HarbourMasters/PaperBoat/pull/270\r\n* Add enhancement for Chuck quizmo to always appear while you have the proper story progress. by @bluexephops in https://github.com/HarbourMasters/PaperBoat/pull/272\r\n* fix 64-bit evt buffer overflows and clear scripts on soft reset by @bass3l in https://github.com/HarbourMasters/PaperBoat/pull/278\r\n* move macOS CI to the macos-15 runner and pin the build and macports to 14.0 by @bass3l in https://github.com/HarbourMasters/PaperBoat/pull/280\r\n* Add Key Items tab to save editor. by @bluexephops in https://github.com/HarbourMasters/PaperBoat/pull/281\r\n* Make Ridable partners affected by sprint enhancement. by @bluexephops in https://github.com/HarbourMasters/PaperBoat/pull/282\r\n* fix(builds): remove unused PACKED conflicting on ubuntu 26.x by @bass3l in https://github.com/HarbourMasters/PaperBoat/pull/297\r\n* Allow for extraction of .n64 roms. by @bluexephops in https://github.com/HarbourMasters/PaperBoat/pull/284\r\n\r\n## New Contributors\r\n* @bluexephops made their first contribution in ...",
+        "assets": [
+          {
+            "name": "Paperboat-Mulberry-Echo-Linux.zip",
+            "url": "https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.4/Paperboat-Mulberry-Echo-Linux.zip",
+            "size": 21927080
+          },
+          {
+            "name": "Paperboat-Mulberry-Echo-Mac.zip",
+            "url": "https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.4/Paperboat-Mulberry-Echo-Mac.zip",
+            "size": 16056627
+          },
+          {
+            "name": "Paperboat-Mulberry-Echo-Win64.zip",
+            "url": "https://github.com/HarbourMasters/PaperBoat/releases/download/1.0.4/Paperboat-Mulberry-Echo-Win64.zip",
+            "size": 27540792
+          }
+        ]
+      },
       {
         "tag": "1.0.3",
         "name": "Mulberry Delta 1.0.3",
@@ -13471,36 +13495,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-30-9e536ca381107ffd3eb7bae31be2cafdb2cf1057",
-        "name": "Pre-release-GR2port-2026-12-30-9e536ca38",
-        "date": "2026-12-30T18:27:45Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-30-9e536ca381107ffd3eb7bae31be2cafdb2cf1057",
-        "notes": "Commit: [9e536ca381107ffd3eb7bae31be2cafdb2cf1057](https://github.com/junminlee2004/GR2port/commit/9e536ca381107ffd3eb7bae31be2cafdb2cf1057)",
+        "tag": "Pre-release-GR2port-2026-12-30-c331985457bae595f89574ca893686288a14e9ab",
+        "name": "Pre-release-GR2port-2026-12-30-c33198545",
+        "date": "2026-12-30T23:04:56Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-30-c331985457bae595f89574ca893686288a14e9ab",
+        "notes": "Commit: [c331985457bae595f89574ca893686288a14e9ab](https://github.com/junminlee2004/GR2port/commit/c331985457bae595f89574ca893686288a14e9ab)",
         "assets": [
           {
-            "name": "GR2port.build.9e536ca3.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-9e536ca381107ffd3eb7bae31be2cafdb2cf1057/GR2port.build.9e536ca3.Android.zip",
-            "size": 106689201
+            "name": "GR2port.build.c3319854.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-c331985457bae595f89574ca893686288a14e9ab/GR2port.build.c3319854.Android.zip",
+            "size": 106699707
           },
           {
-            "name": "GR2port.build.9e536ca3.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-9e536ca381107ffd3eb7bae31be2cafdb2cf1057/GR2port.build.9e536ca3.Linux.ARM64.zip",
-            "size": 112658409
+            "name": "GR2port.build.c3319854.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-c331985457bae595f89574ca893686288a14e9ab/GR2port.build.c3319854.Linux.ARM64.zip",
+            "size": 112638959
           },
           {
-            "name": "GR2port.build.9e536ca3.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-9e536ca381107ffd3eb7bae31be2cafdb2cf1057/GR2port.build.9e536ca3.Linux.zip",
-            "size": 102137012
+            "name": "GR2port.build.c3319854.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-c331985457bae595f89574ca893686288a14e9ab/GR2port.build.c3319854.Linux.zip",
+            "size": 102125936
           },
           {
-            "name": "GR2port.build.9e536ca3.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-9e536ca381107ffd3eb7bae31be2cafdb2cf1057/GR2port.build.9e536ca3.macOS.zip",
-            "size": 75286747
+            "name": "GR2port.build.c3319854.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-c331985457bae595f89574ca893686288a14e9ab/GR2port.build.c3319854.macOS.zip",
+            "size": 75286689
           },
           {
-            "name": "GR2port.build.9e536ca3.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-9e536ca381107ffd3eb7bae31be2cafdb2cf1057/GR2port.build.9e536ca3.Windows.zip",
-            "size": 141745527
+            "name": "GR2port.build.c3319854.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-c331985457bae595f89574ca893686288a14e9ab/GR2port.build.c3319854.Windows.zip",
+            "size": 141744692
           }
         ]
       },
@@ -19452,6 +19476,85 @@
     ],
     "open-annihilation/open-annihilation": [
       {
+        "tag": "v0.9.14",
+        "name": "Open Annihilation v0.9.14",
+        "date": "2026-12-31T00:43:30Z",
+        "page": "https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.14",
+        "notes": "Open Annihilation v0.9.14, an open-source engine for playing Total Annihilation and Total Annihilation: Kingdoms on macOS, Windows, Linux, iPhone and iPad, and, experimentally, the Steam Deck, with the game data from your own copy of the game.\n\n**You need an installed copy of Total Annihilation with the 3.1 update, or of Total Annihilation: Kingdoms** (for example the GOG editions), **or the free 1997 Total Annihilation demo** (see [Playing the demo](https://github.com/open-annihilation/open-annihilation#playing-the-demo)). No game data is included.\n\n## What's new in 0.9.14\n\n### Total Annihilation: Kingdoms\n\nOpen Annihilation now plays **Total Annihilation: Kingdoms** and **The Iron Plague** as well, from your own installed copy. The GOG edition is the one tested. Both games live in the same app: install either one, or both, and switch between them from the Library.\n\n- **Skirmishes** with all five sides, on every installed map, against up to seven computer players.\n- **Both campaigns**, the Book of Darien and The Iron Plague, with their films.\n- **Saved games** work both ways: ours open in the original, and the original's open here.\n- **Network games** over TCP/IP for up to eight players, with other Open Annihilation players or with someone on the original game.\n- **Full 3D** with a view you can turn and zoom, beside the classic look.\n- **Recordings** with a timeline you can jump along, **photo mode**, the statistics panel, the key editor, controllers, and mods, brains, key layouts and graphics packs from the Library.\n- **Eleven language packs**, from Polish to Japanese, now translate Kingdoms too: its menus, units and briefings. Get them in the setup or from the Library.\n\n**What to expect.** This is the first release with Kingdoms. All 73 campaign missions start, but we have only shown ten of them to play through to victory. Games against the original have been tested in short two-player battles only. Map packs from the Library cannot be played in Kingdoms yet, and Kingdoms has not been tested on real Windows graphics drivers in Full 3D, on a Steam Deck or on a Raspberry Pi. Please [tell us](https://github.com/open-annihilation/open-annihilation/issues) what you find.\n\n### Total Annihilation\n\n**New**\n\n- **Factory Repeat**, a standard hack: Repeat keeps a factory's queue going, and Pause holds the unit it has started. It is off by default. Turn it on under Settings › Developer › Orders.\n- **Photo mode** and the **replay timeline** have been improved, and sun shadows now have the shape of what casts them.\n- The mouse wheel scrolls the map lists.\n\n**Fixed**\n\n- **Escape in briefings** behaves as in 3.1c, after a mission too.\n- **Campaign games saved on the results screen** with Enhanced Mode on load again.\n- **Online games and tilesets.** Having a map editor's tilesets installed no longer keeps you out of an online game. The host needs 0.9.14 too.\n- **Different mods in a battle room.** When units cannot be agreed because two players run different mods or versions, the room now names both.\n- **Order keys after choosing a building** work at the first press in mods whose panel shows orders and buildings together. Before, the first press could be lost.\n- **Sound** plays at your sound device's own rate, which may cure crackling on some computers.\n- **Music and the megamap.** Opening the megamap no longer pauses the music.\n- **Windows 95:** the game no longer crashes as it closes after a long session.\n\n**Changed**\n\n- In the replay viewer, Tab now moves between the buttons. Ctrl+Tab switches to another player's view.\n- The same skirmish can play out differently from 0.9.13, even with the same random seed. Recordings and saved games from 0.9.13 still open: see [recordings from 0.9.13](https://github.com/open-annihilation/open-annihilation/blob/main/docs/recordings.md).\n- The older 3D renderer is gone. Full 3D replaces it.\n\n## Downloads\n\n| System | File | Notes |\n|---|---|---|\n| macOS 11 or later (Intel and Apple silicon) | `open-annih...",
+        "assets": [
+          {
+            "name": "open-annihilation-v0.9.14-linux-arm64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.14/open-annihilation-v0.9.14-linux-arm64.zip",
+            "size": 36376905
+          },
+          {
+            "name": "open-annihilation-v0.9.14-linux-armhf.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.14/open-annihilation-v0.9.14-linux-armhf.zip",
+            "size": 32011173
+          },
+          {
+            "name": "open-annihilation-v0.9.14-linux-x86_64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.14/open-annihilation-v0.9.14-linux-x86_64.zip",
+            "size": 37717572
+          },
+          {
+            "name": "open-annihilation-v0.9.14-macos-universal.pkg",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.14/open-annihilation-v0.9.14-macos-universal.pkg",
+            "size": 59854841
+          },
+          {
+            "name": "open-annihilation-v0.9.14-macos-universal.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.14/open-annihilation-v0.9.14-macos-universal.zip",
+            "size": 60046917
+          },
+          {
+            "name": "open-annihilation-v0.9.14-steam-deck.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.14/open-annihilation-v0.9.14-steam-deck.zip",
+            "size": 38871534
+          },
+          {
+            "name": "open-annihilation-v0.9.14-windows-95-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.14/open-annihilation-v0.9.14-windows-95-setup.exe",
+            "size": 41097891
+          },
+          {
+            "name": "open-annihilation-v0.9.14-windows-95.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.14/open-annihilation-v0.9.14-windows-95.zip",
+            "size": 55159896
+          },
+          {
+            "name": "open-annihilation-v0.9.14-windows-arm64-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.14/open-annihilation-v0.9.14-windows-arm64-setup.exe",
+            "size": 26655776
+          },
+          {
+            "name": "open-annihilation-v0.9.14-windows-arm64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.14/open-annihilation-v0.9.14-windows-arm64.zip",
+            "size": 38093331
+          },
+          {
+            "name": "open-annihilation-v0.9.14-windows-x64-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.14/open-annihilation-v0.9.14-windows-x64-setup.exe",
+            "size": 29905425
+          },
+          {
+            "name": "open-annihilation-v0.9.14-windows-x64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.14/open-annihilation-v0.9.14-windows-x64.zip",
+            "size": 40586225
+          },
+          {
+            "name": "open-annihilation-v0.9.14-windows-x86-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.14/open-annihilation-v0.9.14-windows-x86-setup.exe",
+            "size": 29424075
+          },
+          {
+            "name": "open-annihilation-v0.9.14-windows-x86.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.14/open-annihilation-v0.9.14-windows-x86.zip",
+            "size": 39958270
+          }
+        ]
+      },
+      {
         "tag": "v0.9.13",
         "name": "Open Annihilation v0.9.13",
         "date": "2026-12-27T03:22:15Z",
@@ -19843,85 +19946,6 @@
             "name": "open-annihilation-v0.9.9-windows-x86.zip",
             "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.9/open-annihilation-v0.9.9-windows-x86.zip",
             "size": 34235819
-          }
-        ]
-      },
-      {
-        "tag": "v0.9.8",
-        "name": "Open Annihilation v0.9.8",
-        "date": "2026-12-19T07:48:41Z",
-        "page": "https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.8",
-        "notes": "Open Annihilation v0.9.8, an open-source engine for playing Total Annihilation on macOS, Windows, Linux, iPhone and iPad, and, experimentally, the Steam Deck, with the game data from your own copy of the game.\n\n**You need an installed copy of Total Annihilation with the 3.1 update** (for example the GOG edition), **or the free 1997 Total Annihilation demo** (see [Playing the demo](https://github.com/open-annihilation/open-annihilation#playing-the-demo)). No game data is included.\n\n## What's new in 0.9.8\n\n### Warden, a computer player that learned from veteran players\n\n- **Warden is a new computer player, trained on thousands of recorded games between strong players.** Neural networks trained on those games choose what it builds, how it splits its spending, what the enemy has built out of sight, where its squads go, when its strike groups attack and where they head, and where it places its defences, and it adds rules of its own for the fight: it focuses fire on damaged units, keeps its range against slower enemies, hunts the enemy commander, keeps its own commander safe once the battle is underway, and late in a game builds nuclear launchers and anti-nukes and aims each launcher where its blast costs the enemy the most metal.\n- **Three levels.** Hard plays everything. Medium leaves out the nukes, the hunt for the commander and the kiting. Easy also leaves out focus fire, massed waves, radar tracking, the safe commander and upgrades, and thinks about its army half as often.\n- **Install it from the Library's Brains tab** and choose it for a computer seat in the skirmish setup or the battle room. It needs 0.9.8. Its source is in the [ai-brains](https://github.com/open-annihilation/ai-brains/tree/main/warden) repository.\n\n### Brains\n\n- **Brains can stock missiles:** `unit:stockpile([count [, weapon]])` gives the order a silo's build-missile button gives, so a brain can fill a nuclear launcher or an anti-nuke. The base game's silos have no build list, so a brain could aim one but never load it.\n- **Brains read what a player reads, live and in playback:** the players' build menus, through the page reader the interface uses, and a map's gravity, lava, water damage and movement-class limits. A replay seat reads the finished commanders, start positions and income a live seat reads.\n- **Brains can ask what a unit would see and reach from any place,** through new read-only terrain calls on `game.map`, without placing a unit.\n- **A brain level's easy, medium or hard follows the mod's own names for its difficulties,** so a Hard level plays the mod's Hard and earns that difficulty's income, also in a mod that numbers its difficulties the other way round.\n- **A seat set to Classic plays this build's Classic** wherever an installed copy lives, and when a shadow names a stale copy, and says in one sentence why it could not use one.\n\n### Fixed\n\n- **Water ripples, Underwater shimmer and Coastal waves keep to the map's water art.** On maps whose river banks are painted as rock or sand below the sea, the banks waved like water and the foam lay on them. Coastal waves' foam also takes its colour from the right palette entries.\n- **\"Click to continue.\" sits on a won mission's victory picture as in 3.1c,** where half of it fell off the bottom.\n- **Enhanced Mode no longer counts as a mod,** so map packs, language packs, the map browser and the mutator picker treat a game without a mod as the base game, and Enhanced Mode no longer keeps you out of the Boneyards.\n- **The renderer's floating-point check passes again on 64-bit Intel and AMD processors,** where a rounding mode a graphics driver changed was only half put back.\n- **A loaded saved game no longer pauses on 32-bit Windows** while the match reads build pages that are not there.\n\n### For developers\n\n- **New command-line options:** `--match-export` writes a live headless match's units and events as it plays, in the lines `--demo-export` writes; `--world-shots`, `--world-shot-ticks` and `--world-s...",
-        "assets": [
-          {
-            "name": "open-annihilation-v0.9.8-linux-arm64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-linux-arm64.zip",
-            "size": 31294630
-          },
-          {
-            "name": "open-annihilation-v0.9.8-linux-armhf.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-linux-armhf.zip",
-            "size": 27689562
-          },
-          {
-            "name": "open-annihilation-v0.9.8-linux-x86_64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-linux-x86_64.zip",
-            "size": 32536128
-          },
-          {
-            "name": "open-annihilation-v0.9.8-macos-universal.pkg",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-macos-universal.pkg",
-            "size": 47461474
-          },
-          {
-            "name": "open-annihilation-v0.9.8-macos-universal.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-macos-universal.zip",
-            "size": 47613362
-          },
-          {
-            "name": "open-annihilation-v0.9.8-steam-deck.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-steam-deck.zip",
-            "size": 33689776
-          },
-          {
-            "name": "open-annihilation-v0.9.8-windows-95-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-95-setup.exe",
-            "size": 34609096
-          },
-          {
-            "name": "open-annihilation-v0.9.8-windows-95.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-95.zip",
-            "size": 46763428
-          },
-          {
-            "name": "open-annihilation-v0.9.8-windows-arm64-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-arm64-setup.exe",
-            "size": 20707349
-          },
-          {
-            "name": "open-annihilation-v0.9.8-windows-arm64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-arm64.zip",
-            "size": 30080155
-          },
-          {
-            "name": "open-annihilation-v0.9.8-windows-x64-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-x64-setup.exe",
-            "size": 23191636
-          },
-          {
-            "name": "open-annihilation-v0.9.8-windows-x64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-x64.zip",
-            "size": 32127179
-          },
-          {
-            "name": "open-annihilation-v0.9.8-windows-x86-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-x86-setup.exe",
-            "size": 25128838
-          },
-          {
-            "name": "open-annihilation-v0.9.8-windows-x86.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.8/open-annihilation-v0.9.8-windows-x86.zip",
-            "size": 34232407
           }
         ]
       }
@@ -26761,6 +26785,104 @@
     ],
     "speedbreakerproject/speedbreaker": [
       {
+        "tag": "v0.2.11",
+        "name": "SpeedBreaker v0.2.11",
+        "date": "2026-12-31T05:02:58Z",
+        "page": "https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.11",
+        "notes": "## What's new\n\n- **Much less work for the processor**: the game's own code runs in a faster form, and scenery that doesn't change stays on the graphics chip instead of being copied for every picture (not on Android). On a Steam Machine a race takes about a quarter less processor work at the same 60 fps. On a laptop with Intel UHD 620 graphics (Windows) the processor is 17% busy in a race instead of 42%, and at the title screen it runs about 35 degrees Celsius cooler.\n- **Faster on Intel's built-in graphics and at high resolutions**: on the same laptop a Quick Race runs at about 36 fps at 1x instead of 33, and at 45 instead of 39 at 0.75x. On an M1 Pro Mac at 3x it's 59 instead of 51.\n- **Faster on Android phones with an ARM Mali graphics chip**: on a warmed-up Pixel 7 Pro a race runs at about 48 fps instead of 44.\n- **Achievements** (pull request #143 by Tormilet): the 15 of the Xbox 360 game, one for each Blacklist rival, with the names and pictures from your own disc. The game awards them itself, as on the console. Settings > Achievements lists them, and Sync from Career adds those for the rivals you've already beaten.\n- **Keys and buttons by what they do** (pull request #146 by SOHAM4884): Settings > Controls has a row for each action, such as Accelerate, Nitrous or World Map, with two keys and two controller buttons, for driving and for the menus. Keys you changed before are carried over.\n- **Per-object motion blur** (pull request #128 by krittinen): an experimental third choice under Settings > Graphics > Motion Blur. It blurs each car along its own movement, and Shutter Speed sets how long the trails are. It costs a slow graphics chip about a seventh of its frames. Original stays the default.\n- **Vibration Strength** and **Test Vibration** (pull request #147 by Tormilet), under Settings > Input.\n- **Bug reports on Linux** say how fast the graphics chip runs and how much power it takes, which power profile is set, and which memory modules are in the machine.\n\n## Fixed\n\n- **A freeze after the sound went silent** (GitHub issues #20 and #57, reported by Omega3komma3 and Astrax2005): now and then the game's sound stopped for good, and minutes later the game froze, for example at the start of a race. The cause is in the original game's own sound code: if it was held up for a moment, it lost track of a piece of sound and waited for it forever. Every earlier version could do this, on every system.\n- **Fix Timebug and the scenes** (GitHub issue #156, reported by SecularSteve): with this option on, scripted scenes got out of step the longer you played without a loading screen. After half an hour, Earl's car fell from the sky onto the start grid of his race.\n- **Fix Speed Camera Signs** (GitHub issue #159, reported by SecularSteve), under Settings > Fixes: two of the milestones' speed camera signs can't be seen in the original game, one under a road and one above a tunnel. With this on, both stand on the road.\n- **A rare crash while driving** (GitHub issue #46, reported by Petar132): the game looked up a spoken line, such as the police radio's, that it has no record of.\n- **Light and dark**: the picture gets used to a brighter or darker place at the Xbox 360's pace again, for example when you drive into a tunnel or out of one. At 60 fps it did so twice as fast.\n- The World Map: during a pursuit, the police cars' lights flash at the Xbox 360's pace again. At 60 fps they were twice as fast.\n- Mac: the wired Redgear Pro controller works (GitHub issue #123, reported by safwanchapz2025-hub). It was listed, but nothing it sent arrived.\n- Android: Internal Resolution at 1x or 0.75x costs no more than Auto. On a phone's wide screen, 1x took the graphics chip up to two and a half times as much work.\n- If the saved shaders are damaged, the game builds them again instead of loading them.\n- The settings open over the one-time hint that says how to open them. Its own key did nothing while it showed.\n- Windows: Check for Updates (Settings > A...",
+        "assets": [
+          {
+            "name": "SpeedBreaker-0.2.11-ios.ipa",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11/SpeedBreaker-0.2.11-ios.ipa",
+            "size": 26660852
+          },
+          {
+            "name": "SpeedBreaker-0.2.11-ios.ipa.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11/SpeedBreaker-0.2.11-ios.ipa.sha256",
+            "size": 94
+          },
+          {
+            "name": "SpeedBreaker-0.2.11-third-party-source.tar.xz",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11/SpeedBreaker-0.2.11-third-party-source.tar.xz",
+            "size": 213560328
+          },
+          {
+            "name": "SpeedBreaker-0.2.11-third-party-source.tar.xz.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11/SpeedBreaker-0.2.11-third-party-source.tar.xz.sha256",
+            "size": 112
+          },
+          {
+            "name": "SpeedBreaker-android-arm64.apk",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11/SpeedBreaker-android-arm64.apk",
+            "size": 60951712
+          },
+          {
+            "name": "SpeedBreaker-android-arm64.apk.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11/SpeedBreaker-android-arm64.apk.sha256",
+            "size": 97
+          },
+          {
+            "name": "SpeedBreaker-macos.dmg",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11/SpeedBreaker-macos.dmg",
+            "size": 30976462
+          },
+          {
+            "name": "SpeedBreaker-macos.dmg.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11/SpeedBreaker-macos.dmg.sha256",
+            "size": 89
+          },
+          {
+            "name": "SpeedBreaker-steamos-arm64.tar.xz",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11/SpeedBreaker-steamos-arm64.tar.xz",
+            "size": 16641056
+          },
+          {
+            "name": "SpeedBreaker-steamos-arm64.tar.xz.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11/SpeedBreaker-steamos-arm64.tar.xz.sha256",
+            "size": 100
+          },
+          {
+            "name": "SpeedBreaker-steamos-x86_64.tar.xz",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11/SpeedBreaker-steamos-x86_64.tar.xz",
+            "size": 20262632
+          },
+          {
+            "name": "SpeedBreaker-steamos-x86_64.tar.xz.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11/SpeedBreaker-steamos-x86_64.tar.xz.sha256",
+            "size": 101
+          }
+        ]
+      },
+      {
+        "tag": "v0.2.11-windows-beta.14",
+        "name": "SpeedBreaker v0.2.11 for Windows (beta 14)",
+        "date": "2026-12-31T05:03:13Z",
+        "page": "https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.11-windows-beta.14",
+        "notes": "# SpeedBreaker v0.2.11 for Windows: beta 14\n\n**This is a beta.** It's the same v0.2.11 as the Mac and SteamOS downloads. Please try it and [tell us how it runs](#reporting-a-problem), especially if you have an AMD or NVIDIA graphics card.\n\n## Download\n\n[`SpeedBreaker-0.2.11-windows-x64-beta.zip`](https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11-windows-beta.14/SpeedBreaker-0.2.11-windows-x64-beta.zip). It's also at the bottom of this page, under Assets, with its `.sha256` checksum file.\n\n## What's new since beta 13\n\nv0.2.11's changes (the game shows them once, under \"What's new\", the first time it starts):\n\n- **Much less work for the processor**: the game's own code runs in a faster form, and scenery that doesn't change stays on the graphics chip instead of being copied for every picture (not on Android). On a Steam Machine a race takes about a quarter less processor work at the same 60 fps. On a laptop with Intel UHD 620 graphics (Windows) the processor is 17% busy in a race instead of 42%, and at the title screen it runs about 35 degrees Celsius cooler.\n- **Faster on Intel's built-in graphics and at high resolutions**: on the same laptop a Quick Race runs at about 36 fps at 1x instead of 33, and at 45 instead of 39 at 0.75x. On an M1 Pro Mac at 3x it's 59 instead of 51.\n- **Achievements** (pull request #143 by Tormilet): the 15 of the Xbox 360 game, one for each Blacklist rival, with the names and pictures from your own disc. The game awards them itself, as on the console. Settings > Achievements lists them, and Sync from Career adds those for the rivals you've already beaten.\n- **Keys and buttons by what they do** (pull request #146 by SOHAM4884): Settings > Controls has a row for each action, such as Accelerate, Nitrous or World Map, with two keys and two controller buttons, for driving and for the menus. Keys you changed before are carried over.\n- **Per-object motion blur** (pull request #128 by krittinen): an experimental third choice under Settings > Graphics > Motion Blur. It blurs each car along its own movement, and Shutter Speed sets how long the trails are. It costs a slow graphics chip about a seventh of its frames. Original stays the default.\n- **Vibration Strength** and **Test Vibration** (pull request #147 by Tormilet), under Settings > Input.\n- **A freeze after the sound went silent** (GitHub issues #20 and #57, reported by Omega3komma3 and Astrax2005): now and then the game's sound stopped for good, and minutes later the game froze, for example at the start of a race. The cause is in the original game's own sound code: if it was held up for a moment, it lost track of a piece of sound and waited for it forever. Every earlier version could do this, on every system.\n- **Fix Timebug and the scenes** (GitHub issue #156, reported by SecularSteve): with this option on, scripted scenes got out of step the longer you played without a loading screen. After half an hour, Earl's car fell from the sky onto the start grid of his race.\n- **Fix Speed Camera Signs** (GitHub issue #159, reported by SecularSteve), under Settings > Fixes: two of the milestones' speed camera signs can't be seen in the original game, one under a road and one above a tunnel. With this on, both stand on the road.\n- **A rare crash while driving** (GitHub issue #46, reported by Petar132): the game looked up a spoken line, such as the police radio's, that it has no record of.\n- **Light and dark**: the picture gets used to a brighter or darker place at the Xbox 360's pace again, for example when you drive into a tunnel or out of one. At 60 fps it did so twice as fast.\n- The World Map: during a pursuit, the police cars' lights flash at the Xbox 360's pace again. At 60 fps they were twice as fast.\n- If the saved shaders are damaged, the game builds them again instead of loading them.\n- The settings open over the one-time hint that says how to open them. Its own key did nothing while it showed.\n- Windows: Check for Updates (...",
+        "assets": [
+          {
+            "name": "SpeedBreaker-0.2.11-windows-third-party-source.tar.xz",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11-windows-beta.14/SpeedBreaker-0.2.11-windows-third-party-source.tar.xz",
+            "size": 11434936
+          },
+          {
+            "name": "SpeedBreaker-0.2.11-windows-third-party-source.tar.xz.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11-windows-beta.14/SpeedBreaker-0.2.11-windows-third-party-source.tar.xz.sha256",
+            "size": 120
+          },
+          {
+            "name": "SpeedBreaker-0.2.11-windows-x64-beta.zip",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11-windows-beta.14/SpeedBreaker-0.2.11-windows-x64-beta.zip",
+            "size": 26445914
+          },
+          {
+            "name": "SpeedBreaker-0.2.11-windows-x64-beta.zip.sha256",
+            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.11-windows-beta.14/SpeedBreaker-0.2.11-windows-x64-beta.zip.sha256",
+            "size": 107
+          }
+        ]
+      },
+      {
         "tag": "v0.2.10",
         "name": "SpeedBreaker v0.2.10",
         "date": "2026-12-28T17:49:32Z",
@@ -26952,94 +27074,6 @@
           {
             "name": "SpeedBreaker-0.2.9-windows-x64-beta.zip.sha256",
             "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.9-windows-beta.12/SpeedBreaker-0.2.9-windows-x64-beta.zip.sha256",
-            "size": 106
-          }
-        ]
-      },
-      {
-        "tag": "v0.2.8",
-        "name": "SpeedBreaker v0.2.8",
-        "date": "2026-12-04T20:50:23Z",
-        "page": "https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.8",
-        "notes": "## What's new\n\n- **Controller remapping** (GitHub issue #27, asked for by m9cy884mv6-a11y): Settings > Controls >\n  Controller has a row for each driving action, under the keyboard's rows. Press A on a row, then\n  the button you want for it: any button, a trigger, a stick click, a push of the right stick or\n  the D-pad. The action that had that button takes the row's old one. Start cancels, X puts a row\n  back, and Reset to Default puts them all back to the game's own controls. A change applies at\n  once, even in a race, and the game's own controls pictures, on the loading screens and in\n  Options > Controls, show your buttons. Steering stays on the left stick, the menus keep A and B,\n  and the keyboard and a racing wheel keep the game's own bindings. It builds on feelbadinc's work\n  in PR #109.\n- **Settings > Fixes** (from feelbadinc's PR #109): fifteen rows for bugs in the original game and\n  for choices it never offered. Each starts at what the original game does, so nothing changes\n  until you change one. To fit the new page, the Settings tabs are a little wider and each page\n  shows one row fewer.\n- **The bug fixes there**: Fix Timebug (the race clock drifts over a long session: after 5 hours of\n  play it runs about 5 % fast), Fix Stuck Weather (weather a cutscene set and never cleared), Fix\n  Busted Scenes (heat levels 2 and 3 play the busted scenes meant for them, not those of level 4\n  and up), Fix Leaderboard Refresh (the race leaderboard switches between names and gaps every 3.1\n  seconds at 60 fps, as it does at 30), Fix Cop Spoiler Damage (Sgt. Cross's Corvette and the\n  unmarked Corvettes show damage on their spoilers) and Fix Pursuit Crashes (two crashes during\n  pursuits).\n- **The choices there**: Intro Videos (which ones play at start), Subtitles (the story movies'\n  subtitles: Auto, Force On or Force Off), Skip EA Trax™ In-Game (in a race, D-pad Up skips to the\n  next song and the standings move to D-pad Down), Percent Complete in 1-Lap Races (the COMPLETE %\n  meter of Sprint races instead of LAP 1/1), Main Menu Quit (B on the main menu quits the game; not\n  on iPhone and iPad), Hide Xbox Live Entry, Hide ESRB Disclaimer (on the USA disc), Mirror in Chase\n  Cams (Hidden takes the rear-view mirror out of the two chase cameras) and Tips on Loading Screens\n  (Hidden shows neither a tip nor the gamepad layout while loading).\n- **Less power on a Mac, iPhone and iPad** (PR #93 by Simonxdd): the game's command processor and\n  its waits for the GPU and for the next frame now sleep until there's work, instead of checking\n  again and again. It's on by default on Apple's systems. On our iPhone 18 Pro Max, in 33-minute\n  races at Frame Rate 60 on the charger, the phone stayed at iOS's coolest heat level the whole\n  way, where without it the phone reached \"serious\" in 8 to 14 minutes, and the game's CPU drew\n  0.24 W in a race instead of 1.36 W. On a Mac the CPU wakes about 80 % less often. Other systems\n  keep the old waits until they're measured there. To wait the old way, start the game with\n  `NFSMW_EFFICIENCY=cpspin,gpuwait,sleep0,lateguard`.\n- **Faster shadows on three kinds of machine, with the same picture**: on the Steam Frame, about\n  0.6 ms (6 %) less GPU time a frame at 1x; on a Steam Deck, 0.4 ms (3.6 %) less in handheld mode;\n  on Windows with an Intel integrated GPU, 1.3 ms less a frame in a race and about 1 fps more on a\n  ThinkPad T14 (UHD 620). The game's own check found the shadows identical, texel for texel. To\n  turn it off, start the game with `NFSMW_SHADOW_DEFER=0` (the Frame and the Deck) or\n  `NFSMW_SHADOW_COPY=0` (Windows).\n- **Linux with an Intel integrated GPU** (GitHub issue #121, reported by YALdysse): Internal\n  Resolution's Auto now picks 1x there, as it does on Windows. It picked 2x, and the laptop in #121\n  raced at 26 to 32 fps with it. An Internal Resolution you set yourself still wins. On Windows and\n  Linux, Auto's 1x on a screen taller than 16:9 now renders 1x's own rows (1280x800 ...",
-        "assets": [
-          {
-            "name": "SpeedBreaker-0.2.8-ios.ipa",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8/SpeedBreaker-0.2.8-ios.ipa",
-            "size": 27798059
-          },
-          {
-            "name": "SpeedBreaker-0.2.8-ios.ipa.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8/SpeedBreaker-0.2.8-ios.ipa.sha256",
-            "size": 93
-          },
-          {
-            "name": "SpeedBreaker-0.2.8-third-party-source.tar.xz",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8/SpeedBreaker-0.2.8-third-party-source.tar.xz",
-            "size": 213558060
-          },
-          {
-            "name": "SpeedBreaker-0.2.8-third-party-source.tar.xz.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8/SpeedBreaker-0.2.8-third-party-source.tar.xz.sha256",
-            "size": 111
-          },
-          {
-            "name": "SpeedBreaker-macos.dmg",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8/SpeedBreaker-macos.dmg",
-            "size": 32587671
-          },
-          {
-            "name": "SpeedBreaker-macos.dmg.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8/SpeedBreaker-macos.dmg.sha256",
-            "size": 89
-          },
-          {
-            "name": "SpeedBreaker-steamos-arm64.tar.xz",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8/SpeedBreaker-steamos-arm64.tar.xz",
-            "size": 16853748
-          },
-          {
-            "name": "SpeedBreaker-steamos-arm64.tar.xz.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8/SpeedBreaker-steamos-arm64.tar.xz.sha256",
-            "size": 100
-          },
-          {
-            "name": "SpeedBreaker-steamos-x86_64.tar.xz",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8/SpeedBreaker-steamos-x86_64.tar.xz",
-            "size": 20026232
-          },
-          {
-            "name": "SpeedBreaker-steamos-x86_64.tar.xz.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8/SpeedBreaker-steamos-x86_64.tar.xz.sha256",
-            "size": 101
-          }
-        ]
-      },
-      {
-        "tag": "v0.2.8-windows-beta.11",
-        "name": "SpeedBreaker v0.2.8 for Windows (beta 11)",
-        "date": "2026-12-04T20:50:47Z",
-        "page": "https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.8-windows-beta.11",
-        "notes": "# SpeedBreaker v0.2.8 for Windows: beta 11\n\n**This is a beta.** It's the same v0.2.8 as the Mac and SteamOS downloads. Please try it and\n[tell us how it runs](#reporting-a-problem), especially if you have an AMD or NVIDIA graphics card.\n\n## Download\n\n`SpeedBreaker-0.2.8-windows-x64-beta.zip`, below, with its `.sha256` checksum file.\n\n## What's new since beta 10\n\nv0.2.8's changes (the game shows them once, under \"What's new\", the first time it starts):\n\n- **Controller remapping** (GitHub issue #27, asked for by m9cy884mv6-a11y): Settings > Controls >\n  Controller has a row for each driving action, under the keyboard's rows. Press A on a row, then\n  the button you want for it: any button, a trigger, a stick click, a push of the right stick or\n  the D-pad. The action that had that button takes the row's old one. Start cancels, X puts a row\n  back, and Reset to Default puts them all back to the game's own controls. A change applies at\n  once, even in a race, and the game's own controls pictures, on the loading screens and in\n  Options > Controls, show your buttons. Steering stays on the left stick, the menus keep A and B,\n  and the keyboard and a racing wheel keep the game's own bindings. It builds on feelbadinc's work\n  in PR #109.\n- **Settings > Fixes** (from feelbadinc's PR #109): fifteen rows for bugs in the original game and\n  for choices it never offered. Each starts at what the original game does, so nothing changes\n  until you change one. To fit the new page, the Settings tabs are a little wider and each page\n  shows one row fewer.\n- **The bug fixes there**: Fix Timebug (the race clock drifts over a long session: after 5 hours of\n  play it runs about 5 % fast), Fix Stuck Weather (weather a cutscene set and never cleared), Fix\n  Busted Scenes (heat levels 2 and 3 play the busted scenes meant for them, not those of level 4\n  and up), Fix Leaderboard Refresh (the race leaderboard switches between names and gaps every 3.1\n  seconds at 60 fps, as it does at 30), Fix Cop Spoiler Damage (Sgt. Cross's Corvette and the\n  unmarked Corvettes show damage on their spoilers) and Fix Pursuit Crashes (two crashes during\n  pursuits).\n- **The choices there**: Intro Videos (which ones play at start), Subtitles (the story movies'\n  subtitles: Auto, Force On or Force Off), Skip EA Trax™ In-Game (in a race, D-pad Up skips to the\n  next song and the standings move to D-pad Down), Percent Complete in 1-Lap Races (the COMPLETE %\n  meter of Sprint races instead of LAP 1/1), Main Menu Quit (B on the main menu quits the game; not\n  on iPhone and iPad), Hide Xbox Live Entry, Hide ESRB Disclaimer (on the USA disc), Mirror in Chase\n  Cams (Hidden takes the rear-view mirror out of the two chase cameras) and Tips on Loading Screens\n  (Hidden shows neither a tip nor the gamepad layout while loading).\n- **Faster shadows on three kinds of machine, with the same picture**: on the Steam Frame, about\n  0.6 ms (6 %) less GPU time a frame at 1x; on a Steam Deck, 0.4 ms (3.6 %) less in handheld mode;\n  on Windows with an Intel integrated GPU, 1.3 ms less a frame in a race and about 1 fps more on a\n  ThinkPad T14 (UHD 620). The game's own check found the shadows identical, texel for texel. To\n  turn it off, start the game with `NFSMW_SHADOW_DEFER=0` (the Frame and the Deck) or\n  `NFSMW_SHADOW_COPY=0` (Windows).\n- **Linux with an Intel integrated GPU** (GitHub issue #121, reported by YALdysse): Internal\n  Resolution's Auto now picks 1x there, as it does on Windows. It picked 2x, and the laptop in #121\n  raced at 26 to 32 fps with it. An Internal Resolution you set yourself still wins. On Windows and\n  Linux, Auto's 1x on a screen taller than 16:9 now renders 1x's own rows (1280x800 on a 1920x1200\n  screen) instead of 1280x720 stretched to fit.\n- **Polish text in the save messages** (from feelbadinc's PR #109): with the game's language set\n  to Polish, the save system's messages read \"LANGUAGE NOT SUPPORTED\". They're now in Polish, and\n  six other Polish texts wer...",
-        "assets": [
-          {
-            "name": "SpeedBreaker-0.2.8-windows-third-party-source.tar.xz",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8-windows-beta.11/SpeedBreaker-0.2.8-windows-third-party-source.tar.xz",
-            "size": 11434916
-          },
-          {
-            "name": "SpeedBreaker-0.2.8-windows-third-party-source.tar.xz.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8-windows-beta.11/SpeedBreaker-0.2.8-windows-third-party-source.tar.xz.sha256",
-            "size": 119
-          },
-          {
-            "name": "SpeedBreaker-0.2.8-windows-x64-beta.zip",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8-windows-beta.11/SpeedBreaker-0.2.8-windows-x64-beta.zip",
-            "size": 24792704
-          },
-          {
-            "name": "SpeedBreaker-0.2.8-windows-x64-beta.zip.sha256",
-            "url": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.8-windows-beta.11/SpeedBreaker-0.2.8-windows-x64-beta.zip.sha256",
             "size": 106
           }
         ]
@@ -30843,6 +30877,124 @@
     ],
     "tmcleroy/spelunkomp": [
       {
+        "tag": "v0.16.1-beta.1",
+        "name": "Spelunkomp 0.16.1-beta.1",
+        "date": "2026-12-31T01:54:06Z",
+        "page": "https://github.com/tmcleroy/spelunkomp/releases/tag/v0.16.1-beta.1",
+        "notes": "Two fixes in the Toaplan and Raizing games: voices and sound effects at the right pitch, and the test menu opens. The other\ngames are 0.16.0-beta.1's own programs, and still play online with it; online, the games fixed need 0.16.1 on both sides.\n\nUnofficial native ports of Cave's arcade shooting games (the CV1000, Cave's 68000 boards and IGS's PGM), in one\ndownload with one launcher. **No game is included: you need your own ROM sets**\n([which ones](https://github.com/tmcleroy/spelunkomp#what-you-need)).\nEach download includes `spelunkomp.dat` for this version, for a ROM manager (**clrmamepro**, **ROMVault**) to check\nand rebuild your sets; see [MAME's guide to ROM sets](https://docs.mamedev.org/usingmame/aboutromsets.html) for how\nsplit, merged and non-merged sets work and why files may be missing.\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 13 or later, Apple silicon or Intel | **Spelunkomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **Spelunkomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **Spelunkomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64) | **Spelunkomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM, with Vulkan | **Spelunkomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **Spelunkomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"Spelunkomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `Spelunkomp` folder, open **spelunkomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf Spelunkomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `Spelunkomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/Spelunkomp/spelunkomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux x86_64 file. In the file manager (Dolphin), right-click it, choose **Extract → Extract\n   archive here**, and move the `Spelunkomp` folder where it can stay (for example a new `Applications` folder\n   in your home folder).\n3. Put your ROM sets in one folder on the device.\n4. In the `Spelunkomp` folder, open **spelunkomp-launcher**, press **Choose folder…** on the **Games** page and pick that folder.\n5. On each game's page, press **Add to Steam**. Go back with **Return to Gaming Mode**: the games are in your\n   Library under **Non-Steam**.\n\n### Android\n1. Download **Spelunkomp-android.apk** on the phone or tablet and open it. Android asks to allow installs from the\n   browser or file manager the first time: allow it, then press **Install**.\n2. Open **Spelunkomp**, press **Add ROM sets…** and pick your ROM sets' zips: they are copied into the app.\n3. Press **Play** beside a game. The screen's own controls...",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.1-beta.1/SHA256SUMS.txt",
+            "size": 462
+          },
+          {
+            "name": "Spelunkomp-android.apk",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.1-beta.1/Spelunkomp-android.apk",
+            "size": 553413255
+          },
+          {
+            "name": "Spelunkomp-linux-arm64.tar.gz",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.1-beta.1/Spelunkomp-linux-arm64.tar.gz",
+            "size": 635112113
+          },
+          {
+            "name": "Spelunkomp-linux-x86_64.tar.gz",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.1-beta.1/Spelunkomp-linux-x86_64.tar.gz",
+            "size": 636986592
+          },
+          {
+            "name": "Spelunkomp-macOS.zip",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.1-beta.1/Spelunkomp-macOS.zip",
+            "size": 1100112887
+          },
+          {
+            "name": "Spelunkomp-windows-x64.zip",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.1-beta.1/Spelunkomp-windows-x64.zip",
+            "size": 511172704
+          },
+          {
+            "name": "update-linux-arm64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.1-beta.1/update-linux-arm64.txt",
+            "size": 22145
+          },
+          {
+            "name": "update-linux-x86_64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.1-beta.1/update-linux-x86_64.txt",
+            "size": 22147
+          },
+          {
+            "name": "update-macos.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.1-beta.1/update-macos.txt",
+            "size": 25758
+          },
+          {
+            "name": "update-windows-x64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.1-beta.1/update-windows-x64.txt",
+            "size": 22850
+          }
+        ]
+      },
+      {
+        "tag": "v0.16.0-beta.1",
+        "name": "Spelunkomp 0.16.0-beta.1",
+        "date": "2026-12-30T22:19:45Z",
+        "page": "https://github.com/tmcleroy/spelunkomp/releases/tag/v0.16.0-beta.1",
+        "notes": "Seven more versions of six games: Raiden Fighters 2, Raiden Fighters Jet and Viper Phase 1 (with its New Version) on\nRaiden Fighters' board, Daioh and Mad Shark on Seta's 68000 board, and Nostradamus on Face's LINDA board. The games that\nstill ran on an interpreter, or did in part, run translated code. CRT output comes to Linux, the in-game menu takes your\nown colors, and the text over the game has new letters. A graphics driver reset no longer ends the game, and Touch\nmovement 1:1 on Android is mended in Raiden, DoDonPachi II, DonPachi and DoDonPachi.\n\nUnofficial native ports of Cave's arcade shooting games (the CV1000, Cave's 68000 boards and IGS's PGM), in one\ndownload with one launcher. **No game is included: you need your own ROM sets**\n([which ones](https://github.com/tmcleroy/spelunkomp#what-you-need)).\nEach download includes `spelunkomp.dat` for this version, for a ROM manager (**clrmamepro**, **ROMVault**) to check\nand rebuild your sets; see [MAME's guide to ROM sets](https://docs.mamedev.org/usingmame/aboutromsets.html) for how\nsplit, merged and non-merged sets work and why files may be missing.\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 13 or later, Apple silicon or Intel | **Spelunkomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **Spelunkomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **Spelunkomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64) | **Spelunkomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM, with Vulkan | **Spelunkomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **Spelunkomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"Spelunkomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `Spelunkomp` folder, open **spelunkomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf Spelunkomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `Spelunkomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/Spelunkomp/spelunkomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux x86_64 file. In the file manager (Dolphin), right-click it, choose **Extract → Extract\n   archive here**, and move the `Spelunkomp` folder where it can stay (for example a new `Applications` folder\n   in your home folder).\n3. Put your ROM sets in one folder on the device.\n4. In the `Spelunkomp` folder, open **spelunkomp-launcher**, press **Choose folder…** on the **Games** page and pick that folder.\n5. On each game's page, press **Add to Steam**. Go back with **Return to Gaming Mode**: the games are in your\n   Library under **Non-Steam**.\n\n### Android\n1. Download **Spelunkomp-android.apk** on the...",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.0-beta.1/SHA256SUMS.txt",
+            "size": 462
+          },
+          {
+            "name": "Spelunkomp-android.apk",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.0-beta.1/Spelunkomp-android.apk",
+            "size": 553417351
+          },
+          {
+            "name": "Spelunkomp-linux-arm64.tar.gz",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.0-beta.1/Spelunkomp-linux-arm64.tar.gz",
+            "size": 635085650
+          },
+          {
+            "name": "Spelunkomp-linux-x86_64.tar.gz",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.0-beta.1/Spelunkomp-linux-x86_64.tar.gz",
+            "size": 632214174
+          },
+          {
+            "name": "Spelunkomp-macOS.zip",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.0-beta.1/Spelunkomp-macOS.zip",
+            "size": 1100078375
+          },
+          {
+            "name": "Spelunkomp-windows-x64.zip",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.0-beta.1/Spelunkomp-windows-x64.zip",
+            "size": 511163905
+          },
+          {
+            "name": "update-linux-arm64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.0-beta.1/update-linux-arm64.txt",
+            "size": 22144
+          },
+          {
+            "name": "update-linux-x86_64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.0-beta.1/update-linux-x86_64.txt",
+            "size": 22146
+          },
+          {
+            "name": "update-macos.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.0-beta.1/update-macos.txt",
+            "size": 25757
+          },
+          {
+            "name": "update-windows-x64.txt",
+            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.0-beta.1/update-windows-x64.txt",
+            "size": 22849
+          }
+        ]
+      },
+      {
         "tag": "test-2026-12-29-linux-x86_64",
         "name": "Test build 2026-12-29 (Linux x86_64, CRT output)",
         "date": "2026-12-29T19:53:04Z",
@@ -31030,79 +31182,6 @@
             "name": "update-windows-x64.txt",
             "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.13.0-beta.1/update-windows-x64.txt",
             "size": 18067
-          }
-        ]
-      },
-      {
-        "tag": "v0.12.0-beta.1",
-        "name": "Spelunkomp 0.12.0-beta.1",
-        "date": "2026-12-17T06:12:00Z",
-        "page": "https://github.com/tmcleroy/spelunkomp/releases/tag/v0.12.0-beta.1",
-        "notes": "Three games from beyond Cave's boards: Battle Garegga, Sorcer Striker and Kingdom Grandprix on Toaplan's second\nboard, matched frame by frame against the Raizing FPGA core, Garegga with every training feature and the other two\nwith hit boxes. Shader settings while playing, black frame insertion on 120 Hz and faster screens, Set up buttons in\nthe in-game menu, and save states from a gamepad button.\n\nUnofficial native ports of Cave's arcade shooting games (the CV1000, Cave's 68000 boards and IGS's PGM), in one\ndownload with one launcher. **No game is included: you need your own ROM sets**\n([which ones](https://github.com/tmcleroy/spelunkomp#what-you-need)).\n\n## Download\n\n| Your system | Download |\n| --- | --- |\n| macOS 13 or later, Apple silicon or Intel | **Spelunkomp-macOS.zip** |\n| Windows 10 or 11, 64-bit | **Spelunkomp-windows-x64.zip** |\n| Linux x86_64, Steam Deck, Steam Machine | **Spelunkomp-linux-x86_64.tar.gz** |\n| Linux ARM64 (aarch64) | **Spelunkomp-linux-arm64.tar.gz** |\n| Android 9 or later, 64-bit ARM, with Vulkan | **Spelunkomp-android.apk** |\n\n`SHA256SUMS.txt` has the downloads' checksums. The `update-*.txt` files are what the launcher reads to update\nitself; you don't need them.\n\n## Install\n\n### macOS\n1. Open the zip: it gives **Spelunkomp.app**. Move it to your **Applications** folder (it updates itself, so it\n   must be somewhere it can write, not left in Downloads' unzipped folder).\n2. The app is not notarized by Apple, so the first time: right-click it and choose **Open**, then **Open**. If\n   macOS only offers **Done** or **Move to Trash**, choose **Done**, then open **System Settings → Privacy &\n   Security**, scroll down and press **Open Anyway** next to \"Spelunkomp\".\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Windows\n1. Right-click the zip, choose **Extract All…**, and extract it to a folder of your own (for example\n   `Documents\\Games`), not Program Files: the launcher updates itself and needs to write there.\n2. In the `Spelunkomp` folder, open **spelunkomp-launcher.exe**. The programs are not signed, so the first time\n   Windows may say it protected your PC: press **More info**, then **Run anyway**.\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Linux\n1. Unpack it where it can stay: `tar xzf Spelunkomp-linux-x86_64.tar.gz -C ~/Applications` (or\n   `Spelunkomp-linux-arm64.tar.gz` on ARM64; any folder of your own works).\n2. Run `~/Applications/Spelunkomp/spelunkomp-launcher`. It needs only an X11 or Wayland desktop and the usual\n   sound libraries (SDL 3 is built in).\n3. On the **Games** page, press **Choose folder…** and pick the folder with your ROM sets. Press **Play** beside a game.\n\n### Steam Deck and Steam Machine\n1. Hold the power button and choose **Switch to Desktop**.\n2. Download the Linux x86_64 file. In the file manager (Dolphin), right-click it, choose **Extract → Extract\n   archive here**, and move the `Spelunkomp` folder where it can stay (for example a new `Applications` folder\n   in your home folder).\n3. Put your ROM sets in one folder on the device.\n4. In the `Spelunkomp` folder, open **spelunkomp-launcher**, press **Choose folder…** on the **Games** page and pick that folder.\n5. On each game's page, press **Add to Steam**. Go back with **Return to Gaming Mode**: the games are in your\n   Library under **Non-Steam**.\n\n### Android\n1. Download **Spelunkomp-android.apk** on the phone or tablet and open it. Android asks to allow installs from the\n   browser or file manager the first time: allow it, then press **Install**.\n2. Open **Spelunkomp**, press **Add ROM sets…** and pick your ROM sets' zips: they are copied into the app.\n3. Press **Play** beside a game. The screen's own controls show until a gamepad is used.\n\n## Update\n\nFrom this release on, the launcher updates itself to the next ones. It checks for a new version when it...",
-        "assets": [
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.12.0-beta.1/SHA256SUMS.txt",
-            "size": 462
-          },
-          {
-            "name": "Spelunkomp-android.apk",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.12.0-beta.1/Spelunkomp-android.apk",
-            "size": 232756856
-          },
-          {
-            "name": "Spelunkomp-linux-arm64.tar.gz",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.12.0-beta.1/Spelunkomp-linux-arm64.tar.gz",
-            "size": 297340781
-          },
-          {
-            "name": "Spelunkomp-linux-x86_64.tar.gz",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.12.0-beta.1/Spelunkomp-linux-x86_64.tar.gz",
-            "size": 294891894
-          },
-          {
-            "name": "Spelunkomp-macOS.zip",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.12.0-beta.1/Spelunkomp-macOS.zip",
-            "size": 408639589
-          },
-          {
-            "name": "Spelunkomp-windows-x64.zip",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.12.0-beta.1/Spelunkomp-windows-x64.zip",
-            "size": 223771565
-          },
-          {
-            "name": "update-linux-arm64.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.12.0-beta.1/update-linux-arm64.txt",
-            "size": 16204
-          },
-          {
-            "name": "update-linux-x86_64.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.12.0-beta.1/update-linux-x86_64.txt",
-            "size": 16206
-          },
-          {
-            "name": "update-macos.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.12.0-beta.1/update-macos.txt",
-            "size": 18865
-          },
-          {
-            "name": "update-windows-x64.txt",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.12.0-beta.1/update-windows-x64.txt",
-            "size": 16766
-          }
-        ]
-      },
-      {
-        "tag": "test-2026-12-15-windows-shader-diag",
-        "name": "Test build 2026-12-15 (Windows, shader diagnostics)",
-        "date": "2026-12-15T20:31:22Z",
-        "page": "https://github.com/tmcleroy/spelunkomp/releases/tag/test-2026-12-15-windows-shader-diag",
-        "notes": "Test build for one tester: **Espgaluda II and Mushihimesama only**, Windows x64, made from v0.11.0-beta.1 with shader diagnostics added (branch `shader-diag` at f388752, not on main). It doesn't update itself and nothing offers it as an update.\n\nWhat it's for: with a shader on, the whole window goes black once the picture passes a certain size (Whole pixels stepping up, or Fill the window). These two programs log every OpenGL step of a frame to the game's log, and save what was drawn as `.bmp` files beside the program, so we can see which step fails.\n\nHow to use:\n1. Unzip and copy `espgal2.exe` and `mushisam.exe` over the ones in your Spelunkomp 0.11.0 folder (keep the old ones somewhere to put back).\n2. Start Espgaluda II from the launcher with a shader on, in a window. Make the window just small enough that it works, then drag it bigger until it goes black, then smaller again. Open the menu once while it's black. Quit.\n3. Send `logs/game.log` (in the game's saves folder, beside its settings.ini) and the `shader-diag-*.bmp` files beside espgal2.exe.\n4. Then try again with each of these words, one at a time, in a text file named `shader-diag.txt` beside espgal2.exe, and say whether it still goes black: `lay`, then `noshade`, then `finish`, then `nolayer`.",
-        "assets": [
-          {
-            "name": "Spelunkomp-shader-diag-windows-x64.zip",
-            "url": "https://github.com/tmcleroy/spelunkomp/releases/download/test-2026-12-15-windows-shader-diag/Spelunkomp-shader-diag-windows-x64.zip",
-            "size": 6759460
           }
         ]
       }
@@ -31407,9 +31486,9 @@
       {
         "tag": "x-preview",
         "name": "UZDoom Preview",
-        "date": "2026-12-29T05:09:31Z",
+        "date": "2026-12-31T02:01:08Z",
         "page": "https://github.com/UZDoom/UZDoom/releases/tag/x-preview",
-        "notes": "These builds are automatically generated based on the latest commit to `trunk`.\n\nThey are development builds, so they may be unstable and have issues. Please report any problems you find.\n\n**Version:** `5.1.0-pre.439+b3a66d0`\n**Message:** Removing old commented-out code to avoid future confusion.\n**Workflow:** [Logs](https://github.com/UZDoom/UZDoom/actions/runs/52450452438) - [Artifacts](https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/52450452438)",
+        "notes": "These builds are automatically generated based on the latest commit to `trunk`.\n\nThey are development builds, so they may be unstable and have issues. Please report any problems you find.\n\n**Version:** `5.1.0-pre.442+85237e7`\n**Message:** Added more custom resolutions presets\n**Workflow:** [Logs](https://github.com/UZDoom/UZDoom/actions/runs/52880576980) - [Artifacts](https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/52880576980)",
         "assets": [
           {
             "name": "Linux-UZDoom-Preview-x86_64.AppImage",
@@ -31429,22 +31508,22 @@
           {
             "name": "source.tar.lz",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/source.tar.lz",
-            "size": 54533425
+            "size": 54530803
           },
           {
             "name": "Windows-UZDoom-Preview-x86_64.pdb.zip",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Windows-UZDoom-Preview-x86_64.pdb.zip",
-            "size": 40155744
+            "size": 39989440
           },
           {
             "name": "Windows-UZDoom-Preview-x86_64.zip",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Windows-UZDoom-Preview-x86_64.zip",
-            "size": 39118315
+            "size": 39109980
           },
           {
             "name": "_release.json",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/_release.json",
-            "size": 1525
+            "size": 1504
           },
           {
             "name": "_release.json.asc",
@@ -34139,6 +34218,65 @@
     ],
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
+        "tag": "devel-build",
+        "name": "Development build (devel @ b9837d2, 2026-12-31)",
+        "date": "2026-12-31T03:57:56Z",
+        "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
+        "notes": "**Development build of devel @ b9837d2: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(b9837d2) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Tingle Bottles through a server you choose (experimental, #1154).** **Settings › Bottles**: send and pick up\n  Tingle Bottles through a server that someone runs. It is off until you join one, no server is built in and there is\n  no public list; servers are run independently of this project. See [Tingle Bottles](docs/tingle-bottles.md), with\n  what has not been tested, and [hosting a server](docs/tingle-bottles-hosting.md). Desktop only.\n\n### Faster\n- **Android: interpolated 60 fps no longer settles at 46–48 fps on 60 Hz screens** (#1168, thanks @Filip722). This\n  pacing change also applies to the Steam Deck.\n- **Fewer stutters when new textures load** (#1172, thanks @Filip722) and **less HUD drawing work** (#1175, thanks\n  @Filip722) in the Vulkan decomp version.\n- **Less Vulkan recording work outside profiling** (#1176, thanks @Filip722).\n- **Less GPU time per frame in Vulkan** (#1170, thanks @Filip722), **fewer redundant redraws** in the Vulkan decomp\n  version (#1178, thanks @Filip722) and **cheaper HUD handling at true 60** (#1174, thanks @Filip722).\n\n### Fixed\n- **Android: the game pauses after Home or screen sleep** (#1169, thanks @Filip722). Offline play and sound stop in\n  the background and texture memory can be freed there.\n- **Level editor: placed Wizzrobes' fire shows** (#1177, #1166), and the flight platform no longer has the minigame's\n  invisible outer walls.\n- **True 90/120 logic: doors and Link** (#1167). With Quick doors on, doors open again (#1160) and Link no longer\n  passes through them afterwards (#1163). His hands no longer float off his arms (#1161, also at true 60), and walking\n  out of water no longer makes him jump (#1164; the rarer jump on the way in is still open). Not tested on Windows.\n- **A Vulkan synchronisation error on the render-pass path** (#1171, thanks @Filip722).\n- **The Android GPU dr...",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/SHA256SUMS.txt",
+            "size": 1070
+          },
+          {
+            "name": "WindWakerHD-v0.6.3-devel.b9837d25-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.b9837d25-android-arm64.apk",
+            "size": 180001392
+          },
+          {
+            "name": "WindWakerHD-v0.6.3-devel.b9837d25-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.b9837d25-android-x86_64.apk",
+            "size": 183439857
+          },
+          {
+            "name": "WindWakerHD-v0.6.3-devel.b9837d25-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.b9837d25-linux-aarch64.AppImage",
+            "size": 392358408
+          },
+          {
+            "name": "WindWakerHD-v0.6.3-devel.b9837d25-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.b9837d25-linux-aarch64.zip",
+            "size": 461994896
+          },
+          {
+            "name": "WindWakerHD-v0.6.3-devel.b9837d25-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.b9837d25-linux-x86_64.AppImage",
+            "size": 387172856
+          },
+          {
+            "name": "WindWakerHD-v0.6.3-devel.b9837d25-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.b9837d25-linux-x86_64.zip",
+            "size": 451478890
+          },
+          {
+            "name": "WindWakerHD-v0.6.3-devel.b9837d25-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.b9837d25-macos-arm64.zip",
+            "size": 43734443
+          },
+          {
+            "name": "WindWakerHD-v0.6.3-devel.b9837d25-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.b9837d25-windows-arm64.zip",
+            "size": 68049720
+          },
+          {
+            "name": "WindWakerHD-v0.6.3-devel.b9837d25-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.b9837d25-windows-x86_64.zip",
+            "size": 92973038
+          }
+        ]
+      },
+      {
         "tag": "v0.6.3",
         "name": "v0.6.3",
         "date": "2026-12-29T17:34:31Z",
@@ -34199,65 +34337,6 @@
             "name": "WindWakerHD-v0.6.3-windows-x86_64.zip",
             "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/v0.6.3/WindWakerHD-v0.6.3-windows-x86_64.zip",
             "size": 92485473
-          }
-        ]
-      },
-      {
-        "tag": "devel-build",
-        "name": "Development build (devel @ 8e8dfe4, 2026-12-29)",
-        "date": "2026-12-29T06:44:12Z",
-        "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ 8e8dfe4: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(8e8dfe4) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **New Settings layout.** Settings now sort every option by what you want to do: Quick setup, Game, Controls,\n  Picture, Performance, Sound, System, Mods and Help, with folding sections, a search over all options and their help\n  texts, a dot on options changed from their default, **Reset section** on each section and a Show advanced switch per\n  page. The menu has a new look: page tabs on L and R, one row per option with its help line and its control on the right,\n  and the community mods as cards with their descriptions. **Quick setup** has four presets, **Performance**, **Balanced**, **Quality** and **Original**, plus **Custom**, which\n  lights up when your settings match none of them and brings your own settings back after you try a preset. Every\n  option keeps its saved value. The old tabs stay for one more release: turn off\n  **System › Menu › New Settings layout** (or start with `WWHD_SETTINGS2=0`).\n- **Move, resize or hide parts of the HUD** (#937, thanks wazerxo). **Settings › Game › HUD** has a **HUD\n  part** list: hearts, rupees, magic, buttons and d-pad icons. Each can be moved, made 50 to 200% of its size or always\n  hidden, and put back with **Reset this part** or **Reset all HUD parts**. The buttons move together. Everything starts\n  as the game draws it.\n  In the new Settings the controls are rows like the rest, with the changed dot and **Reset section**.\n- **Names for save state slots** (#1097, thanks wazerxo). **Rename** in **Settings › Saves** gives slot 1-5 a name of\n  up to 32 characters. The name stays with the slot when you save over it, and is not copied by Save states sync.\n- **Android touch controls: stick clicks, pinned buttons and Show HUD** (#1129). There is now an **R3** button (first\n  person); hold the controller button to edit the layout, where you can also add **L3** and a **HUD** button that b...",
-        "assets": [
-          {
-            "name": "SHA256SUMS.txt",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/SHA256SUMS.txt",
-            "size": 1070
-          },
-          {
-            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-android-arm64.apk",
-            "size": 179882920
-          },
-          {
-            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-android-x86_64.apk",
-            "size": 183323733
-          },
-          {
-            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-linux-aarch64.AppImage",
-            "size": 383781384
-          },
-          {
-            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-linux-aarch64.zip",
-            "size": 452042897
-          },
-          {
-            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-linux-x86_64.AppImage",
-            "size": 378788344
-          },
-          {
-            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-linux-x86_64.zip",
-            "size": 441654634
-          },
-          {
-            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-macos-arm64.zip",
-            "size": 41384951
-          },
-          {
-            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-windows-arm64.zip",
-            "size": 66578540
-          },
-          {
-            "name": "WindWakerHD-v0.6.2-devel.8e8dfe46-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.2-devel.8e8dfe46-windows-x86_64.zip",
-            "size": 91357202
           }
         ]
       },
