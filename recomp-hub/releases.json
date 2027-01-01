@@ -1,7 +1,75 @@
 {
-  "updatedAt": "2027-01-01T06:51:54Z",
+  "updatedAt": "2027-01-01T19:50:56Z",
   "repos": {
     "abedegno/underworld-exhumed": [
+      {
+        "tag": "uw2-v1.2.10",
+        "name": "Ultima Underworld II port 1.2.10",
+        "date": "2027-01-01T12:06:13Z",
+        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw2-v1.2.10",
+        "notes": "- Hallucinations after eating mushrooms can darken the view without closing the game. Vision returns when the effect wears off.\n- If a teleport destination is blocked, the game now checks nearby squares consistently and no longer skips free floor beside the target.\n- Creatures with unusual terrain codes now use the same terrain as in DOS. Previously, the port could treat the ground beneath them as lava or air.\n\nExisting saves remain compatible.",
+        "assets": [
+          {
+            "name": "third-party-sources.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.10/third-party-sources.tar.gz",
+            "size": 681052
+          },
+          {
+            "name": "UW2-v1.2.10-linux-x86_64.AppImage",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.10/UW2-v1.2.10-linux-x86_64.AppImage",
+            "size": 3267064
+          },
+          {
+            "name": "UW2-v1.2.10-linux-x86_64.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.10/UW2-v1.2.10-linux-x86_64.tar.gz",
+            "size": 2565148
+          },
+          {
+            "name": "UW2-v1.2.10-macos.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.10/UW2-v1.2.10-macos.zip",
+            "size": 5087371
+          },
+          {
+            "name": "UW2-v1.2.10-windows-x86_64.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.10/UW2-v1.2.10-windows-x86_64.zip",
+            "size": 3736043
+          }
+        ]
+      },
+      {
+        "tag": "uw1-v1.0.8",
+        "name": "Ultima Underworld port 1.0.8",
+        "date": "2027-01-01T12:06:12Z",
+        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw1-v1.0.8",
+        "notes": "- Hallucinations after eating mushrooms can darken the view without closing the game. Vision returns when the effect wears off.\n- If a teleport destination is blocked, the game now checks nearby squares consistently and no longer skips free floor beside the target.\n- Creatures with unusual terrain codes now use the same terrain as in DOS. Previously, the port could treat the ground beneath them as lava or air.\n\nExisting saves remain compatible.",
+        "assets": [
+          {
+            "name": "third-party-sources.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.8/third-party-sources.tar.gz",
+            "size": 681053
+          },
+          {
+            "name": "UW1-v1.0.8-linux-x86_64.AppImage",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.8/UW1-v1.0.8-linux-x86_64.AppImage",
+            "size": 3308024
+          },
+          {
+            "name": "UW1-v1.0.8-linux-x86_64.tar.gz",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.8/UW1-v1.0.8-linux-x86_64.tar.gz",
+            "size": 2620231
+          },
+          {
+            "name": "UW1-v1.0.8-macos.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.8/UW1-v1.0.8-macos.zip",
+            "size": 5140267
+          },
+          {
+            "name": "UW1-v1.0.8-windows-x86_64.zip",
+            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.8/UW1-v1.0.8-windows-x86_64.zip",
+            "size": 3797581
+          }
+        ]
+      },
       {
         "tag": "uw2-v1.2.9",
         "name": "Ultima Underworld II port 1.2.9",
@@ -135,74 +203,6 @@
             "name": "UW2-v1.2.6-windows-x86_64.zip",
             "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw2-v1.2.6/UW2-v1.2.6-windows-x86_64.zip",
             "size": 3735879
-          }
-        ]
-      },
-      {
-        "tag": "uw1-v1.0.7",
-        "name": "Ultima Underworld port 1.0.7",
-        "date": "2026-12-22T22:55:42Z",
-        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw1-v1.0.7",
-        "notes": "- Fast diagonal movement and rebounds from walls now match the original DOS calculations.\n- At long range, creatures now use the same distance calculation as DOS when deciding whether to attack, turn toward you or steer around you.\n- Creatures now stop adding squares to a direct route when it reaches the 63-square limit. Crowded tiles also respect the limit of eight simultaneous object collisions.\n\nExisting saves remain compatible. New tests verify that DOS and the port can load each other's saves, save again in a second slot and restore the new position without changing the first slot.",
-        "assets": [
-          {
-            "name": "third-party-sources.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.7/third-party-sources.tar.gz",
-            "size": 681053
-          },
-          {
-            "name": "UW1-v1.0.7-linux-x86_64.AppImage",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.7/UW1-v1.0.7-linux-x86_64.AppImage",
-            "size": 3308024
-          },
-          {
-            "name": "UW1-v1.0.7-linux-x86_64.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.7/UW1-v1.0.7-linux-x86_64.tar.gz",
-            "size": 2620005
-          },
-          {
-            "name": "UW1-v1.0.7-macos.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.7/UW1-v1.0.7-macos.zip",
-            "size": 5139276
-          },
-          {
-            "name": "UW1-v1.0.7-windows-x86_64.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.7/UW1-v1.0.7-windows-x86_64.zip",
-            "size": 3797154
-          }
-        ]
-      },
-      {
-        "tag": "uw1-v1.0.6",
-        "name": "Ultima Underworld port 1.0.6",
-        "date": "2026-12-22T16:56:07Z",
-        "page": "https://github.com/abedegno/underworld-exhumed/releases/tag/uw1-v1.0.6",
-        "notes": "- **Fixed:** combat damage scaling now keeps the original game's 16-bit multiplication. At high damage and power values, the port could inflict damage where DOS reduces the hit to zero. Existing saves remain compatible.\n- **Fixed:** creatures now turn toward targets using signed direction components as DOS does. A negative component could be divided as unsigned in the port and send the creature the wrong way.\n- **Maintenance:** added DOS arithmetic checks and controlled full-game combat replays, including a check that the previous calculation changes the target's health.",
-        "assets": [
-          {
-            "name": "third-party-sources.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.6/third-party-sources.tar.gz",
-            "size": 681052
-          },
-          {
-            "name": "UW1-v1.0.6-linux-x86_64.AppImage",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.6/UW1-v1.0.6-linux-x86_64.AppImage",
-            "size": 3308024
-          },
-          {
-            "name": "UW1-v1.0.6-linux-x86_64.tar.gz",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.6/UW1-v1.0.6-linux-x86_64.tar.gz",
-            "size": 2619971
-          },
-          {
-            "name": "UW1-v1.0.6-macos.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.6/UW1-v1.0.6-macos.zip",
-            "size": 5139227
-          },
-          {
-            "name": "UW1-v1.0.6-windows-x86_64.zip",
-            "url": "https://github.com/abedegno/underworld-exhumed/releases/download/uw1-v1.0.6/UW1-v1.0.6-windows-x86_64.zip",
-            "size": 3797217
           }
         ]
       }
@@ -4144,90 +4144,90 @@
     "chupathingyce/chupathingyce": [
       {
         "tag": "nightly",
-        "name": "Chupathingy 0.9.3c-nightly.202612311243",
-        "date": "2026-12-31T13:49:49Z",
+        "name": "Chupathingy 0.9.3b-nightly.202701011312",
+        "date": "2027-01-01T13:41:28Z",
         "page": "https://github.com/ChupathingyCE/chupathingyce/releases/tag/nightly",
-        "notes": "ChupathingyCE 0.9.3c-nightly.202612311243: a nightly build of main (ba05a4accb7671959846c559c9cab58c5b3d4b15), for testing. It updates itself from the nightly channel (Settings, Updates); releases are the stable builds.\n\nupdates.json lists every file with its SHA-256, and updates.json.sig signs it; SHA256SUMS lists the same, unsigned.\n\nChupathingy is free software under the GNU GPL, version 3 or later, and comes with no warranty. The source of this build: https://github.com/ChupathingyCE/chupathingyce/tree/ba05a4accb7671959846c559c9cab58c5b3d4b15",
+        "notes": "ChupathingyCE 0.9.3b-nightly.202701011312: a nightly build of main (245c9bff3cee5126653f16de5f2b6330d070bbf7), for testing. It updates itself from the nightly channel (Settings, Updates); releases are the stable builds.\n\nupdates.json lists every file with its SHA-256, and updates.json.sig signs it; SHA256SUMS lists the same, unsigned.\n\nChupathingy is free software under the GNU GPL, version 3 or later, and comes with no warranty. The source of this build: https://github.com/ChupathingyCE/chupathingyce/tree/245c9bff3cee5126653f16de5f2b6330d070bbf7",
         "assets": [
           {
             "name": "chupathingyce-android64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-android64-debug.zip",
-            "size": 34498421
+            "size": 34514805
           },
           {
             "name": "chupathingyce-android64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-android64-release.zip",
-            "size": 34211332
+            "size": 34231812
           },
           {
             "name": "chupathingyce-freebsd64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-freebsd64-debug.zip",
-            "size": 110597187
+            "size": 110678947
           },
           {
             "name": "chupathingyce-freebsd64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-freebsd64-release.zip",
-            "size": 112950259
+            "size": 113040091
           },
           {
             "name": "chupathingyce-linux64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-debug.zip",
-            "size": 127770699
+            "size": 127858635
           },
           {
             "name": "chupathingyce-linux64-release.AppImage",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-release.AppImage",
-            "size": 58231288
+            "size": 58239480
           },
           {
             "name": "chupathingyce-linux64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-linux64-release.zip",
-            "size": 128131003
+            "size": 128238867
           },
           {
             "name": "chupathingyce-macos-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-macos-debug.zip",
-            "size": 60062390
+            "size": 60095328
           },
           {
             "name": "chupathingyce-macos-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-macos-release.zip",
-            "size": 59671911
+            "size": 59703788
           },
           {
             "name": "chupathingyce-server-linux-arm64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-arm64.zip",
-            "size": 25778659
+            "size": 25812666
           },
           {
             "name": "chupathingyce-server-linux-x64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-x64.zip",
-            "size": 26051883
+            "size": 26084698
           },
           {
             "name": "chupathingyce-server-linux-x86.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-linux-x86.zip",
-            "size": 25841087
+            "size": 25872486
           },
           {
             "name": "chupathingyce-server-windows-x64.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-server-windows-x64.zip",
-            "size": 25419296
+            "size": 25449597
           },
           {
             "name": "chupathingyce-steamdeck-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-steamdeck-release.zip",
-            "size": 128840755
+            "size": 123973267
           },
           {
             "name": "chupathingyce-windows64-debug.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows64-debug.zip",
-            "size": 56871389
+            "size": 56900573
           },
           {
             "name": "chupathingyce-windows64-release.zip",
             "url": "https://github.com/ChupathingyCE/chupathingyce/releases/download/nightly/chupathingyce-windows64-release.zip",
-            "size": 57602525
+            "size": 57639901
           },
           {
             "name": "SHA256SUMS",
@@ -7632,6 +7632,85 @@
     ],
     "ff-on-anything/xi-on-anything": [
       {
+        "tag": "v0.4.34",
+        "name": "XI on Anything 0.4.34",
+        "date": "2027-01-01T07:42:30Z",
+        "page": "https://github.com/ff-on-anything/xi-on-anything/releases/tag/v0.4.34",
+        "notes": "**macOS** (Apple silicon): paste into Terminal\n\n```bash\ncurl -fsSL https://raw.githubusercontent.com/ff-on-anything/xi-on-anything/main/install.sh | bash\n```\n\n**Windows**: download and run [XI-on-Anything-windows-x64-setup.exe](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Anything-windows-x64-setup.exe). If Windows says it protected your PC, click *More info*, then *Run anyway*.\n\n**Linux and the Steam Deck**: download [XI-on-Anything-linux-x86_64.AppImage](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Anything-linux-x86_64.AppImage) (or [the aarch64 one](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Anything-linux-aarch64.AppImage) for arm64), make it executable and run it.\n\nInstalled launchers update themselves. Built from commit `2850f7db5854`.",
+        "assets": [
+          {
+            "name": "latest.json",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/latest.json",
+            "size": 2526
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/SHA256SUMS",
+            "size": 1219
+          },
+          {
+            "name": "XI-on-Anything-android-arm64.apk",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Anything-android-arm64.apk",
+            "size": 621325768
+          },
+          {
+            "name": "XI-on-Anything-android-arm64.apk.idsig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Anything-android-arm64.apk.idsig",
+            "size": 4905381
+          },
+          {
+            "name": "XI-on-Anything-ios.ipa",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Anything-ios.ipa",
+            "size": 197902268
+          },
+          {
+            "name": "XI-on-Anything-linux-aarch64.AppImage",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Anything-linux-aarch64.AppImage",
+            "size": 760900104
+          },
+          {
+            "name": "XI-on-Anything-linux-aarch64.AppImage.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Anything-linux-aarch64.AppImage.sig",
+            "size": 432
+          },
+          {
+            "name": "XI-on-Anything-linux-x86_64.AppImage",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Anything-linux-x86_64.AppImage",
+            "size": 781269496
+          },
+          {
+            "name": "XI-on-Anything-linux-x86_64.AppImage.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Anything-linux-x86_64.AppImage.sig",
+            "size": 428
+          },
+          {
+            "name": "XI-on-Anything-windows-x64-setup.exe",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Anything-windows-x64-setup.exe",
+            "size": 176380281
+          },
+          {
+            "name": "XI-on-Anything-windows-x64-setup.exe.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Anything-windows-x64-setup.exe.sig",
+            "size": 448
+          },
+          {
+            "name": "XI-on-Mac-macos-arm64.app.tar.gz",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Mac-macos-arm64.app.tar.gz",
+            "size": 337875324
+          },
+          {
+            "name": "XI-on-Mac-macos-arm64.app.tar.gz.sig",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Mac-macos-arm64.app.tar.gz.sig",
+            "size": 424
+          },
+          {
+            "name": "XI-on-Mac-macos-arm64.zip",
+            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.34/XI-on-Mac-macos-arm64.zip",
+            "size": 338858712
+          }
+        ]
+      },
+      {
         "tag": "v0.4.33",
         "name": "XI on Anything 0.4.33",
         "date": "2026-12-30T01:15:43Z",
@@ -8023,85 +8102,6 @@
             "name": "XI-on-Mac-macos-arm64.zip",
             "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.26/XI-on-Mac-macos-arm64.zip",
             "size": 241930301
-          }
-        ]
-      },
-      {
-        "tag": "v0.4.25",
-        "name": "XI on Anything 0.4.25",
-        "date": "2026-12-17T16:50:49Z",
-        "page": "https://github.com/ff-on-anything/xi-on-anything/releases/tag/v0.4.25",
-        "notes": "**macOS** (Apple silicon): paste into Terminal\n\n```bash\ncurl -fsSL https://raw.githubusercontent.com/ff-on-anything/xi-on-anything/main/install.sh | bash\n```\n\n**Windows**: download and run [XI-on-Anything-windows-x64-setup.exe](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-windows-x64-setup.exe). If Windows says it protected your PC, click *More info*, then *Run anyway*.\n\n**Linux and the Steam Deck**: download [XI-on-Anything-linux-x86_64.AppImage](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-linux-x86_64.AppImage) (or [the aarch64 one](https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-linux-aarch64.AppImage) for arm64), make it executable and run it.\n\nInstalled launchers update themselves. Built from commit `18314825cff3`.",
-        "assets": [
-          {
-            "name": "latest.json",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/latest.json",
-            "size": 2526
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/SHA256SUMS",
-            "size": 1219
-          },
-          {
-            "name": "XI-on-Anything-android-arm64.apk",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-android-arm64.apk",
-            "size": 482086182
-          },
-          {
-            "name": "XI-on-Anything-android-arm64.apk.idsig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-android-arm64.apk.idsig",
-            "size": 3807653
-          },
-          {
-            "name": "XI-on-Anything-ios.ipa",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-ios.ipa",
-            "size": 142895807
-          },
-          {
-            "name": "XI-on-Anything-linux-aarch64.AppImage",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-linux-aarch64.AppImage",
-            "size": 576969224
-          },
-          {
-            "name": "XI-on-Anything-linux-aarch64.AppImage.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-linux-aarch64.AppImage.sig",
-            "size": 432
-          },
-          {
-            "name": "XI-on-Anything-linux-x86_64.AppImage",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-linux-x86_64.AppImage",
-            "size": 592513528
-          },
-          {
-            "name": "XI-on-Anything-linux-x86_64.AppImage.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-linux-x86_64.AppImage.sig",
-            "size": 428
-          },
-          {
-            "name": "XI-on-Anything-windows-x64-setup.exe",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-windows-x64-setup.exe",
-            "size": 132442538
-          },
-          {
-            "name": "XI-on-Anything-windows-x64-setup.exe.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Anything-windows-x64-setup.exe.sig",
-            "size": 448
-          },
-          {
-            "name": "XI-on-Mac-macos-arm64.app.tar.gz",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Mac-macos-arm64.app.tar.gz",
-            "size": 240981371
-          },
-          {
-            "name": "XI-on-Mac-macos-arm64.app.tar.gz.sig",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Mac-macos-arm64.app.tar.gz.sig",
-            "size": 424
-          },
-          {
-            "name": "XI-on-Mac-macos-arm64.zip",
-            "url": "https://github.com/ff-on-anything/xi-on-anything/releases/download/v0.4.25/XI-on-Mac-macos-arm64.zip",
-            "size": 241930968
           }
         ]
       }
@@ -9478,6 +9478,45 @@
     ],
     "freefrank/lostodysseyrecomp": [
       {
+        "tag": "v1.2.8",
+        "name": "v1.2.8",
+        "date": "2027-01-01T10:44:46Z",
+        "page": "https://github.com/freefrank/LostOdysseyRecomp/releases/tag/v1.2.8",
+        "notes": "### English\n\n- Fixed very low frame rates in towns with many people and dynamic shadows on, most of all on AMD graphics cards (#694).\n- Direct3D 12 runs much faster in crowded places. This needs Windows 11 24H2 or later, a graphics card with at least 8 GB and Resizable BAR turned on.\n- The importer no longer reports Disc 1 twice when the folder you scan also holds your installed game (#784).\n- A cutscene video that cannot be opened no longer crashes the game; the story goes on without it (#834).\n- Started from RecompLauncher, achievements you unlock now show up there, along with the ones you already had (#835).\n- HDR: dark parts of a scene are no longer darker than in SDR (#744).\n\n### 简体中文\n\n- 修复开启动态阴影时，人多的城镇里帧率极低的问题，AMD 显卡上最明显（#694）。\n- Direct3D 12 在人多的地方帧率大幅提升。需要 Windows 11 24H2 或更新版本、至少 8 GB 显存的显卡，并开启 Resizable BAR。\n- 扫描的文件夹里同时有已安装的游戏时，导入程序不再提示光盘 1 重复（#784）。\n- 过场影片打不开时，游戏不再崩溃，剧情会继续（#834）。\n- 从 RecompLauncher 启动时，解锁的成就会同步到启动器，之前已解锁的也会一并同步（#835）。\n- HDR：场景暗部不再比 SDR 更暗（#744）。",
+        "assets": [
+          {
+            "name": "LostOdysseyRecomp-android-arm64-v1.2.8.apk",
+            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.8/LostOdysseyRecomp-android-arm64-v1.2.8.apk",
+            "size": 47707251
+          },
+          {
+            "name": "LostOdysseyRecomp-linux-x64-v1.2.8.AppImage",
+            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.8/LostOdysseyRecomp-linux-x64-v1.2.8.AppImage",
+            "size": 89160184
+          },
+          {
+            "name": "LostOdysseyRecomp-linux-x64-v1.2.8.flatpak",
+            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.8/LostOdysseyRecomp-linux-x64-v1.2.8.flatpak",
+            "size": 56927432
+          },
+          {
+            "name": "LostOdysseyRecomp-linux-x64-v1.2.8.tar.gz",
+            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.8/LostOdysseyRecomp-linux-x64-v1.2.8.tar.gz",
+            "size": 88553684
+          },
+          {
+            "name": "LostOdysseyRecomp-macos-arm64-v1.2.8.dmg",
+            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.8/LostOdysseyRecomp-macos-arm64-v1.2.8.dmg",
+            "size": 65752828
+          },
+          {
+            "name": "LostOdysseyRecomp-windows-x64-v1.2.8.zip",
+            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.8/LostOdysseyRecomp-windows-x64-v1.2.8.zip",
+            "size": 154771209
+          }
+        ]
+      },
+      {
         "tag": "v1.2.3",
         "name": "v1.2.3",
         "date": "2026-12-20T11:40:52Z",
@@ -9656,43 +9695,113 @@
             "size": 153318434
           }
         ]
-      },
-      {
-        "tag": "v1.0.4",
-        "name": "v1.0.4",
-        "date": "2026-10-18T00:26:10Z",
-        "page": "https://github.com/freefrank/LostOdysseyRecomp/releases/tag/v1.0.4",
-        "notes": "### English\n\n- Fixed the save menu sometimes no longer responding after saving (#615).\n\n### 简体中文\n\n- 修复存档后存档菜单偶尔不再响应的问题（#615）。",
-        "assets": [
-          {
-            "name": "LostOdysseyRecomp-android-arm64-v1.0.4.apk",
-            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.0.4/LostOdysseyRecomp-android-arm64-v1.0.4.apk",
-            "size": 47243159
-          },
-          {
-            "name": "LostOdysseyRecomp-linux-x64-v1.0.4.AppImage",
-            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.0.4/LostOdysseyRecomp-linux-x64-v1.0.4.AppImage",
-            "size": 79096312
-          },
-          {
-            "name": "LostOdysseyRecomp-linux-x64-v1.0.4.flatpak",
-            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.0.4/LostOdysseyRecomp-linux-x64-v1.0.4.flatpak",
-            "size": 55558432
-          },
-          {
-            "name": "LostOdysseyRecomp-macos-arm64-v1.0.4.dmg",
-            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.0.4/LostOdysseyRecomp-macos-arm64-v1.0.4.dmg",
-            "size": 63917299
-          },
-          {
-            "name": "LostOdysseyRecomp-windows-x64-v1.0.4.zip",
-            "url": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.0.4/LostOdysseyRecomp-windows-x64-v1.0.4.zip",
-            "size": 153299126
-          }
-        ]
       }
     ],
     "fridinator1/safehouse": [
+      {
+        "tag": "v0.6.534",
+        "name": "SafeHouse 0.6.534",
+        "date": "2027-01-01T15:11:01Z",
+        "page": "https://github.com/FridiNaTor1/SafeHouse/releases/tag/v0.6.534",
+        "notes": "SafeHouse 0.6.534, built 2027-01-01 from 0e5a23ef.\n\nThis update goes through the problems players reported on GitHub and Discord. Thank you to everyone who wrote one!\n\n## Sly 1\n- The camera no longer sees through walls and door frames with the Vulkan renderer, or in very wide pictures\n- After walking with the D-pad, the stick's diagonals run at full speed again\n- **Android:** the game checks at its first start whether your phone draws the picture correctly and uses a safer way if it does not. This is meant for the phones with Mali graphics that showed a black picture with sound\n- Skipping a talk no longer presses the same button in the game when both share one\n- The prologue at Interpol can be played again from the hideout\n- Import your saves from PlayStation 2 memory cards, as in Sly 2 and Sly 3\n- Translated discs can be installed, with a note that they are changed\n- Sounds that started out of earshot are heard when you come closer\n\n## Sly 2\n- Searchlights light what they hit\n- Nobody jumps back into a lit TNT barrel, and the chute always drops the next one\n- The Binocucom's portraits no longer stay empty after a talk was cut short\n- The museum is the first of episode 1's Replay Jobs\n- Scripts reach the guards, rain and camera zones they change, the Contessa fight follows the original more closely, and the ballroom's guests no longer clap in step\n\n## Sly 3\n- Beams light what they hit, and the Binocucom's portraits are repaired as in Sly 2\n- The camera pulls back when the quarry truck's tires give up\n\n## Bentley's Hackpack\n- Spark Runner: the spark no longer falls at the end of a rail when the frame rate is low\n- A precaution against the broken sky on Intel HD 600 graphics\n\n## Older graphics chips\n- Vulkan now also works on chips and drivers that only know Vulkan 1.1, and Mesa drivers with OpenGL 4.0 to 4.2 are tried as well. If neither can run a game, the launcher says so\n\n## Wii U\n- **Sly 2 runs on the Wii U, by Bachel0r.** You need a console with Aroma: unzip `SafeHouse-WiiU-Sly2.zip` onto the SD card and follow its `README.txt`. This build has not been played on a console yet, so please report how it goes\n\n## Linux\n- No more crash on Wayland without a keyboard when a menu shows a key's name\n\n## Downloads\n\n| For | File |\n|---|---|\n| Windows, installer | `SafeHouse-Launcher-Windows-x86_64-Setup.exe` |\n| Windows, portable (unzip and open `SafeHouse.exe`) | `SafeHouse-Launcher-Windows-x86_64-Portable.zip` |\n| Windows on ARM, installer | `SafeHouse-Launcher-Windows-arm64-Setup.exe` |\n| Windows on ARM, portable | `SafeHouse-Launcher-Windows-arm64-Portable.zip` |\n| Linux and Steam Deck, AppImage | `SafeHouse-Launcher-Linux-x86_64.AppImage` |\n| Linux, archive | `SafeHouse-Launcher-Linux-x86_64.tar.gz` |\n| Linux on ARM (Steam Frame), AppImage | `SafeHouse-Launcher-Linux-aarch64.AppImage` |\n| Linux on ARM, archive | `SafeHouse-Launcher-Linux-aarch64.tar.gz` |\n| macOS, Apple silicon | `SafeHouse-Launcher-macOS-arm64.dmg` |\n| macOS, Intel | `SafeHouse-Launcher-macOS-x86_64.dmg` |\n| Nintendo Switch (homebrew, copy to `sdmc:/switch/SafeHouse/`) | `SafeHouse.nro` |\n| Nintendo Switch 2 (kaiHEN homebrew, copy to `sdmc:/switch/SafeHouse/`) | `SafeHouse-NX2.nro` |\n| Wii U, Sly 2 only (Aroma homebrew, unzip onto the SD card) | `SafeHouse-WiiU-Sly2.zip` |\n| Android and Meta Quest (preview) | `SafeHouse-Android-arm64-v8a.apk` |\n| iPhone and iPad (sideload with AltStore, SideStore or Sideloadly; in testing) | `SafeHouse-iOS.ipa` |\n\nThe launcher updates itself (Settings > Launcher > Check for updates). SHA-256 checksums are in `SHA256SUMS`.\nOn macOS, open the app with right-click > Open the first time. The packages contain no game data.",
+        "assets": [
+          {
+            "name": "SafeHouse-Android-arm64-v8a.apk",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-Android-arm64-v8a.apk",
+            "size": 52533979
+          },
+          {
+            "name": "SafeHouse-iOS.ipa",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-iOS.ipa",
+            "size": 72786190
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-aarch64.AppImage",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-Launcher-Linux-aarch64.AppImage",
+            "size": 63416840
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-aarch64.tar.gz",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-Launcher-Linux-aarch64.tar.gz",
+            "size": 66669670
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-x86_64.AppImage",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-Launcher-Linux-x86_64.AppImage",
+            "size": 70552056
+          },
+          {
+            "name": "SafeHouse-Launcher-Linux-x86_64.tar.gz",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-Launcher-Linux-x86_64.tar.gz",
+            "size": 74467501
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-arm64.dmg",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-Launcher-macOS-arm64.dmg",
+            "size": 51425799
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-arm64.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-Launcher-macOS-arm64.zip",
+            "size": 47290164
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-x86_64.dmg",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-Launcher-macOS-x86_64.dmg",
+            "size": 54894027
+          },
+          {
+            "name": "SafeHouse-Launcher-macOS-x86_64.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-Launcher-macOS-x86_64.zip",
+            "size": 50182830
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-arm64-Portable.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-Launcher-Windows-arm64-Portable.zip",
+            "size": 121744643
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-arm64-Setup.exe",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-Launcher-Windows-arm64-Setup.exe",
+            "size": 78349675
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-x86_64-Portable.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-Launcher-Windows-x86_64-Portable.zip",
+            "size": 131626257
+          },
+          {
+            "name": "SafeHouse-Launcher-Windows-x86_64-Setup.exe",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-Launcher-Windows-x86_64-Setup.exe",
+            "size": 90259936
+          },
+          {
+            "name": "SafeHouse-NX2.nro",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-NX2.nro",
+            "size": 69420683
+          },
+          {
+            "name": "SafeHouse-update.json",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-update.json",
+            "size": 3831
+          },
+          {
+            "name": "SafeHouse-WiiU-Sly2.zip",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse-WiiU-Sly2.zip",
+            "size": 14799629
+          },
+          {
+            "name": "SafeHouse.nro",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SafeHouse.nro",
+            "size": 68834955
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.6.534/SHA256SUMS",
+            "size": 1800
+          }
+        ]
+      },
       {
         "tag": "v0.6.531",
         "name": "SafeHouse 0.6.531",
@@ -10184,105 +10293,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.5.469/SHA256SUMS",
-            "size": 1710
-          }
-        ]
-      },
-      {
-        "tag": "v0.4.189",
-        "name": "SafeHouse 0.4.189",
-        "date": "2026-12-03T00:23:07Z",
-        "page": "https://github.com/FridiNaTor1/SafeHouse/releases/tag/v0.4.189",
-        "notes": "SafeHouse 0.4.189, built 2026-12-02 from 1479a865.\n\n## Changes\n\n- Android: refuse a custom Vulkan driver built for another Adreno generation\n- OpenGL / GLES: read the vertex stage's storage blocks as texture buffers where the driver allows too few\n- Vulkan: run on Vulkan 1.1 / 1.2 devices through the 1.3 features' extensions\n\n## Downloads\n\n| For | File |\n|---|---|\n| Windows, installer | `SafeHouse-Launcher-Windows-x86_64-Setup.exe` |\n| Windows, portable (unzip and open `SafeHouse.exe`) | `SafeHouse-Launcher-Windows-x86_64-Portable.zip` |\n| Windows on ARM, installer | `SafeHouse-Launcher-Windows-arm64-Setup.exe` |\n| Windows on ARM, portable | `SafeHouse-Launcher-Windows-arm64-Portable.zip` |\n| Linux and Steam Deck, AppImage | `SafeHouse-Launcher-Linux-x86_64.AppImage` |\n| Linux, archive | `SafeHouse-Launcher-Linux-x86_64.tar.gz` |\n| Linux on ARM (Steam Frame), AppImage | `SafeHouse-Launcher-Linux-aarch64.AppImage` |\n| Linux on ARM, archive | `SafeHouse-Launcher-Linux-aarch64.tar.gz` |\n| macOS, Apple silicon | `SafeHouse-Launcher-macOS-arm64.dmg` |\n| macOS, Intel | `SafeHouse-Launcher-macOS-x86_64.dmg` |\n| Nintendo Switch (homebrew, copy to `sdmc:/switch/SafeHouse/`) | `SafeHouse.nro` |\n| Nintendo Switch 2 (kaiHEN homebrew, copy to `sdmc:/switch/SafeHouse/`) | `SafeHouse-NX2.nro` |\n| Android and Meta Quest (preview) | `SafeHouse-Android-arm64-v8a.apk` |\n| iPhone and iPad (sideload with AltStore, SideStore or Sideloadly; in testing) | `SafeHouse-iOS.ipa` |\n\nThe launcher updates itself (Settings > Launcher > Check for updates). SHA-256 checksums are in `SHA256SUMS`.\nOn macOS, open the app with right-click > Open the first time. The packages contain no game data.",
-        "assets": [
-          {
-            "name": "SafeHouse-Android-arm64-v8a.apk",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Android-arm64-v8a.apk",
-            "size": 37593777
-          },
-          {
-            "name": "SafeHouse-iOS.ipa",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-iOS.ipa",
-            "size": 55977520
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-aarch64.AppImage",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-Linux-aarch64.AppImage",
-            "size": 49805832
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-aarch64.tar.gz",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-Linux-aarch64.tar.gz",
-            "size": 52271672
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-x86_64.AppImage",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-Linux-x86_64.AppImage",
-            "size": 50326008
-          },
-          {
-            "name": "SafeHouse-Launcher-Linux-x86_64.tar.gz",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-Linux-x86_64.tar.gz",
-            "size": 52984061
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-arm64.dmg",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-macOS-arm64.dmg",
-            "size": 39968498
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-arm64.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-macOS-arm64.zip",
-            "size": 36206187
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-x86_64.dmg",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-macOS-x86_64.dmg",
-            "size": 42893287
-          },
-          {
-            "name": "SafeHouse-Launcher-macOS-x86_64.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-macOS-x86_64.zip",
-            "size": 38612959
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-arm64-Portable.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-Windows-arm64-Portable.zip",
-            "size": 48859441
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-arm64-Setup.exe",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-Windows-arm64-Setup.exe",
-            "size": 27676898
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-x86_64-Portable.zip",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-Windows-x86_64-Portable.zip",
-            "size": 51446329
-          },
-          {
-            "name": "SafeHouse-Launcher-Windows-x86_64-Setup.exe",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-Launcher-Windows-x86_64-Setup.exe",
-            "size": 30172600
-          },
-          {
-            "name": "SafeHouse-NX2.nro",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-NX2.nro",
-            "size": 57570335
-          },
-          {
-            "name": "SafeHouse-update.json",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse-update.json",
-            "size": 3651
-          },
-          {
-            "name": "SafeHouse.nro",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SafeHouse.nro",
-            "size": 57132063
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/FridiNaTor1/SafeHouse/releases/download/v0.4.189/SHA256SUMS",
             "size": 1710
           }
         ]
@@ -11365,22 +11375,22 @@
         "tag": "1.2.2",
         "name": "Montauk Charlie 1.2.2",
         "date": "2026-10-30T01:30:47Z",
-        "page": "https://github.com/HarbourMasters/Lighthouse/releases/tag/1.2.2",
+        "page": "https://github.com/JiggyIndustries/Lighthouse/releases/tag/1.2.2",
         "notes": "# Download\r\n<a href=\"https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.2/Lighthouse-Montauk-Charlie-Win64.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/8e99955a-03a6-4663-97f2-39704f50a57f\">\r\n    <img alt=\"Windows\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/57cdd3c0-ac25-4909-ac40-edaa68c2c698\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.2/lighthouse.appimage\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/32dad2f8-2669-406f-afb4-7264d7257f79\">\r\n    <img alt=\"Linux / Steam Deck\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/74c2ec80-f769-4f54-a1b8-c9bc27e2473a\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.2/Lighthouse-Montauk-Charlie-Mac.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/adacf7bf-19fd-4bdc-b7eb-59a69c52d8b5\">\r\n    <img alt=\"macOS\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/73759976-597b-46c8-8d71-9dc9a2b0e1e3\">\r\n  </picture>\r\n</a>\r\n\r\n## Biggest Changes\r\nNormally I wouldn't push out two minor releases so quickly, but Mark Kurko requested support for Lair Witch Project 2.0, which is publicly releasing tomorrow as well; this prompted a Torch update and I found a couple other things to throw in anchor-wise. It is fully compatible and takes advantage of fast64's new BK feature set! Perhaps you could try it in multiplayer. 🤔\r\n\r\n## What's Changed\r\n* Fire OnMapLoad once per load by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/652\r\n* Thread safety, CLI ROM extraction, binding wrap by @JeodC and @aidenator in https://github.com/HarbourMasters/Lighthouse/pull/656\r\n* Anchor team save fixes, connection toasts, Save Editor sync, exit crash by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/657\r\n\r\n\r\n**Full Changelog**: https://github.com/HarbourMasters/Lighthouse/compare/1.2.1...1.2.2",
         "assets": [
           {
             "name": "Lighthouse-Montauk-Charlie-Mac.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.2/Lighthouse-Montauk-Charlie-Mac.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.2.2/Lighthouse-Montauk-Charlie-Mac.zip",
             "size": 15144800
           },
           {
             "name": "Lighthouse-Montauk-Charlie-Win64.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.2/Lighthouse-Montauk-Charlie-Win64.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.2.2/Lighthouse-Montauk-Charlie-Win64.zip",
             "size": 36631216
           },
           {
             "name": "lighthouse.appimage",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.2/lighthouse.appimage",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.2.2/lighthouse.appimage",
             "size": 13669568
           }
         ]
@@ -11389,22 +11399,22 @@
         "tag": "1.2.1",
         "name": "Montauk Bravo 1.2.1",
         "date": "2026-10-27T09:46:17Z",
-        "page": "https://github.com/HarbourMasters/Lighthouse/releases/tag/1.2.1",
+        "page": "https://github.com/JiggyIndustries/Lighthouse/releases/tag/1.2.1",
         "notes": "# Download\r\n<a href=\"https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.1/Lighthouse-Montauk-Bravo-Win64.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/8e99955a-03a6-4663-97f2-39704f50a57f\">\r\n    <img alt=\"Windows\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/57cdd3c0-ac25-4909-ac40-edaa68c2c698\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.1/lighthouse.appimage\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/32dad2f8-2669-406f-afb4-7264d7257f79\">\r\n    <img alt=\"Linux / Steam Deck\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/74c2ec80-f769-4f54-a1b8-c9bc27e2473a\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.1/Lighthouse-Montauk-Bravo-Mac.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/adacf7bf-19fd-4bdc-b7eb-59a69c52d8b5\">\r\n    <img alt=\"macOS\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/73759976-597b-46c8-8d71-9dc9a2b0e1e3\">\r\n  </picture>\r\n</a>\r\n\r\n## Biggest Changes:\r\n<!-- Write these before publishing -->\r\n\r\n\r\n\r\n## What's Changed\r\n* Return the collect result from the egg and feather pickups by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/645\r\n* fix dated archive removal bug by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/644\r\n* Refuse to start a new rando file whose spoiler log won't load by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/647\r\n* Fix cosmetics editor shading bug by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/649\r\n* Fix some subtle interpolation latency by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/648\r\n* Backport Tooie's flight features, add fly anywhere cheat, add beak bomb aiming by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/650\r\n* Add live texture filtering toggles and mipmap support by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/651\r\n\r\n\r\n**Full Changelog**: https://github.com/HarbourMasters/Lighthouse/compare/1.2.0...1.2.1",
         "assets": [
           {
             "name": "Lighthouse-Montauk-Bravo-Mac.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.1/Lighthouse-Montauk-Bravo-Mac.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.2.1/Lighthouse-Montauk-Bravo-Mac.zip",
             "size": 15105452
           },
           {
             "name": "Lighthouse-Montauk-Bravo-Win64.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.1/Lighthouse-Montauk-Bravo-Win64.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.2.1/Lighthouse-Montauk-Bravo-Win64.zip",
             "size": 36377761
           },
           {
             "name": "lighthouse.appimage",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.1/lighthouse.appimage",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.2.1/lighthouse.appimage",
             "size": 13657280
           }
         ]
@@ -11413,22 +11423,22 @@
         "tag": "1.2.0",
         "name": "Montauk Alfa 1.2.0",
         "date": "2026-10-23T02:20:57Z",
-        "page": "https://github.com/HarbourMasters/Lighthouse/releases/tag/1.2.0",
+        "page": "https://github.com/JiggyIndustries/Lighthouse/releases/tag/1.2.0",
         "notes": "# Download\r\n<a href=\"https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.0/Lighthouse-Montauk-Alfa-Win64.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/8e99955a-03a6-4663-97f2-39704f50a57f\">\r\n    <img alt=\"Windows\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/57cdd3c0-ac25-4909-ac40-edaa68c2c698\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.0/lighthouse.appimage\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/32dad2f8-2669-406f-afb4-7264d7257f79\">\r\n    <img alt=\"Linux / Steam Deck\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/74c2ec80-f769-4f54-a1b8-c9bc27e2473a\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.0/Lighthouse-Montauk-Alfa-Mac.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/adacf7bf-19fd-4bdc-b7eb-59a69c52d8b5\">\r\n    <img alt=\"macOS\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/73759976-597b-46c8-8d71-9dc9a2b0e1e3\">\r\n  </picture>\r\n</a>\r\n\r\n## Biggest Changes:\r\n* Torch now exports all regions under the US v1.0 asset names, and splits the soundfonts into individual sound effect assets. That means a mod made from one region works on all of them, sounds can be modded, and texture packs can recolor models and replace animated textures. [New guides are available](https://github.com/HarbourMasters/Lighthouse/tree/develop/docs/modding).\r\n* GV Lobby's shock pad keeps its original speed but the room runs on uncapped FPS like the rest of the game\r\n* Stop n' Swop egg particles are no longer invisible\r\n* Many, many crash fixes, bug fixes, and freeze fixes\r\n* Chimpy no longer has a chance to softlock in Anchor\r\n* All supported romhacks now have the correct warp tables and are fully playable (please regenerate your romhacks)\r\n* Added/adjusted several romhack features for specific hacks\r\n* Ultrawide now properly supported with culling and other oddities\r\n* During extraction, console builds should no longer get stuck at an outdated archive prompt\r\n* More ROM filenames are checked when looking for a baserom\r\n* Translation corrections for hardcoded strings\r\n* Japanese language now functions properly for Brentilda's hints and Grunty's questions\r\n* Romhacks can have scoped language packs\r\n* Player warping and warp lists added to dev tools (thanks @Malkierian, @aMannus and @Fredomato)\r\n* World Tracker enhancement tracks each world's collectibles (thanks @Caladius)\r\n* In romhacks, World Tracker only shows levels that have been visited\r\n* Romhacks with custom note door costs now draw that cost on the note door where applicable (some romhacks choose not to draw any numbers)\r\n* Linux has updated AppImage packaging\r\n* Adjusted the levitate cheat to work in dialogs that allow Banjo to move\r\n* Rusty Bucket Bay Jinjo and Mad Monster Mansion well note checks fixed for Randomizer (thanks @Str8UpWHITE64)\r\n* In Randomizer, jiggy jingles and ding sound effects play at the proper spawns, and the 10-jiggy fanfare plays when a world has no more jiggies to offer\r\n* The cosmetics editor is available outside of Anchor, and covers every Banjo model\r\n* Follow Camera can now be a toggle\r\n* Separated invert toggles for first person and third person cameras\r\n* Added an option to keep voices at normal pitch while speeding up text\r\n* Added music and sound effect volume sliders\r\n* Backported Banjo-Tooie's roll\r\n* Furnace Fun Moves can now be gained at New Game Start or on Lair Entry for console accuracy\r\n* The Gameplay enhancements menu was reorganized\r\n* Japanese presents dialogs were fixed\r\n* Added consumable retention for players seeking more challenge\r\n* Clanker's tooth no longer spawns infinite jiggies in certain Ra...",
         "assets": [
           {
             "name": "Lighthouse-Montauk-Alfa-Mac.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.0/Lighthouse-Montauk-Alfa-Mac.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.2.0/Lighthouse-Montauk-Alfa-Mac.zip",
             "size": 15073768
           },
           {
             "name": "Lighthouse-Montauk-Alfa-Win64.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.0/Lighthouse-Montauk-Alfa-Win64.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.2.0/Lighthouse-Montauk-Alfa-Win64.zip",
             "size": 36096995
           },
           {
             "name": "lighthouse.appimage",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.0/lighthouse.appimage",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.2.0/lighthouse.appimage",
             "size": 13628608
           }
         ]
@@ -11437,22 +11447,22 @@
         "tag": "1.1.0",
         "name": "Hatteras Alfa 1.1.0",
         "date": "2026-08-17T02:20:38Z",
-        "page": "https://github.com/HarbourMasters/Lighthouse/releases/tag/1.1.0",
+        "page": "https://github.com/JiggyIndustries/Lighthouse/releases/tag/1.1.0",
         "notes": "# Download\r\n<a href=\"https://github.com/IsleOPorts/Lighthouse/releases/download/1.1.0/Lighthouse-Hatteras-Alfa-Win64.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/8e99955a-03a6-4663-97f2-39704f50a57f\">\r\n    <img alt=\"Windows\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/57cdd3c0-ac25-4909-ac40-edaa68c2c698\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/IsleOPorts/Lighthouse/releases/download/1.1.0/Lighthouse-Hatteras-Alfa-Linux.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/32dad2f8-2669-406f-afb4-7264d7257f79\">\r\n    <img alt=\"Linux / Steam Deck\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/74c2ec80-f769-4f54-a1b8-c9bc27e2473a\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/IsleOPorts/Lighthouse/releases/download/1.1.0/Lighthouse-Hatteras-Alfa-Mac.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/adacf7bf-19fd-4bdc-b7eb-59a69c52d8b5\">\r\n    <img alt=\"macOS\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/73759976-597b-46c8-8d71-9dc9a2b0e1e3\">\r\n  </picture>\r\n</a>\r\n\r\n## Biggest changes:\r\n* Extraction - boosted extraction speed of both ROMs and hacks by up to 95%.\r\n* Presets Menu\r\n* Snow Glow Village support added, some other romhack improvements\r\n* Anchor synce player animations again\r\n* A couple additions to the save editor\r\n* Better widescreen support\r\n* Audio buzzing in SDL resolved\r\n\r\n## What's Changed\r\n\r\n<details>\r\n\r\n* Fix the audio cushion never refilling after a stall and pole filter by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/464\r\n* Fix screenshake glitches in cutscenes by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/463\r\n* Add player animations to the anchor packet exempt list by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/472\r\n* Add BK_LOG_DEBUG, demote spawnqueue logs, null-guard bundle spawns by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/470\r\n* Fix missing enum in zoombox.h by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/496\r\n* Fix event priority mismatch in LoadGlobalData. by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/460\r\n* Update documentation for romhacks by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/497\r\n* Correct a typo in the Sequences menu and add additional cutscenes by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/498\r\n* Add mumbo tokens and tooltips to save editor by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/486\r\n* Presets by @Malkierian in https://github.com/IsleOPorts/Lighthouse/pull/503\r\n* Rework widescreen camera and actor handling by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/490\r\n* Fix the libultraship binary directory and the Torch build type by @buddingmonkey in https://github.com/IsleOPorts/Lighthouse/pull/418\r\n* Add music notes to save editor, hook GV Lobby's framerate cap, and organize the monolithic Engine.cpp by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/482\r\n* Two bug fixes taken from the Vita fork by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/507\r\n* Submodule Bump by @Malkierian in https://github.com/IsleOPorts/Lighthouse/pull/510\r\n* Hatteras Alfa 1.1.0 by @Malkierian in https://github.com/IsleOPorts/Lighthouse/pull/511\r\n\r\n</details>\r\n\r\n**Full Changelog**: https://github.com/IsleOPorts/Lighthouse/compare/1.0.3...1.1.0",
         "assets": [
           {
             "name": "Lighthouse-Hatteras-Alfa-Linux.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.1.0/Lighthouse-Hatteras-Alfa-Linux.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.1.0/Lighthouse-Hatteras-Alfa-Linux.zip",
             "size": 12932492
           },
           {
             "name": "Lighthouse-Hatteras-Alfa-Mac.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.1.0/Lighthouse-Hatteras-Alfa-Mac.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.1.0/Lighthouse-Hatteras-Alfa-Mac.zip",
             "size": 14299113
           },
           {
             "name": "Lighthouse-Hatteras-Alfa-Win64.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.1.0/Lighthouse-Hatteras-Alfa-Win64.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.1.0/Lighthouse-Hatteras-Alfa-Win64.zip",
             "size": 35422355
           }
         ]
@@ -11461,22 +11471,22 @@
         "tag": "1.0.3",
         "name": "Split Rock Delta 1.0.3",
         "date": "2026-08-09T00:01:49Z",
-        "page": "https://github.com/HarbourMasters/Lighthouse/releases/tag/1.0.3",
+        "page": "https://github.com/JiggyIndustries/Lighthouse/releases/tag/1.0.3",
         "notes": "# Download\r\n<a href=\"https://github.com/IsleOPorts/Lighthouse/releases/download/1.0.3/Lighthouse-Split-Rock-Delta-Win64.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/8e99955a-03a6-4663-97f2-39704f50a57f\">\r\n    <img alt=\"Windows\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/57cdd3c0-ac25-4909-ac40-edaa68c2c698\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/IsleOPorts/Lighthouse/releases/download/1.0.3/Lighthouse-Split-Rock-Delta-Linux.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/32dad2f8-2669-406f-afb4-7264d7257f79\">\r\n    <img alt=\"Linux / Steam Deck\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/74c2ec80-f769-4f54-a1b8-c9bc27e2473a\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/IsleOPorts/Lighthouse/releases/download/1.0.3/Lighthouse-Split-Rock-Delta-Mac.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/adacf7bf-19fd-4bdc-b7eb-59a69c52d8b5\">\r\n    <img alt=\"macOS\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/73759976-597b-46c8-8d71-9dc9a2b0e1e3\">\r\n  </picture>\r\n</a>\r\n\r\n## What's Changed\r\n* Add null guards for bundle spawns by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/411\r\n* Fix a pointer truncation for the organ minigame firing on a wrong note by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/407\r\n* Fix off by one in lifescore by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/410\r\n* Fix infinite jiggies when using d-pad transform while collecting by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/415\r\n* Don't let animCache_getNew index before the array by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/406\r\n* Fix witch switches respawning a world's notes by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/413\r\n* Fix snowman buttons auto-pressing each other by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/414\r\n* Fix unbalanced ImGui::EndPopup in the modal window by @buddingmonkey in https://github.com/HarbourMasters/Lighthouse/pull/417\r\n* Guard against using retail roms in romhack generation and vice versa for lang packs by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/420\r\n* Real Fast Transform by @Malkierian in https://github.com/HarbourMasters/Lighthouse/pull/422\r\n* Adjust dialog font calculated alignment for accent characters by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/421\r\n* Fix JP demo asset aliasing by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/424\r\n* Update save converter to support Recomp v1.0.2 by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/448\r\n* Fix SD world banner fallthrough to unblended mode when equivalent alt asset is not in an alt asset pack by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/440\r\n* Rewrite parts of rando, code cleanup by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/423\r\n* Fix retro controls relying on right stick being bound by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/451\r\n* Stop ultralib's __assert declaration colliding with Darwin's macro by @buddingmonkey in https://github.com/HarbourMasters/Lighthouse/pull/419\r\n* Bump Torch for missing PAL furnace fun assets by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/452\r\n* Fix a typo in save editor by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/453\r\n* Allow hd dialog to be recognized when pal/jp are used as the base bk.o2r by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/454\r\n* Bump Torch for realsies by @JeodC in https://github.com/HarbourMasters/Lighthouse/pull/455\r\n* Bump Split Rock Delta 1.0.3 by @Malkierian in https://github.com/HarbourMasters/Lighthouse/pull/45...",
         "assets": [
           {
             "name": "Lighthouse-Split-Rock-Delta-Linux.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.0.3/Lighthouse-Split-Rock-Delta-Linux.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.0.3/Lighthouse-Split-Rock-Delta-Linux.zip",
             "size": 12842935
           },
           {
             "name": "Lighthouse-Split-Rock-Delta-Mac.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.0.3/Lighthouse-Split-Rock-Delta-Mac.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.0.3/Lighthouse-Split-Rock-Delta-Mac.zip",
             "size": 14205807
           },
           {
             "name": "Lighthouse-Split-Rock-Delta-Win64.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.0.3/Lighthouse-Split-Rock-Delta-Win64.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.0.3/Lighthouse-Split-Rock-Delta-Win64.zip",
             "size": 34790689
           }
         ]
@@ -11485,22 +11495,22 @@
         "tag": "1.0.2",
         "name": "Split Rock Charlie 1.0.2",
         "date": "2026-08-05T18:27:15Z",
-        "page": "https://github.com/HarbourMasters/Lighthouse/releases/tag/1.0.2",
+        "page": "https://github.com/JiggyIndustries/Lighthouse/releases/tag/1.0.2",
         "notes": "# Download\r\n<a href=\"https://github.com/IsleOPorts/Lighthouse/releases/download/1.0.2/Lighthouse-Split-Rock-Charlie-Win64.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/8e99955a-03a6-4663-97f2-39704f50a57f\">\r\n    <img alt=\"Windows\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/57cdd3c0-ac25-4909-ac40-edaa68c2c698\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/IsleOPorts/Lighthouse/releases/download/1.0.2/Lighthouse-Split-Rock-Charlie-Linux.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/32dad2f8-2669-406f-afb4-7264d7257f79\">\r\n    <img alt=\"Linux / Steam Deck\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/74c2ec80-f769-4f54-a1b8-c9bc27e2473a\">\r\n  </picture>\r\n</a>\r\n<a href=\"https://github.com/IsleOPorts/Lighthouse/releases/download/1.0.2/Lighthouse-Split-Rock-Charlie-Mac.zip\">\r\n  <picture>\r\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/adacf7bf-19fd-4bdc-b7eb-59a69c52d8b5\">\r\n    <img alt=\"macOS\" src=\"https://github.com/HarbourMasters/Shipwright/assets/70942617/73759976-597b-46c8-8d71-9dc9a2b0e1e3\">\r\n  </picture>\r\n</a>\r\n\r\nNumerous crash fixes, Anchor sync issues, romhack and rando bugs, and control oversights. See below for all the details. Some key points:\r\n* Clanker's mouth crash\r\n* Witch Switch cutscene crashes\r\n* Furnace Fun squares activated with A again, as they should be\r\n* Anchor Global fully decoupled from sync now\r\n* Bottles tutorials tweaked and fine-tuned\r\n* Audio whine/crackle *should* be fixed\r\n* Stonehenge occlusion removal is back\r\n* Starting abilities properly removed from the rando pool\r\n* Demo and cutscene FPS uncapped\r\n* Background note/jinjo retention (i.e. tracking to allow enabling retention mid-game) restored\r\n\r\nAlso, custom player colors have been added to Anchor.\r\n\r\nOne known issue going into this release: In rando, BGS jiggy switches and Boggy's first race are currently broken if you collect their jiggies elsewhere, so their checks will be unavailable. Will be very rare for those to be required AND unavailable, but if they are, you can mark the checks collected in the Rando tab of the Save Editor.\r\n\r\n<details>\r\n\r\n## What's Changed\r\n* Fix CCW jiggy podium visibility by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/327\r\n* Fix starting abilities duplicating onto remaining molehills by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/325\r\n* Allow builders to define CPU_OPTION by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/323\r\n* Correct control schemes to properly respect custom mappings by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/322\r\n* Fix occlusion for stonehenge by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/324\r\n* Uncap render fps for cutscenes and demos by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/331\r\n* Align actor array and marker pool by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/335\r\n* Apply more hud adjustments by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/336\r\n* Fix dialog asset remap gaps and void conditional-dialog callbacks by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/345\r\n* Fix language pack redirects not working by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/349\r\n* Bump Torch by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/350\r\n* Fix snow particle alpha transparency and FP xmas tree interpolation by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/330\r\n* Repair Banjo-Dreamie by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/346\r\n* Add anchor color customization and nametags by @JeodC in https://github.com/IsleOPorts/Lighthouse/pull/334\r\n* Modify workflows to upload artifacts from pull requests by @JeodC in https://github.com/IsleOPorts/Lighthouse/pul...",
         "assets": [
           {
             "name": "Lighthouse-Split-Rock-Charlie-Linux.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.0.2/Lighthouse-Split-Rock-Charlie-Linux.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.0.2/Lighthouse-Split-Rock-Charlie-Linux.zip",
             "size": 12836432
           },
           {
             "name": "Lighthouse-Split-Rock-Charlie-Mac.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.0.2/Lighthouse-Split-Rock-Charlie-Mac.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.0.2/Lighthouse-Split-Rock-Charlie-Mac.zip",
             "size": 14200441
           },
           {
             "name": "Lighthouse-Split-Rock-Charlie-Win64.zip",
-            "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.0.2/Lighthouse-Split-Rock-Charlie-Win64.zip",
+            "url": "https://github.com/JiggyIndustries/Lighthouse/releases/download/1.0.2/Lighthouse-Split-Rock-Charlie-Win64.zip",
             "size": 35001767
           }
         ]
@@ -13898,17 +13908,17 @@
           {
             "name": "augustus-5.0.0-windows-64bit.zip",
             "url": "https://github.com/Keriew/augustus/releases/download/v5.0.0/augustus-5.0.0-windows-64bit.zip",
-            "size": 43270432
+            "size": 33638958
           },
           {
             "name": "augustus-5.0.0-windows-arm64.zip",
             "url": "https://github.com/Keriew/augustus/releases/download/v5.0.0/augustus-5.0.0-windows-arm64.zip",
-            "size": 46818348
+            "size": 37186871
           },
           {
             "name": "augustus-5.0.0-windows.zip",
             "url": "https://github.com/Keriew/augustus/releases/download/v5.0.0/augustus-5.0.0-windows.zip",
-            "size": 43321737
+            "size": 43416793
           },
           {
             "name": "Augustus.5.0.release.notes.detailed.zip",
@@ -15593,27 +15603,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **aec0398651fb4d45eb93ade0bbf96b6372d6e4b5** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added a switch for each mod to the gameplay settings, with the name of the mod in the language of the player\n- Added the `setting(tab=..., after=..., old=...)` call to `mod.txt`, which lets a mod place its switch on another settings tab and name the setting that the switch replaces\n- Added `setting(switch=no)` to `mod.txt`, which gives a mod no switch, so that it always applies while it is installed\n- Added support for a game flow to switch a mod on or off with `enforced_config`\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed the layered secret music setting to be a mod, in the same place in the sound settings\n- Changed the water color settings to be a mod, which stays in Graphic Options → Visuals\n- Changed the mods that come with TRX to be zip files in `mods/`, so that a player can delete or replace each one\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a game to add to the strings of every game it builds on, instead of only the first one\n- Changed the game strings to be plain text files with one `key = value` entry on each line, `cfg/strings.txt` and `cfg/strings-<lang>.txt`, which name each level by its number; the old JSON5 strings files are no longer read\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the `--mod` command-line option to `--game`, and the `/mod` console command to `/game`\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older custom levels that used incorrect wall portals (#7379 / TRX2277)\n- Fixed potential crashes in older custom levels that have doors placed beyond their room's bounds (#7378 / TRX2276)\n- Fixed a random crash when starting a level that has more than one injection (TRX2299)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation controllers showing each other's names in the controls menu (#7080 / TRX1970)\n\n**Lua**\n- Added `trx.files`, which reads the game files and lists a folder from the mod, the games it builds on and the configuration directory together, and writes files in the folders that the game writes to\n- Added `trx.mods`, which lists...",
+        "notes": "**Unreleased** – **a44611ba0979c42c87338704550a44d2b24e0d44** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added a switch for each mod to the gameplay settings, with the name of the mod in the language of the player\n- Added the `setting(tab=..., after=..., old=...)` call to `mod.txt`, which lets a mod place its switch on another settings tab and name the setting that the switch replaces\n- Added `setting(switch=no)` to `mod.txt`, which gives a mod no switch, so that the player cannot switch it off\n- Added support for a game flow to switch a mod on or off with `enforced_config`\n- Added support for a mod startup script to fail without stopping the game\n- Added `requires(...)` to `mod.txt`, for a mod that needs other mods\n- Added a message to the settings and the console that says when a mod does not apply, and why\n- Added `hidden()` to `mod.txt`, for a mod with no switch that the settings never name\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed the layered secret music setting to be a mod, in the same place in the sound settings\n- Changed the water color settings to be a mod, which stays in Graphic Options → Visuals\n- Changed the mods that come with TRX to be zip files in `mods/`, so that a player can delete or replace each one\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a game to add to the strings of every game it builds on, instead of only the first one\n- Changed the game strings to be plain text files with one `key = value` entry on each line, `cfg/strings.txt` and `cfg/strings-<lang>.txt`, which name each level by its number; the old JSON5 strings files are no longer read\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the `--mod` command-line option to `--game`, and the `/mod` console command to `/game`\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older custom levels that used incorrect wall portals (#7379 / TRX2277)\n- Fixed potential crashes in older custom levels that have doors placed beyond their room's bounds (#7378 / TRX2276)\n- Fixed a random crash when starting a level that has more than one injection (TRX2299)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation c...",
         "assets": [
           {
-            "name": "TRX-1.13-152-gaec0398-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-152-gaec0398-Linux.zip",
-            "size": 67499756
+            "name": "TRX-1.13-171-ga44611b-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-171-ga44611b-Windows_32-bit.zip",
+            "size": 83664634
           },
           {
-            "name": "TRX-1.13-152-gaec0398-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-152-gaec0398-Windows_32-bit.zip",
-            "size": 83457282
+            "name": "TRX-1.13-171-ga44611b-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-171-ga44611b-Linux.zip",
+            "size": 67615663
           },
           {
-            "name": "TRX-1.13-152-gaec0398-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-152-gaec0398-Windows.zip",
-            "size": 88775384
+            "name": "TRX-1.13-171-ga44611b-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-171-ga44611b-Windows.zip",
+            "size": 88987422
           },
           {
-            "name": "TRX-1.13-152-gaec0398-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-152-gaec0398-TombEditor.zip",
-            "size": 82836837
+            "name": "TRX-1.13-171-ga44611b-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-171-ga44611b-TombEditor.zip",
+            "size": 83100729
           }
         ]
       },
@@ -15956,50 +15966,50 @@
       },
       {
         "tag": "nightly",
-        "name": "GT3 Revisited nightly 0.12.1-nightly.20261231",
-        "date": "2026-12-31T16:40:25Z",
+        "name": "GT3 Revisited nightly 0.12.2-nightly.20270101",
+        "date": "2027-01-01T17:02:02Z",
         "page": "https://github.com/matt-pulsipher/GT3-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.12.1-nightly.20261231**, made automatically from master (f6ea09ced416c28644af811ecc2dad51fcffc8e1) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.12.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.12.0\n- Make course package pictures independent of system zlib (d453354)\n- Tire smoke: how many times over it covers the picture (b09f82f)\n- Wet road: draw its reflection only while the wet road is in view (1f0696d)\n- Wet road: leave out what falls between the reflection's pixels (3fb9c7b)\n- Filter and sort the event creator car picker using stock specifications (45596d7)\n- Share match counting and read cached editor facts directly when drawing (af904fe)\n- Merge pull request #951 from matt-pulsipher/t3/car-selection-stats-filters (61a5478)\n- Keep GTCRS1 PNGs compatible across zlib implementations (0259399)\n- Merge remote-tracking branch 'origin/master' into t3/course-picture-compat (f49aec8)\n- Merge pull request #945 from MrGarapablo/fix/course-package-png-hash (8ccf6de)\n- Tests: two music tests no longer fail on a busy PC (8f52537)\n- Speed up SPU reverb half-band resampling and delay indexing (419e120)\n- Track animated CLUT entries and skip unchanged palette refreshes (4516fc0)\n- Avoid per-frame heap allocations in lamp glows, tyre smoke and wet road culling (6001a5f)\n- Add partial vertex uploads and dynamic index counts to GpuModel (3961e90)\n- Render GLES GammaPass directly to the active framebuffer (0633caf)\n- Merge pull request #954 from Alexun78/pr/music-tests-busy-pc (921266b)\n- Merge pull request #956 from ArakiW/perf/spu-reverb-unroll (3b41c01)\n- Merge pull request #957 from ArakiW/perf/clut-animation-dirty-entries (4c0009a)\n- Merge pull request #958 from ArakiW/perf/race-effects-zero-alloc (be1bf63)\n- Merge pull request #961 from Alexun78/pr/wet-road-fewer-draws (6d91a71)\n- Keep the window visible when GLES gamma presentation fails (0c30277)\n- Ghost cars in GT3 pit lanes for fields larger than six (b10b3cd)\n- Require all four wheels on pit pavement before ghosting (e65231e)\n- Merge pull request #964 from matt-pulsipher/t3/gt3-pit-ghosting (265ecad)\n- Merge pull request #960 from ArakiW/perf/gles-gamma-direct-present (bd78840)\n- Batch partial vertex uploads, pack LeafDraw contiguously, and preserve scene_still() reuse (bf3d682)\n- Merge pull request #959 from ArakiW/perf/gpu-model-partial-vertex-uploads (f6ea09c)",
+        "notes": "Nightly build **0.12.2-nightly.20270101**, made automatically from master (9563021f7d8877c55092166ef2ad7a472c3fc54a) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.12.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.12.1",
         "assets": [
           {
             "name": "gt3r-android.apk",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-android.apk",
-            "size": 55525295
+            "size": 55883695
           },
           {
             "name": "gt3r-linux-arm64-vr.AppImage",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-arm64-vr.AppImage",
-            "size": 21854728
+            "size": 21948936
           },
           {
             "name": "gt3r-linux-x86_64.tar.gz",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-linux-x86_64.tar.gz",
-            "size": 23718565
+            "size": 23835672
           },
           {
             "name": "gt3r-macos-arm64.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-macos-arm64.zip",
-            "size": 17661377
+            "size": 17748183
           },
           {
             "name": "gt3r-quest.apk",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-quest.apk",
-            "size": 28354471
+            "size": 28534995
           },
           {
             "name": "gt3r-windows-x64-vr.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64-vr.zip",
-            "size": 15676744
+            "size": 15746838
           },
           {
             "name": "gt3r-windows-x64.zip",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-windows-x64.zip",
-            "size": 14768399
+            "size": 14837205
           },
           {
             "name": "gt3r-x86_64.AppImage",
             "url": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/nightly/gt3r-x86_64.AppImage",
-            "size": 22661624
+            "size": 22772216
           },
           {
             "name": "SHA256SUMS",
@@ -16282,50 +16292,50 @@
       },
       {
         "tag": "nightly",
-        "name": "GT4 Revisited nightly 0.5.1-nightly.20261231",
-        "date": "2026-12-31T17:05:18Z",
+        "name": "GT4 Revisited nightly 0.5.2-nightly.20270101",
+        "date": "2027-01-01T17:14:14Z",
         "page": "https://github.com/matt-pulsipher/GT4-revisited/releases/tag/nightly",
-        "notes": "Nightly build **0.5.1-nightly.20261231**, made automatically from master (d8595d79ef11b9901ab42a27c3b710ed5effbb37) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.5.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.5.0\n- Race: the cars' wheels hide the lamp glows behind them (c42d00f)\n- Race: each car's lamps keep their own occlusion (8880dbc)\n- Show stock figures and filter cars in event and campaign editors (99b3ccb)\n- Use the updated picker preview and filter count (39cdc9b)\n- Compare the displayed power unit by value in the stock figures test (c8daf60)\n- Label unpublished power and weight in the stock preview (c0d8bdd)\n- Merge pull request #965 from matt-pulsipher/t3/car-selection-stats-filters (3744da4)\n- Use stable online course pictures for manually installed GT4 mods (5bc3387)\n- Merge pull request #966 from matt-pulsipher/t3/relay-course-size-limit (618cd1a)\n- Guard Save Editor picker index and null std::localtime() (03a6f19)\n- Chain fallback CJK .kf fonts, support sub-U+0300 glyphs, and fix Prologue HUD wide messages (58737b3)\n- Fall back to any available CAR_NAME_* table in SpecDb::names_of (00e3fba)\n- Speed up skinned figures with active bone packing and in-place vertex updates (e577385)\n- Prefilter wall collision sweeps and push-outs with ee::side_sign (cb250f7)\n- Cache runway wall grid, localize thin triangles, and add broadphase/hull caching in GadgetBodies (368f3d5)\n- Tests: mod_event_series_collisions finds its events on Windows (2a374d0)\n- Merge pull request #972 from ArakiW/fix/specdb-car-names-fallback (d1ef4d0)\n- Merge pull request #974 from ArakiW/perf/wall-collide-side-sign-prefilter (ac3a8d4)\n- Merge pull request #970 from ArakiW/fix/save-editor-bounds-and-localtime (2a4619d)\n- Merge pull request #979 from Alexun78/pr/mod-event-test-windows (c3e7f0f)\n- Merge pull request #967 from Alexun78/pr/lamp-glows-cars (0aa759c)\n- Merge pull request #973 from ArakiW/perf/posed-figure-inplace-skinning (519bf25)\n- Ghost cars in GT4 pit lanes for fields larger than six (a632ed4)\n- Require all four wheels on pit pavement before ghosting (548fb14)\n- Keep GT4 road and car contact tests intact when caching prop collisions (e3ed092)\n- Exercise Coffee Break scoring and license failures on cone contact (ec90edc)\n- Merge pull request #984 from matt-pulsipher/t3/ghost-cars-in-pit-zone (e8ecc40)\n- Resolve each CJK glyph once and keep the matched face's palette pair (3d632f2)\n- Merge pull request #975 from ArakiW/perf/runway-wall-grid-and-gadget-broadphase (27e3340)\n- Merge pull request #971 from ArakiW/fix/cjk-font-fallbacks-and-prologue-hud (d8595d7)",
+        "notes": "Nightly build **0.5.2-nightly.20270101**, made automatically from master (abbed3801e83ef256baf281914ddda95baf427c2) for testing what comes next.\nIt may have bugs the releases don't.\n\n- It plays online with everyone on 0.5.x, releases and nightlies alike.\n- It tells you when a release newer than it comes out. It does not tell you about newer nightly builds: download again for those.\n- It uses the same settings and saves as the release. On Android, going back to an older release means uninstalling first.\n\n## Changes since v0.5.1",
         "assets": [
           {
             "name": "gt4r-android.apk",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-android.apk",
-            "size": 80334735
+            "size": 81124863
           },
           {
             "name": "gt4r-linux-arm64-vr.AppImage",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-arm64-vr.AppImage",
-            "size": 32573960
+            "size": 32991752
           },
           {
             "name": "gt4r-linux-x86_64.AppImage",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.AppImage",
-            "size": 35346936
+            "size": 35817976
           },
           {
             "name": "gt4r-linux-x86_64.tar.gz",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-linux-x86_64.tar.gz",
-            "size": 37379598
+            "size": 37890881
           },
           {
             "name": "gt4r-macos-arm64.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-macos-arm64.zip",
-            "size": 27202097
+            "size": 27593768
           },
           {
             "name": "gt4r-quest.apk",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-quest.apk",
-            "size": 40169267
+            "size": 40546191
           },
           {
             "name": "gt4r-windows-x64-vr.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64-vr.zip",
-            "size": 21119045
+            "size": 21439865
           },
           {
             "name": "gt4r-windows-x64.zip",
             "url": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/nightly/gt4r-windows-x64.zip",
-            "size": 20205166
+            "size": 20522251
           },
           {
             "name": "SHA256SUMS",
@@ -19566,6 +19576,85 @@
     ],
     "open-annihilation/open-annihilation": [
       {
+        "tag": "v0.9.16",
+        "name": "Open Annihilation v0.9.16",
+        "date": "2027-01-01T19:19:33Z",
+        "page": "https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.16",
+        "notes": "Open Annihilation v0.9.16, an open-source engine for playing Total Annihilation and Total Annihilation: Kingdoms on macOS, Windows, Linux, iPhone and iPad, and, experimentally, the Steam Deck, with the game data from your own copy of the game.\n\n**You need an installed copy of Total Annihilation with the 3.1 update, or of Total Annihilation: Kingdoms** (for example the GOG editions), **or the free 1997 Total Annihilation demo** (see [Playing the demo](https://github.com/open-annihilation/open-annihilation#playing-the-demo)). No game data is included.\n\n## What's new in 0.9.16\n\n### Both games\n\n- **Faster big battles.** Much more of the picture is now drawn by the graphics card, and more of the rest is shared between the processor's cores. The gain is largest in Total Annihilation's Full 3D view.\n- **Battles load faster.** A large mod started in about half the time in our tests. Kingdoms battles start faster too on computers with several cores.\n- **Build cards.** Point at a build picture and a card shows the unit's name, what it is for, its cost and how long your builder takes to build it. It is off until you turn it on: [Settings > User Interface > Build cards](https://github.com/open-annihilation/open-annihilation/blob/main/docs/settings.md#build-cards).\n- **Battle benchmark.** Start the game with `--benchmark-suite battle --benchmark-out results.json` and it plays a battle of 1,000 units against 1,000 with each renderer and writes down the speeds to that file. See the [command line guide](https://github.com/open-annihilation/open-annihilation/blob/main/docs/command-line.md#--benchmark-suite).\n\n**Fixed**\n\n- An alliance now counts only once both players have made it. Before, allying a player who did not ally you back left you unable to attack them while their units still fired on yours.\n\n### Total Annihilation\n\n- **Metal makers that stop themselves.** With Enhanced Mode on, your metal makers turn off while your metal store is full and on again once a tenth of it is free, so they no longer waste energy. A maker you switch off yourself stays off.\n- **New hacks for mod makers**, each with a page and pictures:\n  - [Metal Maker Auto Stop](https://github.com/open-annihilation/open-annihilation/blob/main/docs/mods/standard-hacks/economy.metal-maker-auto-stop.md): the same rule for a mod, with its own levels.\n  - [Scenery Stops Every Shot](https://github.com/open-annihilation/open-annihilation/blob/main/docs/mods/standard-hacks/weapons.feature-cover.md): trees, rocks and wrecks always stop a shot and take its damage, fast lasers included.\n  - [Factory Standing Orders](https://github.com/open-annihilation/open-annihilation/blob/main/docs/mods/standard-hacks/orders.factory-standing-orders.md): a captured factory, and what it builds for you, starts ready to fight instead of on Hold Fire and Hold Position.\n\n**Fixed**\n\n- In recordings of the original game, a computer player's Commander stands where it started, instead of in the corner of the map until the recording first says where it is.\n\n**Good to know**\n\n- Enhanced Mode is now Revision 2, which adds the metal maker rule. A battle room with a player on an older version plays Revision 1, and your saved games and recordings keep the revision they were made with.\n\n**Known problem**\n\n- In a big battle with a turned view in Full 3D, the ground can turn blocky while the camera moves. It is sharp again once the camera rests. 0.9.15 does this too.\n\n### Total Annihilation: Kingdoms\n\n**Fixed**\n\n- The game no longer crashes when a building starts that shows nothing of itself yet.\n- A group that moves in formation keeps its formation in a saved game.\n- A big battle no longer ends the game when a flying piece of a destroyed unit is left over.\n\n**Thanks** to [BitJager](https://github.com/BitJager-dev), who made unit shadows in Full 3D faster.\n\n## Downloads\n\n| System | File | Notes |\n|---|---|---|\n| macOS 11 or later (Intel and Apple silicon) | `open-annihilation-v0.9.16-macos-universal.pkg` | Installs...",
+        "assets": [
+          {
+            "name": "open-annihilation-v0.9.16-linux-arm64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-linux-arm64.zip",
+            "size": 36907655
+          },
+          {
+            "name": "open-annihilation-v0.9.16-linux-armhf.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-linux-armhf.zip",
+            "size": 32448306
+          },
+          {
+            "name": "open-annihilation-v0.9.16-linux-x86_64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-linux-x86_64.zip",
+            "size": 38252739
+          },
+          {
+            "name": "open-annihilation-v0.9.16-macos-universal.pkg",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-macos-universal.pkg",
+            "size": 60644602
+          },
+          {
+            "name": "open-annihilation-v0.9.16-macos-universal.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-macos-universal.zip",
+            "size": 60840880
+          },
+          {
+            "name": "open-annihilation-v0.9.16-steam-deck.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-steam-deck.zip",
+            "size": 39406701
+          },
+          {
+            "name": "open-annihilation-v0.9.16-windows-95-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-windows-95-setup.exe",
+            "size": 41769965
+          },
+          {
+            "name": "open-annihilation-v0.9.16-windows-95.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-windows-95.zip",
+            "size": 56055974
+          },
+          {
+            "name": "open-annihilation-v0.9.16-windows-arm64-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-windows-arm64-setup.exe",
+            "size": 26978318
+          },
+          {
+            "name": "open-annihilation-v0.9.16-windows-arm64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-windows-arm64.zip",
+            "size": 38566300
+          },
+          {
+            "name": "open-annihilation-v0.9.16-windows-x64-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-windows-x64-setup.exe",
+            "size": 30263723
+          },
+          {
+            "name": "open-annihilation-v0.9.16-windows-x64.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-windows-x64.zip",
+            "size": 41086962
+          },
+          {
+            "name": "open-annihilation-v0.9.16-windows-x86-setup.exe",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-windows-x86-setup.exe",
+            "size": 29989422
+          },
+          {
+            "name": "open-annihilation-v0.9.16-windows-x86.zip",
+            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.16/open-annihilation-v0.9.16-windows-x86.zip",
+            "size": 40514972
+          }
+        ]
+      },
+      {
         "tag": "v0.9.15",
         "name": "Open Annihilation v0.9.15",
         "date": "2026-12-31T23:18:17Z",
@@ -19957,85 +20046,6 @@
             "name": "open-annihilation-v0.9.11-windows-x86.zip",
             "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.11/open-annihilation-v0.9.11-windows-x86.zip",
             "size": 34247526
-          }
-        ]
-      },
-      {
-        "tag": "v0.9.10",
-        "name": "Open Annihilation v0.9.10",
-        "date": "2026-12-23T12:37:26Z",
-        "page": "https://github.com/open-annihilation/open-annihilation/releases/tag/v0.9.10",
-        "notes": "Open Annihilation v0.9.10, an open-source engine for playing Total Annihilation on macOS, Windows, Linux, iPhone and iPad, and, experimentally, the Steam Deck, with the game data from your own copy of the game.\n\n**You need an installed copy of Total Annihilation with the 3.1 update** (for example the GOG edition), **or the free 1997 Total Annihilation demo** (see [Playing the demo](https://github.com/open-annihilation/open-annihilation#playing-the-demo)). No game data is included.\n\n## What's new in 0.9.10\n\n### Changed\n\n- **A computer player that falls behind keeps playing.** A brain, a computer player from the Library such as Warden, has a quarter of a second for each turn. Until now, one turn that ran longer, on a slower computer late in a large game, stopped the brain for the rest of the match, and the built-in computer player took its seat. Now a long turn may run up to ten times its time, and the brain makes the time up from its shorter turns after it. A brain that falls far behind skips turns until it has caught up. Only a brain that runs for 15 seconds without finishing a turn is stopped. The same holds for a turn that uses too many instructions. In a network game only the computer that runs the brain does this, so every player sees the same match.\n- **Brain Lab says when a brain is behind.** Every ten seconds of a match it notes in the console a brain that owes time or instructions, with how many of its turns were cut short or skipped since the last note. The brain's log names each turn cut short and where its script was.\n\n## Downloads\n\n| System | File | Notes |\n|---|---|---|\n| macOS 11 or later (Intel and Apple silicon) | `open-annihilation-v0.9.10-macos-universal.pkg` | Installs **Open Annihilation.app** in Applications. Signed with a Developer ID and notarized by Apple |\n| | `open-annihilation-v0.9.10-macos-universal.zip` | The same app in a zip |\n| Windows 64-bit | `open-annihilation-v0.9.10-windows-x64-setup.exe` | Installer; `open-annihilation-v0.9.10-windows-x64.zip` holds the same files |\n| Windows 32-bit, including XP SP3 | `open-annihilation-v0.9.10-windows-x86-setup.exe` | Installer, or the `.zip`. Needs a Pentium III, Athlon XP or newer |\n| Windows 11 on ARM | `open-annihilation-v0.9.10-windows-arm64-setup.exe` | Installer, or the `.zip` |\n| Windows 95, 98 or Me | `open-annihilation-v0.9.10-windows-95-setup.exe` | Installer, or the `.zip`. Needs a Pentium II or newer |\n| Linux x86-64 | `open-annihilation-v0.9.10-linux-x86_64.zip` | glibc 2.28 or later; an X11 or Wayland desktop |\n| Steam Deck (LCD and OLED) | `open-annihilation-v0.9.10-steam-deck.zip` | Experimental. The Linux x86-64 package with the Steam Input templates and library artwork |\n| Linux ARM64, including Raspberry Pi OS 64-bit | `open-annihilation-v0.9.10-linux-arm64.zip` | glibc 2.28 or later |\n| Linux 32-bit ARM (ARMv7), including Raspberry Pi OS 32-bit Bookworm | `open-annihilation-v0.9.10-linux-armhf.zip` | glibc 2.36 or later (Debian 12) |\n\nStart **Open Annihilation.app** on macOS, `open-annihilation.exe` on Windows or `open-annihilation` on Linux. On first start the setup asks for your language and your Total Annihilation folder or installer, and copies the game once.\n\nLicensed under the GNU GPL v3; bundled third-party libraries and fonts are listed in [ATTRIBUTIONS.md](https://github.com/open-annihilation/open-annihilation/blob/main/ATTRIBUTIONS.md). The Open Annihilation name, logo and icons are not covered by the GPL; see [COPYRIGHT](https://github.com/open-annihilation/open-annihilation/blob/main/COPYRIGHT).\n\n**SHA-256**\n\n```\nab09eaaf5eefa201522368343f2ca822d57dbebc3097a93a3d878f114add7785  open-annihilation-v0.9.10-macos-universal.zip\nbca535a7878a56b52b2229450c9eab708ba6fcc1dc8121f46b3a615e0a128824  open-annihilation-v0.9.10-macos-universal.pkg\ne93cac9ae32562a6b52bd561d2a7e5266f7edf4bd27bc58e2de10e4a3a1b6ed0  open-annihilation-v0.9.10-windows-x64.zip\na362919b163d5b058e7ac5cd69abc7aa91cb351af19741b60c8b44b46075ccb7  open-annihilati...",
-        "assets": [
-          {
-            "name": "open-annihilation-v0.9.10-linux-arm64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-linux-arm64.zip",
-            "size": 31306391
-          },
-          {
-            "name": "open-annihilation-v0.9.10-linux-armhf.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-linux-armhf.zip",
-            "size": 27699694
-          },
-          {
-            "name": "open-annihilation-v0.9.10-linux-x86_64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-linux-x86_64.zip",
-            "size": 32543200
-          },
-          {
-            "name": "open-annihilation-v0.9.10-macos-universal.pkg",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-macos-universal.pkg",
-            "size": 47470565
-          },
-          {
-            "name": "open-annihilation-v0.9.10-macos-universal.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-macos-universal.zip",
-            "size": 47628686
-          },
-          {
-            "name": "open-annihilation-v0.9.10-steam-deck.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-steam-deck.zip",
-            "size": 33696868
-          },
-          {
-            "name": "open-annihilation-v0.9.10-windows-95-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-95-setup.exe",
-            "size": 34617736
-          },
-          {
-            "name": "open-annihilation-v0.9.10-windows-95.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-95.zip",
-            "size": 46776536
-          },
-          {
-            "name": "open-annihilation-v0.9.10-windows-arm64-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-arm64-setup.exe",
-            "size": 20714125
-          },
-          {
-            "name": "open-annihilation-v0.9.10-windows-arm64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-arm64.zip",
-            "size": 30091150
-          },
-          {
-            "name": "open-annihilation-v0.9.10-windows-x64-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-x64-setup.exe",
-            "size": 23197648
-          },
-          {
-            "name": "open-annihilation-v0.9.10-windows-x64.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-x64.zip",
-            "size": 32132834
-          },
-          {
-            "name": "open-annihilation-v0.9.10-windows-x86-setup.exe",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-x86-setup.exe",
-            "size": 25135702
-          },
-          {
-            "name": "open-annihilation-v0.9.10-windows-x86.zip",
-            "url": "https://github.com/open-annihilation/open-annihilation/releases/download/v0.9.10/open-annihilation-v0.9.10-windows-x86.zip",
-            "size": 34241903
           }
         ]
       }
@@ -32611,6 +32621,14 @@
     ],
     "wooloomooloo2/bloodborne_mac_port": [
       {
+        "tag": "mac-v0.8.0-test1",
+        "name": "0.8.0 test 1: ray tracing and a character editor",
+        "date": "2027-01-01T19:41:22Z",
+        "page": "https://github.com/Wooloomooloo2/bloodborne_mac_port/releases/tag/mac-v0.8.0-test1",
+        "notes": "**Pre-release.** The first test build of 0.8: ray tracing in the native Metal renderer, and a character editor in the launcher. It has everything in 0.7.0. Ray tracing needs an **M3 or newer**; on older Macs this build plays like 0.7.0.\n\n## Ray tracing\n\n- **Ray-traced moonlight shadows**, on top of the game's own: every object casts one (trees, fences, props and scenery that have none in the game), with contact shadows under props and characters and soft edges that widen with distance. Where the game already has a shadow, it stays.\n- **Ambient occlusion and lamp shadows** (quality Medium and High): traced occlusion darkens corners and contact points, and the hunter and enemies cast shadows from the game's lamps, torches and fires, which nothing in the game ever did.\n- **Compare it live:** press **F10** in the game (fn+F10 on most Mac keyboards), or use the switch in the `⌘,` overlay. A note in the corner says which is on.\n- **Settings:** launcher **General** page, *Ray tracing*: Auto / On / Off and a quality level. **Low** (the default) traces the moon's shadows, **Medium** adds ambient occlusion and lamp shadows, **High** traces all three at full resolution. Auto turns it on for M3 Pro/Max/Ultra and newer Pro/Max/Ultra chips; it is offered but off on the base M3 and M4.\n\n## Character editor\n\n**Saves & Folders → Edit Character…** in the launcher changes a character's six stats.\n\n- **Respec** (the default): move points between stats at the same level.\n- **Change stats:** switch *Keep the level* off and set any value up to 99; the level follows. Online, the game matches players by level.\n- Level, health and stamina are written to match, so the game shows the character as if it had been levelled that way. The save folder is backed up before the first change (**Saves & Folders**, \"Before a character edit\"), and the game must not be running.\n\n## Known limits of this test build\n\n- **Ray tracing needs an upscaler.** With **Upscaler** set to *Off* it does not run; the launcher says so. Any other choice works.\n- **Only measured on an M4 Max.** Reports from M3 and M3 Pro owners are very welcome: the launcher's benchmark with ray tracing off and on.\n- **Cost:** Low and Medium are meant for 60 FPS play, with a few more hitches over 30 ms while moving through the city (on an M4 Max at 1440p, about 10 more per two-minute benchmark route at Medium and 7 at Low; measured before Medium gained ambient occlusion and lamp shadows, so expect somewhat more). High traces at full resolution and is meant for standing scenes, not 60 FPS traversal.\n- **Lamp shadows come from the hunter and enemies only**, not from scenery or props.\n- **Foliage** and other see-through objects keep the game's own shadow.\n- **Character editor:** stamina for Endurance 9 and 10 is an estimate and may be one point off. It has been checked in the game with single-character saves.\n\n## Reporting problems\n\nPlease open an issue with `~/Library/Logs/Bloodborne/game.log`, your Mac's chip, the ray tracing quality, and a screenshot if something looks wrong. F10 tells you quickly whether ray tracing is the cause: if the picture is the same with it off, it is the game's own lighting.\n\n## Install\n\nDownload `Bloodborne-macOS-0.8.0-test1.zip`, unzip it, move **Bloodborne.app** to Applications and clear the quarantine as described in the README. With **Include test builds** on, 0.5.13 and later offer it in the app (**Bloodborne → Check for Updates…**).",
+        "assets": []
+      },
+      {
         "tag": "mac-v0.7.0",
         "name": "0.7.0: online play",
         "date": "2026-12-26T23:14:57Z",
@@ -32701,25 +32719,6 @@
           {
             "name": "pkg_extract-macOS.zip",
             "url": "https://github.com/Wooloomooloo2/bloodborne_mac_port/releases/download/mac-v0.5.18-test1/pkg_extract-macOS.zip",
-            "size": 566310
-          }
-        ]
-      },
-      {
-        "tag": "mac-v0.5.17",
-        "name": "0.5.17: Personal Effects on any controller, focus and cursor fixes",
-        "date": "2026-11-17T12:07:08Z",
-        "page": "https://github.com/Wooloomooloo2/bloodborne_mac_port/releases/tag/mac-v0.5.17",
-        "notes": "## Personal Effects on any controller\n\nControllers without a touchpad (Xbox, 8BitDo…) could only open **Gestures**, the touchpad's left side. **Personal Effects**, the right side, was keyboard-only. Now:\n\n- **Controls > Controller > Controller Buttons…** has a **Personal effects (touchpad right)** row. Bind a back paddle or a spare button to it. Nothing changes until you do. (#157, thanks @josephjoestarba-lab for the request)\n- **DualSense:** a click on the right side of the touchpad now opens Personal Effects every time. Over Bluetooth the click often arrived before the finger's position and counted as the left side.\n\n## Fixes\n\n- **The game window gets the focus when it starts**, also full screen on an external display with another app (Steam, for example) open there. Keys reach the game without clicking it first.\n- **The mouse cursor hides while you play with a controller.** It used to stay on screen until you opened the menu; now it hides 3 s after the mouse stops and comes back when you move it.\n- **Restart in Mac Settings works in the online play beta** (#149, thanks @fparrav for the report and the logs). The game used to close instead of restarting. The fix reaches the beta with its next build.\n- **Release apps no longer refer to the build machine's folders** (#158, thanks @coygeek for the detailed report), which Apple's distribution check flagged.\n\n## Install\n\nDownload `Bloodborne-macOS-0.5.17.zip`, unzip it and clear the quarantine as described in the README. 0.5.13 and later offer the update in the app (**Bloodborne → Check for Updates…**).",
-        "assets": [
-          {
-            "name": "Bloodborne-macOS-0.5.17.zip",
-            "url": "https://github.com/Wooloomooloo2/bloodborne_mac_port/releases/download/mac-v0.5.17/Bloodborne-macOS-0.5.17.zip",
-            "size": 48832236
-          },
-          {
-            "name": "pkg_extract-macOS.zip",
-            "url": "https://github.com/Wooloomooloo2/bloodborne_mac_port/releases/download/mac-v0.5.17/pkg_extract-macOS.zip",
             "size": 566310
           }
         ]
