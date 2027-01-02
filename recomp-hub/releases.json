@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:09:28Z",
+  "updatedAt": "2027-01-02T13:42:09Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -13545,36 +13545,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2027-01-01-b7dfd46477b96565bae695f00b05673a8c08f78b",
-        "name": "Pre-release-GR2port-2027-01-01-b7dfd4647",
-        "date": "2027-01-02T00:08:52Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2027-01-01-b7dfd46477b96565bae695f00b05673a8c08f78b",
-        "notes": "Commit: [b7dfd46477b96565bae695f00b05673a8c08f78b](https://github.com/junminlee2004/GR2port/commit/b7dfd46477b96565bae695f00b05673a8c08f78b)",
+        "tag": "Pre-release-GR2port-2027-01-02-e9ca535f5523b864d6018baf387e4a3826af0657",
+        "name": "Pre-release-GR2port-2027-01-02-e9ca535f5",
+        "date": "2027-01-02T12:51:22Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2027-01-02-e9ca535f5523b864d6018baf387e4a3826af0657",
+        "notes": "Commit: [e9ca535f5523b864d6018baf387e4a3826af0657](https://github.com/junminlee2004/GR2port/commit/e9ca535f5523b864d6018baf387e4a3826af0657)",
         "assets": [
           {
-            "name": "GR2port.build.b7dfd464.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-01-b7dfd46477b96565bae695f00b05673a8c08f78b/GR2port.build.b7dfd464.Android.zip",
-            "size": 106701712
+            "name": "GR2port.build.e9ca535f.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-02-e9ca535f5523b864d6018baf387e4a3826af0657/GR2port.build.e9ca535f.Android.zip",
+            "size": 106640337
           },
           {
-            "name": "GR2port.build.b7dfd464.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-01-b7dfd46477b96565bae695f00b05673a8c08f78b/GR2port.build.b7dfd464.Linux.ARM64.zip",
-            "size": 112655473
+            "name": "GR2port.build.e9ca535f.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-02-e9ca535f5523b864d6018baf387e4a3826af0657/GR2port.build.e9ca535f.Linux.ARM64.zip",
+            "size": 112626669
           },
           {
-            "name": "GR2port.build.b7dfd464.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-01-b7dfd46477b96565bae695f00b05673a8c08f78b/GR2port.build.b7dfd464.Linux.zip",
-            "size": 102149590
+            "name": "GR2port.build.e9ca535f.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-02-e9ca535f5523b864d6018baf387e4a3826af0657/GR2port.build.e9ca535f.Linux.zip",
+            "size": 102090506
           },
           {
-            "name": "GR2port.build.b7dfd464.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-01-b7dfd46477b96565bae695f00b05673a8c08f78b/GR2port.build.b7dfd464.macOS.zip",
-            "size": 75295568
+            "name": "GR2port.build.e9ca535f.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-02-e9ca535f5523b864d6018baf387e4a3826af0657/GR2port.build.e9ca535f.macOS.zip",
+            "size": 75222154
           },
           {
-            "name": "GR2port.build.b7dfd464.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-01-b7dfd46477b96565bae695f00b05673a8c08f78b/GR2port.build.b7dfd464.Windows.zip",
-            "size": 141749440
+            "name": "GR2port.build.e9ca535f.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-02-e9ca535f5523b864d6018baf387e4a3826af0657/GR2port.build.e9ca535f.Windows.zip",
+            "size": 141670439
           }
         ]
       },
@@ -15603,27 +15603,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **a96786a24648b463ad48b36311fa69df6661f06d** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added a switch for each mod to the gameplay settings, with the name of the mod in the language of the player\n- Added the `setting(tab=..., after=..., old=...)` call to `mod.txt`, which lets a mod place its switch on another settings tab and name the setting that the switch replaces\n- Added `setting(switch=no)` to `mod.txt`, which gives a mod no switch, so that the player cannot switch it off\n- Added support for a game flow to switch a mod on or off with `enforced_config`\n- Added support for a mod startup script to fail without stopping the game\n- Added `requires(...)` to `mod.txt`, for a mod that needs other mods\n- Added a message to the settings and the console that says when a mod does not apply, and why\n- Added `hidden()` to `mod.txt`, for a mod with no switch that the settings never name\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed the layered secret music setting to be a mod, in the same place in the sound settings\n- Changed the water color settings to be a mod, which stays in Graphic Options → Visuals\n- Changed the mods that come with TRX to be zip files in `mods/`, so that a player can delete or replace each one\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a game to add to the strings of every game it builds on, instead of only the first one\n- Changed the game strings to be plain text files with one `key = value` entry on each line, `cfg/strings.txt` and `cfg/strings-<lang>.txt`, which name each level by its number; the old JSON5 strings files are no longer read\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the `--mod` command-line option to `--game`, and the `/mod` console command to `/game`\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older custom levels that used incorrect wall portals (#7379 / TRX2277)\n- Fixed potential crashes in older custom levels that have doors placed beyond their room's bounds (#7378 / TRX2276)\n- Fixed a random crash when starting a level that has more than one injection (TRX2299)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation c...",
+        "notes": "**Unreleased** – **fbbd7f93686df1b77d5a2dae732127296468f906** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added support for a Lua script beside a level started from the command line, which runs as the script of that level (TRX2236)\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added a switch for each mod to the gameplay settings, with the name of the mod in the language of the player\n- Added the `setting(tab=..., after=..., old=...)` call to `mod.txt`, which lets a mod place its switch on another settings tab and name the setting that the switch replaces\n- Added `setting(switch=no)` to `mod.txt`, which gives a mod no switch, so that the player cannot switch it off\n- Added support for a game flow to switch a mod on or off with `enforced_config`\n- Added support for a mod startup script to fail without stopping the game\n- Added `requires(...)` to `mod.txt`, for a mod that needs other mods\n- Added a message to the settings and the console that says when a mod does not apply, and why\n- Added `hidden()` to `mod.txt`, for a mod with no switch that the settings never name\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed the layered secret music setting to be a mod, in the same place in the sound settings\n- Changed the water color settings to be a mod, which stays in Graphic Options → Visuals\n- Changed the mods that come with TRX to be zip files in `mods/`, so that a player can delete or replace each one\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a game to add to the strings of every game it builds on, instead of only the first one\n- Changed the game strings to be plain text files with one `key = value` entry on each line, `cfg/strings.txt` and `cfg/strings-<lang>.txt`, which name each level by its number; the old JSON5 strings files are no longer read\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the `--mod` command-line option to `--game`, and the `/mod` console command to `/game`\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older custom levels that used incorrect wall portals (#7379 / TRX2277)\n- Fixed potential crashes in older custom levels that have doors placed beyond their room's bounds (#7378 / TRX2276)\n- Fixed a random crash when starting a level that has more than one injection (TRX2299)\n- Fixed the crash reports of the 64-bit Windows build listing only the first function or two of a crash (TRX2349, regression from 1.1...",
         "assets": [
           {
-            "name": "TRX-1.13-174-ga96786a-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-174-ga96786a-Windows_32-bit.zip",
-            "size": 83665401
+            "name": "TRX-1.13-178-gfbbd7f9-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-178-gfbbd7f9-Windows.zip",
+            "size": 89002320
           },
           {
-            "name": "TRX-1.13-174-ga96786a-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-174-ga96786a-Windows.zip",
-            "size": 88988699
+            "name": "TRX-1.13-178-gfbbd7f9-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-178-gfbbd7f9-TombEditor.zip",
+            "size": 83131479
           },
           {
-            "name": "TRX-1.13-174-ga96786a-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-174-ga96786a-Linux.zip",
-            "size": 67616088
+            "name": "TRX-1.13-178-gfbbd7f9-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-178-gfbbd7f9-Windows_32-bit.zip",
+            "size": 83680104
           },
           {
-            "name": "TRX-1.13-174-ga96786a-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-174-ga96786a-TombEditor.zip",
-            "size": 83103279
+            "name": "TRX-1.13-178-gfbbd7f9-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-178-gfbbd7f9-Linux.zip",
+            "size": 67625083
           }
         ]
       },
@@ -21095,6 +21095,64 @@
     ],
     "opengp-dev/opengp": [
       {
+        "tag": "v1.1.4",
+        "name": "OpenGP 1.1.4",
+        "date": "2027-01-02T09:43:52Z",
+        "page": "https://github.com/OpenGP-dev/OpenGP/releases/tag/v1.1.4",
+        "notes": "Faster drawing on a second processor core, plus three fixes for slower and older PCs from the 1.1.3 beta builds: Slow PC mode, faster multiply-adds on CPUs without FMA3, and first-generation AMD GCN Radeon support on Linux.\r\n\r\n- Heavy scenes run faster on PCs with a slower processor: OpenGP now prepares the picture on a second processor core while the game runs. Thank you to iuridiniz ([#21](https://github.com/OpenGP-dev/OpenGP/issues/21), [#85](https://github.com/OpenGP-dev/OpenGP/issues/85), [#86](https://github.com/OpenGP-dev/OpenGP/pull/86))\r\n- **Slow PC mode** (menu, Video tab; experimental, off by default): on a PC too slow to draw every frame, the game keeps its speed, or gets nearer to it, by drawing fewer of them, instead of dropping to half speed. Off while linked. Thank you to ArnaldoPinto for the report and the approach ([#80](https://github.com/OpenGP-dev/OpenGP/issues/80))\r\n- Faster on older CPUs without FMA3 (Intel before Haswell, Pentiums and Celerons before Alder Lake, older AMD): the games' multiply-adds no longer go through the C library's slow software routine there. ArnaldoPinto measured it at about 40% of the game's CPU time in races on a Core i3-3210. The results are the same to the bit, so linked races are unaffected ([#20](https://github.com/OpenGP-dev/OpenGP/issues/20), [#80](https://github.com/OpenGP-dev/OpenGP/issues/80))\r\n- Linux: OpenGP now runs on AMD's first GCN cards (Radeon HD 7000, R7 240 and others) with Mesa's Vulkan driver, which doesn't claim to conform to Vulkan there and was skipped. Such a GPU is used only when no other works, and the console says it is untested. Thank you to ArnaldoPinto for the report and for finding the cause ([#81](https://github.com/OpenGP-dev/OpenGP/issues/81))\r\n- Windows: a PC whose only Vulkan driver draws with the processor now uses Direct3D 12 instead\r\n- Beta builds say that they are one: in the game window's title, in the menu, and in a message when a game starts\r\n\r\n## What's Changed\r\n* Run the GX front end on a worker thread and fuse common vertex paths by @iuridiniz in https://github.com/OpenGP-dev/OpenGP/pull/86\r\n* CI: keep configure results and packages between runs, and retry missing Macs by @OfficiallySp in https://github.com/OpenGP-dev/OpenGP/pull/87\r\n* CI: retry a missing Mac up to three times(because macos sucks), and fix the link test's ports by @OfficiallySp in https://github.com/OpenGP-dev/OpenGP/pull/88\r\n\r\n## New Contributors\r\n* @iuridiniz made their first contribution in https://github.com/OpenGP-dev/OpenGP/pull/86\r\n\r\n**Full Changelog**: https://github.com/OpenGP-dev/OpenGP/compare/v1.1.3...v1.1.4",
+        "assets": [
+          {
+            "name": "OpenGP-1.1.4-linux-x64.tar.gz",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.4/OpenGP-1.1.4-linux-x64.tar.gz",
+            "size": 49101000
+          },
+          {
+            "name": "OpenGP-1.1.4-macos-arm64.tar.gz",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.4/OpenGP-1.1.4-macos-arm64.tar.gz",
+            "size": 54943780
+          },
+          {
+            "name": "OpenGP-1.1.4-windows-x64.zip",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.4/OpenGP-1.1.4-windows-x64.zip",
+            "size": 44024028
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.4/SHA256SUMS",
+            "size": 289
+          }
+        ]
+      },
+      {
+        "tag": "v1.1.4.1",
+        "name": "OpenGP 1.1.4.1 beta",
+        "date": "2027-01-02T10:08:16Z",
+        "page": "https://github.com/OpenGP-dev/OpenGP/releases/tag/v1.1.4.1",
+        "notes": "# OpenGP beta\n\nA test build on top of OpenGP 1.1.4 bundling major performance and responsiveness improvements across the whole runtime, renderer, audio engine, disc loader, networking, and installer. Because so many parts changed at once, we are testing it on beta first before bringing it to the main release.\n\nIf you download it from this page instead of through the launcher, unpack it into a new folder so your own OpenGP and saves stay untouched.\n\n## What's new in 1.1.4.1\n\n- **Faster GPU rendering & macOS startup:** Specialized fast TEV shaders and compact vertex uploads for common draw states, plus precompiled Metal shaders (`.metallib`) on macOS so cold launches skip runtime shader compilation.\n- **Faster graphics pipeline ([#14](https://github.com/OpenGP-dev/OpenGP/issues/14), [#16](https://github.com/OpenGP-dev/OpenGP/issues/16)):** Lock-free GX FIFO ring buffer, 4-wide SIMD vertex transforms and culling, and faster texture decoding.\n- **Faster loading screens ([#17](https://github.com/OpenGP-dev/OpenGP/issues/17)):** Native zlib `.tpl` decompression and O(1) disc filesystem (FST) path lookup.\n- **Faster game CPU, hardware & boot:** Inlined PowerPC hot ops, faster exception/threading/timer/MMIO paths, and faster native disc boot.\n- **Faster disc loading:** Zero-copy memory-mapped ISO reading, parallel CHD preloading, an LRU CHD hunk cache, and hardware-accelerated SHA-1.\n- **Faster audio mixing:** Bit-exact fast AX DSP mixing, bulk ARAM DMA, cached audio device handling, and buffered WAV recording.\n- **Lower CPU use & snappier background work:** Adaptive main-loop pacing when idle, faster input polling, faster webcam/JPEG/PNG/Shift-JIS/ghost handling, non-blocking online request batching, event-driven Link cabinet discovery, cached Mario Card folders, and buffered EXI backup RAM.\n- **Faster game installs & updates:** Faster recompiler code generation/disassembly and hardware-accelerated SHA-256 in the installer.\n\n## To test\n\n- **Graphics parity (GP 1 & GP 2):** Race several courses (including foggy, night, and busy tracks), take a camera photo, and watch attract demos.\n  - **Check for:** Wrong colours, missing or flickering karts, shadows, fog, transparency, UI elements, or photo screens.\n- **macOS cold startup & Metal shaders:** Launch GP 1 and GP 2 from cold start on Apple Silicon.\n  - **Check for:** Faster startup, no shader errors in the console, and identical visuals to 1.1.4.\n- **Loading screens & ISO/CHD startup:** Boot both ISO and CHD images and load into cups, courses, and Time Attack.\n  - **Check for:** Faster boot and course transitions, with no corrupt textures, missing assets, or hangs.\n- **Audio quality & sync:** Play races, menus, music, and sound effects (and test WAV dumping if you use it).\n  - **Check for:** Crackles, pitch/volume differences, dropouts, or desync.\n- **Slow PC mode:** If you use **Slow PC mode** (Escape > **Video**), race with it on and off on GP 1 and GP 2.\n  - **Check for:** Proper pacing without broken frames, wrong shadows/photos, or hangs.\n- **Linked cabinets & online Time Attack:** Link two or more cabinets (local or LAN) and play Time Attack with online ranking & ghosts enabled.\n  - **Check for:** Reliable cabinet discovery, smooth linked races without disconnects or desyncs, and Time Attack times/ghosts saving and submitting cleanly.\n- **Mario Cards & in-game menu:** Create, switch, and save Mario Cards, and open/close the Escape menu during races.\n  - **Check for:** Card list updates cleanly, card saves and cabinet settings persist after closing the game, and no menu stutter or clipping issues.\n\n## Reporting issues\n\nWhen reporting a bug or confirming how this build runs, please include:\n\n- Your PC specs (processor, graphics card, and operating system) and the version shown in the launcher (`1.1.4.1 beta`).\n- `user/hang-report.txt` or `user/crash-report.txt` if the game stops responding or crashes.\n- If you spot a visual or loading regression, try reproducing it with these dia...",
+        "assets": [
+          {
+            "name": "OpenGP-1.1.4.1-linux-x64.tar.gz",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.4.1/OpenGP-1.1.4.1-linux-x64.tar.gz",
+            "size": 49418416
+          },
+          {
+            "name": "OpenGP-1.1.4.1-macos-arm64.tar.gz",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.4.1/OpenGP-1.1.4.1-macos-arm64.tar.gz",
+            "size": 55342482
+          },
+          {
+            "name": "OpenGP-1.1.4.1-windows-x64.zip",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.4.1/OpenGP-1.1.4.1-windows-x64.zip",
+            "size": 44331070
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.4.1/SHA256SUMS",
+            "size": 295
+          }
+        ]
+      },
+      {
         "tag": "v1.1.3.2",
         "name": "OpenGP 1.1.3.2 beta",
         "date": "2026-12-23T13:39:53Z",
@@ -21206,64 +21264,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.2/SHA256SUMS",
-            "size": 289
-          }
-        ]
-      },
-      {
-        "tag": "v1.1.1",
-        "name": "OpenGP 1.1.1",
-        "date": "2026-12-12T12:15:20Z",
-        "page": "https://github.com/OpenGP-dev/OpenGP/releases/tag/v1.1.1",
-        "notes": "GP 1's Time Attack gets ghosts and the Internet Ranking, like GP 2's did in 1.1.0. OpenGP also runs on SteamOS, reads CHD disc images, and lets a 900-degree wheel steer like a cabinet's.\n\n- GP 1: Time Attack ghosts. Staff ghosts race at 50cc once you beat a course's target time with a Mario Card, and your best 50cc run on each course is kept to race with **Your best**\n- GP 1: the Internet Ranking. The Ranking Password on your Mario Card after a Time Attack run is now sent to GP 1's boards ([#46](https://github.com/OpenGP-dev/OpenGP/issues/46))\n- The launcher's **Rankings** tab and the website's Rankings page show GP 1's boards too, at 50cc and 150cc, without a kart column ([opengp-launcher#4](https://github.com/OpenGP-dev/opengp-launcher/pull/4))\n- On SteamOS and other Linux systems that can't build the games, OpenGP now downloads its own compiler once (about 160 MB) instead of stopping with an error ([#26](https://github.com/OpenGP-dev/OpenGP/issues/26))\n- Linux: OpenGP now works from an exFAT or FAT drive, such as a Steam Deck's microSD card\n- CHD images: add a CHD made with `chdman createdvd` in the launcher, put it in the `ISO` folder or give it to `opengp-cli`. CHDs made with `chdman createcd` are refused ([#8](https://github.com/OpenGP-dev/OpenGP/issues/8))\n- Steering wheels: the new **Steering range** setting in Controls lets a 900-degree wheel steer like an arcade cabinet's. **Wheel rotation** shows how far your wheel turns ([#52](https://github.com/OpenGP-dev/OpenGP/issues/52))\n- A disc image of an unsupported release is now refused with the release's name ([#48](https://github.com/OpenGP-dev/OpenGP/issues/48))\n- Discord Rich Presence now shows GP 1's 150cc class correctly instead of 100cc\n- Settings sliders no longer change a value from the settings file until you move them",
-        "assets": [
-          {
-            "name": "OpenGP-1.1.1-linux-x64.tar.gz",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.1/OpenGP-1.1.1-linux-x64.tar.gz",
-            "size": 48911267
-          },
-          {
-            "name": "OpenGP-1.1.1-macos-arm64.tar.gz",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.1/OpenGP-1.1.1-macos-arm64.tar.gz",
-            "size": 54796242
-          },
-          {
-            "name": "OpenGP-1.1.1-windows-x64.zip",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.1/OpenGP-1.1.1-windows-x64.zip",
-            "size": 43863035
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.1/SHA256SUMS",
-            "size": 289
-          }
-        ]
-      },
-      {
-        "tag": "v1.1.0",
-        "name": "OpenGP 1.1.0",
-        "date": "2026-12-06T15:58:28Z",
-        "page": "https://github.com/OpenGP-dev/OpenGP/releases/tag/v1.1.0",
-        "notes": "GP 2's Time Attack gets ghosts and Internet Ranking. OpenGP also gets a new DX12 Backend, Plus a plethora of external controller fixes and cleanup.\n\n- GP 2: Internet Ranking. Sign in with Discord in the menu's Game tab or the launcher's Settings, and the password the game shows after each Time Attack run with a Mario Card is sent to the server.\n- GP 2: Time Attack ghosts. OpenGP records your 150cc runs and keeps your best on each course. Choose to race against Namco's staff ghost, your best, or no ghost.\n- The launcher has a **Rankings** tab on GP 2's page, with each course's board\n- The menu and the launcher's Settings now have the same pages in the same order with updated descriptions\n- Restoring the default controls now asks for a confirmation\n- Windows: OpenGP now runs on PCs without Vulkan, using Direct3D 12 instead.\n- When the game can't draw at start-up, the message now says what each graphics API reported and what your system needs: Vulkan or Direct3D 12 on Windows, Metal on macOS, Vulkan on Linux\n- Fixed pedals that only reached half their travel, or read as half pressed in the menus.\n- A control you bind now works only on the controller you bound it on\n- Controls shows the current controller's name.\n- Force feedback that stops partway through a race (seen on a Logitech G29) is fixed\n- The games no longer ask to clean the card reader (\"Please clean the card R/W\").\n- With **Frame pacing** on, the Performance overlay (F7) no longer counts dropped frames that didn't happen\n\n### Known issues\n\n- GP 1's Time Attack has no ghosts and isn't on the Internet Ranking yet",
-        "assets": [
-          {
-            "name": "OpenGP-1.1.0-linux-x64.tar.gz",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.0/OpenGP-1.1.0-linux-x64.tar.gz",
-            "size": 48272848
-          },
-          {
-            "name": "OpenGP-1.1.0-macos-arm64.tar.gz",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.0/OpenGP-1.1.0-macos-arm64.tar.gz",
-            "size": 54344103
-          },
-          {
-            "name": "OpenGP-1.1.0-windows-x64.zip",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.0/OpenGP-1.1.0-windows-x64.zip",
-            "size": 43328341
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/OpenGP-dev/OpenGP/releases/download/v1.1.0/SHA256SUMS",
             "size": 289
           }
         ]
@@ -23995,7 +23995,7 @@
           {
             "name": "MBHaxe-Ultra-Linux.tar.gz",
             "url": "https://github.com/RandomityGuy/MBHaxe/releases/download/1.4.3-mbu/MBHaxe-Ultra-Linux.tar.gz",
-            "size": 59374207
+            "size": 60971966
           },
           {
             "name": "MBHaxe-Ultra-Mac.dmg",
@@ -25201,6 +25201,35 @@
     ],
     "slickamogus/sh1pc": [
       {
+        "tag": "modules",
+        "name": "Game modules",
+        "date": "2027-01-02T09:01:00Z",
+        "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/modules",
+        "notes": "Game modules, downloaded from inside the game (title menu, Modules, once Module Menu is switched on in PC Options). Each file is made for one build of the game; there is nothing here to install by hand.",
+        "assets": [
+          {
+            "name": "doom-silenthillpc-ef0e61c90.shmod",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/modules/doom-silenthillpc-ef0e61c90.shmod",
+            "size": 820029
+          },
+          {
+            "name": "GeneralUser-GS.sf2",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/modules/GeneralUser-GS.sf2",
+            "size": 32319396
+          },
+          {
+            "name": "GeneralUser-GS_LICENSE.txt",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/modules/GeneralUser-GS_LICENSE.txt",
+            "size": 2317
+          },
+          {
+            "name": "modules-silenthillpc-ef0e61c90.txt",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/modules/modules-silenthillpc-ef0e61c90.txt",
+            "size": 853
+          }
+        ]
+      },
+      {
         "tag": "final-beta",
         "name": "0.95 Final Beta Release - PC, Mac, Linux, UWP (Xbox One/S/X + Windows), Android, iOS, and Original Xbox",
         "date": "2026-12-19T14:04:54Z",
@@ -25352,471 +25381,41 @@
             "name": "SilentHill_Xbox360.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/xbox360-alpha-1/SilentHill_Xbox360.zip",
             "size": 4536153
-          }
-        ]
-      },
-      {
-        "tag": "realtime-history",
-        "name": "Realtime history (older builds)",
-        "date": "2026-10-25T09:13:27Z",
-        "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history",
-        "notes": "Older automatic builds. The newest build of each platform is on [Realtime builds](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime).\n\n- Windows: the last 30 builds, `SHPC_rt-<version>.zip`. The launcher's **Build Settings → Realtime updates** can roll back to any of them for you.\n- Linux, macOS, iOS, Android: the last 15 builds of each, named `<platform>_<date>-<commit>`.\n\nThese are untested builds. Back up `gamedata/save` before going back to an older one.",
-        "assets": [
-          {
-            "name": "SHPC-linux-x64_2026.12.17-959938307.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-959938307.tar.gz",
-            "size": 28821864
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.17-af58fd50f.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-af58fd50f.tar.gz",
-            "size": 28821928
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.17-d39f5e0ce.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-d39f5e0ce.tar.gz",
-            "size": 28822174
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.18-c877c815f.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.18-c877c815f.tar.gz",
-            "size": 28837887
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.19-3db51e1bd.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-3db51e1bd.tar.gz",
-            "size": 29348152
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.19-45fe7622f.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-45fe7622f.tar.gz",
-            "size": 28854983
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.19-4c8b20dab.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-4c8b20dab.tar.gz",
-            "size": 28855544
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.19-61f4b123a.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-61f4b123a.tar.gz",
-            "size": 28850683
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.19-811d12118.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-811d12118.tar.gz",
-            "size": 28845436
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.19-c5f2d3f46.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-c5f2d3f46.tar.gz",
-            "size": 28845954
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.19-d05dc763b.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-d05dc763b.tar.gz",
-            "size": 29347902
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.26-d99ae56a1.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.26-d99ae56a1.tar.gz",
-            "size": 29347790
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.29-42ee5bfec.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.29-42ee5bfec.tar.gz",
-            "size": 31963670
-          },
-          {
-            "name": "SHPC-linux-x64_2027.01.02-05832f5b4.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2027.01.02-05832f5b4.tar.gz",
-            "size": 31982441
-          },
-          {
-            "name": "SHPC-linux-x64_2027.01.02-72a810a51.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2027.01.02-72a810a51.tar.gz",
-            "size": 31980766
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.17-959938307.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-959938307.zip",
-            "size": 15064041
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.17-af58fd50f.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-af58fd50f.zip",
-            "size": 15063943
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.17-d39f5e0ce.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-d39f5e0ce.zip",
-            "size": 15064051
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.18-c877c815f.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.18-c877c815f.zip",
-            "size": 15066851
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.19-3db51e1bd.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-3db51e1bd.zip",
-            "size": 15565347
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.19-45fe7622f.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-45fe7622f.zip",
-            "size": 15071243
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.19-4c8b20dab.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-4c8b20dab.zip",
-            "size": 15071198
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.19-61f4b123a.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-61f4b123a.zip",
-            "size": 15071385
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.19-811d12118.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-811d12118.zip",
-            "size": 15070214
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.19-c5f2d3f46.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-c5f2d3f46.zip",
-            "size": 15070153
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.19-d05dc763b.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-d05dc763b.zip",
-            "size": 15565197
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.26-d99ae56a1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.26-d99ae56a1.zip",
-            "size": 15565246
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.29-42ee5bfec.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.29-42ee5bfec.zip",
-            "size": 15565145
-          },
-          {
-            "name": "SHPC-macos-arm64_2027.01.02-05832f5b4.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2027.01.02-05832f5b4.zip",
-            "size": 15571477
-          },
-          {
-            "name": "SHPC-macos-arm64_2027.01.02-72a810a51.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2027.01.02-72a810a51.zip",
-            "size": 15568479
-          },
-          {
-            "name": "SHPC_rt-2026.12.13.3.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.13.3.zip",
-            "size": 46285462
-          },
-          {
-            "name": "SHPC_rt-2026.12.13.4.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.13.4.zip",
-            "size": 46286011
-          },
-          {
-            "name": "SHPC_rt-2026.12.13.5.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.13.5.zip",
-            "size": 46286068
-          },
-          {
-            "name": "SHPC_rt-2026.12.14.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.14.1.zip",
-            "size": 46286346
-          },
-          {
-            "name": "SHPC_rt-2026.12.14.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.14.2.zip",
-            "size": 46309591
-          },
-          {
-            "name": "SHPC_rt-2026.12.14.3.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.14.3.zip",
-            "size": 46311367
-          },
-          {
-            "name": "SHPC_rt-2026.12.15.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.15.1.zip",
-            "size": 46311312
-          },
-          {
-            "name": "SHPC_rt-2026.12.15.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.15.2.zip",
-            "size": 46311484
-          },
-          {
-            "name": "SHPC_rt-2026.12.15.3.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.15.3.zip",
-            "size": 46311490
-          },
-          {
-            "name": "SHPC_rt-2026.12.15.4.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.15.4.zip",
-            "size": 46311919
-          },
-          {
-            "name": "SHPC_rt-2026.12.16.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.16.1.zip",
-            "size": 46311969
-          },
-          {
-            "name": "SHPC_rt-2026.12.16.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.16.2.zip",
-            "size": 46312439
-          },
-          {
-            "name": "SHPC_rt-2026.12.17.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.1.zip",
-            "size": 46292445
-          },
-          {
-            "name": "SHPC_rt-2026.12.17.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.2.zip",
-            "size": 46272094
-          },
-          {
-            "name": "SHPC_rt-2026.12.17.3.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.3.zip",
-            "size": 46272137
-          },
-          {
-            "name": "SHPC_rt-2026.12.17.4.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.4.zip",
-            "size": 46272123
-          },
-          {
-            "name": "SHPC_rt-2026.12.17.5.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.5.zip",
-            "size": 46272857
-          },
-          {
-            "name": "SHPC_rt-2026.12.17.6.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.6.zip",
-            "size": 46273359
-          },
-          {
-            "name": "SHPC_rt-2026.12.18.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.18.1.zip",
-            "size": 46292175
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.1.zip",
-            "size": 46304784
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.2.zip",
-            "size": 46305214
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.3.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.3.zip",
-            "size": 46310758
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.4.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.4.zip",
-            "size": 46310676
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.5.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.5.zip",
-            "size": 46309885
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.6.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.6.zip",
-            "size": 46806461
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.7.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.7.zip",
-            "size": 46806468
-          },
-          {
-            "name": "SHPC_rt-2026.12.26.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.26.1.zip",
-            "size": 46797053
-          },
-          {
-            "name": "SHPC_rt-2026.12.29.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.29.1.zip",
-            "size": 46798473
-          },
-          {
-            "name": "SHPC_rt-2027.01.02.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2027.01.02.1.zip",
-            "size": 46806730
-          },
-          {
-            "name": "SHPC_rt-2027.01.02.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2027.01.02.2.zip",
-            "size": 46809661
-          },
-          {
-            "name": "SilentHill-android_2026.12.16-ec6a3995a.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.16-ec6a3995a.apk",
-            "size": 15500082
-          },
-          {
-            "name": "SilentHill-android_2026.12.17-041cd4e71.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.17-041cd4e71.apk",
-            "size": 15481666
-          },
-          {
-            "name": "SilentHill-android_2026.12.17-858915b78.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.17-858915b78.apk",
-            "size": 15481808
-          },
-          {
-            "name": "SilentHill-android_2026.12.17-b72a5445d.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.17-b72a5445d.apk",
-            "size": 15481849
-          },
-          {
-            "name": "SilentHill-android_2026.12.18-cd23d3374.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.18-cd23d3374.apk",
-            "size": 15489833
-          },
-          {
-            "name": "SilentHill-android_2026.12.19-001e0b3b2.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-001e0b3b2.apk",
-            "size": 15494156
-          },
-          {
-            "name": "SilentHill-android_2026.12.19-4fada3e76.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-4fada3e76.apk",
-            "size": 16027799
-          },
-          {
-            "name": "SilentHill-android_2026.12.19-a82dbc992.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-a82dbc992.apk",
-            "size": 15491684
-          },
-          {
-            "name": "SilentHill-android_2026.12.19-c50901e7e.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-c50901e7e.apk",
-            "size": 15491154
-          },
-          {
-            "name": "SilentHill-android_2026.12.19-e94882d37.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-e94882d37.apk",
-            "size": 15494193
-          },
-          {
-            "name": "SilentHill-android_2026.12.19-ee5f2bb71.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-ee5f2bb71.apk",
-            "size": 16027811
-          },
-          {
-            "name": "SilentHill-android_2026.12.19-f1e3c7678.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-f1e3c7678.apk",
-            "size": 15494203
-          },
-          {
-            "name": "SilentHill-android_2026.12.26-0cac9b8af.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.26-0cac9b8af.apk",
-            "size": 16027764
-          },
-          {
-            "name": "SilentHill-android_2027.01.01-3466896a9.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2027.01.01-3466896a9.apk",
-            "size": 16027718
-          },
-          {
-            "name": "SilentHill-android_2027.01.02-a89d01472.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2027.01.02-a89d01472.apk",
-            "size": 16037565
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.16-72950440a.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.16-72950440a.ipa",
-            "size": 9035621
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.17-572620d23.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-572620d23.ipa",
-            "size": 9009365
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.17-58dc3969d.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-58dc3969d.ipa",
-            "size": 9009408
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.17-7dbf4e6ba.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-7dbf4e6ba.ipa",
-            "size": 9009386
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.18-2c54af08b.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.18-2c54af08b.ipa",
-            "size": 9012729
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.19-22ccf0972.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-22ccf0972.ipa",
-            "size": 9014982
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.19-367f5e757.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-367f5e757.ipa",
-            "size": 9016676
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.19-9dee49a4b.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-9dee49a4b.ipa",
-            "size": 9510277
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.19-c15ac3c3c.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-c15ac3c3c.ipa",
-            "size": 9014357
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.19-e452cfc0a.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-e452cfc0a.ipa",
-            "size": 9510260
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.19-efca63dd3.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-efca63dd3.ipa",
-            "size": 9016959
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.19-f96409f22.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-f96409f22.ipa",
-            "size": 9016854
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.26-060e545d9.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.26-060e545d9.ipa",
-            "size": 9510297
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2027.01.01-9b2e4f211.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2027.01.01-9b2e4f211.ipa",
-            "size": 9510709
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2027.01.02-9cb71016c.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2027.01.02-9cb71016c.ipa",
-            "size": 9514414
           }
         ]
       }
     ],
     "slickamogus/silent-hill-decomp": [
       {
+        "tag": "modules",
+        "name": "Game modules",
+        "date": "2027-01-02T09:01:00Z",
+        "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/modules",
+        "notes": "Game modules, downloaded from inside the game (title menu, Modules, once Module Menu is switched on in PC Options). Each file is made for one build of the game; there is nothing here to install by hand.",
+        "assets": [
+          {
+            "name": "doom-silenthillpc-ef0e61c90.shmod",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/modules/doom-silenthillpc-ef0e61c90.shmod",
+            "size": 820029
+          },
+          {
+            "name": "GeneralUser-GS.sf2",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/modules/GeneralUser-GS.sf2",
+            "size": 32319396
+          },
+          {
+            "name": "GeneralUser-GS_LICENSE.txt",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/modules/GeneralUser-GS_LICENSE.txt",
+            "size": 2317
+          },
+          {
+            "name": "modules-silenthillpc-ef0e61c90.txt",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/modules/modules-silenthillpc-ef0e61c90.txt",
+            "size": 853
+          }
+        ]
+      },
+      {
         "tag": "final-beta",
         "name": "0.95 Final Beta Release - PC, Mac, Linux, UWP (Xbox One/S/X + Windows), Android, iOS, and Original Xbox",
         "date": "2026-12-19T14:04:54Z",
@@ -25968,465 +25567,6 @@
             "name": "SilentHill_Xbox360.zip",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/xbox360-alpha-1/SilentHill_Xbox360.zip",
             "size": 4536153
-          }
-        ]
-      },
-      {
-        "tag": "realtime-history",
-        "name": "Realtime history (older builds)",
-        "date": "2026-10-25T09:13:27Z",
-        "page": "https://github.com/SlickAmogus/sh1pc/releases/tag/realtime-history",
-        "notes": "Older automatic builds. The newest build of each platform is on [Realtime builds](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime).\n\n- Windows: the last 30 builds, `SHPC_rt-<version>.zip`. The launcher's **Build Settings → Realtime updates** can roll back to any of them for you.\n- Linux, macOS, iOS, Android: the last 15 builds of each, named `<platform>_<date>-<commit>`.\n\nThese are untested builds. Back up `gamedata/save` before going back to an older one.",
-        "assets": [
-          {
-            "name": "SHPC-linux-x64_2026.12.17-959938307.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-959938307.tar.gz",
-            "size": 28821864
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.17-af58fd50f.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-af58fd50f.tar.gz",
-            "size": 28821928
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.17-d39f5e0ce.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-d39f5e0ce.tar.gz",
-            "size": 28822174
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.18-c877c815f.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.18-c877c815f.tar.gz",
-            "size": 28837887
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.19-3db51e1bd.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-3db51e1bd.tar.gz",
-            "size": 29348152
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.19-45fe7622f.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-45fe7622f.tar.gz",
-            "size": 28854983
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.19-4c8b20dab.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-4c8b20dab.tar.gz",
-            "size": 28855544
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.19-61f4b123a.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-61f4b123a.tar.gz",
-            "size": 28850683
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.19-811d12118.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-811d12118.tar.gz",
-            "size": 28845436
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.19-c5f2d3f46.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-c5f2d3f46.tar.gz",
-            "size": 28845954
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.19-d05dc763b.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.19-d05dc763b.tar.gz",
-            "size": 29347902
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.26-d99ae56a1.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.26-d99ae56a1.tar.gz",
-            "size": 29347790
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.29-42ee5bfec.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.29-42ee5bfec.tar.gz",
-            "size": 31963670
-          },
-          {
-            "name": "SHPC-linux-x64_2027.01.02-05832f5b4.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2027.01.02-05832f5b4.tar.gz",
-            "size": 31982441
-          },
-          {
-            "name": "SHPC-linux-x64_2027.01.02-72a810a51.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2027.01.02-72a810a51.tar.gz",
-            "size": 31980766
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.17-959938307.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-959938307.zip",
-            "size": 15064041
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.17-af58fd50f.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-af58fd50f.zip",
-            "size": 15063943
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.17-d39f5e0ce.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-d39f5e0ce.zip",
-            "size": 15064051
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.18-c877c815f.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.18-c877c815f.zip",
-            "size": 15066851
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.19-3db51e1bd.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-3db51e1bd.zip",
-            "size": 15565347
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.19-45fe7622f.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-45fe7622f.zip",
-            "size": 15071243
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.19-4c8b20dab.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-4c8b20dab.zip",
-            "size": 15071198
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.19-61f4b123a.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-61f4b123a.zip",
-            "size": 15071385
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.19-811d12118.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-811d12118.zip",
-            "size": 15070214
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.19-c5f2d3f46.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-c5f2d3f46.zip",
-            "size": 15070153
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.19-d05dc763b.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.19-d05dc763b.zip",
-            "size": 15565197
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.26-d99ae56a1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.26-d99ae56a1.zip",
-            "size": 15565246
-          },
-          {
-            "name": "SHPC-macos-arm64_2026.12.29-42ee5bfec.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.29-42ee5bfec.zip",
-            "size": 15565145
-          },
-          {
-            "name": "SHPC-macos-arm64_2027.01.02-05832f5b4.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2027.01.02-05832f5b4.zip",
-            "size": 15571477
-          },
-          {
-            "name": "SHPC-macos-arm64_2027.01.02-72a810a51.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2027.01.02-72a810a51.zip",
-            "size": 15568479
-          },
-          {
-            "name": "SHPC_rt-2026.12.13.3.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.13.3.zip",
-            "size": 46285462
-          },
-          {
-            "name": "SHPC_rt-2026.12.13.4.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.13.4.zip",
-            "size": 46286011
-          },
-          {
-            "name": "SHPC_rt-2026.12.13.5.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.13.5.zip",
-            "size": 46286068
-          },
-          {
-            "name": "SHPC_rt-2026.12.14.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.14.1.zip",
-            "size": 46286346
-          },
-          {
-            "name": "SHPC_rt-2026.12.14.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.14.2.zip",
-            "size": 46309591
-          },
-          {
-            "name": "SHPC_rt-2026.12.14.3.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.14.3.zip",
-            "size": 46311367
-          },
-          {
-            "name": "SHPC_rt-2026.12.15.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.15.1.zip",
-            "size": 46311312
-          },
-          {
-            "name": "SHPC_rt-2026.12.15.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.15.2.zip",
-            "size": 46311484
-          },
-          {
-            "name": "SHPC_rt-2026.12.15.3.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.15.3.zip",
-            "size": 46311490
-          },
-          {
-            "name": "SHPC_rt-2026.12.15.4.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.15.4.zip",
-            "size": 46311919
-          },
-          {
-            "name": "SHPC_rt-2026.12.16.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.16.1.zip",
-            "size": 46311969
-          },
-          {
-            "name": "SHPC_rt-2026.12.16.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.16.2.zip",
-            "size": 46312439
-          },
-          {
-            "name": "SHPC_rt-2026.12.17.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.1.zip",
-            "size": 46292445
-          },
-          {
-            "name": "SHPC_rt-2026.12.17.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.2.zip",
-            "size": 46272094
-          },
-          {
-            "name": "SHPC_rt-2026.12.17.3.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.3.zip",
-            "size": 46272137
-          },
-          {
-            "name": "SHPC_rt-2026.12.17.4.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.4.zip",
-            "size": 46272123
-          },
-          {
-            "name": "SHPC_rt-2026.12.17.5.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.5.zip",
-            "size": 46272857
-          },
-          {
-            "name": "SHPC_rt-2026.12.17.6.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.17.6.zip",
-            "size": 46273359
-          },
-          {
-            "name": "SHPC_rt-2026.12.18.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.18.1.zip",
-            "size": 46292175
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.1.zip",
-            "size": 46304784
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.2.zip",
-            "size": 46305214
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.3.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.3.zip",
-            "size": 46310758
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.4.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.4.zip",
-            "size": 46310676
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.5.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.5.zip",
-            "size": 46309885
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.6.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.6.zip",
-            "size": 46806461
-          },
-          {
-            "name": "SHPC_rt-2026.12.19.7.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.19.7.zip",
-            "size": 46806468
-          },
-          {
-            "name": "SHPC_rt-2026.12.26.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.26.1.zip",
-            "size": 46797053
-          },
-          {
-            "name": "SHPC_rt-2026.12.29.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.29.1.zip",
-            "size": 46798473
-          },
-          {
-            "name": "SHPC_rt-2027.01.02.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2027.01.02.1.zip",
-            "size": 46806730
-          },
-          {
-            "name": "SHPC_rt-2027.01.02.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2027.01.02.2.zip",
-            "size": 46809661
-          },
-          {
-            "name": "SilentHill-android_2026.12.16-ec6a3995a.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.16-ec6a3995a.apk",
-            "size": 15500082
-          },
-          {
-            "name": "SilentHill-android_2026.12.17-041cd4e71.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.17-041cd4e71.apk",
-            "size": 15481666
-          },
-          {
-            "name": "SilentHill-android_2026.12.17-858915b78.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.17-858915b78.apk",
-            "size": 15481808
-          },
-          {
-            "name": "SilentHill-android_2026.12.17-b72a5445d.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.17-b72a5445d.apk",
-            "size": 15481849
-          },
-          {
-            "name": "SilentHill-android_2026.12.18-cd23d3374.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.18-cd23d3374.apk",
-            "size": 15489833
-          },
-          {
-            "name": "SilentHill-android_2026.12.19-001e0b3b2.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-001e0b3b2.apk",
-            "size": 15494156
-          },
-          {
-            "name": "SilentHill-android_2026.12.19-4fada3e76.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-4fada3e76.apk",
-            "size": 16027799
-          },
-          {
-            "name": "SilentHill-android_2026.12.19-a82dbc992.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-a82dbc992.apk",
-            "size": 15491684
-          },
-          {
-            "name": "SilentHill-android_2026.12.19-c50901e7e.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-c50901e7e.apk",
-            "size": 15491154
-          },
-          {
-            "name": "SilentHill-android_2026.12.19-e94882d37.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-e94882d37.apk",
-            "size": 15494193
-          },
-          {
-            "name": "SilentHill-android_2026.12.19-ee5f2bb71.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-ee5f2bb71.apk",
-            "size": 16027811
-          },
-          {
-            "name": "SilentHill-android_2026.12.19-f1e3c7678.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.19-f1e3c7678.apk",
-            "size": 15494203
-          },
-          {
-            "name": "SilentHill-android_2026.12.26-0cac9b8af.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.26-0cac9b8af.apk",
-            "size": 16027764
-          },
-          {
-            "name": "SilentHill-android_2027.01.01-3466896a9.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2027.01.01-3466896a9.apk",
-            "size": 16027718
-          },
-          {
-            "name": "SilentHill-android_2027.01.02-a89d01472.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2027.01.02-a89d01472.apk",
-            "size": 16037565
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.16-72950440a.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.16-72950440a.ipa",
-            "size": 9035621
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.17-572620d23.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-572620d23.ipa",
-            "size": 9009365
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.17-58dc3969d.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-58dc3969d.ipa",
-            "size": 9009408
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.17-7dbf4e6ba.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.17-7dbf4e6ba.ipa",
-            "size": 9009386
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.18-2c54af08b.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.18-2c54af08b.ipa",
-            "size": 9012729
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.19-22ccf0972.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-22ccf0972.ipa",
-            "size": 9014982
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.19-367f5e757.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-367f5e757.ipa",
-            "size": 9016676
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.19-9dee49a4b.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-9dee49a4b.ipa",
-            "size": 9510277
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.19-c15ac3c3c.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-c15ac3c3c.ipa",
-            "size": 9014357
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.19-e452cfc0a.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-e452cfc0a.ipa",
-            "size": 9510260
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.19-efca63dd3.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-efca63dd3.ipa",
-            "size": 9016959
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.19-f96409f22.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.19-f96409f22.ipa",
-            "size": 9016854
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2026.12.26-060e545d9.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.26-060e545d9.ipa",
-            "size": 9510297
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2027.01.01-9b2e4f211.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2027.01.01-9b2e4f211.ipa",
-            "size": 9510709
-          },
-          {
-            "name": "SilentHill-ios-unsigned_2027.01.02-9cb71016c.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2027.01.02-9cb71016c.ipa",
-            "size": 9514414
           }
         ]
       }
@@ -34219,10 +33359,10 @@
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
         "tag": "devel-build",
-        "name": "Development build (devel @ d00f805, 2027-01-02)",
-        "date": "2027-01-02T04:04:12Z",
+        "name": "Development build (devel @ 5f890ce, 2027-01-02)",
+        "date": "2027-01-02T06:25:31Z",
         "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ d00f805: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(d00f805) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Local co-op: two players on one computer (experimental, #1186).** **Settings › Online › Play on this computer**\n  starts a second copy of the game and connects the two; each reads its own controller, which you can also choose under\n  **Settings › Controls**. See [online co-op](docs/online-coop.md). Desktop only, not in the decomp version. **Not yet\n  tried:** the button itself, real controllers, sound, the GamePad picture, one window per screen, Windows, Linux and\n  Steam.\n- **A GamePad layout for tall, nearly square screens** such as the AYN Thor's lower one (#1155, thanks\n  @Super3nry23). Off by default.\n- **Tingle Bottles through a server you choose (experimental, #1154).** **Settings › Bottles**: send and pick up\n  Tingle Bottles through a server that someone runs. It is off until you join one, no server is built in and there is\n  no public list; servers are run independently of this project. See [Tingle Bottles](docs/tingle-bottles.md), with\n  what has not been tested, and [hosting a server](docs/tingle-bottles-hosting.md). Desktop only.\n- **Online co-op writes its connection to the log** (#1198): connecting, connection lost, refused and session ended in\n  the game's log, and joins, leaves and refusals in the server's.\n\n### Faster\n- **Fewer render spikes when the camera turns** in the Vulkan decomp version (#1193, thanks @Filip722).\n- **Android, true 60 fps: no more dropped frame every ten seconds or so on 60 Hz screens** (#1192, thanks\n  @Filip722). With Smooth frame pacing on (the default), the game follows the screen's clock and runs about 0.1–0.2%\n  faster than the console; turn it off for the console's speed.\n- **Fewer stalls when the camera turns** to things not seen yet, in Vulkan (#1182, #1183, thanks @Filip722), and\n  **faster texture loading** (#1184, thanks @Filip722).\n- **Android: interpolated 60 fps no long...",
+        "notes": "**Development build of devel @ 5f890ce: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(5f890ce) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Local co-op: two players on one computer (experimental, #1186).** **Settings › Online › Play on this computer**\n  starts a second copy of the game and connects the two; each reads its own controller, which you can also choose under\n  **Settings › Controls**. See [online co-op](docs/online-coop.md). Desktop only, not in the decomp version. **Not yet\n  tried:** the button itself, real controllers, sound, the GamePad picture, one window per screen, Windows, Linux and\n  Steam.\n- **A GamePad layout for tall, nearly square screens** such as the AYN Thor's lower one (#1155, thanks\n  @Super3nry23). Off by default.\n- **Tingle Bottles through a server you choose (experimental, #1154).** **Settings › Bottles**: send and pick up\n  Tingle Bottles through a server that someone runs. It is off until you join one, no server is built in and there is\n  no public list; servers are run independently of this project. See [Tingle Bottles](docs/tingle-bottles.md), with\n  what has not been tested, and [hosting a server](docs/tingle-bottles-hosting.md). Desktop only.\n- **Online co-op writes its connection to the log** (#1198): connecting, connection lost, refused and session ended in\n  the game's log, and joins, leaves and refusals in the server's.\n\n### Faster\n- **Fewer render spikes when the camera turns** in the Vulkan decomp version (#1193, thanks @Filip722).\n- **Android, true 60 fps: no more dropped frame every ten seconds or so on 60 Hz screens** (#1192, thanks\n  @Filip722). With Smooth frame pacing on (the default), the game follows the screen's clock and runs about 0.1–0.2%\n  faster than the console; turn it off for the console's speed.\n- **Fewer stalls when the camera turns** to things not seen yet, in Vulkan (#1182, #1183, thanks @Filip722), and\n  **faster texture loading** (#1184, thanks @Filip722).\n- **Android: interpolated 60 fps no long...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -34230,49 +33370,49 @@
             "size": 1070
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.d00f805c-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-android-arm64.apk",
-            "size": 180257236
+            "name": "WindWakerHD-v0.6.3-devel.5f890ce9-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.5f890ce9-android-arm64.apk",
+            "size": 180257044
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.d00f805c-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-android-x86_64.apk",
-            "size": 183699281
+            "name": "WindWakerHD-v0.6.3-devel.5f890ce9-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.5f890ce9-android-x86_64.apk",
+            "size": 183698905
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.d00f805c-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-linux-aarch64.AppImage",
-            "size": 393583112
+            "name": "WindWakerHD-v0.6.3-devel.5f890ce9-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.5f890ce9-linux-aarch64.AppImage",
+            "size": 393587208
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.d00f805c-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-linux-aarch64.zip",
-            "size": 463410060
+            "name": "WindWakerHD-v0.6.3-devel.5f890ce9-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.5f890ce9-linux-aarch64.zip",
+            "size": 463401189
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.d00f805c-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-linux-x86_64.AppImage",
+            "name": "WindWakerHD-v0.6.3-devel.5f890ce9-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.5f890ce9-linux-x86_64.AppImage",
             "size": 388422136
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.d00f805c-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-linux-x86_64.zip",
-            "size": 452890830
+            "name": "WindWakerHD-v0.6.3-devel.5f890ce9-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.5f890ce9-linux-x86_64.zip",
+            "size": 452883893
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.d00f805c-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-macos-arm64.zip",
-            "size": 43933334
+            "name": "WindWakerHD-v0.6.3-devel.5f890ce9-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.5f890ce9-macos-arm64.zip",
+            "size": 43932998
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.d00f805c-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-windows-arm64.zip",
-            "size": 68230187
+            "name": "WindWakerHD-v0.6.3-devel.5f890ce9-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.5f890ce9-windows-arm64.zip",
+            "size": 68230990
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.d00f805c-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-windows-x86_64.zip",
-            "size": 93219943
+            "name": "WindWakerHD-v0.6.3-devel.5f890ce9-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.5f890ce9-windows-x86_64.zip",
+            "size": 93220495
           }
         ]
       },

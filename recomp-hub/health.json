@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:09:28Z",
+  "updatedAt": "2027-01-02T13:42:09Z",
   "checked": 109,
   "broken": [
     {
@@ -14,6 +14,38 @@
         "FEAR-Native-macOS-ARM64.dmg"
       ],
       "suggestedAsset": "FEAR-Native-macOS-ARM64.dmg"
+    },
+    {
+      "portId": "sh1pc",
+      "name": "sh1pc",
+      "platform": "mac",
+      "repo": "SlickAmogus/sh1pc",
+      "pattern": "(?i)^SHPC\\-macos\\-arm64_v?[0-9][0-9.]*\\-[0-9a-f]+\\.zip$",
+      "reason": "pattern_no_longer_matches",
+      "latestTag": "modules",
+      "availableAssets": [
+        "doom-silenthillpc-ef0e61c90.shmod",
+        "GeneralUser-GS.sf2",
+        "GeneralUser-GS_LICENSE.txt",
+        "modules-silenthillpc-ef0e61c90.txt"
+      ],
+      "suggestedAsset": null
+    },
+    {
+      "portId": "sh1pc",
+      "name": "sh1pc",
+      "platform": "ios",
+      "repo": "SlickAmogus/sh1pc",
+      "pattern": "(?i)^SilentHill\\-ios\\-unsigned_v?[0-9][0-9.]*\\-[0-9a-f]+\\.ipa$",
+      "reason": "pattern_no_longer_matches",
+      "latestTag": "modules",
+      "availableAssets": [
+        "doom-silenthillpc-ef0e61c90.shmod",
+        "GeneralUser-GS.sf2",
+        "GeneralUser-GS_LICENSE.txt",
+        "modules-silenthillpc-ef0e61c90.txt"
+      ],
+      "suggestedAsset": null
     }
   ]
 }
