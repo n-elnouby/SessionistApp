@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:50:56Z",
+  "updatedAt": "2027-01-02T06:09:28Z",
   "repos": {
     "abedegno/underworld-exhumed": [
       {
@@ -6602,6 +6602,45 @@
     ],
     "duislingr/cr3-u": [
       {
+        "tag": "v0.8.7",
+        "name": "CR3-U v0.8.7",
+        "date": "2027-01-02T04:13:38Z",
+        "page": "https://github.com/DuIslingr/CR3-U/releases/tag/v0.8.7",
+        "notes": "# CR3-U v0.8.7\n\nFixes the Modern Colosseum's tutorial, where you could get stuck at the lifeline items. Since\n[v0.8.6](https://github.com/DuIslingr/CR3-U/releases/tag/v0.8.6); everything in its notes still applies.\n\n## Fixed\n\nWith any copy of the game:\n\n- **The colosseum tutorial's free lifeline items arrive.** The host announced two of each, but you never got them, and\n  without enough coins the next battle wouldn't start. If you're stuck there, or played past it without them, update\n  and open the colosseum again: you get them then.\n- **Too few coins for a lifeline item is no longer silent.** The item is dimmed, and choosing it says so.\n- **A controller can choose lifeline items.** In the list of battles, Left moves to the items; the confirm button\n  chooses one or puts it back, and Right past the last one returns to the battles. Left closed the list before; the\n  back button still does.\n- **The lesson can't be skipped by accident.** As in the original, no battle starts there until four items are chosen,\n  and the first battle can't be fought again until the tutorial is over.\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR3-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR3-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR3-U-linux-x86_64.tar.gz` | Linux x86-64: portable, the main download |\n| `CR3-U-x86_64.AppImage` | Linux x86-64: one file (saves in the per-user folder) |\n| `CR3-U-android.apk` | Android 7+ (64-bit) |\n| `CR3-U-ios-unsigned.ipa` | iOS 15+ (sideload; not signed) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `cr3view`. If it can't find your copy of the game, it asks you for one and sets it up.\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `cr3view.app` and choose *Open* (it isn't signed).\n- **Linux:** unpack the `.tar.gz` anywhere you can write and run `cr3view`; your saves go in `user/` beside\n  it. Or `chmod +x` the AppImage and run it.\n- **Android:** install the APK and start it; the setup asks for your game files. Or copy them over\n  USB into `Android/data/local.preservation.chaosrings3/files/`, in an `ios/`, `android/` or `vita/`\n  folder. An Android copy needs its asset packs: give the whole `.apks`, not the `base.apk` alone.\n- **iOS:** sideload the `.ipa` (AltStore, Sideloadly or similar) and start it; the setup asks for your\n  files. Or copy them into *On My iPhone > CR3-U* in the Files app (or the device's Files in Finder),\n  in an `ios/`, `android/` or `vita/` folder, and choose *Look again*.\n\nThe README's \"What you need\" section lists which releases of the game work and what each needs.\n\n## Good to know\n\n- **The first start with a repacked Android `.apks` takes a while** (about 1.3 GB unpacked once, with\n  a progress window); make sure there's room beside it.\n- **Android, updating:** installs over v0.4.0 and later.\n- **No game data is included.** You need your own copy; the port reads it at run time. The Vita\n  decryption uses console keys the Vita scene published years ago (`THIRD_PARTY.md`).\n- **The in-game pack picker** has been tried on Linux; on an Android phone and an iPhone it hasn't\n  been run yet. Reports are welcome.\n- **Tested on:** Linux (played), Windows (under Wine), Android (the emulator and a Pixel 9), iOS on an iPhone Duo\n  (the companion ports' builds). The macOS build is made by CI but hasn't been run on real hardware.\n  Reports are welcome.\n- **DLSS** isn't in these builds (NVIDIA's library can't ship with GPL code); you can build it\n  yourself (docs/DEVELOPMENT.md, Building from source).\n- Licence GPL-2.0-or-later (the macOS and iOS apps are GPL-3.0 because of MoltenVK). A fan\n  preservation project, not affiliated with Square Enix or Media.Vision.",
+        "assets": [
+          {
+            "name": "CR3-U-android.apk",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.7/CR3-U-android.apk",
+            "size": 27567565
+          },
+          {
+            "name": "CR3-U-ios-unsigned.ipa",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.7/CR3-U-ios-unsigned.ipa",
+            "size": 6482700
+          },
+          {
+            "name": "CR3-U-linux-x86_64.tar.gz",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.7/CR3-U-linux-x86_64.tar.gz",
+            "size": 42716723
+          },
+          {
+            "name": "CR3-U-macos-universal.zip",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.7/CR3-U-macos-universal.zip",
+            "size": 21416606
+          },
+          {
+            "name": "CR3-U-windows-x64.zip",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.7/CR3-U-windows-x64.zip",
+            "size": 55321697
+          },
+          {
+            "name": "CR3-U-x86_64.AppImage",
+            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.7/CR3-U-x86_64.AppImage",
+            "size": 39172600
+          }
+        ]
+      },
+      {
         "tag": "v0.8.6",
         "name": "CR3-U v0.8.6",
         "date": "2026-12-30T21:40:56Z",
@@ -6793,45 +6832,6 @@
             "name": "CR3-U-x86_64.AppImage",
             "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.1/CR3-U-x86_64.AppImage",
             "size": 7006712
-          }
-        ]
-      },
-      {
-        "tag": "v0.8.0",
-        "name": "CR3-U v0.8.0",
-        "date": "2026-12-19T07:45:59Z",
-        "page": "https://github.com/DuIslingr/CR3-U/releases/tag/v0.8.0",
-        "notes": "# CR3-U v0.8.0\n\nA full review of the port's code, with hundreds of fixes, safer setup and save import, an Android\nlauncher icon, and a converter for Vita3K texture packs. Since\n[v0.7.5](https://github.com/DuIslingr/CR3-U/releases/tag/v0.7.5); everything in its notes still applies.\n\n## New\n\n- **Vita3K texture packs:** `tools/vita3k_pack.py` turns a Vita3K texture pack for the Vita release\n  (PCSG00500) into the port's HD textures, matching each picture by its content. docs/HD_ASSETS.md\n  (\"Vita3K texture packs\") has the three steps. It needs Python with NumPy and Pillow\n  ([#14](https://github.com/DuIslingr/CR3-U/issues/14)).\n- **Android launcher icon:** the app shows the port's own icon (two rings) instead of Android's\n  default robot, adaptive and themed on Android 8 and later.\n- **Vita saves on Android:** the save import takes the exported saves as a `.zip`, `.7z` or `.rar`.\n  An import that's cut short (the app closed or killed partway) is finished at the next start; if it\n  can only be partly finished, the game says so and names the folder holding your previous saves.\n- **Sharing a folder with the other Chaos Rings ports:** CR1-U, CRO-U, CR2-U and CR3-U can share one\n  game folder (an AppImage's, `/Applications`) and the Prequel Trilogy's `vita/PCSG00457/`. Each port\n  now stages, sets aside and cleans up only its own files, and setups in the shared Vita folder take\n  turns, so one port's setup never removes another's copy.\n\n## Fixed\n\nThe complete list, including bugs the original game has too: [docs/FIXES_0.8.0.md](https://github.com/DuIslingr/CR3-U/blob/v0.8.0/docs/FIXES_0.8.0.md)\n\n- **Original game bugs fixed:**\n  - World Select: from point 13 on, a dungeon's ticket showed another dungeon's collection count.\n  - The bomb fuse no longer keeps hissing after a script removes the bombs.\n  - Cheer points are spent only when an assist reaches someone.\n- **Hundreds of fixes from a full code review** of the engine, the battle rules, saves, setup and the\n  tools. Among them:\n  - Damaged or crafted game files, saves and archives are refused instead of read past their end.\n  - Saves are written whole or not at all, and a failed save is tried again.\n  - Camp: a member's worn item can't be taken in an exchange the game wouldn't allow.\n  - Battle: unused items are refunded; waves and scripted turns settle in the right order.\n  - Menus: arrows only move the cursor, and Back steps back.\n  - Music: a track played once ends when it's heard, and keeps time while muted.\n  - A failed area load keeps the area you're in, and its fade is undone.\n- **Setup and `--prepare`:** the copy set up before is kept until the new one reads, and is put back\n  whole if a setup fails or is cut short. This includes the other games' parts in the shared Vita\n  folder, and nothing is carried out of a linked folder.\n- **Settings:** a `--set`, `--language` or `--fullscreen`-style flag lasts for that run only. Changing\n  the same setting in Options, or Reset, keeps your choice.\n- **Scripts can't touch files:** the script VM's file functions are disabled.\n- **Upscalers:** a DLSS or FSR 4 size that fails to start no longer shimmers.\n\n## Downloads\n\n| File | Platform |\n|---|---|\n| `CR3-U-windows-x64.zip` | Windows 10+ x64 |\n| `CR3-U-macos-universal.zip` | macOS 11+ (Apple silicon and Intel) |\n| `CR3-U-linux-x86_64.tar.gz` | Linux x86-64: portable, the main download |\n| `CR3-U-x86_64.AppImage` | Linux x86-64: one file (saves in the per-user folder) |\n| `CR3-U-android.apk` | Android 7+ (64-bit) |\n| `CR3-U-ios-unsigned.ipa` | iOS 15+ (sideload; not signed) |\n\n## Getting started\n\n1. Download the file for your system and unzip it.\n2. Start `cr3view`. If it can't find your copy of the game, it asks you for one and sets it up.\n3. Play.\n\n- **Windows:** if SmartScreen warns about an unsigned program, choose *More info*, *Run anyway*.\n- **macOS:** right-click `cr3view.app` and choose *Open* (it isn't signed).\n- **Linux:** unpack the `.tar.gz` anywhere you can write and run `c...",
-        "assets": [
-          {
-            "name": "CR3-U-android.apk",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.0/CR3-U-android.apk",
-            "size": 25954957
-          },
-          {
-            "name": "CR3-U-ios-unsigned.ipa",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.0/CR3-U-ios-unsigned.ipa",
-            "size": 6245476
-          },
-          {
-            "name": "CR3-U-linux-x86_64.tar.gz",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.0/CR3-U-linux-x86_64.tar.gz",
-            "size": 9399898
-          },
-          {
-            "name": "CR3-U-macos-universal.zip",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.0/CR3-U-macos-universal.zip",
-            "size": 20739731
-          },
-          {
-            "name": "CR3-U-windows-x64.zip",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.0/CR3-U-windows-x64.zip",
-            "size": 21139664
-          },
-          {
-            "name": "CR3-U-x86_64.AppImage",
-            "url": "https://github.com/DuIslingr/CR3-U/releases/download/v0.8.0/CR3-U-x86_64.AppImage",
-            "size": 6711800
           }
         ]
       }
@@ -13545,36 +13545,36 @@
     ],
     "junminlee2004/gr2port": [
       {
-        "tag": "Pre-release-GR2port-2026-12-30-c331985457bae595f89574ca893686288a14e9ab",
-        "name": "Pre-release-GR2port-2026-12-30-c33198545",
-        "date": "2026-12-30T23:04:56Z",
-        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2026-12-30-c331985457bae595f89574ca893686288a14e9ab",
-        "notes": "Commit: [c331985457bae595f89574ca893686288a14e9ab](https://github.com/junminlee2004/GR2port/commit/c331985457bae595f89574ca893686288a14e9ab)",
+        "tag": "Pre-release-GR2port-2027-01-01-b7dfd46477b96565bae695f00b05673a8c08f78b",
+        "name": "Pre-release-GR2port-2027-01-01-b7dfd4647",
+        "date": "2027-01-02T00:08:52Z",
+        "page": "https://github.com/junminlee2004/GR2port/releases/tag/Pre-release-GR2port-2027-01-01-b7dfd46477b96565bae695f00b05673a8c08f78b",
+        "notes": "Commit: [b7dfd46477b96565bae695f00b05673a8c08f78b](https://github.com/junminlee2004/GR2port/commit/b7dfd46477b96565bae695f00b05673a8c08f78b)",
         "assets": [
           {
-            "name": "GR2port.build.c3319854.Android.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-c331985457bae595f89574ca893686288a14e9ab/GR2port.build.c3319854.Android.zip",
-            "size": 106699707
+            "name": "GR2port.build.b7dfd464.Android.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-01-b7dfd46477b96565bae695f00b05673a8c08f78b/GR2port.build.b7dfd464.Android.zip",
+            "size": 106701712
           },
           {
-            "name": "GR2port.build.c3319854.Linux.ARM64.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-c331985457bae595f89574ca893686288a14e9ab/GR2port.build.c3319854.Linux.ARM64.zip",
-            "size": 112638959
+            "name": "GR2port.build.b7dfd464.Linux.ARM64.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-01-b7dfd46477b96565bae695f00b05673a8c08f78b/GR2port.build.b7dfd464.Linux.ARM64.zip",
+            "size": 112655473
           },
           {
-            "name": "GR2port.build.c3319854.Linux.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-c331985457bae595f89574ca893686288a14e9ab/GR2port.build.c3319854.Linux.zip",
-            "size": 102125936
+            "name": "GR2port.build.b7dfd464.Linux.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-01-b7dfd46477b96565bae695f00b05673a8c08f78b/GR2port.build.b7dfd464.Linux.zip",
+            "size": 102149590
           },
           {
-            "name": "GR2port.build.c3319854.macOS.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-c331985457bae595f89574ca893686288a14e9ab/GR2port.build.c3319854.macOS.zip",
-            "size": 75286689
+            "name": "GR2port.build.b7dfd464.macOS.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-01-b7dfd46477b96565bae695f00b05673a8c08f78b/GR2port.build.b7dfd464.macOS.zip",
+            "size": 75295568
           },
           {
-            "name": "GR2port.build.c3319854.Windows.zip",
-            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2026-12-30-c331985457bae595f89574ca893686288a14e9ab/GR2port.build.c3319854.Windows.zip",
-            "size": 141744692
+            "name": "GR2port.build.b7dfd464.Windows.zip",
+            "url": "https://github.com/junminlee2004/GR2port/releases/download/Pre-release-GR2port-2027-01-01-b7dfd46477b96565bae695f00b05673a8c08f78b/GR2port.build.b7dfd464.Windows.zip",
+            "size": 141749440
           }
         ]
       },
@@ -14100,6 +14100,80 @@
     ],
     "khasinski/parasite-eve-pc": [
       {
+        "tag": "0.19.1",
+        "name": "Parasite Eve 0.19.1-beta",
+        "date": "2027-01-01T22:31:05Z",
+        "page": "https://github.com/khasinski/parasite-eve-pc/releases/tag/0.19.1",
+        "notes": "A small update to 0.19 with fixes.\n\n**What’s changed**\n\n- **Quick save with stacked items** works when the game is started from a folder it can't write to, which we believe is what happens on Android. It said the game can't be saved right now. If you still see it on a phone, tell us in #449.\n- **Saves from 0.18 at level 99** where Aya lost stat points, or stopped at level 97 or 98, are put right when you load them. Save once to keep it (#430).\n- **Randomizer:** the officer outside Carnegie Hall gives his random item once instead of ten times.\n- **Better AI:** Parrots on Day 1 land somewhere new after each swoop.\n- **F1 menu:** the last options no longer go missing when several mods, such as RE-Play, add their own.\n\nThanks to @sirebacon and @FeverDreams420 for their work on this release, and to everyone who sent reports.\n\n**Upgrading**\n\nKeep your existing settings and saves. Only install mods you trust.\n\n**Downloads**\n\n- [macOS — Apple Silicon](https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-0.19.1-macos-arm64.zip) · macOS 15+, signed and notarized; includes the Save Editor\n- [Windows — 64-bit, experimental](https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-0.19.1-windows-x86_64-experimental.zip)\n- [Linux — Intel / AMD 64-bit](https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-0.19.1-linux-x86_64.tar.gz)\n- [Linux — ARM64](https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-0.19.1-linux-arm64.tar.gz)\n- [Android — ARM64, experimental](https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-0.19.1-android-arm64-experimental.apk)\n\nSelect your own North American or Japanese disc images (CUE/BIN or CHD), keeping each CUE beside its BIN. Game data is not included. Linux requires libcurl. Windows and Android remain experimental. The Save Editor is available separately for Windows and Linux; edit a backup with the game closed. Translator downloads include no game text or translations.\n\n[Full changelog](https://github.com/khasinski/parasite-eve-pc/blob/0.19.1/CHANGELOG.md) · [All changes since 0.19](https://github.com/khasinski/parasite-eve-pc/compare/0.19...0.19.1)",
+        "assets": [
+          {
+            "name": "Parasite-Eve-0.19.1-android-arm64-experimental.apk",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-0.19.1-android-arm64-experimental.apk",
+            "size": 10746377
+          },
+          {
+            "name": "Parasite-Eve-0.19.1-linux-arm64.tar.gz",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-0.19.1-linux-arm64.tar.gz",
+            "size": 18742467
+          },
+          {
+            "name": "Parasite-Eve-0.19.1-linux-x86_64.tar.gz",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-0.19.1-linux-x86_64.tar.gz",
+            "size": 19477459
+          },
+          {
+            "name": "Parasite-Eve-0.19.1-macos-arm64.zip",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-0.19.1-macos-arm64.zip",
+            "size": 18238974
+          },
+          {
+            "name": "Parasite-Eve-0.19.1-windows-x86_64-experimental.zip",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-0.19.1-windows-x86_64-experimental.zip",
+            "size": 23048311
+          },
+          {
+            "name": "Parasite-Eve-Save-Editor-0.19.1-linux-arm64.tar.gz",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-Save-Editor-0.19.1-linux-arm64.tar.gz",
+            "size": 7739536
+          },
+          {
+            "name": "Parasite-Eve-Save-Editor-0.19.1-linux-x86_64.tar.gz",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-Save-Editor-0.19.1-linux-x86_64.tar.gz",
+            "size": 7740232
+          },
+          {
+            "name": "Parasite-Eve-Save-Editor-0.19.1-windows-x86_64.zip",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-Save-Editor-0.19.1-windows-x86_64.zip",
+            "size": 4089045
+          },
+          {
+            "name": "Parasite-Eve-Translator-0.19.1-linux-x86_64.tar.gz",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-Translator-0.19.1-linux-x86_64.tar.gz",
+            "size": 38396746
+          },
+          {
+            "name": "Parasite-Eve-Translator-0.19.1-macos-arm64.zip",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-Translator-0.19.1-macos-arm64.zip",
+            "size": 18694503
+          },
+          {
+            "name": "Parasite-Eve-Translator-0.19.1-macos-x86_64.zip",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-Translator-0.19.1-macos-x86_64.zip",
+            "size": 19766615
+          },
+          {
+            "name": "Parasite-Eve-Translator-0.19.1-windows-x86_64.exe",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/Parasite-Eve-Translator-0.19.1-windows-x86_64.exe",
+            "size": 22109410
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.19.1/SHA256SUMS",
+            "size": 1360
+          }
+        ]
+      },
+      {
         "tag": "0.19",
         "name": "Parasite Eve 0.19-beta",
         "date": "2026-12-31T13:18:05Z",
@@ -14465,80 +14539,6 @@
           {
             "name": "SHA256SUMS",
             "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.2/SHA256SUMS",
-            "size": 1360
-          }
-        ]
-      },
-      {
-        "tag": "0.17.1",
-        "name": "Parasite Eve 0.17.1-beta",
-        "date": "2026-12-06T15:45:41Z",
-        "page": "https://github.com/khasinski/parasite-eve-pc/releases/tag/0.17.1",
-        "notes": "**What’s changed**\n\n- Fixed the crash when buying Daniel in Wardrobe. Native costume generation now fits Aya’s skeleton correctly and includes the right textures and room animations for North American and Japanese discs.\n- Safer costume installation and rebuilds: failed replacements restore the previous costume, and write errors no longer close an already closed file. This also applies to imported skins.\n- Downloaded HD backgrounds remain available after moving or renaming a portable installation. Existing absolute paths migrate automatically, without downloading a duplicate pack.\n- Wardrobe weapon previews show supported guns level with their grip down.\n\n**Upgrading from 0.17**\n\nKeep your existing settings and saves. If a costume was generated incorrectly in 0.17, select it under **F1 → PE Enhancements → Collection → Wardrobe** and use **Rebuild selected skin**. Restart first if the game asks you to. Already generated costumes are not overwritten automatically.\n\n**Downloads**\n\n- [macOS — Apple Silicon](https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-0.17.1-macos-arm64.zip) · macOS 15+, signed and notarized; includes the Save Editor\n- [Windows — 64-bit, experimental](https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-0.17.1-windows-x86_64-experimental.zip)\n- [Linux — Intel / AMD 64-bit](https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-0.17.1-linux-x86_64.tar.gz)\n- [Linux — ARM64](https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-0.17.1-linux-arm64.tar.gz)\n- [Android — ARM64, experimental](https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-0.17.1-android-arm64-experimental.apk) · [setup and build instructions](https://github.com/khasinski/parasite-eve-pc/blob/0.17.1/android/README.md)\n\nExtract the desktop download and select your own North American or Japanese disc images (CUE/BIN or CHD). Keep each CUE beside its BIN. Select both discs for automatic switching. Game data is not included. Linux requires libcurl. Windows and Android remain experimental.\n\nThe Save Editor is available separately for Windows and Linux. Edit a backup with the game closed. Translator downloads include no game text or translations.\n\n[Full changelog](https://github.com/khasinski/parasite-eve-pc/blob/0.17.1/CHANGELOG.md) · [Wardrobe guide](https://github.com/khasinski/parasite-eve-pc/blob/0.17.1/docs/pe-enhancements/README.md) · [All changes since 0.17](https://github.com/khasinski/parasite-eve-pc/compare/0.17...0.17.1)",
-        "assets": [
-          {
-            "name": "Parasite-Eve-0.17.1-android-arm64-experimental.apk",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-0.17.1-android-arm64-experimental.apk",
-            "size": 9708673
-          },
-          {
-            "name": "Parasite-Eve-0.17.1-linux-arm64.tar.gz",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-0.17.1-linux-arm64.tar.gz",
-            "size": 16712347
-          },
-          {
-            "name": "Parasite-Eve-0.17.1-linux-x86_64.tar.gz",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-0.17.1-linux-x86_64.tar.gz",
-            "size": 17405840
-          },
-          {
-            "name": "Parasite-Eve-0.17.1-macos-arm64.zip",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-0.17.1-macos-arm64.zip",
-            "size": 19690725
-          },
-          {
-            "name": "Parasite-Eve-0.17.1-windows-x86_64-experimental.zip",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-0.17.1-windows-x86_64-experimental.zip",
-            "size": 20624196
-          },
-          {
-            "name": "Parasite-Eve-Save-Editor-0.17.1-linux-arm64.tar.gz",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-Save-Editor-0.17.1-linux-arm64.tar.gz",
-            "size": 7741225
-          },
-          {
-            "name": "Parasite-Eve-Save-Editor-0.17.1-linux-x86_64.tar.gz",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-Save-Editor-0.17.1-linux-x86_64.tar.gz",
-            "size": 7740158
-          },
-          {
-            "name": "Parasite-Eve-Save-Editor-0.17.1-windows-x86_64.zip",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-Save-Editor-0.17.1-windows-x86_64.zip",
-            "size": 4089042
-          },
-          {
-            "name": "Parasite-Eve-Translator-0.17.1-linux-x86_64.tar.gz",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-Translator-0.17.1-linux-x86_64.tar.gz",
-            "size": 38302616
-          },
-          {
-            "name": "Parasite-Eve-Translator-0.17.1-macos-arm64.zip",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-Translator-0.17.1-macos-arm64.zip",
-            "size": 18677573
-          },
-          {
-            "name": "Parasite-Eve-Translator-0.17.1-macos-x86_64.zip",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-Translator-0.17.1-macos-x86_64.zip",
-            "size": 19743469
-          },
-          {
-            "name": "Parasite-Eve-Translator-0.17.1-windows-x86_64.exe",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/Parasite-Eve-Translator-0.17.1-windows-x86_64.exe",
-            "size": 22059801
-          },
-          {
-            "name": "SHA256SUMS",
-            "url": "https://github.com/khasinski/parasite-eve-pc/releases/download/0.17.1/SHA256SUMS",
             "size": 1360
           }
         ]
@@ -15603,27 +15603,27 @@
         "name": "Development snapshot",
         "date": "2024-03-26T21:10:06Z",
         "page": "https://github.com/LostArtefacts/TRX/releases/tag/latest",
-        "notes": "**Unreleased** – **a44611ba0979c42c87338704550a44d2b24e0d44** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added a switch for each mod to the gameplay settings, with the name of the mod in the language of the player\n- Added the `setting(tab=..., after=..., old=...)` call to `mod.txt`, which lets a mod place its switch on another settings tab and name the setting that the switch replaces\n- Added `setting(switch=no)` to `mod.txt`, which gives a mod no switch, so that the player cannot switch it off\n- Added support for a game flow to switch a mod on or off with `enforced_config`\n- Added support for a mod startup script to fail without stopping the game\n- Added `requires(...)` to `mod.txt`, for a mod that needs other mods\n- Added a message to the settings and the console that says when a mod does not apply, and why\n- Added `hidden()` to `mod.txt`, for a mod with no switch that the settings never name\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed the layered secret music setting to be a mod, in the same place in the sound settings\n- Changed the water color settings to be a mod, which stays in Graphic Options → Visuals\n- Changed the mods that come with TRX to be zip files in `mods/`, so that a player can delete or replace each one\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a game to add to the strings of every game it builds on, instead of only the first one\n- Changed the game strings to be plain text files with one `key = value` entry on each line, `cfg/strings.txt` and `cfg/strings-<lang>.txt`, which name each level by its number; the old JSON5 strings files are no longer read\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the `--mod` command-line option to `--game`, and the `/mod` console command to `/game`\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older custom levels that used incorrect wall portals (#7379 / TRX2277)\n- Fixed potential crashes in older custom levels that have doors placed beyond their room's bounds (#7378 / TRX2276)\n- Fixed a random crash when starting a level that has more than one injection (TRX2299)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation c...",
+        "notes": "**Unreleased** – **a96786a24648b463ad48b36311fa69df6661f06d** · [Diff](https://github.com/LostArtefacts/TRX/compare/trx-1.13...develop) · [History](https://github.com/LostArtefacts/TRX/commits/develop/)\n\n**Level and game data**\n- Added the `TRX_LOG_DIR` environment variable, which sets the folder of the log file\n- Added mods: each folder or zip archive in `mods/` with a `mod.txt` applies over the games, or only over the one game that `game(tr1)` names\n- Added a switch for each mod to the gameplay settings, with the name of the mod in the language of the player\n- Added the `setting(tab=..., after=..., old=...)` call to `mod.txt`, which lets a mod place its switch on another settings tab and name the setting that the switch replaces\n- Added `setting(switch=no)` to `mod.txt`, which gives a mod no switch, so that the player cannot switch it off\n- Added support for a game flow to switch a mod on or off with `enforced_config`\n- Added support for a mod startup script to fail without stopping the game\n- Added `requires(...)` to `mod.txt`, for a mod that needs other mods\n- Added a message to the settings and the console that says when a mod does not apply, and why\n- Added `hidden()` to `mod.txt`, for a mod with no switch that the settings never name\n- Changed the BFG9000 to be a mod, which the gameplay settings can switch off\n- Changed the layered secret music setting to be a mod, in the same place in the sound settings\n- Changed the water color settings to be a mod, which stays in Graphic Options → Visuals\n- Changed the mods that come with TRX to be zip files in `mods/`, so that a player can delete or replace each one\n- Changed config presets of a mod to add to the presets of the game, instead of replacing them\n- Changed the game flow to also accept the path of a file in the game folder, such as `levels/gym.phd`, and removed the path tokens\n- Changed the game folders to hold their files at the same paths as the engine, so that a game replaces any file of the `cfg` folder, such as a shader or a JSON5 table; the log names each file that is replaced\n- Changed the strings of a game to add to the strings of every game it builds on, instead of only the first one\n- Changed the game strings to be plain text files with one `key = value` entry on each line, `cfg/strings.txt` and `cfg/strings-<lang>.txt`, which name each level by its number; the old JSON5 strings files are no longer read\n- Changed the Lua folders of the engine to sit in `lua/`: `modules/` is now `lua/common/` and `scripts/` is now `lua/startup/`\n- Changed the install to keep the files of the player in the XDG folders on Linux when the TRX folder cannot be written to; a file there replaces the one in the TRX folder\n- Changed the `--mod` command-line option to `--game`, and the `/mod` console command to `/game`\n- Changed the game to read levels, pictures, music, films and Lua scripts from any place that holds the game files, not only from folders on the disk\n- Changed the Lua API of the engine to ship as files in `lua/trx/` instead of inside the executable\n- Removed support for game files in the `data`, `fmv`, `audio`, `music` and `cuts` folders at the top of the TRX folder. Each game reads its files from its own folder in `games/`\n- Fixed wrong sounds and effects in some animations when a mod edits objects that a level does not have (TRX2147)\n- Fixed wrong sprites when a mod edits a sprite that a level does not have (TRX2147)\n- Fixed a crash on some older custom levels that used incorrect wall portals (#7379 / TRX2277)\n- Fixed potential crashes in older custom levels that have doors placed beyond their room's bounds (#7378 / TRX2276)\n- Fixed a random crash when starting a level that has more than one injection (TRX2299)\n\n**Controls**\n- Removed reading saved games from the top of the TRX folder and from the top of the `saves` folder. Each game reads its saved games from its own folder in `saves/`, such as `saves/tr1`\n- Fixed the Share/Create and Options buttons of PlayStation c...",
         "assets": [
           {
-            "name": "TRX-1.13-171-ga44611b-Windows_32-bit.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-171-ga44611b-Windows_32-bit.zip",
-            "size": 83664634
+            "name": "TRX-1.13-174-ga96786a-Windows_32-bit.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-174-ga96786a-Windows_32-bit.zip",
+            "size": 83665401
           },
           {
-            "name": "TRX-1.13-171-ga44611b-Linux.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-171-ga44611b-Linux.zip",
-            "size": 67615663
+            "name": "TRX-1.13-174-ga96786a-Windows.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-174-ga96786a-Windows.zip",
+            "size": 88988699
           },
           {
-            "name": "TRX-1.13-171-ga44611b-Windows.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-171-ga44611b-Windows.zip",
-            "size": 88987422
+            "name": "TRX-1.13-174-ga96786a-Linux.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-174-ga96786a-Linux.zip",
+            "size": 67616088
           },
           {
-            "name": "TRX-1.13-171-ga44611b-TombEditor.zip",
-            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-171-ga44611b-TombEditor.zip",
-            "size": 83100729
+            "name": "TRX-1.13-174-ga96786a-TombEditor.zip",
+            "url": "https://github.com/LostArtefacts/TRX/releases/download/latest/TRX-1.13-174-ga96786a-TombEditor.zip",
+            "size": 83103279
           }
         ]
       },
@@ -17861,11 +17861,40 @@
     ],
     "misteralex95/xrecomp": [
       {
+        "tag": "xrecomp-v0.19.16",
+        "name": "XRecomp v0.19.16",
+        "date": "2027-01-02T01:07:18Z",
+        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-v0.19.16",
+        "notes": "# XRecomp 0.19.16\n\n**Before you update, save inside your original Xbox games.** A saved state of an original Xbox game loads only in the version\nof the app that made it, as with every update so far: the ones you have stay on the device, but this version cannot load\nthem, and « Resume » starts the game from its beginning.\n\nOne fix, for original Xbox games. Android only.\n\nInstall it over the version you have. Your settings, prepared games and the games' own saves are kept. If the app offers to\nprepare a game again, accept it.\n\n- **Rayman 3** no longer stays on a black screen after its opening videos: it reaches its menu, makes a save and starts its\n  first level. The game waited for the controller's rumble to stop, and the app never told it that it had. Other games that\n  wait this way benefit too.\n\n## Known problems\n\n- This was checked with the European version of the game on a computer, not on an Android device, and only up to the start of\n  the first level.\n\n## En français\n\n**Avant de mettre à jour, sauvez à l'intérieur de vos jeux de la première Xbox.** Une sauvegarde d'état d'un jeu de la\npremière Xbox ne se charge que dans la version de l'app qui l'a faite, comme à chaque mise à jour jusqu'ici : les vôtres\nrestent sur l'appareil, mais cette version ne peut pas les charger, et « Reprendre » relance le jeu depuis le début.\n\nUn correctif, pour les jeux de la première Xbox. Android seulement.\n\nInstallez-la par-dessus votre version. Vos réglages, vos jeux préparés et les sauvegardes faites dans les jeux sont gardés.\nSi l'app propose de préparer un jeu à nouveau, acceptez.\n\n- **Rayman 3** ne reste plus sur un écran noir après ses vidéos d'ouverture : il arrive à son menu, crée une sauvegarde et\n  lance son premier niveau. Le jeu attendait la fin des vibrations de la manette, et l'app ne la lui annonçait jamais.\n  D'autres jeux qui attendent de cette façon en profitent aussi.\n\nProblème connu : vérifié avec la version européenne du jeu sur un ordinateur, pas sur un appareil Android, et seulement\njusqu'au début du premier niveau.\n\n## Changes\n\n<!-- release:changes start (generated from the commits; rewritten on every push to main) -->\n\n### Kernel objects\n\n- an event opened by handle has an object to signal (eb17cb67)\n\n<!-- release:changes end -->\n\n---\n\nBuilt by CI from 50ad27fe. arm64-v8a, Android 11+. No game inside.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```",
+        "assets": [
+          {
+            "name": "ffmpeg-7.0.2.tar.xz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.16/ffmpeg-7.0.2.tar.xz",
+            "size": 10795332
+          },
+          {
+            "name": "xrecomp-v0.19.16-symbols.tar.gz",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.16/xrecomp-v0.19.16-symbols.tar.gz",
+            "size": 47809117
+          },
+          {
+            "name": "xrecomp-v0.19.16.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.16/xrecomp-v0.19.16.apk",
+            "size": 60346689
+          },
+          {
+            "name": "xrecomp-v0.19.16.apk.sha256",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.16/xrecomp-v0.19.16.apk.sha256",
+            "size": 87
+          }
+        ]
+      },
+      {
         "tag": "xrecomp-latest",
-        "name": "XRecomp, latest main (53d1e699)",
-        "date": "2026-12-31T15:47:07Z",
+        "name": "XRecomp, latest main (50ad27fe)",
+        "date": "2027-01-02T01:04:09Z",
         "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-latest",
-        "notes": "XRecomp for Android built by CI from main at 53d1e699: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-53d1e699.apk on the device, or adb install -r xrecomp-53d1e699.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
+        "notes": "XRecomp for Android built by CI from main at 50ad27fe: the app with the on-device Prepare (Python, capstone, clang + lld). No game inside. arm64-v8a, Android 11+.\n\nSigned with the release key: it updates any earlier xrecomp-latest in place, keeping packs, saves and settings.\n\n```\nsigned with: release key\nSigner #1 certificate DN: CN=XRecomp, O=adserver.fr\nSigner #1 certificate SHA-256 digest: bcf20446e6fe386f3cfaa1b875b25e997a770ae61ab24868dd4c9ce318f839fd\n```\n\nInstall: open xrecomp-50ad27fe.apk on the device, or adb install -r xrecomp-50ad27fe.apk. Switching from a build signed with another key: docs/android/toolchain.md, Signing.",
         "assets": [
           {
             "name": "ffmpeg-7.0.2.tar.xz",
@@ -17873,9 +17902,9 @@
             "size": 10795332
           },
           {
-            "name": "xrecomp-53d1e699.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-53d1e699.apk",
-            "size": 64782781
+            "name": "xrecomp-50ad27fe.apk",
+            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-latest/xrecomp-50ad27fe.apk",
+            "size": 64782893
           }
         ]
       },
@@ -17991,35 +18020,6 @@
           {
             "name": "xrecomp-v0.19.12.apk.sha256",
             "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.12/xrecomp-v0.19.12.apk.sha256",
-            "size": 87
-          }
-        ]
-      },
-      {
-        "tag": "xrecomp-v0.19.11",
-        "name": "XRecomp v0.19.11",
-        "date": "2026-12-24T09:49:28Z",
-        "page": "https://github.com/MisterAlex95/Xrecomp/releases/tag/xrecomp-v0.19.11",
-        "notes": "# XRecomp 0.19.11\n\n<!-- Highlights: what changed, what works, known problems. Written by hand, kept across updates. -->\n\nOriginal Xbox: several games that stopped at start, or soon after, now go further. The fixes are general, none is for\none game.\n\n- **Damaged discs start**: one bad or displaced entry in a disc's directory no longer refuses the whole disc or loses a\n  file (Morrowind, Max Payne).\n- **Early Xbox games no longer freeze at the first frames**: the graphics library is recognised on more versions, the\n  first ones included, and waits on the screen's current line now end (Crash Bandicoot: The Wrath of Cortex, Jet Set\n  Radio Future, Max Payne, Project Gotham Racing, Soul Calibur II).\n- **Controller data no longer overwrites a game's memory** (Project Gotham Racing, Halo 2).\n- **Halo 2 no longer leaves before its first picture**: it plays its intro and answers the controller in its menu.\n- **Picture**: GTA San Andreas fills the screen again instead of its left part, Beyond Good & Evil's menu has its labels\n  and its scene again, and flat shading is drawn.\n- **Reports**: a game that stops on its own error now says which one in its log.\n\nWhat was tested:\n\n- On an AYN Thor: GTA San Andreas only, full picture in the menus, the intro movie and in game, before the last picture\n  fix (Beyond Good & Evil's), which was checked on a computer only.\n- On a computer, without a screen, with simulated button presses, as each fix was made: Crash Bandicoot, Jet Set Radio\n  Future, Soul Calibur II, Morrowind, Max Payne, Project Gotham Racing and Dead or Alive 3 each held a 3-minute run,\n  Halo 2 held 90 seconds. **This means they start and keep running, not that they are playable**: nobody has played\n  them yet on this version, and their picture, sound and speed are not checked.\n\n## Known problems\n\n- None of these games but GTA San Andreas has been tried on an Android device with this version.\n- Halo 2 has not been tried in a mission.\n- On a damaged disc, a file whose entry cannot be read stays missing.\n- The colour of flat-shaded surfaces follows OpenGL's rules and has not been compared with a console.\n\n## Changes\n\n<!-- release:changes start (generated from the commits; rewritten on every push to main) -->\n\n### Compat\n\n- collect.py, one text report of what a stopped title left (7f13b5ca)\n- an early exit names the log's reason (fcf43d33)\n- a whole round on another computer in one command (XBA-62) (167bb447)\n- a run is timed on the monotonic clock, and the Mac kept awake (XBA-62) (4eb16a77)\n\n### Compat collector\n\n- what a spinning loop waits on, and late hangs reached (b486b74d)\n\n### D3D\n\n- the GPU semaphore from the GPU's own state, on any XDK build (XBA-349) (20beb23c)\n- the device by its shape on builds whose layout moved, and the first XDKs' swap count (XBA-364, XBA-365) (79058db0)\n- keep the swaps and the fence event that come before the device is found (XBA-364) (75c8665a)\n- the first XDKs' fence event is set by method 0x310 (XBA-364) (010744ca)\n\n### Disc\n\n- one damaged directory entry no longer stops the game (XBA-363) (2c211c99)\n- say what is damaged, and keep what a bad link no longer reaches (XBA-363) (b12310bf)\n- a table past the image's end is read as far as it goes (XBA-363) (7ae639f0)\n- find the entry that moved past its table's last sector (XBA-363) (8866ba65)\n\n### Kernel\n\n- a partition's cluster size is what its FATX header says (096e9b12)\n\n### NV2A\n\n- the scanline register advances (XBA-364) (12516b4f)\n- the scanline runs through the blank, and a title reads this moment's (XBA-364) (5650ca5f)\n- flat shading, a primitive in its provoking vertex's colour (XBA-120) (0ceae5ca)\n- a flip shows the frame, not a bigger texture drawn on the way (7e8577aa)\n- a clear keeps to its rectangle, a flip shows the frame rather than the next scene (9bd80852)\n\n### OHCI\n\n- a report for a heap buffer goes to the heap, not to the window's page (XBA-364) (14d173ba)\n- a transfer for a buffer on the title's stack goes to the stack (377e7984)...",
-        "assets": [
-          {
-            "name": "ffmpeg-7.0.2.tar.xz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.11/ffmpeg-7.0.2.tar.xz",
-            "size": 10795332
-          },
-          {
-            "name": "xrecomp-v0.19.11-symbols.tar.gz",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.11/xrecomp-v0.19.11-symbols.tar.gz",
-            "size": 46946168
-          },
-          {
-            "name": "xrecomp-v0.19.11.apk",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.11/xrecomp-v0.19.11.apk",
-            "size": 59211327
-          },
-          {
-            "name": "xrecomp-v0.19.11.apk.sha256",
-            "url": "https://github.com/MisterAlex95/Xrecomp/releases/download/xrecomp-v0.19.11/xrecomp-v0.19.11.apk.sha256",
             "size": 87
           }
         ]
@@ -25363,16 +25363,6 @@
         "notes": "Older automatic builds. The newest build of each platform is on [Realtime builds](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime).\n\n- Windows: the last 30 builds, `SHPC_rt-<version>.zip`. The launcher's **Build Settings → Realtime updates** can roll back to any of them for you.\n- Linux, macOS, iOS, Android: the last 15 builds of each, named `<platform>_<date>-<commit>`.\n\nThese are untested builds. Back up `gamedata/save` before going back to an older one.",
         "assets": [
           {
-            "name": "SHPC-linux-x64_2026.12.16-25c7024fb.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.16-25c7024fb.tar.gz",
-            "size": 28848062
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.17-8bdef0d45.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-8bdef0d45.tar.gz",
-            "size": 28848067
-          },
-          {
             "name": "SHPC-linux-x64_2026.12.17-959938307.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-959938307.tar.gz",
             "size": 28821864
@@ -25438,14 +25428,14 @@
             "size": 31963670
           },
           {
-            "name": "SHPC-macos-arm64_2026.12.16-25c7024fb.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.16-25c7024fb.zip",
-            "size": 15088799
+            "name": "SHPC-linux-x64_2027.01.02-05832f5b4.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2027.01.02-05832f5b4.tar.gz",
+            "size": 31982441
           },
           {
-            "name": "SHPC-macos-arm64_2026.12.17-8bdef0d45.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-8bdef0d45.zip",
-            "size": 15088618
+            "name": "SHPC-linux-x64_2027.01.02-72a810a51.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2027.01.02-72a810a51.tar.gz",
+            "size": 31980766
           },
           {
             "name": "SHPC-macos-arm64_2026.12.17-959938307.zip",
@@ -25513,14 +25503,14 @@
             "size": 15565145
           },
           {
-            "name": "SHPC_rt-2026.12.13.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.13.1.zip",
-            "size": 46255463
+            "name": "SHPC-macos-arm64_2027.01.02-05832f5b4.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2027.01.02-05832f5b4.zip",
+            "size": 15571477
           },
           {
-            "name": "SHPC_rt-2026.12.13.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.13.2.zip",
-            "size": 46285425
+            "name": "SHPC-macos-arm64_2027.01.02-72a810a51.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2027.01.02-72a810a51.zip",
+            "size": 15568479
           },
           {
             "name": "SHPC_rt-2026.12.13.3.zip",
@@ -25663,14 +25653,14 @@
             "size": 46798473
           },
           {
-            "name": "SilentHill-android_2026.12.15-784d725d3.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.15-784d725d3.apk",
-            "size": 15503018
+            "name": "SHPC_rt-2027.01.02.1.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2027.01.02.1.zip",
+            "size": 46806730
           },
           {
-            "name": "SilentHill-android_2026.12.15-c812acb20.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.15-c812acb20.apk",
-            "size": 15503016
+            "name": "SHPC_rt-2027.01.02.2.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2027.01.02.2.zip",
+            "size": 46809661
           },
           {
             "name": "SilentHill-android_2026.12.16-ec6a3995a.apk",
@@ -25738,14 +25728,14 @@
             "size": 16027764
           },
           {
-            "name": "SilentHill-ios-unsigned_2026.12.15-9735a89e1.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.15-9735a89e1.ipa",
-            "size": 9035493
+            "name": "SilentHill-android_2027.01.01-3466896a9.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2027.01.01-3466896a9.apk",
+            "size": 16027718
           },
           {
-            "name": "SilentHill-ios-unsigned_2026.12.15-983a61e3a.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.15-983a61e3a.ipa",
-            "size": 9035512
+            "name": "SilentHill-android_2027.01.02-a89d01472.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2027.01.02-a89d01472.apk",
+            "size": 16037565
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.16-72950440a.ipa",
@@ -25811,6 +25801,16 @@
             "name": "SilentHill-ios-unsigned_2026.12.26-060e545d9.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.26-060e545d9.ipa",
             "size": 9510297
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2027.01.01-9b2e4f211.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2027.01.01-9b2e4f211.ipa",
+            "size": 9510709
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2027.01.02-9cb71016c.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2027.01.02-9cb71016c.ipa",
+            "size": 9514414
           }
         ]
       }
@@ -25979,16 +25979,6 @@
         "notes": "Older automatic builds. The newest build of each platform is on [Realtime builds](https://github.com/SlickAmogus/sh1pc/releases/tag/realtime).\n\n- Windows: the last 30 builds, `SHPC_rt-<version>.zip`. The launcher's **Build Settings → Realtime updates** can roll back to any of them for you.\n- Linux, macOS, iOS, Android: the last 15 builds of each, named `<platform>_<date>-<commit>`.\n\nThese are untested builds. Back up `gamedata/save` before going back to an older one.",
         "assets": [
           {
-            "name": "SHPC-linux-x64_2026.12.16-25c7024fb.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.16-25c7024fb.tar.gz",
-            "size": 28848062
-          },
-          {
-            "name": "SHPC-linux-x64_2026.12.17-8bdef0d45.tar.gz",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-8bdef0d45.tar.gz",
-            "size": 28848067
-          },
-          {
             "name": "SHPC-linux-x64_2026.12.17-959938307.tar.gz",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2026.12.17-959938307.tar.gz",
             "size": 28821864
@@ -26054,14 +26044,14 @@
             "size": 31963670
           },
           {
-            "name": "SHPC-macos-arm64_2026.12.16-25c7024fb.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.16-25c7024fb.zip",
-            "size": 15088799
+            "name": "SHPC-linux-x64_2027.01.02-05832f5b4.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2027.01.02-05832f5b4.tar.gz",
+            "size": 31982441
           },
           {
-            "name": "SHPC-macos-arm64_2026.12.17-8bdef0d45.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2026.12.17-8bdef0d45.zip",
-            "size": 15088618
+            "name": "SHPC-linux-x64_2027.01.02-72a810a51.tar.gz",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-linux-x64_2027.01.02-72a810a51.tar.gz",
+            "size": 31980766
           },
           {
             "name": "SHPC-macos-arm64_2026.12.17-959938307.zip",
@@ -26129,14 +26119,14 @@
             "size": 15565145
           },
           {
-            "name": "SHPC_rt-2026.12.13.1.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.13.1.zip",
-            "size": 46255463
+            "name": "SHPC-macos-arm64_2027.01.02-05832f5b4.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2027.01.02-05832f5b4.zip",
+            "size": 15571477
           },
           {
-            "name": "SHPC_rt-2026.12.13.2.zip",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2026.12.13.2.zip",
-            "size": 46285425
+            "name": "SHPC-macos-arm64_2027.01.02-72a810a51.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC-macos-arm64_2027.01.02-72a810a51.zip",
+            "size": 15568479
           },
           {
             "name": "SHPC_rt-2026.12.13.3.zip",
@@ -26279,14 +26269,14 @@
             "size": 46798473
           },
           {
-            "name": "SilentHill-android_2026.12.15-784d725d3.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.15-784d725d3.apk",
-            "size": 15503018
+            "name": "SHPC_rt-2027.01.02.1.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2027.01.02.1.zip",
+            "size": 46806730
           },
           {
-            "name": "SilentHill-android_2026.12.15-c812acb20.apk",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2026.12.15-c812acb20.apk",
-            "size": 15503016
+            "name": "SHPC_rt-2027.01.02.2.zip",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SHPC_rt-2027.01.02.2.zip",
+            "size": 46809661
           },
           {
             "name": "SilentHill-android_2026.12.16-ec6a3995a.apk",
@@ -26354,14 +26344,14 @@
             "size": 16027764
           },
           {
-            "name": "SilentHill-ios-unsigned_2026.12.15-9735a89e1.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.15-9735a89e1.ipa",
-            "size": 9035493
+            "name": "SilentHill-android_2027.01.01-3466896a9.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2027.01.01-3466896a9.apk",
+            "size": 16027718
           },
           {
-            "name": "SilentHill-ios-unsigned_2026.12.15-983a61e3a.ipa",
-            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.15-983a61e3a.ipa",
-            "size": 9035512
+            "name": "SilentHill-android_2027.01.02-a89d01472.apk",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-android_2027.01.02-a89d01472.apk",
+            "size": 16037565
           },
           {
             "name": "SilentHill-ios-unsigned_2026.12.16-72950440a.ipa",
@@ -26427,6 +26417,16 @@
             "name": "SilentHill-ios-unsigned_2026.12.26-060e545d9.ipa",
             "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2026.12.26-060e545d9.ipa",
             "size": 9510297
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2027.01.01-9b2e4f211.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2027.01.01-9b2e4f211.ipa",
+            "size": 9510709
+          },
+          {
+            "name": "SilentHill-ios-unsigned_2027.01.02-9cb71016c.ipa",
+            "url": "https://github.com/SlickAmogus/sh1pc/releases/download/realtime-history/SilentHill-ios-unsigned_2027.01.02-9cb71016c.ipa",
+            "size": 9514414
           }
         ]
       }
@@ -31486,19 +31486,19 @@
       {
         "tag": "x-preview",
         "name": "UZDoom Preview",
-        "date": "2027-01-01T06:01:46Z",
+        "date": "2027-01-02T00:51:54Z",
         "page": "https://github.com/UZDoom/UZDoom/releases/tag/x-preview",
-        "notes": "These builds are automatically generated based on the latest commit to `trunk`.\n\nThey are development builds, so they may be unstable and have issues. Please report any problems you find.\n\n**Version:** `5.1.0-pre.443+999be26`\n**Message:** Print ID of folder that is unable to be found\n**Workflow:** [Logs](https://github.com/UZDoom/UZDoom/actions/runs/53095666131) - [Artifacts](https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/53095666131)",
+        "notes": "These builds are automatically generated based on the latest commit to `trunk`.\n\nThey are development builds, so they may be unstable and have issues. Please report any problems you find.\n\n**Version:** `5.1.0-pre.444+356c0be`\n**Message:** Fix cache invalidation issue\n**Workflow:** [Logs](https://github.com/UZDoom/UZDoom/actions/runs/53222938000) - [Artifacts](https://nightly.link/?url=https://github.com/UZDoom/UZDoom/actions/runs/53222938000)",
         "assets": [
           {
             "name": "Linux-UZDoom-Preview-x86_64.AppImage",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Linux-UZDoom-Preview-x86_64.AppImage",
-            "size": 51202552
+            "size": 51218936
           },
           {
             "name": "Linux-UZDoom-Preview-x86_64.AppImage.zsync",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Linux-UZDoom-Preview-x86_64.AppImage.zsync",
-            "size": 175229
+            "size": 175285
           },
           {
             "name": "MacOS-UZDoom-Preview-ARM64.dmg",
@@ -31508,22 +31508,22 @@
           {
             "name": "source.tar.lz",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/source.tar.lz",
-            "size": 54536044
+            "size": 54531814
           },
           {
             "name": "Windows-UZDoom-Preview-x86_64.pdb.zip",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Windows-UZDoom-Preview-x86_64.pdb.zip",
-            "size": 40118729
+            "size": 40021878
           },
           {
             "name": "Windows-UZDoom-Preview-x86_64.zip",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/Windows-UZDoom-Preview-x86_64.zip",
-            "size": 39110011
+            "size": 39783758
           },
           {
             "name": "_release.json",
             "url": "https://github.com/UZDoom/UZDoom/releases/download/x-preview/_release.json",
-            "size": 1512
+            "size": 1495
           },
           {
             "name": "_release.json.asc",
@@ -32626,7 +32626,18 @@
         "date": "2027-01-01T19:41:22Z",
         "page": "https://github.com/Wooloomooloo2/bloodborne_mac_port/releases/tag/mac-v0.8.0-test1",
         "notes": "**Pre-release.** The first test build of 0.8: ray tracing in the native Metal renderer, and a character editor in the launcher. It has everything in 0.7.0. Ray tracing needs an **M3 or newer**; on older Macs this build plays like 0.7.0.\n\n## Ray tracing\n\n- **Ray-traced moonlight shadows**, on top of the game's own: every object casts one (trees, fences, props and scenery that have none in the game), with contact shadows under props and characters and soft edges that widen with distance. Where the game already has a shadow, it stays.\n- **Ambient occlusion and lamp shadows** (quality Medium and High): traced occlusion darkens corners and contact points, and the hunter and enemies cast shadows from the game's lamps, torches and fires, which nothing in the game ever did.\n- **Compare it live:** press **F10** in the game (fn+F10 on most Mac keyboards), or use the switch in the `⌘,` overlay. A note in the corner says which is on.\n- **Settings:** launcher **General** page, *Ray tracing*: Auto / On / Off and a quality level. **Low** (the default) traces the moon's shadows, **Medium** adds ambient occlusion and lamp shadows, **High** traces all three at full resolution. Auto turns it on for M3 Pro/Max/Ultra and newer Pro/Max/Ultra chips; it is offered but off on the base M3 and M4.\n\n## Character editor\n\n**Saves & Folders → Edit Character…** in the launcher changes a character's six stats.\n\n- **Respec** (the default): move points between stats at the same level.\n- **Change stats:** switch *Keep the level* off and set any value up to 99; the level follows. Online, the game matches players by level.\n- Level, health and stamina are written to match, so the game shows the character as if it had been levelled that way. The save folder is backed up before the first change (**Saves & Folders**, \"Before a character edit\"), and the game must not be running.\n\n## Known limits of this test build\n\n- **Ray tracing needs an upscaler.** With **Upscaler** set to *Off* it does not run; the launcher says so. Any other choice works.\n- **Only measured on an M4 Max.** Reports from M3 and M3 Pro owners are very welcome: the launcher's benchmark with ray tracing off and on.\n- **Cost:** Low and Medium are meant for 60 FPS play, with a few more hitches over 30 ms while moving through the city (on an M4 Max at 1440p, about 10 more per two-minute benchmark route at Medium and 7 at Low; measured before Medium gained ambient occlusion and lamp shadows, so expect somewhat more). High traces at full resolution and is meant for standing scenes, not 60 FPS traversal.\n- **Lamp shadows come from the hunter and enemies only**, not from scenery or props.\n- **Foliage** and other see-through objects keep the game's own shadow.\n- **Character editor:** stamina for Endurance 9 and 10 is an estimate and may be one point off. It has been checked in the game with single-character saves.\n\n## Reporting problems\n\nPlease open an issue with `~/Library/Logs/Bloodborne/game.log`, your Mac's chip, the ray tracing quality, and a screenshot if something looks wrong. F10 tells you quickly whether ray tracing is the cause: if the picture is the same with it off, it is the game's own lighting.\n\n## Install\n\nDownload `Bloodborne-macOS-0.8.0-test1.zip`, unzip it, move **Bloodborne.app** to Applications and clear the quarantine as described in the README. With **Include test builds** on, 0.5.13 and later offer it in the app (**Bloodborne → Check for Updates…**).",
-        "assets": []
+        "assets": [
+          {
+            "name": "Bloodborne-macOS-0.8.0-test1.zip",
+            "url": "https://github.com/Wooloomooloo2/bloodborne_mac_port/releases/download/mac-v0.8.0-test1/Bloodborne-macOS-0.8.0-test1.zip",
+            "size": 52563291
+          },
+          {
+            "name": "pkg_extract-macOS.zip",
+            "url": "https://github.com/Wooloomooloo2/bloodborne_mac_port/releases/download/mac-v0.8.0-test1/pkg_extract-macOS.zip",
+            "size": 566310
+          }
+        ]
       },
       {
         "tag": "mac-v0.7.0",
@@ -34208,10 +34219,10 @@
     "zeldawwhdrecomp/zeldawwhdrecomp": [
       {
         "tag": "devel-build",
-        "name": "Development build (devel @ abebeab, 2027-01-01)",
-        "date": "2027-01-01T03:34:38Z",
+        "name": "Development build (devel @ d00f805, 2027-01-02)",
+        "date": "2027-01-02T04:04:12Z",
         "page": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build",
-        "notes": "**Development build of devel @ abebeab: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(abebeab) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Local co-op: two players on one computer (experimental, #1186).** **Settings › Online › Play on this computer**\n  starts a second copy of the game and connects the two; each reads its own controller, which you can also choose under\n  **Settings › Controls**. See [online co-op](docs/online-coop.md). Desktop only, not in the decomp version. **Not yet\n  tried:** the button itself, real controllers, sound, the GamePad picture, one window per screen, Windows, Linux and\n  Steam.\n- **A GamePad layout for tall, nearly square screens** such as the AYN Thor's lower one (#1155, thanks\n  @Super3nry23). Off by default.\n- **Tingle Bottles through a server you choose (experimental, #1154).** **Settings › Bottles**: send and pick up\n  Tingle Bottles through a server that someone runs. It is off until you join one, no server is built in and there is\n  no public list; servers are run independently of this project. See [Tingle Bottles](docs/tingle-bottles.md), with\n  what has not been tested, and [hosting a server](docs/tingle-bottles-hosting.md). Desktop only.\n\n### Faster\n- **Fewer render spikes when the camera turns** in the Vulkan decomp version (#1193, thanks @Filip722).\n- **Android, true 60 fps: no more dropped frame every ten seconds or so on 60 Hz screens** (#1192, thanks\n  @Filip722). With Smooth frame pacing on (the default), the game follows the screen's clock and runs about 0.1–0.2%\n  faster than the console; turn it off for the console's speed.\n- **Fewer stalls when the camera turns** to things not seen yet, in Vulkan (#1182, #1183, thanks @Filip722), and\n  **faster texture loading** (#1184, thanks @Filip722).\n- **Android: interpolated 60 fps no longer settles at 46–48 fps on 60 Hz screens** (#1168, thanks @Filip722). This\n  pacing change also applies to the Steam Deck.\n- **Fewer stutters when new textures load** (#1172, thanks @Fi...",
+        "notes": "**Development build of devel @ d00f805: not a release.** It has the changes below that are not\nreleased yet, and has had less testing than a release. Use it to try a fix, and include the commit\n(d00f805) when you report a problem. The latest release is on the Releases page.\n\n**The Wind Waker HD, native PC port, development build**\n\nThis release contains **no game files, no game code and no keys**. You need your own disc dump\n(.wux/.wud with its disc key, plus the Wii U common key from your console), a Cemu .wua archive\n(no keys needed), or an already extracted game folder. The installer builds the game from it on your machine.\n\n**Install:** download the zip for your system, unzip it anywhere and start **Wind Waker HD**. The\nfirst start prepares the game once from your dump (about two minutes); later starts launch it directly.\nEverything stays in that folder.\n- macOS (Apple Silicon, macOS 14+): `Wind Waker HD.app`. The release is not signed by Apple:\n  macOS 15+: System Settings > Privacy & Security > Open Anyway; macOS 14: right-click > Open.\n  Keep the app inside the unzipped folder (move the whole folder, not just the app)\n- Windows: `Wind Waker HD.exe` (SmartScreen: \"More info\" > \"Run anyway\"); `windows-x86_64` for x86-64,\n  `windows-arm64` for Windows on ARM (Snapdragon X)\n- Linux (glibc 2.35+, Vulkan): `wind-waker-hd`; `linux-x86_64` for x86-64, `linux-aarch64` for arm64\n  (Raspberry Pi 5, Asahi Linux, ARM laptops). Or one file: `chmod +x` the `.AppImage` and start it\n  from anywhere (Steam Deck included); its game, code, saves and settings go to `~/.local/share/wwhd`\n  and `~/.config/wwhd` instead of beside it (Ubuntu 24.04+: `libfuse2t64`, or\n  `--appimage-extract-and-run`)\n- Android (arm64, Android 13+, Vulkan 1.3): install the `android-arm64.apk` (`android-x86_64` is for\n  emulators and Chromebooks), choose your game in the app, and it builds the game on the phone (once,\n  a few minutes). Signing certificate SHA-256:\n  `7F:F6:D3:5E:4E:45:11:5E:E4:93:65:EF:5B:40:C0:EB:83:EA:F7:6C:C1:1C:E9:67:F2:64:5C:50:4F:58:B2:13`\n\nSee \"Install (releases)\" in the README for details.\n\n## What's new\n\n### New\n- **Local co-op: two players on one computer (experimental, #1186).** **Settings › Online › Play on this computer**\n  starts a second copy of the game and connects the two; each reads its own controller, which you can also choose under\n  **Settings › Controls**. See [online co-op](docs/online-coop.md). Desktop only, not in the decomp version. **Not yet\n  tried:** the button itself, real controllers, sound, the GamePad picture, one window per screen, Windows, Linux and\n  Steam.\n- **A GamePad layout for tall, nearly square screens** such as the AYN Thor's lower one (#1155, thanks\n  @Super3nry23). Off by default.\n- **Tingle Bottles through a server you choose (experimental, #1154).** **Settings › Bottles**: send and pick up\n  Tingle Bottles through a server that someone runs. It is off until you join one, no server is built in and there is\n  no public list; servers are run independently of this project. See [Tingle Bottles](docs/tingle-bottles.md), with\n  what has not been tested, and [hosting a server](docs/tingle-bottles-hosting.md). Desktop only.\n- **Online co-op writes its connection to the log** (#1198): connecting, connection lost, refused and session ended in\n  the game's log, and joins, leaves and refusals in the server's.\n\n### Faster\n- **Fewer render spikes when the camera turns** in the Vulkan decomp version (#1193, thanks @Filip722).\n- **Android, true 60 fps: no more dropped frame every ten seconds or so on 60 Hz screens** (#1192, thanks\n  @Filip722). With Smooth frame pacing on (the default), the game follows the screen's clock and runs about 0.1–0.2%\n  faster than the console; turn it off for the console's speed.\n- **Fewer stalls when the camera turns** to things not seen yet, in Vulkan (#1182, #1183, thanks @Filip722), and\n  **faster texture loading** (#1184, thanks @Filip722).\n- **Android: interpolated 60 fps no long...",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
@@ -34219,49 +34230,49 @@
             "size": 1070
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.abebeab0-android-arm64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.abebeab0-android-arm64.apk",
-            "size": 180256880
+            "name": "WindWakerHD-v0.6.3-devel.d00f805c-android-arm64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-android-arm64.apk",
+            "size": 180257236
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.abebeab0-android-x86_64.apk",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.abebeab0-android-x86_64.apk",
-            "size": 183699305
+            "name": "WindWakerHD-v0.6.3-devel.d00f805c-android-x86_64.apk",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-android-x86_64.apk",
+            "size": 183699281
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.abebeab0-linux-aarch64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.abebeab0-linux-aarch64.AppImage",
-            "size": 393550344
+            "name": "WindWakerHD-v0.6.3-devel.d00f805c-linux-aarch64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-linux-aarch64.AppImage",
+            "size": 393583112
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.abebeab0-linux-aarch64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.abebeab0-linux-aarch64.zip",
-            "size": 463369266
+            "name": "WindWakerHD-v0.6.3-devel.d00f805c-linux-aarch64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-linux-aarch64.zip",
+            "size": 463410060
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.abebeab0-linux-x86_64.AppImage",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.abebeab0-linux-x86_64.AppImage",
-            "size": 388377080
+            "name": "WindWakerHD-v0.6.3-devel.d00f805c-linux-x86_64.AppImage",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-linux-x86_64.AppImage",
+            "size": 388422136
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.abebeab0-linux-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.abebeab0-linux-x86_64.zip",
-            "size": 452847415
+            "name": "WindWakerHD-v0.6.3-devel.d00f805c-linux-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-linux-x86_64.zip",
+            "size": 452890830
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.abebeab0-macos-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.abebeab0-macos-arm64.zip",
-            "size": 43926635
+            "name": "WindWakerHD-v0.6.3-devel.d00f805c-macos-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-macos-arm64.zip",
+            "size": 43933334
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.abebeab0-windows-arm64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.abebeab0-windows-arm64.zip",
-            "size": 68222830
+            "name": "WindWakerHD-v0.6.3-devel.d00f805c-windows-arm64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-windows-arm64.zip",
+            "size": 68230187
           },
           {
-            "name": "WindWakerHD-v0.6.3-devel.abebeab0-windows-x86_64.zip",
-            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.abebeab0-windows-x86_64.zip",
-            "size": 93213449
+            "name": "WindWakerHD-v0.6.3-devel.d00f805c-windows-x86_64.zip",
+            "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/download/devel-build/WindWakerHD-v0.6.3-devel.d00f805c-windows-x86_64.zip",
+            "size": 93219943
           }
         ]
       },
