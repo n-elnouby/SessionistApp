@@ -26,7 +26,7 @@
       {
         "kind": "release",
         "repo": "Alyx-ML/F.E.A.R-MacOS",
-        "asset": "(?i)macos.*arm64.*\\.zip$",
+        "asset": "(?i)^FEAR\\-Native\\-macOS\\-ARM64\\.dmg$",
         "note": "Alyx-ML's preview release (no full screen; the pointer can leave the window). Apple silicon, macOS 26 or later. Not notarized: approve it once in System Settings > Privacy & Security."
       }
     ],
@@ -2138,6 +2138,326 @@
     "input": {
       "label": "Original Game Files",
       "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "ff7recompios",
+    "name": "ff7 recomp ios",
+    "game": "FF7Recomp",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "eepykith/ff7-recomp-ios",
+        "asset": "(?i)^FF7Recomp\\-Builder\\-Mac\\-v?[0-9][0-9.]*\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "eepykith/ff7-recomp-ios",
+        "asset": "(?i)^FF7Recomp\\-v?[0-9][0-9.]*\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "FINAL FANTASY VII on iPhone, natively: an iOS port of FF7Recomp. Build it from your own Steam copy with FF7Recomp Builder. No game files included.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "notbloodchosen",
+    "name": "Not Blood Chosen",
+    "game": "Blood",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "AdrianPol-projects/NotBlood-Chosen",
+        "asset": "(?i)^NotBlood\\-Chosen\\-v?[0-9][0-9.]*\\-macos\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "AdrianPol-projects/NotBlood-Chosen",
+        "asset": "(?i)^NotBlood\\-Chosen\\-v?[0-9][0-9.]*\\-ios\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Blood natively on iPhone and iPad with NotBlood Chosen, a native port of the PC game. Official IPA, no emulator, bring your own copy.",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "opengroove",
+    "name": "Open Groove",
+    "game": "Bust a Groove",
+    "console": "PS1",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "Keyaku/OpenGroove",
+        "asset": "(?i)^OpenGroove\\-v?[0-9][0-9.]*\\-macos\\-arm64\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "Keyaku/OpenGroove",
+        "asset": "(?i)^OpenGroove\\-v?[0-9][0-9.]*\\-ios\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Bust a Groove natively on iPhone and iPad with OpenGroove, a native port of the PlayStation game. Official IPA, no emulator, bring your own copy.",
+    "input": {
+      "label": "PlayStation 1 Disc Image",
+      "extensions": [
+        "bin",
+        "cue",
+        "chd",
+        "iso"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "pinyonshift",
+    "name": "pinyon shift",
+    "game": "Forza Horizon",
+    "console": "Xbox 360",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "arcanite24/pinyon-shift",
+        "asset": "(?i)^PinyonShift\\-Launcher\\-macos\\-arm64\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "A playable preview of Forza Horizon static recompilation",
+    "input": {
+      "label": "Xbox 360 Disc / ISO",
+      "extensions": [
+        "iso",
+        "xex"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "battleship",
+    "name": "Battle Ship",
+    "game": "Super Smash Bros.",
+    "console": "Other",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "JRickey/BattleShip",
+        "asset": "(?i)^BattleShip\\.dmg$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "A smashin' port for PC, Mac, and Linux!",
+    "input": {
+      "label": "Original Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "thesimpsonsgamerecomp",
+    "name": "The Simpsons Game Recomp",
+    "game": "The Simpsons Game",
+    "console": "Xbox 360",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "YesterMester/TheSimpsonsGameRecomp",
+        "asset": "(?i)^TheSimpsonsGame\\-Recompiled\\-macOS\\-arm64\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "A work in progress recomp of the The Simpsons Game 2007 from the Xbox 360 using the RexXGlue recomping tool to get the game running",
+    "input": {
+      "label": "Xbox 360 Disc / ISO",
+      "extensions": [
+        "iso",
+        "xex"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "decompbuddy",
+    "name": "decomp buddy",
+    "game": "Decomp Buddy",
+    "console": "Xbox",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "TanookiStudios/decomp-buddy",
+        "asset": "(?i)^Decomp\\.Buddy\\-v?[0-9][0-9.]*\\-arm64\\.dmg$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Decomp Buddy: set up fan-made PC ports and decomps of your games from your own game files. Free, GPL-3.0. Downloads: https://decompbuddy.com",
+    "input": {
+      "label": "Original Xbox Disc / ISO",
+      "extensions": [
+        "iso",
+        "xbe"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "yugiohforbiddenmemoriesrecompiled",
+    "name": "Yu Gi Oh Forbidden Memories Recompiled",
+    "game": "Yu-Gi-Oh",
+    "console": "Other",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
+        "asset": "(?i)^fm\\-editor\\-v?[0-9][0-9.]*\\-preview\\.4\\-macos\\-arm64\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Native decompilation and recompilation of Yu-Gi-Oh! Forbidden Memories",
+    "input": {
+      "label": "Original Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "shizzox",
+    "name": "Shizzo X",
+    "game": "an Xbox game",
+    "console": "Xbox",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "NoRain211/ShizzoX",
+        "asset": "(?i)^DOAXBV\\-v?[0-9][0-9.]*\\-macOS\\.zip$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
+    "input": {
+      "label": "Original Xbox Disc / ISO",
+      "extensions": [
+        "iso",
+        "xbe"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "ps2apple",
+    "name": "PS2Apple",
+    "game": "Black (PS2 Edition)",
+    "console": "PS2",
+    "status": "Beta",
+    "mac": [
+      {
+        "kind": "release",
+        "repo": "royilkom-alt/PS2Apple",
+        "asset": "(?i)^PS2Apple\\-v?[0-9][0-9.]*\\-Mac\\.dmg$",
+        "note": "Pre-built macOS release from GitHub."
+      }
+    ],
+    "ios": [],
+    "notes": "Black PS2 Edition for iPhone and iPad: iSolution’s PlayStation 2 recompilation. Check the USA disc serial and setup, or see the Xbox Edition.",
+    "input": {
+      "label": "PlayStation 2 ISO",
+      "extensions": [
+        "iso",
+        "chd"
+      ],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "agepad",
+    "name": "agepad",
+    "game": "Age of Empires II: Definitive Edition",
+    "console": "PC",
+    "status": "Beta",
+    "mac": [],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "chrissotraidis/agepad",
+        "asset": "(?i)^AgePad\\-v?[0-9][0-9.]*\\-ios\\-unsigned\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Age of Empires II: Definitive Edition natively on iPad with AgePad: your own Steam copy of the Mac game, with touch, Apple Pencil and keyboard controls…",
+    "input": {
+      "label": "Original PC Game Files",
+      "extensions": [],
+      "placement": "appAsks",
+      "note": "Supply your own legally owned copy of the game."
+    }
+  },
+  {
+    "id": "bo3recomp",
+    "name": "bo3 recomp",
+    "game": "Call of Duty: Black Ops III",
+    "console": "Xbox 360",
+    "status": "Beta",
+    "mac": [],
+    "ios": [
+      {
+        "kind": "release",
+        "repo": "arieco57/bo3-recomp",
+        "asset": "(?i)^BO3Recomp\\-v?[0-9][0-9.]*\\-iOS\\.ipa$",
+        "note": "Pre-built iOS IPA from GitHub. Sign with Sideloadly or AltStore."
+      }
+    ],
+    "notes": "Play Call of Duty: Black Ops III natively on iPhone and iPad with BO3 Recomp, a static recompilation of the Xbox 360 game. Official IPA, no emulator, bring…",
+    "input": {
+      "label": "Xbox 360 Disc / ISO",
+      "extensions": [
+        "iso",
+        "xex"
+      ],
       "placement": "appAsks",
       "note": "Supply your own legally owned copy of the game."
     }
